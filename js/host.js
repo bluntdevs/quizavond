@@ -264,7 +264,7 @@ function refreshHostLive() {
       lobbyEls.perSel.disabled = false;
       lobbyEls.perSel.replaceChildren(...[1, 2, 3, 4, 5, 6, 7, 8].map((k) =>
         el('option', { value: k, selected: k === prev }, String(k * n))));
-      lobbyEls.perHint.textContent = T('perPlayer', { k: prev }) + ' · ' + T('totalQ', { n: prev * n * ROUNDS.length });
+      lobbyEls.perHint.textContent = T('totalQ', { n: prev * n * ROUNDS.length });
     }
     const ready = ps.length >= MIN_PLAYERS && ps.every((p) => p.topics);
     lobbyEls.startBtn.disabled = !ready;
