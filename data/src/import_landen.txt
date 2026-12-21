@@ -4,6 +4,9 @@
 mc In welk land wordt jaarlijks het tomatenfeest La Tomatina gehouden? // In what country is the popular tomato festival called La Tomatina celebrated annually? | Spanje//Spain ; Chile ; Mexico ; Ecuador
 mc In welke Spaanse stad staat het Alhambra-paleis? // In what Spanish city is the Alhambra Palace located? | Granada ; Madrid ; Malaga ; Barcelona
 mc Met welk van deze landen deelt Spanje GEEN grens? // Spain does not share a border with which one of these countries? | Duitsland//Germany ; Portugal ; Frankrijk//France ; Andorra
+mc Ibiza hoort bij de Balearen. Van welk land? // Ibiza belongs to the Balearic Islands, an autonomous community of which European country? | Spanje//Spain ; Italië//Italy ; Portugal ; Kroatië//Croatia
+mc Wat is de langste rivier van het Iberisch Schiereiland? // What river that flows through Spain and Portugal is the longest river on the Iberian Peninsula? | Taag//Tagus ; Guadiana ; Duero ; Guadalquivir
+mc Op welke dag viert Spanje jaarlijks zijn nationale feestdag (Día de la Hispanidad)? // When is the national holiday called Hispanic Day celebrated annually in Spain? | 12 oktober//October 12 ; 15 augustus//August 15 ; 6 december//December 6 ; 8 december//December 8
 @choice -
 mc Hoeveel EU-landen hebben geen kust (zijn volledig door land omringd)? // How many EU countries are landlocked? | 5 ; 4 ; 2 ; 3
 mc Welk eiland hoort NIET bij Griekenland? // Which island is NOT a part of Greece? | Gozo (Malta)//Gozo ; Kea ; Hydra ; Kos
@@ -91,6 +94,51 @@ mc Waar komt de naam 'Ecuador' vandaan? // Where does the name of Ecuador come f
 mc Welk Europees land koloniseerde Mozambique? // Mozambique was colonized in 1505 by which European country? | Portugal ; Engeland//England ; Nederland//Netherlands ; Frankrijk//France
 mc Welk land wees EU-lidmaatschap twee keer af in een referendum? // Which country has twice rejected European Union membership in national referendums? | Noorwegen//Norway ; Polen//Poland ; Turkije//Turkey ; VK//UK
 mc Voor welk land vormt de Donau het grootste deel van de noordgrens? // Which country has the river Danube as most of its northern border? | Bulgarije//Bulgaria ; Oostenrijk//Austria ; Hongarije//Hungary ; Roemenië//Romania
+mc Welk gebergte beslaat ongeveer 65% van Zwitserland? // What mountain covers about 65% of the territory of Switzerland? | De Alpen//The Alps ; De Apennijnen//The Apennines ; De Andes//The Andes ; De Ararat//Ararat
+mc In welke Finse stad staat het officiële postkantoor van de Kerstman? // The Official Post Office of Santa Claus is situated in which city in Finland? | Rovaniemi ; Helsinki ; Turku ; Tampere
+mc Welk land op de Balkan heet in de eigen taal 'Ellada'? // This country on the Balkan Peninsula is called Ellada in its native language? | Griekenland//Greece ; Macedonië//Macedonia ; Albanië//Albania ; Estland//Estonia
+mc Welk land heeft als enige ter wereld een vlag die niet rechthoekig is? // What is the only country in the world whose national flag is not rectangular? | Nepal ; Eritrea ; Guyana ; Comoren//Comoros
+mc In welke Zwitserse stad zetelt de Wereldhandelsorganisatie (WTO)? // In what city in Switzerland is the headquarters of the World Trade Organization (WTO) located? | Genève//Geneva ; Bern ; Born ; Bamako
+mc Welk land heet in de eigen taal 'Österreich'? // Which country is known as Österreich in their native language? | Oostenrijk//Austria ; Bulgarije//Bulgaria ; Duitsland//Germany ; Nederland//The Netherlands
+mc Welk land dat bekend is om zijn banken is GEEN lid van de EU? // Which country associated with banking is not a member of the European Union? | Zwitserland//Switzerland ; Luxemburg//Luxembourg ; Oostenrijk//Austria ; Nederland//Netherlands
+mc Welke munt voerde Ecuador begin 21e eeuw in als officiële munt? // At the beginning of the 21st Century, Ecuador changed its official currency to what? | Amerikaanse dollar//US dollar ; Escudo ; Sucre ; Peseta
+mc Wat is de langste rivier van Groot-Brittannië? // What river named after a mythological figure is the longest river of Great Britain? | Severn ; Trent ; Great Ouse ; Theems//Thames
+mc Welk land heet in de eigen taal 'Crna Gora' (Zwarte Berg)? // What former Yugoslavian republic is called Crna Gora in its native language? | Montenegro ; Kroatië//Croatia ; Oekraïne//Ukraine ; Wit-Rusland//Belarus
+mc Welke munt gebruikt men in Koeweit? // What currency is used in Kuwait? | Koeweitse dinar//Kuwaiti dinar ; Koeweitse kwacha//Kuwaiti kwacha ; Koeweitse lira//Kuwaiti lira ; Koeweitse dollar//Kuwaiti dollar
+mc Welke rivier ontspringt in Tsjechië, stroomt door Duitsland en mondt uit in de Noordzee? // What river rises in the northwestern Czech Republic, flows through Germany and into the North Sea? | Elbe ; Viskan ; Morava ; Oste
+mc Aan welke zee grenst Bulgarije in het oosten? // What sea does Bulgaria border to the east? | Zwarte Zee//Black Sea ; Middellandse Zee//Mediterranean Sea ; Adriatische Zee//Adriatic Sea ; Egeïsche Zee//Aegean Sea
+mc Wat is de heilige rivier van de hindoes? // What is the name of the holy river of the Hindu people? | De Ganges//The Ganges ; De Eufraat//The Euphrates ; De Indus//The Indus ; De Tigris//The Tigris
+mc Het nationale motto van Botswana is 'Pula'. Wat betekent dat? // The national motto of the Republic of Botswana is Pula. What does this mean in English? | Regen//Rain ; Kracht//Strength ; Wijsheid//Wisdom ; Zonneschijn//Sunshine
+mc Aan welke zee grenzen de meeste EU-landen? // Which sea borders the most number of EU countries? | Oostzee//Baltic Sea ; Noordzee//North Sea ; Zwarte Zee//Black Sea ; Middellandse Zee//Mediterranean Sea
+mc In Koblenz vloeit de Rijn samen met welke rivier? // The city of Koblenz is situated where the Rhine meets which river? | De Moezel//The Moselle ; De Ruhr//The Ruhr ; De Neckar//The Neckar ; De Main//The Main
+mc In welk Duitstalig land ligt de stad Linz? // In which German-speaking country will you find the city of Linz? | Oostenrijk//Austria ; Duitsland//Germany ; Liechtenstein ; Zwitserland//Switzerland
+mc Welk land heeft een vlag met een blauwe en een gele horizontale baan? // What countrys national flag simply consists of  a blue and a yellow horizontal bands? | Oekraïne//Ukraine ; Zambia ; Uruguay ; Zimbabwe
+mc Op de vlag van welk land staat het motto 'Ordem e Progresso'? // Which countrys flag has the Latin motto Ordem e Progresso (Order and Progress) on it? | Brazilië//Brazil ; Thailand ; Kenia//Kenya ; Australië//Australia
+mc Hoe heette Ho Chi Minhstad, de grootste stad van Vietnam, vroeger? // Ho Chi Minh City, the largest city of Vietnam, is widely known under its former name. What was it? | Saigon ; Hanoi ; Edo ; Bien Hoa
+mc In welk land ligt de stad Brno? // Where is the city of Brno located? | In Tsjechië//In the Czech Republic ; In Servië//In Serbia ; In Kroatië//In Croatia ; In Zwitserland//In Switzerland
+mc Van welk land was schrijver Václav Havel de eerste president? // Which countrys first president was Václav Havel, a writer and dramatist? | Tsjechië//Czech Republic ; Hongarije//Hungary ; Polen//Poland ; Slowakije//Slovakia
+mc Wat zijn de officiële talen van Malta? // What is the official language of Malta? | Maltees en Engels//Maltese and English ; Maltees en Italiaans//Maltese and Italian ; Italiaans//Italian ; Alleen Maltees//Maltese only
+mc Onder welke andere naam is het Meer van Tiberias in Israël bekend? // Lake Tiberias, Israels largest freshwater lake, is also known by what other name? | Meer van Galilea//Sea of Galilee ; Rode Zee//Red Sea ; Haifa ; Eilat
+mc In welk land wordt Día de los Muertos (Dag van de Doden) gevierd op 1 en 2 november? // Día de los Muertos, or Day of the Dead, is celebrated in what country on November 1st and 2nd? | Mexico ; Argentinië//Argentina ; Spanje//Spain ; Italië//Italy
+mc Wat is het hoogste gebergte ter wereld? // Which is the worlds highest mountain system? | De Himalaya//The Himalayas ; De Andes//The Andes ; De Cordilleras//The Cordilleras ; De Apennijnen//The Apennines
+mc Welk land heet in de eigen taal 'Deutschland'? // What country in West-central Europe is called Deutschland in its native language? | Duitsland//Germany ; Zwitserland//Switzerland ; Denemarken//Denmark ; Oostenrijk//Austria
+mc Wat is het diepste en oudste zoetwatermeer ter wereld, in Siberië? // Which body of water, situated in Southern Siberia, is the deepest and oldest freshwater lake on Earth? | Baikalmeer//Lake Baikal ; Onegameer//Lake Onega ; Ladogameer//Lake Ladoga ; Huronmeer//Lake Huron
+mc Wat is de grootste vulkaan ter wereld qua oppervlakte? // What is the name of the largest volcano on Earth in terms of area? | Mauna Loa ; Taal//Taal Volcano ; Mauna Kea ; Etna//Mount Etna
+mc Welke Egyptische stad is de grootste van Afrika en het Midden-Oosten? // What Egyptian city is the largest city not only in Africa, but also in the whole Middle East? | Caïro//Cairo ; Alexandrië//Alexandria ; Gizeh//Giza ; Ismailia
+mc Op welk Canarisch eiland ligt de vulkaan Teide? // On which of the Canary Islands is the Mount Teide volcano located? | Tenerife ; Gran Canaria ; Fuerteventura ; La Palma
+mc Wat is de grootste stad van Zuid-Afrika? // What is the largest city in the Republic of South Africa? | Johannesburg ; Pietermaritzburg ; Kaapstad//Cape Town ; Kimberley
+mc Welk deel van het aardoppervlak is bedekt met oceanen? // What portion of the Earth’s surface do oceans cover? | Meer dan twee derde//More than two thirds ; Een derde//One third ; De helft//Half ; Een vierde//One quarter
+mc Welk van deze eilanden hoort NIET bij de Balearen? // Which one of these Mediterranean islands does not belong to the group of the Balearic Islands? | Capri ; Ibiza ; Mallorca ; Formentera
+mc Bij welk land hoort het eiland Java? // The island of Java is part of the territory of which country? | Indonesië//Indonesia ; Taiwan ; Maleisië//Malaysia ; Filipijnen//Philippines
+mc Wat staat er naast de Arabische tekst op de vlag van Saudi-Arabië? // What is depicted below the text on the flag of Saudi Arabia? | Een zwaard//A sword ; Een duif//A pigeon ; Een halve maan en een ster//A crescent and a star ; Een moskee//A mosque
+mc Op welk Grieks eiland ligt de beroemde Navagio-baai met het scheepswrak? // The Navagio Bay (also known as the Shipwreck) is the most popular beach of which Greek island? | Zakynthos ; Mykonos ; Lefkada ; Thasos
+mc Welk Afrikaans land grenst aan Nigeria, Kameroen, Niger, Libië, Soedan en de Centraal-Afrikaanse Republiek? // Which African country is bordered by Nigeria, Cameroon, Niger, Libya, Sudan and the Central African Republic? | Tsjaad//Chad ; Mauritanië//Mauritania ; Togo ; Mali
+mc Welk klein land ligt volledig binnen Zuid-Afrika? // What small country is located entirely within the territory of the Republic of South Africa? | Lesotho ; Namibië//Namibia ; Swaziland ; Zimbabwe
+mc Welke Oost-Duitse stad heette vroeger Karl-Marx-Stadt? // Communists liked to name cities after their leaders. Which German city was known as Karl Marx Stadt? | Chemnitz ; Berlijn//Berlin ; Dresden ; Erfurt
+mc Op welke continenten ligt Rusland? // Russia is the largest country in the world, located on which continent(s)? | Azië en Europa//Asia and Europe ; Europa//Europe ; Azië//Asia ; Azië en Afrika//Asia and Africa
+mc Wat is het grootste roofdier dat alleen op Madagaskar leeft? // What is the largest carnivorous mammal endemic to the island of Madagascar? | Fossa ; Kortstaartmangoest//Short-tailed mongoose ; Fanaloka ; Stokstaartje//Meerkat
+mc De Gele Rivier is een machtige rivier in China. Wat is de Chinese naam? // You probably know that the Yellow River is a mighty river in China. What is its original name? | Huang He ; Mekong ; Jangtsekiang//Yangtze ; Chang Jiang
+mc Uit welk land kwam Edmund Hillary, die als eerste (met Tenzing Norgay) de Mount Everest beklom? // Edmund Hillary, the first mountaineer to reach mount Everest, was from what country? | Nieuw-Zeeland//New Zealand ; VS//The USA ; Groot-Brittannië//Great Britain ; Noorwegen//Norway
 tf Op de vlag van Panama staan twee sterren. // There are two stars on the Panama flag. | W
 mc Hoeveel sterren staan er op de vlag van Nieuw-Zeeland? // How many stars are on the flag of New Zealand? | 4 ; 22 ; 6 ; 0
 tf Op de vlag van de Verenigde Staten staan 52 sterren. // There are 52 stars on the United States flag. | N
@@ -112,6 +160,9 @@ mc De naam van welk land komt van het Latijnse woord voor zilver? // The name of
 mc Welke munt gebruikt men in Japan? // What currency is used in Japan? | yen ; ouguiya ; won ; som
 mc Wat was de vroegere naam van Tokio? // What was the former name of Tokyo? | Edo ; Kyoto ; Higashimiyako ; Odawara
 mc In welk land ligt de actieve vulkaan Sakurajima? // In what country is the active volcano Sakurajima located? | Japan ; India ; Peru ; Zuid-Afrika//South Africa
+mc Welke nationaliteit had Junko Tabei, de eerste vrouw op de top van de Mount Everest? // What nationality was Junko Tabei - the first woman to reach the peak of Mount Everest? | Japans//Japanese ; Chinees//Chinese ; Indiaas//Indian ; Nepalees//Nepalese
+mc Uit welk land werd het Japanse schrift overgenomen? // From which country was the Japanese writing system imported and adapted for the Japanese language? | China ; Mongolië//Mongolia ; Okinawa ; Korea
+mc Welk van deze landen is het grootst qua oppervlakte? // Which one of these countries is largest in area? | Japan ; Jordanië en Japan zijn even groot//Jordan and Japan are equal in size ; Jordanië//Jordan ; Jamaica
 @choice italie
 mc Welke vorm heeft het Italiaanse schiereiland? // What is the shape of the Italian Peninsula? | Een laars//Boot ; Een schedel//Skull ; Een hond//Dog ; Een hand//Hand
 mc Wat is de hoofdstad van Polen? // What is the capital of Poland? | Warschau//Warsaw ; Wrocław//Wroclaw ; Walsall ; Wenen//Vienna
@@ -167,6 +218,17 @@ mc Wat is de hoofdstad van de Malediven? // What is the capital and largest city
 mc Welke stad heeft de bijnaam 'Koningin van de Adriatische Zee'? // Which city is nicknamed Queen of the Adriatic? | Venetië//Venice ; Dubrovnik ; Genua//Genoa ; Trieste
 mc Wat is de hoofdstad van het Indonesische eiland Bali? // What is the name of the provincial capital of the island of Bali? | Denpasar ; Taipei ; Jakarta ; Mataram
 mc Wat is de hoofdstad van Venezuela? // What is the name of the capital and largest city of Venezuela? | Caracas ; Port of Spain ; Bogota ; Lima
+mc Welk gebergte ligt volledig in Italië? // What large mountain range is located entirely within the territory of Italy? | Apennijnen//Apennines ; Alpen//Alps ; Andes ; Karpaten//Carpathians
+mc Van welk Afrikaans land is Maseru de hoofdstad? // Maseru is the capital of which African country? | Lesotho ; Sao Tomé en Principe//São Tomé and Príncipe ; Liberia ; Swaziland
+mc Wat is de hoofdstad van Brazilië? // What is the capital city of the Federative Republic of Brazil? | Brasília//Brasilia ; São Paulo//Sao Paulo ; Bogota ; Rio de Janeiro
+mc Wat is het grootste van deze Italiaanse eilanden? // Which one of these Mediterranean islands, belonging to Italy, is the largest in area? | Sardinië//Sardinia ; Procida ; Capri ; Ischia
+mc In welke hoofdstad staat de beroemde Basiliuskathedraal met de kleurrijke koepels? // Which big capital city is famous for being the site of the magnificent Saint Basils Cathedral? | Moskou//Moscow ; Dhaka ; Londen//London ; Parijs//Paris
+mc Wat is de officiële taal van Vaticaanstad? // What is the official language of the Vatican City? | Italiaans//Italian ; Er is geen officiële taal//It has no official language ; Latijn//Latin ; Frans//French
+mc In welk land ligt Dakar, de vroegere eindbestemming van de Dakar-rally? // The final point of the Dakar Rally, the capital city of Dakar, is located in hat country? | Senegal ; Egypte//Egypt ; Algerije//Algeria ; Ethiopië//Ethiopia
+mc Buda, Pest en Óbuda vormden samen Boedapest. Van welk land is dat de hoofdstad? // Buda, Pest and Óbuda united to form Budapest. What country is Budapest the capital of? | Hongarije//Hungary ; Roemenië//Romania ; Slowakije//Slovakia ; Slovenië//Slovenia
+mc Wat is de huidige naam van Tenochtitlan, de hoofdstad van de Azteken? // What is the modern name of Tenochtitlan, the capital of the Aztec civilization? | Mexico-Stad//Mexico City ; Lima ; Guatemala-Stad//Guatemala City ; Quito
+mc Welke Europese stad werd 'La Dominante', 'Koningin van de Adriatische Zee' en 'Stad van de Maskers' genoemd? // What European city has been known as the La Dominante, Queen of the Adriatic, City of Water, City of Masks? | Venetië//Venice ; Athene//Athens ; Londen//London ; Parijs//Paris
+mc Welke rivier stroomt door het centrum van Londen? // What is the name of the river which flows through central London, the capital of England and the United Kingdom? | Theems//Thames ; Severn ; Avon ; Trent
 mc In welke Italiaanse stad staat de San Marcobasiliek? // St Marks Basilica, a prominent example of Byzantine architecture, is located in which Italian city? | Venetië//Venice ; Milaan//Milan ; Rome ; Florence
 @choice australie
 mc In welk jaar werd de Harbour Bridge van Sydney geopend? // What year was the Sydney Harbor Bridge opened? | 1932 ; 1962 ; 2000 ; 1900
@@ -182,6 +244,8 @@ mc Wat is de voornaamste taal in Haïti? // What is the main language of Haiti? 
 @choice thailand
 mc Van welk land was Thailand vroeger een kolonie? // Thailand is a former colony of what country? | Van geen enkel land//None of these ; Spanje//Spain ; Frankrijk//France ; China
 mc Welke Aziatische hoofdstad werd het 'Venetië van het Oosten' genoemd? // What Asian capital was known as the “Venice of the East?” | Bangkok ; Singapore ; Kabul ; Delhi
+mc Hoe heette de oude hoofdstad van Thailand, gesticht in 1350? // What was the name of the old capital of Thailand, founded in 1350? | Ayutthaya ; Nakhon Ratchasima ; Korat ; Phuket
 @choice nederland
 mc In welke stad staat het Van Gogh Museum? // The Van Gogh Museum is found in what city? | Amsterdam ; Den Haag//The Hague ; Brussel//Brussels ; Rotterdam
 mc Wat is de officiële taal van Nederland? // What is the official language of the Netherlands? | Nederlands//Dutch ; Engels//English ; Duits//German ; Nederlands en Duits//Dutch and German
+mc Aan welke zee grenst Nederland? // What sea does the Netherlands border? | de Noordzee//the North Sea ; de Rode Zee//the Red Sea ; de Zwarte Zee//the Black Sea ; Geen van deze//None of these

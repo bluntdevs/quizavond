@@ -8,11 +8,18 @@ tf Haaien leven alleen in zout water. // Sharks can only be found in salt water.
 tf De hondshaai is eigenlijk een kleine haaiensoort. // The dogfish is actually a small species of shark. | W
 mc Wat voor dier is een prik (lamprei)? // What type of animal is a lamprey? | Een vis//A fish ; Een worm//A worm ; Een insect//An insect ; Een amfibie//An amphibian
 mc Welke haai is de snelste zwemmer? // Which shark is the fastest swimmer? | Mako//Mako shark ; Kabouterhaai//Goblin shark ; Verpleegsterhaai//Nurse shark ; Zandtijgerhaai//Sand tiger shark
+mc Wat is de andere naam van Mola mola, de zwaarste beenvis ter wereld? // What is the other name of Mola mola, a fish generally considered to be the most massive bony fish in the world? | Maanvis//Ocean sunfish ; Vijlvis//Filefish ; Kogelvis//Pufferfish ; Zeeduivel//Anglerfish
+mc Wat bestudeert de ichtyologie? // In marine science, ichthyology, branch of zoology closely related to marine biology and oceanography, is the study of what? | Vissen//Fish ; Microscopisch zeeleven//Microscopic marine life ; Zeezoogdieren//Marine mammals ; Koralen//Corals
+mc De meeste pinguïns zijn 'piscivoor'. Wat betekent dat? // Most penguin species are piscivorous, meaning what? | Ze eten vooral vis//They feed mainly on fish ; Ze drinken geen water//They don't drink water ; Ze hebben een buisvormig lijf//They have a tubular body ; Ze leven alleen in water//They live only in water
 @choice insecten
 mc Hoeveel poten heeft een mier? // How many legs do ants have? | 6 ; 10 ; 8 ; 4
 tf Mieren communiceren met geurstoffen (feromonen). // Ants communicate through pheromones. | W
 tf De vlinder is familie van de krab en de kreeft (geleedpotigen). // The butterfly is related to the crab and the lobster (arthropods). | W
 tf In Australië leven ongeveer twee keer zoveel kangoeroes als mensen. // It has been estimated that in Australia, there are about twice as many kangaroos as there are people. | W
+mc Wat betekent 'papillon', de naam van een klein hondenras, in het Frans? // The Papillon is a small dog breed of the Toy group. What does the word Papillon mean in French? | Vlinder//Butterfly ; Kers//Cherry ; Bloem//Flower ; Engel//Angel
+mc Hoe heet de scarabee, de heilige kever van de oude Egyptenaren, in de volksmond? // The scarab, a sacred beetle to Ancient Egyptians, is commonly known as what? | Mestkever//Dung beetle ; Vliegend hert//Stag beetle ; Meikever//June bug ; Rozenkever//Noble chafer
+mc Welk klein insect doodt elk jaar de meeste mensen? // Which tiny insect causes the most human deaths each year? | De mug//The mosquito ; De bij//The bee ; De tseetseevlieg//The tsetse fly ; De mier//The ant
+mc Welk insect wordt weleens 'witte mier' genoemd, hoewel het geen mier is? // What type of insect is often referred to as a white ant, although it is not related to the ant species? | Termiet//Termite ; Een kleine spin//A small spider ; Hoofdluis//Head louse ; Zilvervisje//Silverfish
 @choice zeedieren
 mc Hoeveel armen heeft een octopus? // How many arms do octopuses have? | 8 ; 5 ; 0 ; 2
 mc Hoeveel harten heeft een octopus? // How many hearts does an octopus have? | 3 ; 2 ; 1 ; 0
@@ -23,6 +30,7 @@ tf Nijlpaarden zijn familie van walvissen en dolfijnen. // Hippos are related to
 tf De orka is de grootste dolfijnsoort. // The Orca (Killer Whale) is the largest species of dolphin. | W
 tf Net als mensen, apen en dolfijnen herkennen olifanten zichzelf in een spiegel. // Just like humans, apes and dolphins, elephants can recognize themselves in a mirror. | W
 mc Waar leeft de boto, de roze rivierdolfijn? // Where does the boto, the pink river dolphin, live? | Zuid-Amerika//South America ; Azië//Asia ; Australië//Australia ; Noord-Amerika//North America
+mc De griend ('pilot whale') is eigenlijk geen walvis. Wat dan wel? // This marine mammal is known as the pilot whale, but it is not actually a whale. What type of animal is it? | Een dolfijn//A dolphin ; Een walrus//A walrus ; Een zeehond//A seal ; Een otter//An otter
 @choice -
 tf Het vogelbekdier is giftig. // The platypus is venomous. | W
 tf Schubdieren (pangolins) hebben geen tanden. // Pangolins have no teeth. | W
@@ -82,6 +90,41 @@ mc Wat betekent de naam 'Stegosaurus'? // What is the meaning of the name Stegos
 mc Van welk continent komt de wasbeer oorspronkelijk? // To what continent are raccoons native? | Noord-Amerika//North America ; Zuid-Amerika//South America ; Australië//Australia ; Beide Amerika's//Both Americas
 mc Welke kikker is het giftigst? // What frog is the most poisonous? | Pijlgifkikker//Poison dart frog ; Rietpad//Cane toad ; Corroboreekikker//Corroboree frog ; Roodoogmakikikker//Red-eyed tree frog
 mc Naar welk continent trekt de tortelduif in de winter? // Which continent does the turtle-dove migrate to in the colder winter months? | Afrika//Africa ; Australië//Australia ; Noord-Amerika//North America ; Azië//Asia
+mc Hoe leeft een jaguar sociaal gezien? // How can jaguars be described in terms of social activity? | Alleen (solitair)//Solitary ; In paren//In pairs ; In groepen//In groups ; Geen van deze//None of these
+mc Welke van deze dinosaurussen was een planteneter? // Which one of these dinosaurs was herbivorous? | Protoceratops ; Velociraptor ; Tyrannosaurus ; Allosaurus
+tf De dodo kon zo groot en vliegonbekwaam worden omdat er op zijn eiland geen natuurlijke vijanden waren. // The dodo was able to grow so large and become flightless because of the lack of natural predators on the island it inhabited. | W
+tf De stekels op de staart van een Stegosaurus heten officieel 'thagomizers', naar een grap uit de strip 'The Far Side'. // The spikes on the tail of a Stegosaurus are called “thagomizers” and are a reference to the Gary Larsons comic strip Far Side. | W
+mc Wat voor dier is de Indische vliegende hond? // What type of animal is the Indian Flying-fox, found in India, Bangladesh, China, and other parts of Asia? | Een vleermuis//A bat ; Een vos//A fox ; Een eekhoorn//A squirrel ; Een aap//A primate
+mc Wat is de grootste nog levende hyenasoort? // What hyena species is the largest surviving on the planet? | Gevlekte hyena//Spotted hyena ; Aardwolf ; Gestreepte hyena//Striped hyena ; Bruine hyena//Brown hyena
+mc De bever is het op één na grootste knaagdier ter wereld. Welk dier is het grootste? // Beavers are the second largest rodents in the world after which animal? | Capibara//Capybara ; Muskusrat//Muskrat ; Marmot ; Zeeotter//Sea otter
+mc Welk dier staat samen met de rode kangoeroe op het wapen van Australië? // The red kangaroo appears on the Coat of Arms of Australia together with what other endemic Australian animal? | Emoe//Emu ; Vogelbekdier//Platypus ; Dingo ; Koala
+mc Waar werd in 1878 het eerste bewijs gevonden dat dinosaurussen in kuddes leefden (de Iguanodons van Bernissart)? // The first evidence of herding behaviour among dinosaurs was discovered in 1878 in which part of the world? | België//Belgium ; VS//USA ; Argentinië//Argentina ; China
+mc Wat is de kleinste vossensoort ter wereld? // What fox species is considered to be the smallest on the planet? | Woestijnvos (fennek)//Fennec fox ; Short-Tailed Fox ; Eilandvos//Island fox ; Coast Fox
+mc 'Aardvarken' komt uit het Afrikaans/Nederlands. Wat betekent het letterlijk? // Aardvark comes from Afrikaans/Dutch. What does it literally mean? | Aardvarken (aardzwijn)//Earth pig ; Lange neus//Long nose ; Miereneter//Ant eater ; Varkensachtig//Pig-like
+mc Hoe heet de toestand van korte 'winterslaap' waarin kolibries gaan als er geen voedsel is? // What is the term for the state of temporary hibernation that Hummingbirds enter when food is not available? | Torpor (verstijving)//Torpor ; Hush ; Stupor ; Stillness
+mc Wat is de gevaarlijkste kwal ter wereld? // What is the deadliest jellyfish in the world? | Kubuskwal (zeewesp)//Box jellyfish ; Leeuwenmanenkwal//Lion's mane jellyfish ; Oorkwal//Moon jellyfish ; Zeenetel//Sea nettle
+mc Welk dier staat in het logo van de Australische luchtvaartmaatschappij Qantas? // Qantas, Australias largest airline company, has what Australian animal on its red-and-white logo? | Een kangoeroe//Kangaroo ; Een koala//Koala ; Een emoe//Emu ; Een Tasmaanse duivel//Tasmanian devil
+mc Wat betekent 'carnivoor' letterlijk (uit het Latijn)? // What is the literal meaning of the word carnivore which has a Latin origin? | Vleeseter//Meat eater ; Bloeddrinker//Blood drinker ; Dierendoder//Animal killer ; Monster
+mc Wat betekent het Latijnse woord 'omnivoor'? // What does the Latin word  omnivore stand for? | Alleseter//Eating everything ; Snelle eter//Fast eater ; Altijd etend//Eating constantly ; Eet wat het vindt//Eating whatever
+mc Wat betekent de naam 'Triceratops'? // What does the word Triceratops mean? | Gezicht met drie hoorns//Three-horned face ; Drie grote hoorns//Three big horns ; Groot gehoornd beest//Big horned beast ; Kop met drie hoorns//Three-horned head
+mc Waar komt de koala oorspronkelijk voor? // To what geographic area is the koala endemic? | Alleen in Australië//Australia ; Tasmanië//Tasmania ; Australië en Tasmanië//Australia and Tasmania ; Australië en Nieuw-Guinea//Australia and New Guinea
+mc Wat is de grootste krokodillensoort in Afrika? // What is the largest crocodilian in Africa? | Nijlkrokodil//Nile crocodile ; Gaviaal//Gharial ; Afrikaanse smalsnuitkrokodil//Slender-snouted crocodile ; Zoutwaterkrokodil//Saltwater crocodile
+mc Waaraan herken je de woestijnvos (fennek) meteen? // What notable feature does the Fennec Fox possess, that makes it easily recognizable? | Heel grote oren//Very large ears ; Hij heeft geen staart//It has no tail ; Blauwachtige vacht//Bluish fur ; Rode ogen//Red eyes
+mc Hoe noem je het afwerpen van de staart door een hagedis als hij gevangen wordt? // Which term refers to the self-defense mechanism which allows lizards to break off their tails when captured? | Autotomie//Autotomy ; Apotemnophilia ; Autonomie//Autonomy ; Autism
+mc 'Dinosaurus' bestaat uit twee Griekse woorden. Het ene betekent 'hagedis', wat betekent het andere? // The word dinosaur is a combination of two Greek words. One word  means lizard. What does the other word mean? | Verschrikkelijk//Terrible ; Planten etend//Herbivorous ; Goddelijk//Godlike ; Mooi//Beautiful
+mc In welk land leeft de komodovaraan? // The Komodo dragon, the largest living lizard on Earth, lives in which part of the world? | Indonesië//Indonesia ; Noord-Amerika//North America ; Zuidwest-China//South-western China ; Madagaskar//Madagascar
+mc Welke hagedis kan bloed uit zijn ooghoeken spuiten om vijanden af te schrikken? // Which lizard can squirt blood from the corners of its eyes in order to confuse and drive back its enemies? | De hoornhagedis//Horned lizard ; De anolis//Anole ; Het gilamonster//Gila monster ; De komodovaraan//Komodo dragon
+mc Waar draagt een vrouwtjesschorpioen haar jongen mee? // Where does the female scorpion raise its young? | Op haar rug//On her back ; In plantenwortels//In plant roots ; Onder haar buik//Under her abdomen ; In een hol//In burrows
+mc Welk hondenras was het lievelingsras van koningin Elizabeth II? // What breed is known as the favourite breed of Queen Elizabeth II? | Welsh corgi//Welsh Corgi ; Border collie//Border Collie ; Old English sheepdog//Old English Sheepdog ; Australische veedrijver//Australian Cattle Dog
+mc Wat is het grootste weekdier en tevens het grootste ongewervelde dier ter wereld? // Name the largest mollusk and the largest invertebrate in the world? | Kolossale pijlinktvis//Colossal squid ; Afrikaanse reuzenslak//Giant African snail ; Reuzenoctopus//Giant Pacific octopus ; Reuzeninktvis//Giant squid
+mc Hoe plant het vogelbekdier zich voort? // How do platypuses reproduce? | Het legt eieren//Platypuses lay eggs ; Geen van deze//None of these ; Ongeslachtelijk//Asexually ; Het heeft een buidel//It has a pouch
+mc Waar bewaart de vrouwtjespipa (Surinaamse pad) haar eitjes tot ze kikkertjes zijn? // Where does the female Suriname Toad keep its eggs until they develop into young frogs? | Op haar rug//On its back ; In haar kwaakzak//In its vocal sac ; Tussen haar achterpoten//Between its hind legs ; In haar maag//In its stomach
+mc Wat is typisch aan de gaviaal, een Indische krokodillensoort? // What distinctive feature is characteristic of the crocodile species called gharial, or Indian gavial? | Een smalle snuit//Narrow snout ; Een heel korte staart//Very short tail ; Rode vlekken//Red spots ; Geen tanden//No teeth
+mc Op welke continenten leeft de jaguar? // Which continents does the natural habitat of the jaguar span upon? | Noord- en Zuid-Amerika//North and South America ; Europa en Afrika//Europe and Africa ; Zuid-Amerika en Afrika//South America and Africa ; Afrika en Azië//Africa and Asia
+mc Waar leven luiaards in het wild? // Where is the natural habitat of sloths? | Midden- en Zuid-Amerika//Central and South America ; Midden- en Zuid-Azië//Central and South Asia ; Australië en Tasmanië//Australia and Tasmania ; Zuid-Afrika//South Africa
+mc Waar dankt de zwarte mamba zijn naam aan? // How did the Black Mamba snake get its name? | Aan zijn zwarte bek//Its black mouth ; Aan zijn kleur//Its colour ; Aan zijn zwarte eieren//Its black eggs ; Aan zijn zwart gif//Its black venom
+mc Wat is de grootste nog levende krokodil ter wereld? // Which one of these Australian reptiles is the largest living crocodile in the world? | De zoutwaterkrokodil//The saltwater crocodile ; De moloch//The thorny devil ; De gewone zeedraak//The weedy sea dragon ; De nijlkrokodil//The Nile crocodile
+mc Wat is alektorofobie? // What is alektorophobia? | Angst voor kippen//Fear of chickens ; Angst voor roofvogels//Fear of birds of prey ; Angst voor kakkerlakken//Fear of cockroaches ; Angst voor eieren//Fear of eggs
 @choice safari
 tf Bij leeuwen jagen vooral de vrouwtjes, in groep. // Among lions, mainly the females hunt, in groups. | W
 tf Jachtluipaarden komen alleen in Afrika voor. // Cheetahs are only found in Africa. | N
@@ -103,6 +146,11 @@ mc Hoeveel hoorns heeft de Indische neushoorn? // How many horns does the Indian
 mc Wat betekent het woord 'hippopotamus' (nijlpaard) letterlijk? // What does the word “hippopotamus” mean? | Rivierpaard//River horse ; Waterzwijn//Water pig ; Dik paard//Fat horse ; Rivierzwijn//River pig
 mc Wat is de belangrijkste oorzaak van de achteruitgang van neushoorns? // What is the #1 reason for the rhinos decline worldwide? | Stroperij//Poaching ; Ziekte//Disease ; Landbouw//Farming ; Roofdieren//Predators
 mc Hoe noem je de kruising van een mannelijke leeuw en een vrouwelijke tijger? // What is the breed of animal created from the crossing of a male lion and a female tiger? | Liger ; Tigon ; Tiges ; Ligon
+mc Hoe noem je het gevecht tussen twee mannetjesgiraffen? // What is the fighting behaviour of male giraffes called? | Necking (nekslaan)//Necking ; Hoofing ; Tailing ; Horning
+mc Wat hebben mannetjesleeuwen dat vrouwtjes niet hebben? // What do male lions have which females do not possess? | Manen//A mane ; Een extra tand//An extra tooth ; Langere nagels//Longer claws ; Andere ogen//Different eyes
+mc Wat betekent 'kameleon' in het Grieks? // Chameleons are lizards that can change their colour. What does Chameleon mean in Greek? | Aardleeuw//Earth lion ; Groene meloen//Green melon ; Karmaleeuw//Karma lion ; Kleurrijk//Colourful
+mc Ongeveer hoe lang geleden stierven de (niet-vogel)dinosaurussen uit? // According to history/science/geology, dinosaurs became extinct approximately how many years ago? | 66 miljoen jaar//66 million years ; 10 miljoen jaar//10 million years ; 25 miljoen jaar//25 million years ; 80 miljoen jaar//80 million years
+mc Wat is de grootste olifant ter wereld? // Which elephant subspecies is the largest on the planet? | Afrikaanse savanneolifant//Savanna elephant ; Sri Lankaanse olifant//Sri Lankan elephant ; Indische olifant//Indian elephant ; Bosolifant//Forest elephant
 @choice huisdieren
 tf Binnenkatten leven gemiddeld langer dan buitenkatten. // Indoor cats tend to live longer than outdoor cats. | W
 tf Katten spinnen alleen als ze blij zijn. // Cats only purr when they are happy. | N
@@ -117,6 +165,9 @@ mc Welk soort kat is bijna altijd een vrouwtje? // Which type of cat is almost a
 mc Uit welk Europees land komt de langharige collie (Lassie-hond)? // In what European country did the Rough Collie dog breed originate? | Schotland//Scotland ; Duitsland//Germany ; Ierland//Ireland ; Frankrijk//France
 mc Uit welk Europees land komt de dalmatiër? // In which European country did the Dalmatian dog breed originate? | Kroatië//Croatia ; Nederland//Netherlands ; Italië//Italy ; Denemarken//Denmark
 mc Uit welk Latijns-Amerikaans land komt de chihuahua? // In what Latin American country did the Chihuahua dog breed originate? | Mexico ; Cuba ; Guatemala ; Nicaragua
+mc Welk hondenras werd in Canada gefokt als jachthond? // This dog breed was developed as a gun dog in Canada? | Labrador retriever//Labrador Retriever ; Mountain Cur ; Pharaoh Hound ; Lakeland Terrier
+mc Welk hondenras heeft een lang lijf, heel korte poten en een lange snuit? // What dog breed has an elongated body, very short legs, short shiny coat and a long snout? | Teckel//Dachshund ; Dogo Guatemalteco ; Engelse foxhound//English Foxhound ; Elo
+mc Waarom wrijft een kat tegen je been? // Why does a cat rub against your leg? | Om je met haar geur te markeren//To mark you with its scent ; Omdat ze je echt graag ziet//Because she really likes you ; Omdat het goed voelt//Because it feels good ; Om te tonen dat ze honger heeft//To show she's hungry
 mc Voor welke dieren zijn knoflook en ui giftig? // Garlic and onions are considered toxic for which animals? | Katten en honden//Cats and dogs ; Konijnen en hazen//Rabbits and hares ; Schapen en geiten//Sheep and goats ; Paarden en ezels//Horses and donkeys
 @choice vogels
 tf Vogels stammen af van dinosaurussen. // All birds are descendants of dinosaurs. | W
@@ -126,3 +177,6 @@ tf IJsberen zijn de gevaarlijkste natuurlijke vijanden van pinguïns. // Polar b
 mc De 'puggle' is een kruising tussen een beagle en welke hond? // The puggle is a cross between a beagle and which dog? | mopshond//pug ; papillon ; puli ; poedel//poodle
 mc Tot welke groep honden behoort de beagle? // Which group of dogs does the beagle belong to? | jachthonden (lopende honden)//hounds ; retrievers ; setters ; terriërs//terriers
 mc Wat was de grootste arend die ooit op aarde leefde? // What was the largest  eagle ever found on Earth? | Haasts arend//Haast's eagle ; Steenarend//Golden eagle ; Harpij//Harpy eagle ; Zeearend//Bald eagle
+mc Een mogelijke oorsprong van het woord 'pinguïn' is het Latijnse 'pinguis'. Wat betekent dat? // There are various theories for the origin of the word penguin, such the Latin word pinguis, which means what? | Vet//Fat ; Duiker//Diver ; Rechtop//Upright ; Zwemmer//Swimmer
+mc Van welke vogel stammen alle tamme kippen af? // All domestic chickens can be traced back to which bird? | De rode kamhoen (bankivahoen)//The red junglefowl ; De wilde kalkoen//The wild turkey ; De ara//The macaw ; De regenwoudkip//The rainforest chicken
+mc Waar haalt de kookaburra, een Australische vogel, zijn naam vandaan? // Where does the kookaburra, a common Australian bird, get its name from? | Van zijn geluid (de Aboriginal naam bootst zijn lach na)//The sound it makes ; Van zijn voedsel//The food it eats ; Van zijn uiterlijk//Its appearance ; Van een ontdekker//An explorer

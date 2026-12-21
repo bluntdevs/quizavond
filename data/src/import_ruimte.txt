@@ -46,6 +46,9 @@ mc Naar wie is de planeet Uranus genoemd? // Who is the planet Uranus named afte
 mc Wat is het opvallendste kenmerk van de zesde planeet vanaf de zon? // What is the distinctive feature of the sixth planet from the Sun? | Haar ringen//Its rings ; Haar gigantische kraters//Its gigantic craters ; Haar actieve vulkanen//Its active volcanoes ; Haar zilveren kleur//Its silver colour
 mc Venus is de heetste planeet. Wat is de gemiddelde temperatuur aan het oppervlak? // Venus is the hottest planet. What is its average surface temperature? | 460 °C//460 Degrees C. ; 1200 °C//1,200 Degrees C. ; 135 °C//135 Degrees C. ; 800 °C//800 Degrees C.
 mc Als je op aarde 45 kilo weegt, hoeveel weeg je dan ongeveer op Mars? // If you weigh 45 kg on Earth, about how much would you weigh on Mars? | 17 kg//37.7 Pounds(17.1 Kilograms) ; 41 kg//90.7 Pounds(41.2 Kilograms) ; 22 kg//48.6 Pounds(22.1 Kilograms) ; 40 kg//88.9 Pounds(40.4 Kilograms)
+mc Hoe heet de grootste inslagkrater op Mercurius? // The largest known impact crater on Mercury is named what? | Caloris Basin ; Olympus Mons ; Tycho-krater//Tycho Crater ; Skinakas Basin
+mc Mercurius is genoemd naar de Romeinse boodschapper van de goden. Wie is zijn Griekse tegenhanger? // Mercury was named after the Roman Messenger of the gods. What is the name of the corresponding god in Greek mythology? | Hermes ; Zeus ; Hera ; Apollo
+mc Waarom lanceerden de VS de ruimtesonde Galileo? // Why did the U.S.A. launch the Galileo space probe? | Om Jupiter te verkennen//To explore Jupiter ; Om Pluto te verkennen//To explore Pluto ; Om Mercurius te verkennen//To explore Mercury ; Om de zon te verkennen//To explore the Sun
 @choice maan
 tf Uranus heeft maar 10 manen. // Uranus has only 10 moons. | N
 tf De Chinese Muur is vanop de maan met het blote oog te zien. // The Great Wall of China can be seen from the Moon. | N
@@ -113,3 +116,5 @@ mc Wanneer kwam Joeri Gagarin, de eerste mens in de ruimte, om bij een vliegtuig
 mc Hoeveel keer groter is de diameter van de zon ongeveer dan die van de aarde? // The Sun has how many times the diameter of the Earth? | 110 ; 150 ; 100 ; 135
 mc Hoe ver staat de aarde gemiddeld van de zon? // What is the average distance between the Earth and the Sun? | 150 miljoen km//150 million km (93 million miles) ; 68 miljoen km//68 million km ; 143 miljoen km//143 million km ; 163 miljoen km//163 million km
 mc Hoe heet de rode superreus die de schouder van het sterrenbeeld Orion vormt? // What is the name of the red supergiant that marks Orions right shoulder? | Betelgeuse ; Taneriss ; Bellatrix ; Regulus
+mc Welke grote zomerse sterrenfiguur vormen Wega, Deneb en Altaïr? // What large and obvious summer asterism do Vega, Deneb, and Altair form? | De Zomerdriehoek//Summer Triangle ; Het Zomerkruis//Summer Cross ; De Zomerzeshoek//Summer Hexagon ; De Zomerpiramide//Summer Pyramid
+mc Hoe lang duurt de zonnecyclus (van maximale tot maximale zonnevlekkenactiviteit) ongeveer? // The period of time between maximum and minimum sunspot activity, known as the Solar Cycle is about how many years in length? | 11 jaar//11 years ; 51 jaar//51 years ; 3 jaar//3 years ; 25 jaar//25 years
