@@ -1,0 +1,42 @@
+# Zelf geschreven meerkeuze- en waar/fout-vragen (deel 5) — games en voertuigen
+@cat games
+@choice -
+mc Welk bedrijf maakt de Xbox? // Which company makes the Xbox? | Microsoft ; Sony ; Nintendo ; Sega
+mc Hoe heet de prinses die Mario steeds redt? // What is the name of the princess Mario keeps rescuing? | Peach ; Daisy ; Zelda ; Rosalina
+mc Wat moet je verzamelen in Pac-Man om de spookjes op te eten? // What do you eat in Pac-Man to be able to eat the ghosts? | Een krachtbol//A power pellet ; Een kers//A cherry ; Een ster//A star ; Een sleutel//A key
+mc In welk spel bouw je met blokken in een wereld vol creepers? // In which game do you build with blocks in a world full of creepers? | Minecraft ; Roblox ; Fortnite ; Terraria
+mc Hoe heet het eiland waar je in 'Animal Crossing: New Horizons' gaat wonen? // In Animal Crossing: New Horizons, where do you go to live? | Een onbewoond eiland//A deserted island ; Een stad//A city ; Een ruimtestation//A space station ; Een boerderij//A farm
+mc Welke kleur heeft de geest Blinky in Pac-Man? // What colour is the ghost Blinky in Pac-Man? | Rood//Red ; Roze//Pink ; Blauw//Blue ; Oranje//Orange
+mc Hoe heet het hoofdpersonage van 'The Legend of Zelda'? // What is the name of the main character of The Legend of Zelda? | Link ; Zelda ; Ganon ; Epona
+mc Welk spel draait om een 'Battle Royale' waarin je ook forten bouwt? // Which battle royale game also lets you build forts? | Fortnite ; PUBG ; Apex Legends ; Call of Duty: Warzone
+mc Wat is de populairste schaakopening met 1.e4 e5 2.Pf3 Pc6 3.Lb5? // Which chess opening goes 1.e4 e5 2.Nf3 Nc6 3.Bb5? | Spaanse opening (Ruy Lopez)//Ruy Lopez ; Italiaanse opening//Italian Game ; Siciliaanse verdediging//Sicilian Defence ; Damegambiet//Queen's Gambit
+mc Hoeveel spelers spelen samen 'Mens-erger-je-niet' maximaal (standaardbord)? // How many players can play Ludo on a standard board? | 4 ; 2 ; 6 ; 8
+mc Wat is het doel bij Stratego? // What is the goal in Stratego? | De vlag van de tegenstander veroveren//Capture the opponent's flag ; Alle stukken slaan//Capture all pieces ; Als eerste aan de overkant komen//Reach the other side first ; De koning schaakmat zetten//Checkmate the king
+mc In welk spel probeer je als eerste vijf op een rij te krijgen op een kaart met getallen? // In which game do you try to complete a line on a card with numbers? | Bingo ; Lotto ; Yahtzee ; Rummikub
+mc Welk Pokémon-type is sterk tegen Water? // Which Pokémon type is strong against Water? | Gras//Grass ; Vuur//Fire ; Steen//Rock ; Grond//Ground
+mc Welke figuur is het bekende 'mascotte' van Sega? // Which character is Sega's famous mascot? | Sonic ; Mario ; Crash Bandicoot ; Spyro
+mc Waar speelt 'Grand Theft Auto V' zich af? // Where is Grand Theft Auto V set? | Los Santos ; Liberty City ; Vice City ; San Fierro
+mc Hoe noem je het wanneer je in een game helemaal opnieuw moet beginnen nadat je alle levens kwijt bent? // What is it called when you lose all your lives in a game? | Game over ; Checkmate ; Respawn ; Level up
+mc In welk spel moet je woorden leggen met letterblokjes die punten waard zijn? // In which game do you form words with letter tiles worth points? | Scrabble ; Boggle ; Pictionary ; Taboo
+mc Welk kaartspel speel je met kleuren rood, geel, groen en blauw en roep je bij je laatste kaart iets? // Which card game uses red, yellow, green and blue cards and you shout something at your last card? | UNO ; Pesten ; Skip-Bo ; Phase 10
+
+@cat voertuigen
+@choice -
+mc Welk dier staat in het logo van Peugeot? // Which animal is in the Peugeot logo? | Een leeuw//A lion ; Een paard//A horse ; Een stier//A bull ; Een jaguar//A jaguar
+mc Welk dier staat in het logo van Lamborghini? // Which animal is in the Lamborghini logo? | Een stier//A bull ; Een paard//A horse ; Een leeuw//A lion ; Een slang//A snake
+mc Hoe heet de Belgische spoorwegmaatschappij? // What is the Belgian railway company called? | NMBS ; De Lijn ; MIVB ; TEC
+mc Hoe heet de Vlaamse vervoermaatschappij voor bus en tram? // What is the Flemish bus and tram company called? | De Lijn ; NMBS ; MIVB ; TEC
+mc Hoe heet de hogesnelheidstrein tussen Brussel en Londen? // What is the high-speed train between Brussels and London called? | Eurostar ; Thalys ; TGV ; ICE
+mc Hoe heette het eerste vliegtuig van de gebroeders Wright? // What was the Wright brothers' first aeroplane called? | Flyer ; Spirit of St. Louis ; Kitty Hawk ; Eagle
+mc Welk automerk maakt de 911? // Which car brand makes the 911? | Porsche ; Ferrari ; BMW ; Audi
+mc Wat betekent de afkorting 'SUV'? // What does SUV stand for? | Sport Utility Vehicle ; Super Urban Van ; Speed Utility Vehicle ; Small Urban Vehicle
+mc Hoe heet de kleinste auto van Smart? // What is the smallest Smart car called? | ForTwo ; ForFour ; Mini ; Twingo
+mc Welk land maakt de Fiat 500? // Which country makes the Fiat 500? | Italië//Italy ; Frankrijk//France ; Spanje//Spain ; Duitsland//Germany
+mc Waar werd de 'Mini' oorspronkelijk gebouwd? // Where was the original Mini built? | Groot-Brittannië//Great Britain ; Duitsland//Germany ; Italië//Italy ; Japan
+mc Wat is de grootste haven van België? // What is Belgium's largest port? | Antwerpen (Port of Antwerp-Bruges)//Antwerp ; Gent//Ghent ; Zeebrugge ; Oostende//Ostend
+mc Hoe heet de luchthaven van Brussel in de volksmond? // What is Brussels Airport commonly called? | Zaventem ; Charleroi ; Deurne ; Bierset
+mc Welk merk maakt de motorfietsen met de naam 'Monster' en 'Panigale'? // Which brand makes the Monster and Panigale motorcycles? | Ducati ; Yamaha ; Harley-Davidson ; KTM
+mc Hoe noem je een boot met twee rompen? // What do you call a boat with two hulls? | Catamaran ; Trimaran ; Kano//Canoe ; Kajak//Kayak
+mc Wat is een 'tuk-tuk'? // What is a tuk-tuk? | Een driewielige taxi//A three-wheeled taxi ; Een Thaise boot//A Thai boat ; Een kabelbaan//A cable car ; Een fietskar//A bike trailer
+mc Welk land heeft het langste hogesnelheidsnet ter wereld? // Which country has the longest high-speed rail network? | China ; Japan ; Frankrijk//France ; Spanje//Spain
+mc Wat was de Concorde? // What was Concorde? | Een supersonisch passagiersvliegtuig//A supersonic airliner ; Een ruimteveer//A space shuttle ; Een hogesnelheidstrein//A high-speed train ; Een cruiseschip//A cruise ship

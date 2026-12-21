@@ -1,0 +1,74 @@
+# Zelf geschreven waar/fout-vragen (deel 6)
+@cat muziek
+@choice -
+tf Stromae heet in het echt Paul Van Haver. // Stromae's real name is Paul Van Haver. | W
+tf Het Eurovisiesongfestival werd nog nooit door België gewonnen. // Belgium has never won the Eurovision Song Contest. | N
+tf Elvis Presley was een tweeling. // Elvis Presley was a twin. | W
+tf 'Bohemian Rhapsody' is een nummer van Queen. // Bohemian Rhapsody is a song by Queen. | W
+tf Madonna komt uit Canada. // Madonna is from Canada. | N
+tf Johann Sebastian Bach had meer dan 15 kinderen. // Johann Sebastian Bach had more than 15 children. | W
+tf Taylor Swift begon haar carrière in de countrymuziek. // Taylor Swift started her career in country music. | W
+tf De Beatles hadden vijf vaste leden toen ze wereldberoemd werden. // The Beatles had five members when they became world-famous. | N
+tf Ludwig van Beethoven werd geboren in Wenen. // Ludwig van Beethoven was born in Vienna. | N
+tf De trompet is een koperblaasinstrument. // The trumpet is a brass instrument. | W
+tf Vivaldi schreef 'De Vier Jaargetijden'. // Vivaldi wrote The Four Seasons. | W
+tf ABBA bestond uit twee koppels. // ABBA consisted of two couples. | W
+tf Kurt Cobain was de zanger van Pearl Jam. // Kurt Cobain was the singer of Pearl Jam. | N
+
+@cat films
+@choice -
+tf In 'Finding Nemo' is Nemo een clownvisje. // In Finding Nemo, Nemo is a clownfish. | W
+tf De eerste 'Jurassic Park'-film werd geregisseerd door Steven Spielberg. // The first Jurassic Park film was directed by Steven Spielberg. | W
+tf In 'Titanic' overleeft Jack Dawson de ramp. // In Titanic, Jack Dawson survives the disaster. | N
+tf Gandalf is een personage uit 'Harry Potter'. // Gandalf is a character from Harry Potter. | N
+tf In 'De Leeuwenkoning' heet het wrattenzwijn Pumbaa. // In The Lion King, the warthog is called Pumbaa. | W
+tf 'Star Wars: Episode IV' kwam uit vóór 'Episode I'. // Star Wars Episode IV was released before Episode I. | W
+tf Kuifje werd bedacht door Hergé. // Tintin was created by Hergé. | W
+tf Shrek heeft een vrouw die Fiona heet. // Shrek has a wife called Fiona. | W
+tf De Simpsons wonen in Springfield. // The Simpsons live in Springfield. | W
+tf Batman heet in het echt Clark Kent. // Batman's real name is Clark Kent. | N
+tf Leonardo DiCaprio won zijn eerste Oscar voor 'Titanic'. // Leonardo DiCaprio won his first Oscar for Titanic. | N
+tf In 'Toy Story' is Buzz Lightyear een cowboy. // In Toy Story, Buzz Lightyear is a cowboy. | N
+
+@cat landen
+@choice -
+tf Bern is de hoofdstad van Zwitserland. // Bern is the capital of Switzerland. | W
+tf Australië is groter dan Brazilië. // Australia is larger than Brazil. | N
+tf In Thailand rijdt men aan de linkerkant van de weg. // In Thailand people drive on the left. | W
+tf Ottawa is de hoofdstad van Canada. // Ottawa is the capital of Canada. | W
+tf De Amazone stroomt door Brazilië. // The Amazon flows through Brazil. | W
+tf Rusland ligt deels in Europa en deels in Azië. // Russia lies partly in Europe and partly in Asia. | W
+tf Monaco is groter dan Vaticaanstad. // Monaco is larger than Vatican City. | W
+tf Ierland is lid van het Verenigd Koninkrijk. // Ireland is part of the United Kingdom. | N
+tf Egypte ligt in Azië. // Egypt is in Asia. | N
+tf De Mount Everest ligt op de grens van Nepal en China. // Mount Everest is on the border of Nepal and China. | W
+tf Duitsland heeft meer inwoners dan Frankrijk. // Germany has more inhabitants than France. | W
+tf Het Zwarte Woud ligt in Oostenrijk. // The Black Forest is in Austria. | N
+
+@cat eten
+@choice -
+tf Speculoos komt oorspronkelijk uit België en Nederland. // Speculoos originally comes from Belgium and the Netherlands. | W
+tf Mozzarella wordt traditioneel gemaakt van buffelmelk. // Mozzarella is traditionally made from buffalo milk. | W
+tf Kiwi's komen oorspronkelijk uit Nieuw-Zeeland. // Kiwifruit originally comes from New Zealand. | N
+tf Pindakaas bevat geen noten maar peulvruchten. // Peanut butter contains legumes, not true nuts. | W
+tf Couscous wordt gemaakt van rijst. // Couscous is made from rice. | N
+tf Guacamole wordt gemaakt van avocado. // Guacamole is made from avocado. | W
+tf Sushi wordt in Japan meestal met een vork gegeten. // In Japan sushi is usually eaten with a fork. | N
+tf Cuberdons (neuzekes) zijn een Gentse snoepspecialiteit. // Cuberdons are a sweet speciality from Ghent. | W
+tf Een aardappel is een wortel. // A potato is a root. | N
+
+@cat voertuigen
+@choice -
+tf De Lijn is de Vlaamse vervoermaatschappij. // De Lijn is the Flemish transport company. | W
+tf Tesla maakt alleen elektrische auto's. // Tesla only makes electric cars. | W
+tf Het merk Toyota komt uit Zuid-Korea. // Toyota comes from South Korea. | N
+tf Een Formule 1-wagen heeft een dak. // A Formula 1 car has a roof. | N
+tf Een tandem is een fiets voor twee personen. // A tandem is a bicycle for two people. | W
+
+@cat games
+@choice -
+tf In Monopoly is de duurste straat (Nederlandse/Belgische versie) de Kalverstraat of Rue Neuve. // In the Dutch/Belgian Monopoly the most expensive street is Kalverstraat or Rue Neuve. | W
+tf Bij dammen mogen stukken achteruit slaan. // In international draughts, pieces may capture backwards. | W
+tf Een schaakpartij begint altijd met wit. // A chess game always starts with White. | W
+tf Yoshi is een paddenstoel. // Yoshi is a mushroom. | N
+tf In 'Mens-erger-je-niet' moet je meestal een 6 gooien om een pion op het bord te zetten. // In Ludo you usually need a 6 to bring a piece into play. | W

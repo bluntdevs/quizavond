@@ -11,11 +11,8 @@ gs Hoeveel holes telt een volledige golfronde? // How many holes are there in a 
 gs Hoeveel meter hoog hangt een basketbalring? // How high is a basketball hoop, in metres? | 3.05 | meter//metres
 gs Hoe zwaar is een hengelloodje van 1 ounce in gram (afgerond)? // How heavy is a 1-ounce fishing weight, in grams (rounded)? | 28 | gram//grams
 gs Hoeveel kilo woog de zwaarste karper ooit gevangen ongeveer? // About how many kilos did the heaviest carp ever caught weigh? | 50 | kilo//kg
-wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische wielrenner // I am a Belgian cyclist ;; Mijn bijnaam is 'de Kannibaal' // My nickname is 'the Cannibal' | Eddy Merckx ; Tom Boonen ; Wout van Aert ; Remco Evenepoel
 wb Ik ben een sport // I am a sport ;; Je speelt mij met een racket // You play me with a racket ;; Bekende toernooien zijn Wimbledon en Roland Garros // Famous tournaments are Wimbledon and Roland Garros | Tennis ; Badminton ; Squash ; Padel
-wb Ik ben een sporter // I am an athlete ;; Ik kom uit Jamaica // I come from Jamaica ;; Ik ben de snelste mens ooit op de 100 meter // I am the fastest person ever over 100 metres | Usain Bolt ; Carl Lewis ; Yohan Blake ; Asafa Powell
 wb Ik ben een sport // I am a sport ;; Ik word gespeeld op ijs // I am played on ice ;; Je gebruikt een stick en een puck // You use a stick and a puck | IJshockey//Ice hockey ; Curling ; Bandy ; Schaatsen//Skating
-wb Ik ben een sporter // I am an athlete ;; Ik ben een Argentijnse voetballer // I am an Argentine footballer ;; Ik won het WK in 2022 en veel Gouden Ballen // I won the 2022 World Cup and many Ballon d'Or awards | Lionel Messi ; Diego Maradona ; Sergio Agüero ; Ángel Di María
 wb Ik ben een vissoort // I am a fish species ;; Karpervissers zijn dol op mij // Carp anglers love me ;; Ik heb grote schubben en kan meer dan 20 kilo wegen // I have big scales and can weigh more than 20 kilos | Spiegelkarper//Mirror carp ; Snoek//Pike ; Brasem//Bream ; Zeelt//Tench
 wb Ik ben een sport // I am a sport ;; Ik kom uit Japan // I come from Japan ;; Twee zware worstelaars proberen elkaar uit de ring te duwen // Two heavy wrestlers try to push each other out of the ring | Sumo ; Judo ; Karate ; Aikido
 wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische tennisster // I am a Belgian tennis player ;; Ik won 7 Grand Slams en werd nummer 1 van de wereld // I won 7 Grand Slams and became world number 1 | Justine Henin ; Kim Clijsters ; Elise Mertens ; Yanina Wickmayer
@@ -38,7 +35,6 @@ wb Ik ben een automerk // I am a car brand ;; Ik kom uit Italië // I come from 
 wb Ik ben een voertuig // I am a vehicle ;; Ik vaar onder water // I travel under water ;; Ik word vaak gebruikt door de marine // I am often used by the navy | Onderzeeër//Submarine ; Duikerklok//Diving bell ; Hovercraft ; Vliegdekschip//Aircraft carrier
 wb Ik ben een automerk // I am a car brand ;; Ik kom uit Duitsland // I come from Germany ;; Mijn logo bestaat uit vier ringen // My logo is four rings | Audi ; BMW ; Mercedes-Benz ; Opel
 wb Ik ben een automerk // I am a car brand ;; Ik ben Amerikaans // I am American ;; Ik maak elektrische auto's en mijn baas was Elon Musk // I make electric cars and Elon Musk was my boss | Tesla ; Ford ; Rivian ; Chevrolet
-wb Ik ben een voertuig // I am a vehicle ;; Ik heb twee wielen // I have two wheels ;; Ik heb geen motor en je trapt mij vooruit // I have no engine and you pedal me forward | Fiets//Bicycle ; Step//Scooter ; Brommer//Moped ; Monowiel//Unicycle
 wb Ik ben een voertuig // I am a vehicle ;; Ik zweef op een luchtkussen // I float on a cushion of air ;; Ik kan over water én land rijden // I can travel over water and land | Hovercraft ; Amfibievoertuig//Amphibious vehicle ; Waterscooter//Jet ski ; Draagvleugelboot//Hydrofoil
 
 @cat wetenschap
@@ -51,11 +47,7 @@ gs Hoeveel keer per minuut klopt een rustig volwassen hart ongeveer? // About ho
 gs In welk jaar ontdekte Alexander Fleming penicilline? // In what year did Alexander Fleming discover penicillin? | 1928 | jaar//year
 gs Hoeveel graden is een rechte hoek? // How many degrees is a right angle? | 90 | graden//degrees
 gs Hoeveel kilometer is de aarde rond (omtrek evenaar) ongeveer? // About how many kilometres is Earth's circumference at the equator? | 40075 | km//km
-wb Ik ben een wetenschapper // I am a scientist ;; Ik was een natuurkundige met wild haar // I was a physicist with wild hair ;; Ik bedacht E = mc² // I came up with E = mc² | Albert Einstein ; Isaac Newton ; Stephen Hawking ; Niels Bohr
-wb Ik ben een wetenschapper // I am a scientist ;; Ik was Engels // I was English ;; Er viel een appel en ik ontdekte de zwaartekracht // An apple fell and I discovered gravity | Isaac Newton ; Charles Darwin ; Galileo Galilei ; Michael Faraday
-wb Ik ben een wetenschapper // I am a scientist ;; Ik was een vrouw uit Polen // I was a woman from Poland ;; Ik won twee Nobelprijzen en onderzocht radioactiviteit // I won two Nobel Prizes and studied radioactivity | Marie Curie ; Rosalind Franklin ; Lise Meitner ; Ada Lovelace
 wb Ik ben een orgaan // I am an organ ;; Ik ben het grootste orgaan van je lichaam // I am the largest organ of your body ;; Ik bedek je helemaal // I cover you completely | Huid//Skin ; Lever//Liver ; Longen//Lungs ; Darmen//Intestines
-wb Ik ben een element // I am an element ;; Ik ben een metaal // I am a metal ;; Ik ben vloeibaar bij kamertemperatuur en zat vroeger in thermometers // I am liquid at room temperature and used to be in thermometers | Kwik//Mercury ; Lood//Lead ; Tin ; Zilver//Silver
 wb Ik ben een uitvinding // I am an invention ;; Ik geef licht // I give light ;; Thomas Edison maakte mij bekend // Thomas Edison made me famous | Gloeilamp//Light bulb ; Kaars//Candle ; Zaklamp//Torch ; Neonbuis//Neon tube
 wb Ik ben een wetenschapper // I am a scientist ;; Ik reisde met het schip de Beagle // I travelled on the ship the Beagle ;; Ik bedacht de evolutietheorie // I came up with the theory of evolution | Charles Darwin ; Gregor Mendel ; Isaac Newton ; Louis Pasteur
 wb Ik ben een gas // I am a gas ;; Ik maak ballonnen lichter dan lucht // I make balloons lighter than air ;; Als je mij inademt, krijg je een grappige stem // If you breathe me in, you get a funny voice | Helium ; Waterstof//Hydrogen ; Zuurstof//Oxygen ; Neon
@@ -69,7 +61,6 @@ tf Tomorrowland vindt plaats in Boom. // Tomorrowland takes place in Boom. | W
 tf ABBA won het Eurovisiesongfestival met 'Dancing Queen'. // ABBA won Eurovision with Dancing Queen. | N
 tf Elvis Presley heeft nooit buiten Noord-Amerika een concert gegeven. // Elvis Presley never gave a concert outside North America. | W
 tf Een piano is een snaarinstrument én een slaginstrument. // The piano is both a string and a percussion instrument. | W
-tf Stromae is een Franse zanger uit Parijs. // Stromae is a French singer from Paris. | N
 tf Michael Jackson was de jongste van de Jackson 5. // Michael Jackson was the youngest of the Jackson 5. | W
 tf Het Eurovisiesongfestival werd voor het eerst in 1956 gehouden. // The Eurovision Song Contest was first held in 1956. | W
 tf Adele komt uit de Verenigde Staten. // Adele is from the United States. | N
@@ -80,7 +71,6 @@ tf Pac-Man werd ontworpen in de Verenigde Staten. // Pac-Man was designed in the
 tf Nintendo begon ooit als maker van speelkaarten. // Nintendo started out as a maker of playing cards. | W
 tf In schaken kan de toren schuin bewegen. // In chess the rook can move diagonally. | N
 tf Monopoly werd oorspronkelijk bedacht om de gevaren van grootgrondbezit te tonen. // Monopoly was originally created to show the dangers of land monopolies. | W
-tf Pikachu is een Pokémon van het type Vuur. // Pikachu is a Fire-type Pokémon. | N
 tf De PlayStation werd gemaakt door Sony. // The PlayStation was made by Sony. | W
 tf Een gewone dobbelsteen heeft tegenover de 6 altijd de 1. // On a standard die, the 6 is always opposite the 1. | W
 tf Fortnite is een spel van het bedrijf Epic Games. // Fortnite is a game by Epic Games. | W

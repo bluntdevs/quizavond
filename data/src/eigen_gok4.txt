@@ -1,0 +1,129 @@
+# Zelf geschreven gok- en wie-ben-ik-vragen (deel 4)
+@cat dieren
+@choice -
+gs Hoeveel kilo krill eet een blauwe vinvis ongeveer per dag (in ton)? // About how many tonnes of krill does a blue whale eat per day? | 4 | ton//tonnes
+gs Hoeveel jaar kan een Groenlandse haai ongeveer oud worden? // About how many years can a Greenland shark live? | 400 | jaar//years
+gs Hoeveel poten heeft een kreeft (inclusief scharen)? // How many legs does a lobster have (including claws)? | 10 | poten//legs
+gs Hoeveel kilometer kan een zwaluw per dag vliegen tijdens de trek (ongeveer)? // About how many km can a swallow fly per day during migration? | 300 | km//km
+gs Hoeveel kilo kan een volwassen gorilla-mannetje wegen? // How many kilos can an adult male gorilla weigh? | 200 | kilo//kg
+wb Ik ben een dier // I am an animal ;; Ik ben zwart-wit // I am black and white ;; Ik eet bijna alleen bamboe // I eat almost only bamboo | Reuzenpanda//Giant panda ; Zebra ; Das//Badger ; Stinkdier//Skunk
+wb Ik ben een dier // I am an animal ;; Ik ben een buideldier // I am a marsupial ;; Ik spring op mijn achterpoten en draag mijn jong in een buidel // I hop on my hind legs and carry my baby in a pouch | Kangoeroe//Kangaroo ; Koala ; Wombat ; Opossum
+wb Ik ben een dier // I am an animal ;; Ik ben het snelste landdier // I am the fastest land animal ;; Ik heb zwarte stippen en zwarte 'traanstrepen' // I have black spots and black 'tear lines' | Jachtluipaard//Cheetah ; Luipaard//Leopard ; Jaguar ; Leeuw//Lion
+wb Ik ben een dier // I am an animal ;; Ik ben een reptiel // I am a reptile ;; Ik draag mijn huis op mijn rug en ben heel traag // I carry my house on my back and I'm very slow | Schildpad//Tortoise ; Slak//Snail ; Krokodil//Crocodile ; Gordeldier//Armadillo
+wb Ik ben een dier // I am an animal ;; Ik ben een vogel // I am a bird ;; Ik kan mijn hoofd bijna helemaal rond draaien en jaag 's nachts // I can turn my head almost all the way round and hunt at night | Uil//Owl ; Arend//Eagle ; Valk//Falcon ; Kraai//Crow
+
+@cat eten
+@choice -
+gs Hoeveel liter melk geeft een melkkoe ongeveer per dag? // About how many litres of milk does a dairy cow give per day? | 28 | liter//litres
+gs Hoeveel graden moet de oven ongeveer zijn voor een Napolitaanse pizza? // About how hot is a Neapolitan pizza oven, in °C? | 450 | °C//°C
+gs Hoeveel soorten kaas heeft Frankrijk ongeveer? // About how many kinds of cheese does France have? | 1000 | soorten//kinds
+wb Ik ben een drank // I am a drink ;; Ik kom uit China of India // I come from China or India ;; De Britten drinken mij om vijf uur met melk // The British drink me at five o'clock with milk | Thee//Tea ; Koffie//Coffee ; Chocolademelk//Hot chocolate ; Limonade//Lemonade
+wb Ik ben een fruit // I am a fruit ;; Ik heb een kroon // I have a crown ;; Ik ben geel van binnen en stekelig van buiten // I am yellow inside and prickly outside | Ananas//Pineapple ; Mango ; Kokosnoot//Coconut ; Durian
+wb Ik ben een snoepje // I am a sweet ;; Ik ben Belgisch // I am Belgian ;; Ik ben een chocolaatje met een vulling // I am a chocolate with a filling | Praline ; Speculoos ; Truffel//Truffle ; Cuberdon
+wb Ik ben een gerecht // I am a dish ;; Ik kom uit Mexico // I come from Mexico ;; Ik ben een opgevouwen maïspannenkoek met vlees en saus // I am a folded corn tortilla with meat and sauce | Taco ; Burrito ; Nacho's//Nachos ; Quesadilla
+wb Ik ben een groente // I am a vegetable ;; Ik ben groen en lijk op een boompje // I am green and look like a little tree ;; Kinderen lusten mij vaak niet // Children often don't like me | Broccoli ; Spruitjes//Brussels sprouts ; Spinazie//Spinach ; Bloemkool//Cauliflower
+
+@cat films
+@choice -
+gs Hoeveel 'Toy Story'-films zijn er tot nu toe (2025)? // How many Toy Story films are there so far (2025)? | 4 | films//films
+gs In welk jaar kwam 'Home Alone' uit? // In what year was Home Alone released? | 1990 | jaar//year
+gs Hoeveel 'Rocky'-films zijn er (zonder Creed)? // How many Rocky films are there (without Creed)? | 6 | films//films
+gs Hoeveel minuten duurt 'Avatar' (2009) ongeveer? // About how many minutes is Avatar (2009)? | 162 | minuten//minutes
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een sneeuwman // I am a snowman ;; Ik hou van warme knuffels // I like warm hugs | Olaf ; Frosty ; Sven ; Kristoff
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een groene superheld // I am a green superhero ;; Als ik boos word, word ik groot en sterk // When I get angry I get big and strong | Hulk ; Shrek ; Groot ; Yoda
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een klein jongetje // I am a little boy ;; Ik word per ongeluk thuis achtergelaten met Kerstmis // I am accidentally left home alone at Christmas | Kevin McCallister ; Harry Potter ; Stuart Little ; Charlie Bucket
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een houten pop // I am a wooden puppet ;; Als ik lieg, groeit mijn neus // When I lie, my nose grows | Pinokkio//Pinocchio ; Woody ; Chucky ; Gepetto
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een bokser uit Philadelphia // I am a boxer from Philadelphia ;; Ik ren de trappen van het museum op // I run up the museum steps | Rocky Balboa ; Apollo Creed ; Creed ; Raging Bull
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een groene, kleine Jedi-meester // I am a small green Jedi master ;; Ik praat in omgekeerde zinnen // I talk in backwards sentences | Yoda ; Grogu ; E.T. ; Gollum
+
+@cat games
+@choice -
+gs Hoeveel exemplaren van 'GTA V' werden ongeveer verkocht (in miljoen)? // About how many copies of GTA V have been sold (in millions)? | 200 | miljoen//million
+gs In welk jaar kwam de Game Boy uit? // In what year was the Game Boy released? | 1989 | jaar//year
+gs Hoeveel stukken heeft elke speler bij het begin van een schaakpartij? // How many pieces does each player start with in chess? | 16 | stukken//pieces
+gs Hoeveel kaarten zitten er in een gewoon kaartspel (zonder jokers)? // How many cards are in a standard deck (without jokers)? | 52 | kaarten//cards
+wb Ik ben een spel // I am a game ;; Je speelt mij met blokjes die naar beneden vallen // You play me with blocks that fall down ;; Ik kom uit Rusland // I come from Russia | Tetris ; Candy Crush ; Jenga ; Lego
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een grote, groene schildpad met stekels // I am a big spiky turtle ;; Ik ontvoer steeds prinses Peach // I keep kidnapping Princess Peach | Bowser ; Koopa Troopa ; Donkey Kong ; Yoshi
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een grote aap // I am a big ape ;; Ik gooi tonnen naar Mario // I throw barrels at Mario | Donkey Kong ; Diddy Kong ; King Kong ; Bowser
+wb Ik ben een spel // I am a game ;; Je bouwt een toren van houten blokjes // You build a tower of wooden blocks ;; Je trekt er blokjes uit tot de toren omvalt // You pull out blocks until the tower falls | Jenga ; Tetris ; Domino ; Mikado
+wb Ik ben een gameconsole // I am a game console ;; Ik ben gemaakt door Microsoft // I am made by Microsoft ;; Mijn naam heeft een X // My name has an X | Xbox ; PlayStation ; Wii ; Switch
+
+@cat geschiedenis
+@choice -
+gs Hoeveel jaar duurde de Eerste Wereldoorlog ongeveer? // About how many years did the First World War last? | 4 | jaar//years
+gs In welk jaar begon de Franse Revolutie? // In what year did the French Revolution begin? | 1789 | jaar//year
+gs In welk jaar werd Julius Caesar vermoord (v.Chr.)? // In what year (BC) was Julius Caesar murdered? | 44 | v.Chr.//BC
+gs Hoeveel meter hoog was de Grote Piramide van Gizeh oorspronkelijk ongeveer? // About how tall was the Great Pyramid of Giza originally, in metres? | 146 | meter//metres
+gs In welk jaar werd de eerste iPhone voorgesteld? // In what year was the first iPhone presented? | 2007 | jaar//year
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Italiaanse kunstenaar en uitvinder // I was an Italian artist and inventor ;; Ik schilderde de Mona Lisa // I painted the Mona Lisa | Leonardo da Vinci ; Michelangelo ; Rafaël//Raphael ; Botticelli
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Mongoolse veldheer // I was a Mongol warlord ;; Ik stichtte het grootste aaneengesloten rijk ooit // I founded the largest contiguous empire ever | Dzjengis Khan//Genghis Khan ; Attila de Hun//Attila the Hun ; Koeblai Khan//Kublai Khan ; Tamerlan//Tamerlane
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was koning van België // I was King of Belgium ;; Ik bezat Congo als privébezit // I owned the Congo as private property | Leopold II ; Leopold I ; Albert I ; Boudewijn//Baudouin
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Amerikaanse dominee // I was an American minister ;; Ik zei 'I have a dream' // I said 'I have a dream' | Martin Luther King ; Malcolm X ; Barack Obama ; Rosa Parks
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was koningin van Frankrijk // I was Queen of France ;; Ik eindigde onder de guillotine // I ended up under the guillotine | Marie Antoinette ; Jeanne d'Arc//Joan of Arc ; Catharina de' Medici//Catherine de' Medici ; Joséphine
+
+@cat landen
+@choice -
+gs Hoeveel landen grenzen aan België? // How many countries border Belgium? | 4 | landen//countries
+gs Hoeveel kilometer is het ongeveer van Brussel naar Parijs (in vogelvlucht)? // About how many km is it from Brussels to Paris (as the crow flies)? | 260 | km//km
+gs Hoeveel inwoners heeft Thailand ongeveer (in miljoen)? // About how many people live in Thailand (in millions)? | 70 | miljoen//million
+gs Hoeveel kilometer lang is de Chinese Muur ongeveer (alle delen samen)? // About how long is the Great Wall of China (all sections), in km? | 21000 | km//km
+gs Hoeveel landen zijn er ongeveer in de wereld (VN-lidstaten)? // How many UN member states are there? | 193 | landen//countries
+wb Ik ben een land // I am a country ;; Ik ben in Europa // I am in Europe ;; Ik heb fjorden en mijn hoofdstad is Oslo // I have fjords and my capital is Oslo | Noorwegen//Norway ; Zweden//Sweden ; Finland ; Denemarken//Denmark
+wb Ik ben een land // I am a country ;; Ik ben een eiland in de Atlantische Oceaan // I am an island in the Atlantic ;; Ik heb geisers en vulkanen // I have geysers and volcanoes | IJsland//Iceland ; Ierland//Ireland ; Groenland//Greenland ; Azoren//Azores
+wb Ik ben een stad // I am a city ;; Ik lig in België // I am in Belgium ;; Ik heb een grote haven en ben de diamantstad // I have a big port and am the diamond city | Antwerpen//Antwerp ; Gent//Ghent ; Brugge//Bruges ; Zeebrugge
+wb Ik ben een land // I am a country ;; Ik lig in Zuid-Amerika // I am in South America ;; Ik ben het grootste land van dat continent en spreek Portugees // I am the largest country there and speak Portuguese | Brazilië//Brazil ; Argentinië//Argentina ; Peru ; Colombia
+wb Ik ben een stad // I am a city ;; Ik lig in Nederland // I am in the Netherlands ;; Ik ben de hoofdstad en heb veel grachten // I am the capital and have many canals | Amsterdam ; Rotterdam ; Den Haag//The Hague ; Utrecht
+
+@cat muziek
+@choice -
+gs Hoeveel noten heeft een octaaf (witte toetsen, do tot do)? // How many white keys are there in an octave (C to C)? | 8 | toetsen//keys
+gs In welk jaar overleed Freddie Mercury? // In what year did Freddie Mercury die? | 1991 | jaar//year
+gs Hoeveel muzikanten spelen er ongeveer in een groot symfonieorkest? // About how many musicians play in a large symphony orchestra? | 100 | muzikanten//musicians
+gs In welk jaar brak Stromae door met 'Alors on danse'? // In what year did Stromae break through with Alors on danse? | 2009 | jaar//year
+wb Ik ben een zangeres // I am a singer ;; Ik kom uit Barbados // I come from Barbados ;; Ik zong 'Umbrella' // I sang 'Umbrella' | Rihanna ; Beyoncé ; Shakira ; Nicki Minaj
+wb Ik ben een zanger // I am a singer ;; Ik ben Belg // I am Belgian ;; Ik zong 'Papaoutai' en 'Formidable' // I sang 'Papaoutai' and 'Formidable' | Stromae ; Angèle ; Milow ; Lost Frequencies
+wb Ik ben een zangeres // I am a singer ;; Ik kom uit Colombia // I come from Colombia ;; Mijn heupen liegen niet // My hips don't lie | Shakira ; Jennifer Lopez ; Gloria Estefan ; Selena Gomez
+wb Ik ben een instrument // I am an instrument ;; Ik heb pedalen // I have pedals ;; Ik sta in kerken en heb grote pijpen // I stand in churches and have big pipes | Orgel//Organ ; Piano ; Harp ; Klavecimbel//Harpsichord
+wb Ik ben een zanger // I am a singer ;; Ik ben Brits // I am British ;; Ik zong 'Shape of You' en speel gitaar // I sang 'Shape of You' and play guitar | Ed Sheeran ; Harry Styles ; Sam Smith ; Lewis Capaldi
+
+@cat ruimte
+@choice -
+gs Hoeveel dagen duurt het ongeveer van volle maan tot volle maan? // About how many days from full moon to full moon? | 29.5 | dagen//days
+gs Hoeveel graden is het ongeveer op de maan overdag (in °C)? // About how hot is it on the Moon during the day, in °C? | 120 | °C//°C
+gs In welk jaar ging Joeri Gagarin als eerste mens de ruimte in? // In what year did Yuri Gagarin become the first person in space? | 1961 | jaar//year
+gs Hoeveel kilometer hoog vliegt het ISS ongeveer? // About how high does the ISS orbit, in km? | 400 | km//km
+wb Ik ben een hemellichaam // I am a celestial body ;; Ik ben een ster // I am a star ;; Ik sta het dichtst bij de aarde // I am closest to Earth | De zon//The Sun ; Proxima Centauri ; Sirius ; Poolster//Polaris
+wb Ik ben een ruimtevaartuig // I am a spacecraft ;; Ik ben een telescoop // I am a telescope ;; Ik ben gelanceerd in 2021 en kijk in infrarood // I launched in 2021 and look in infrared | James Webb ; Hubble ; Kepler ; Chandra
+wb Ik ben een planeet // I am a planet ;; Ik ben de heetste planeet // I am the hottest planet ;; Ik ben de tweede planeet vanaf de zon // I am the second planet from the Sun | Venus ; Mercurius//Mercury ; Mars ; Jupiter
+wb Ik ben een hemellichaam // I am a celestial body ;; Ik heb een staart // I have a tail ;; Ik ben van ijs en stof en kom eens in de 76 jaar langs // I am made of ice and dust and come by every 76 years | Komeet van Halley//Halley's Comet ; Meteoor//Meteor ; Planetoïde//Asteroid ; Vallende ster//Shooting star
+
+@cat sport
+@choice -
+gs Hoeveel kilometer is de Ronde van Vlaanderen ongeveer (mannen)? // About how long is the Tour of Flanders (men), in km? | 270 | km//km
+gs In welk jaar won België brons op het WK voetbal in Rusland? // In what year did Belgium win bronze at the World Cup in Russia? | 2018 | jaar//year
+gs Hoeveel spelers staan er per team op het veld bij rugby union? // How many players per team are on the field in rugby union? | 15 | spelers//players
+gs Hoeveel punten moet je halen om een set te winnen in volleybal (gewone set)? // How many points do you need to win a regular volleyball set? | 25 | punten//points
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische voetballer // I am a Belgian footballer ;; Ik speelde lang bij Manchester City en mijn bijnaam is KDB // I played long at Manchester City and my nickname is KDB | Kevin De Bruyne ; Eden Hazard ; Romelu Lukaku ; Vincent Kompany
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Portugese voetballer // I am a Portuguese footballer ;; Mijn juich is 'Siuuu' // My celebration is 'Siuuu' | Cristiano Ronaldo ; Luís Figo ; Bruno Fernandes ; Pepe
+wb Ik ben een sport // I am a sport ;; Je speelt mij met pijltjes // You play me with arrows ;; Het hoogste getal met één pijltje is 60 (triple 20) // The highest score with one dart is 60 (treble 20) | Darts ; Boogschieten//Archery ; Biljart//Billiards ; Bowling
+
+@cat voertuigen
+@choice -
+gs In welk jaar reed de eerste trein in België (Brussel–Mechelen)? // In what year did the first train run in Belgium (Brussels–Mechelen)? | 1835 | jaar//year
+gs Hoeveel km/u haalt een Formule 1-wagen ongeveer maximaal? // About what is the top speed of an F1 car, in km/h? | 360 | km/u//km/h
+gs Hoeveel meter lang is een Boeing 747 ongeveer? // About how long is a Boeing 747, in metres? | 70 | meter//metres
+wb Ik ben een voertuig // I am a vehicle ;; Ik ben Brits en rood // I am British and red ;; Ik heb twee verdiepingen // I have two floors | Dubbeldekker//Double-decker bus ; Londense taxi//London cab ; Tram ; Trolleybus
+wb Ik ben een automerk // I am a car brand ;; Ik kom uit Japan // I come from Japan ;; Ik ben de grootste autobouwer ter wereld en maakte de Prius // I am the world's biggest carmaker and made the Prius | Toyota ; Honda ; Nissan ; Mazda
+wb Ik ben een voertuig // I am a vehicle ;; Ik vlieg // I fly ;; Ik heb geen motor en zweef op luchtstromen // I have no engine and glide on air currents | Zweefvliegtuig//Glider ; Luchtballon//Hot-air balloon ; Helikopter//Helicopter ; Drone
+
+@cat wetenschap
+@choice -
+gs Hoeveel graden Celsius is de normale lichaamstemperatuur? // What is normal body temperature, in °C? | 37 | °C//°C
+gs Hoeveel kilo weegt een menselijk brein ongeveer? // About how much does a human brain weigh, in kilos? | 1.4 | kilo//kg
+gs Hoeveel procent van het aardoppervlak is bedekt met water? // What percentage of Earth's surface is covered by water? | 71 | procent//percent
+gs Hoeveel kilometer per uur gaat het geluid ongeveer door de lucht? // About how fast does sound travel through air, in km/h? | 1235 | km/u//km/h
+gs In welk jaar stelde Darwin zijn evolutietheorie voor in 'On the Origin of Species'? // In what year did Darwin publish On the Origin of Species? | 1859 | jaar//year
+wb Ik ben een orgaan // I am an organ ;; Ik pomp // I pump ;; Ik klop ongeveer 100.000 keer per dag // I beat about 100,000 times a day | Hart//Heart ; Longen//Lungs ; Lever//Liver ; Nieren//Kidneys
+wb Ik ben een element // I am an element ;; Ik ben een gas // I am a gas ;; Je hebt mij nodig om te ademen // You need me to breathe | Zuurstof//Oxygen ; Stikstof//Nitrogen ; Helium ; Koolstofdioxide//Carbon dioxide
+wb Ik ben een uitvinding // I am an invention ;; Ik ben Belgisch // I am Belgian ;; Ik ben de eerste kunststof (bakeliet), uitgevonden door Leo Baekeland // I am the first plastic, invented by Leo Baekeland | Bakeliet//Bakelite ; Nylon ; Rubber ; Glas//Glass
+wb Ik ben een natuurverschijnsel // I am a natural phenomenon ;; Ik verschijn na regen als de zon schijnt // I appear after rain when the sun shines ;; Ik heb zeven kleuren // I have seven colours | Regenboog//Rainbow ; Noorderlicht//Aurora ; Bliksem//Lightning ; Halo

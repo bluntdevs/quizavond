@@ -31,14 +31,11 @@ rb 🐟🔍 | Finding Nemo ; Jaws ; Shark Tale ; De Kleine Zeemeermin//The Littl
 rb 🧸🚀 | Toy Story ; Teddy ; Paddington ; Wall-E
 rb 🏴‍☠️🌊 | Pirates of the Caribbean ; Peter Pan ; Moana ; Waterworld
 rb 🐼🥋 | Kung Fu Panda ; Karate Kid ; Mulan ; Big Hero 6
-rb 👻👻📞 | Ghostbusters ; Casper ; The Sixth Sense ; Scream
 rb 🍫🏭 | Charlie and the Chocolate Factory ; Chocolat ; Hans en Grietje//Hansel and Gretel ; Ratatouille
-rb 💍🌋 | The Lord of the Rings ; Harry Potter ; The Hobbit ; Dante's Peak
 rb 🤖❤️🌱 | Wall-E ; Big Hero 6 ; Terminator ; I, Robot
 
 @cat games
 @choice -
-rb 🍄⭐ | Super Mario ; Zelda ; Pac-Man ; Sonic
 rb 🐦😠 | Angry Birds ; Flappy Bird ; Twitter ; Pokémon
 rb 🐦⬆️⬇️ | Flappy Bird ; Angry Birds ; Duck Hunt ; Frogger
 rb 🍬💥 | Candy Crush ; Bejeweled ; Tetris ; Pac-Man
@@ -54,19 +51,15 @@ rb 🧱🇨🇳 | Chinese Muur//Great Wall of China ; Verboden Stad//Forbidden C
 rb ⚔️🏰👑 | Middeleeuwse ridder//Medieval knight ; Romeinen//Romans ; Vikingen//Vikings ; Musketier//Musketeer
 rb ⚓🚢🧊 | Ondergang van de Titanic//Sinking of the Titanic ; Ontdekking van Amerika//Discovery of America ; Noordpoolexpeditie//North Pole expedition ; Pearl Harbor
 rb 🦕☄️ | Uitsterven van de dinosaurussen//Extinction of the dinosaurs ; IJstijd//Ice Age ; Jurassic Park ; Big Bang
-rb 🛡️🪓⛵ | Vikingen//Vikings ; Piraten//Pirates ; Romeinen//Romans ; Kruisvaarders//Crusaders
 
 @cat landen
 @choice -
 rb 🍕🍝🛵 | Italië//Italy ; Spanje//Spain ; Griekenland//Greece ; Portugal
-rb 🐨🦘 | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Indonesië//Indonesia
 rb 🐉🥢🧧 | China ; Japan ; Korea ; Vietnam
 rb 🌮🌵🪅 | Mexico ; Spanje//Spain ; Argentinië//Argentina ; Peru
-rb 🗽🍔🦅 | Verenigde Staten//United States ; Canada ; Mexico ; Groot-Brittannië//Great Britain
 rb ☕🎡🇬🇧 | Londen//London ; Parijs//Paris ; Dublin ; Edinburgh
 rb 🥐🗼 | Parijs//Paris ; Rome ; Brussel//Brussels ; Lyon
 rb 🐪🏜️🕌 | Marokko//Morocco ; Spanje//Spain ; Griekenland//Greece ; Brazilië//Brazil
-rb 🌴🐘🛕 | Thailand ; Mexico ; Kenia//Kenya ; Brazilië//Brazil
 
 @cat muziek
 @choice -
