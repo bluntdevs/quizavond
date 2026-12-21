@@ -7,26 +7,44 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATEGORIES = [
     ("sport", "Sport", "Sport", "⚽"),
     ("landen", "Landen", "Countries", "🌍"),
-    ("hobbys", "Hobby's", "Hobbies", "🎨"),
     ("films", "Films & series", "Films & series", "🎬"),
     ("muziek", "Muziek", "Music", "🎵"),
     ("dieren", "Dieren & natuur", "Animals & nature", "🐾"),
     ("eten", "Eten & drinken", "Food & drink", "🍕"),
     ("geschiedenis", "Geschiedenis", "History", "🏛️"),
-    ("wetenschap", "Wetenschap & ruimte", "Science & space", "🔬"),
+    ("wetenschap", "Wetenschap", "Science", "🔬"),
+    ("ruimte", "Ruimte & sterrenkunde", "Space & astronomy", "🚀"),
     ("games", "Games", "Games", "🎮"),
+    ("voertuigen", "Voertuigen", "Vehicles", "🚗"),
 ]
-WITH_CHOICES = {"sport", "landen", "hobbys"}
+# keuzes = mogelijke jokervragen per onderwerp
 CHOICES = {
     "sport": [("voetbal", "Voetbal", "Football", ["soccer"]), ("tennis", "Tennis", "Tennis", []),
               ("wielrennen", "Wielrennen", "Cycling", ["koers", "fietsen"]), ("basketbal", "Basketbal", "Basketball", ["basket"]),
               ("formule1", "Formule 1", "Formula 1", ["f1", "autosport"])],
-    "landen": [("belgie", "België", "Belgium", ["belgique"]), ("thailand", "Thailand", "Thailand", ["thaïland"]),
+    "landen": [("belgie", "België", "Belgium", ["belgique"]), ("thailand", "Thailand", "Thailand", []),
                ("italie", "Italië", "Italy", ["italia"]), ("frankrijk", "Frankrijk", "France", []),
                ("australie", "Australië", "Australia", [])],
-    "hobbys": [("vissen", "Vissen", "Fishing", ["hengelen", "karpervissen"]), ("koken", "Koken", "Cooking", ["bakken"]),
-               ("tuinieren", "Tuinieren", "Gardening", ["tuin"]), ("fotografie", "Fotografie", "Photography", ["foto"])],
+    "films": [("harrypotter", "Harry Potter", "Harry Potter", []), ("starwars", "Star Wars", "Star Wars", []),
+              ("disney", "Disney", "Disney", []), ("marvel", "Marvel", "Marvel", [])],
+    "muziek": [("belgisch", "Belgische muziek", "Belgian music", []), ("instrumenten", "Instrumenten", "Instruments", []),
+               ("jaren80", "Jaren '80", "The '80s", [])],
+    "dieren": [("huisdieren", "Huisdieren", "Pets", []), ("zeedieren", "Zeedieren", "Sea animals", []),
+               ("vissen", "Vissen & hengelen", "Fish & fishing", []), ("tuin", "Planten & tuin", "Plants & garden", [])],
+    "eten": [("koken", "Koken", "Cooking", []), ("cocktails", "Cocktails", "Cocktails", []),
+             ("belgisch", "Belgische keuken", "Belgian food", [])],
+    "geschiedenis": [("romeinen", "Romeinen", "Romans", []), ("egypte", "Oude Egypte", "Ancient Egypt", []),
+                     ("wereldoorlogen", "Wereldoorlogen", "World wars", [])],
+    "wetenschap": [("lichaam", "Menselijk lichaam", "Human body", []), ("uitvindingen", "Uitvindingen", "Inventions", []),
+                   ("scheikunde", "Scheikunde", "Chemistry", [])],
+    "ruimte": [("planeten", "Planeten", "Planets", []), ("maan", "De maan", "The Moon", []),
+               ("sterren", "Sterren", "Stars", [])],
+    "games": [("nintendo", "Nintendo", "Nintendo", []), ("pokemon", "Pokémon", "Pokémon", []),
+              ("minecraft", "Minecraft", "Minecraft", []), ("bordspellen", "Bord- & puzzelspellen", "Board & puzzle games", [])],
+    "voertuigen": [("autos", "Auto's", "Cars", []), ("vliegtuigen", "Vliegtuigen", "Aircraft", []),
+                   ("treinen", "Treinen", "Trains", []), ("boten", "Boten", "Boats", [])],
 }
+WITH_CHOICES = set(CHOICES)
 TYPES = {"mc", "tf", "rb", "ph", "gs", "wb"}
 
 
@@ -134,7 +152,7 @@ def main():
     for q in qs:
         del q["_where"]
     bank = {
-        "version": 1,
+        "version": 2,
         "categories": [
             {"id": c, "nl": nl, "en": en, "icon": ic,
              "choices": [{"id": i, "nl": a, "en": b, "alias": al} for i, a, b, al in CHOICES.get(c, [])]
