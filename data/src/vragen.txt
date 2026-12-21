@@ -226,6 +226,7 @@ ph Axolotl | Welk dier is dit? // Which animal is this? | Axolotl ; Salamander ;
 wb Ik ben een dier // I am an animal ;; Ik heb een heel lange nek // I have a very long neck ;; Ik ben het hoogste dier ter wereld // I am the tallest animal in the world | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
 
 @choice vissen
+@also sport/hengelsport
 mc Welke vis wordt vaak gevangen met boilies? // Which fish is often caught with boilies? | Karper//Carp ; Snoek//Pike ; Forel//Trout ; Zalm//Salmon
 mc Wat betekent 'catch and release'? // What does 'catch and release' mean? | Vangen en terugzetten//Catch and put back ; Vangen en meenemen//Catch and keep ; Vissen zonder haak//Fishing without a hook ; Vissen vanop een boot//Fishing from a boat
 tf Een snoek is een roofvis. // A pike is a predatory fish. | W

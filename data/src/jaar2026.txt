@@ -1,0 +1,70 @@
+# Vragen over het jaar 2026 (This Year Quiz). Bronnen nagekeken in december 2026.
+@year 2026
+
+@cat sport
+@choice voetbal
+mc Welk land werd in 2026 wereldkampioen voetbal? // Which country won the 2026 FIFA World Cup? | Spanje//Spain ; Argentinië//Argentina ; Frankrijk//France ; Engeland//England
+mc Tegen welk land won Spanje de WK-finale van 2026? // Which country did Spain beat in the 2026 World Cup final? | Argentinië//Argentina ; Frankrijk//France ; Engeland//England ; Brazilië//Brazil
+mc Wie scoorde het winnende doelpunt in de WK-finale van 2026? // Who scored the winning goal in the 2026 World Cup final? | Ferran Torres ; Lamine Yamal ; Dani Olmo ; Mikel Merino
+tf De WK-finale van 2026 werd beslist met strafschoppen. // The 2026 World Cup final was decided on penalties. | N
+mc In welke ronde werden de Rode Duivels uitgeschakeld op het WK 2026? // In which round were Belgium knocked out of the 2026 World Cup? | Kwartfinale//Quarter-final ; Achtste finale//Round of 16 ; Halve finale//Semi-final ; Groepsfase//Group stage
+gs Met hoeveel landen werd het WK voetbal van 2026 gespeeld? // How many countries took part in the 2026 World Cup? | 48 | landen//countries
+mc Welke club won in 2026 de Champions League? // Which club won the 2026 Champions League? | Paris Saint-Germain ; Arsenal ; Real Madrid ; Bayern München//Bayern Munich
+tf De Champions League-finale van 2026 werd beslist met strafschoppen. // The 2026 Champions League final was decided on penalties. | W
+mc Welke club werd in 2026 landskampioen van België? // Which club became Belgian champion in 2026? | Club Brugge ; Union SG ; Anderlecht ; KAA Gent
+gs Voor de hoeveelste keer werd Club Brugge in 2026 landskampioen? // For the how-manieth time did Club Brugge become Belgian champion in 2026? | 20 | keer//times
+rb 🇪🇸🏆⚽ | Spanje wereldkampioen//Spain world champions ; Spaanse beker//Spanish cup ; Spaanse competitie//La Liga ; Spaans EK//Spanish Euros
+
+@choice wielrennen
+mc Wie won de Tour de France van 2026? // Who won the 2026 Tour de France? | Tadej Pogačar ; Remco Evenepoel ; Jonas Vingegaard ; Isaac Del Toro
+mc Welke Belg werd tweede in de Tour de France van 2026? // Which Belgian finished second in the 2026 Tour de France? | Remco Evenepoel ; Wout van Aert ; Jasper Philipsen ; Tim Merlier
+gs Hoeveel keer heeft Tadej Pogačar de Tour de France gewonnen na 2026? // How many times had Tadej Pogačar won the Tour de France after 2026? | 5 | keer//times
+mc In welke stad startte de Tour de France van 2026? // In which city did the 2026 Tour de France start? | Barcelona ; Brussel//Brussels ; Lille ; Florence
+mc Wie won in 2026 Parijs-Roubaix? // Who won Paris-Roubaix in 2026? | Wout van Aert ; Tadej Pogačar ; Mathieu van der Poel ; Jasper Stuyven
+tf Tadej Pogačar won in 2026 de Ronde van Vlaanderen. // Tadej Pogačar won the Tour of Flanders in 2026. | W
+wb Ik ben een Belgische renner // I am a Belgian rider ;; In 2026 won ik eindelijk een kasseimonument // In 2026 I finally won a cobbled Monument ;; Ik klopte Pogačar in de sprint op de piste van Roubaix // I beat Pogačar in the velodrome sprint in Roubaix | Wout van Aert ; Remco Evenepoel ; Jasper Stuyven ; Tim Wellens
+
+@choice tennis
+mc Wie won Wimbledon 2026 bij de mannen? // Who won the men's singles at Wimbledon 2026? | Jannik Sinner ; Alexander Zverev ; Carlos Alcaraz ; Novak Djokovic
+mc Wie won in 2026 Roland Garros bij de mannen, zijn eerste grandslamtitel? // Who won the 2026 men's French Open, his first Grand Slam title? | Alexander Zverev ; Jannik Sinner ; Flavio Cobolli ; Carlos Alcaraz
+mc Welke 19-jarige won in 2026 Roland Garros bij de vrouwen? // Which 19-year-old won the 2026 women's French Open? | Mirra Andreeva ; Coco Gauff ; Iga Świątek ; Aryna Sabalenka
+tf Linda Nosková won in 2026 Wimbledon bij de vrouwen. // Linda Nosková won the women's singles at Wimbledon 2026. | W
+
+@choice formule1
+mc Wie werd in 2026 wereldkampioen Formule 1? // Who became Formula 1 world champion in 2026? | Kimi Antonelli ; Max Verstappen ; Lando Norris ; George Russell
+mc Voor welk team reed de wereldkampioen F1 van 2026? // Which team did the 2026 F1 world champion drive for? | Mercedes ; McLaren ; Red Bull ; Ferrari
+
+@choice -
+mc In welk land werden de Olympische Winterspelen van 2026 gehouden? // Which country hosted the 2026 Winter Olympics? | Italië//Italy ; Frankrijk//France ; Zwitserland//Switzerland ; Oostenrijk//Austria
+mc Welk land eindigde bovenaan de medaillespiegel van de Winterspelen 2026? // Which country topped the medal table at the 2026 Winter Olympics? | Noorwegen//Norway ; Nederland//Netherlands ; Duitsland//Germany ; Italië//Italy
+mc Welk team won in 2026 de Super Bowl? // Which team won the 2026 Super Bowl? | Seattle Seahawks ; New England Patriots ; Kansas City Chiefs ; Philadelphia Eagles
+tf Bad Bunny verzorgde de rustshow van de Super Bowl in 2026. // Bad Bunny performed the 2026 Super Bowl halftime show. | W
+
+@cat landen
+mc Welke drie landen organiseerden samen het WK voetbal van 2026? // Which three countries co-hosted the 2026 World Cup? | VS, Canada en Mexico//USA, Canada and Mexico ; VS, Canada en Brazilië//USA, Canada and Brazil ; Spanje, Portugal en Marokko//Spain, Portugal and Morocco ; VS, Mexico en Colombia//USA, Mexico and Colombia
+mc In welke stad vond het Eurovisiesongfestival van 2026 plaats? // In which city was the 2026 Eurovision Song Contest held? | Wenen//Vienna ; Bazel//Basel ; Sofia ; Stockholm
+mc Welke Italiaanse steden organiseerden samen de Winterspelen van 2026? // Which Italian cities co-hosted the 2026 Winter Olympics? | Milaan en Cortina//Milan and Cortina ; Turijn en Rome//Turin and Rome ; Milaan en Turijn//Milan and Turin ; Venetië en Cortina//Venice and Cortina
+
+@cat muziek
+@choice eurovisie
+mc Welk land won het Eurovisiesongfestival 2026? // Which country won Eurovision 2026? | Bulgarije//Bulgaria ; Israël//Israel ; Roemenië//Romania ; Australië//Australia
+mc Hoe heette het winnende Eurovisielied van 2026? // What was the winning Eurovision song of 2026 called? | Bangaranga ; Wasted Love ; Tattoo ; Michelle
+tf Het was in 2026 de eerste keer dat Bulgarije het Songfestival won. // 2026 was the first time Bulgaria won Eurovision. | W
+tf Nederland deed in 2026 mee aan het Eurovisiesongfestival. // The Netherlands took part in Eurovision 2026. | N
+
+@cat films
+mc Welke film won in 2026 de Oscar voor beste film? // Which film won Best Picture at the 2026 Oscars? | One Battle After Another ; Sinners ; Hamnet ; Frankenstein
+mc Wie won in 2026 de Oscar voor beste acteur? // Who won Best Actor at the 2026 Oscars? | Michael B. Jordan ; Leonardo DiCaprio ; Timothée Chalamet ; Sean Penn
+gs Hoeveel Oscars won 'One Battle After Another' in 2026? // How many Oscars did 'One Battle After Another' win in 2026? | 6 | Oscars
+
+@cat ruimte
+@choice maan
+mc Hoe heette de NASA-missie die in 2026 astronauten rond de maan stuurde? // What was the NASA mission that sent astronauts around the Moon in 2026? | Artemis II ; Apollo 18 ; Orion I ; Gemini X
+tf De astronauten van Artemis II landden in 2026 op de maan. // The Artemis II astronauts landed on the Moon in 2026. | N
+gs Hoeveel astronauten zaten er aan boord van Artemis II? // How many astronauts were aboard Artemis II? | 4 | astronauten//astronauts
+mc Uit welk land kwam de enige niet-Amerikaanse astronaut van Artemis II? // Which country was the only non-American Artemis II astronaut from? | Canada ; Japan ; Duitsland//Germany ; Frankrijk//France
+rb 🌕🚀👩‍🚀👨‍🚀 | Artemis II ; Apollo 11 ; Ruimtestation//Space station ; Marslanding//Mars landing
+
+@cat games
+mc Op welke datum stond de release van GTA VI gepland in 2026? // On which date was GTA VI scheduled for release in 2026? | 19 november//19 November ; 26 mei//26 May ; 1 oktober//1 October ; 24 december//24 December
+tf GTA VI verscheen bij de start ook al op pc. // GTA VI also launched on PC from day one. | N

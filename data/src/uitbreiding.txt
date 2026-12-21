@@ -1,0 +1,234 @@
+# Uitbreiding: extra jokerkeuzes en aanvullingen (december 2026)
+
+@cat sport
+@choice olympisch
+mc Om de hoeveel jaar worden de Olympische Zomerspelen gehouden? // How often are the Summer Olympics held? | Om de 4 jaar//Every 4 years ; Om de 2 jaar//Every 2 years ; Om de 3 jaar//Every 3 years ; Om de 5 jaar//Every 5 years
+mc In welk land ontstonden de Olympische Spelen in de oudheid? // In which country did the ancient Olympic Games originate? | Griekenland//Greece ; Italië//Italy ; Egypte//Egypt ; Turkije//Turkey
+tf Een olympische gouden medaille is volledig van massief goud. // An Olympic gold medal is made entirely of solid gold. | N
+mc Welke zwemmer won de meeste olympische gouden medailles ooit? // Which swimmer has won the most Olympic gold medals ever? | Michael Phelps ; Mark Spitz ; Ian Thorpe ; Caeleb Dressel
+gs Hoeveel olympische gouden medailles won Michael Phelps in totaal? // How many Olympic gold medals did Michael Phelps win in total? | 23 | medailles//medals
+
+@cat landen
+@choice spanje
+mc Wat is de hoofdstad van Spanje? // What is the capital of Spain? | Madrid ; Barcelona ; Sevilla//Seville ; Valencia
+mc Welke architect ontwierp de Sagrada Família in Barcelona? // Which architect designed the Sagrada Família in Barcelona? | Antoni Gaudí ; Pablo Picasso ; Salvador Dalí ; Joan Miró
+tf Ibiza, Mallorca en Menorca behoren tot de Balearen. // Ibiza, Majorca and Menorca belong to the Balearic Islands. | W
+ph Sagrada_Família | In welke stad staat deze kerk? // In which city is this church? | Barcelona ; Madrid ; Sevilla//Seville ; Lissabon//Lisbon
+rb 💃🌹🎸 | Flamenco ; Tango ; Salsa ; Wals//Waltz
+
+@choice vs
+mc Wat is de hoofdstad van de Verenigde Staten? // What is the capital of the United States? | Washington D.C. ; New York ; Los Angeles ; Chicago
+mc Uit hoeveel staten bestaan de Verenigde Staten? // How many states make up the United States? | 50 ; 48 ; 52 ; 51
+tf Het Vrijheidsbeeld was een geschenk van Frankrijk. // The Statue of Liberty was a gift from France. | W
+ph Golden_Gate_Bridge | In welke stad staat deze brug? // In which city is this bridge? | San Francisco ; New York ; Seattle ; Los Angeles
+wb Ik ben een Amerikaanse staat // I am a US state ;; Ik besta uit eilanden in de Stille Oceaan // I consist of islands in the Pacific ;; Mijn hoofdstad is Honolulu // My capital is Honolulu | Hawaï//Hawaii ; Alaska ; Florida ; Californië//California
+
+@choice japan
+mc Wat is de hoofdstad van Japan? // What is the capital of Japan? | Tokio//Tokyo ; Kioto//Kyoto ; Osaka ; Hiroshima
+mc Hoe heet de beroemde vulkaan bij Tokio? // What is the famous volcano near Tokyo called? | Fuji ; Etna ; Vesuvius ; Kilimanjaro
+tf In Japan rijdt men links op de weg. // In Japan people drive on the left. | W
+mc Wat is de munteenheid van Japan? // What is the currency of Japan? | Yen ; Won ; Yuan ; Baht
+ph Mount_Fuji | Welke berg is dit? // Which mountain is this? | Fuji ; Kilimanjaro ; Mont Blanc ; Matterhorn
+
+@choice nederland
+mc Wat is de hoofdstad van Nederland? // What is the capital of the Netherlands? | Amsterdam ; Den Haag//The Hague ; Rotterdam ; Utrecht
+tf In Nederland is de regering gevestigd in Den Haag. // The Dutch government is based in The Hague. | W
+mc Welke Nederlandse schilder maakte 'De Nachtwacht'? // Which Dutch painter made 'The Night Watch'? | Rembrandt ; Vermeer ; Van Gogh ; Mondriaan//Mondrian
+gs Hoeveel provincies telt Nederland? // How many provinces does the Netherlands have? | 12 | provincies//provinces
+
+@cat films
+@choice jamesbond
+mc Wat is het codenummer van James Bond? // What is James Bond's code number? | 007 ; 006 ; 009 ; 001
+mc Welke acteur speelde als eerste James Bond in een film? // Which actor was the first to play James Bond on film? | Sean Connery ; Roger Moore ; Pierce Brosnan ; Daniel Craig
+tf Daniel Craig speelde James Bond in 'No Time to Die'. // Daniel Craig played James Bond in 'No Time to Die'. | W
+mc Hoe bestelt James Bond zijn martini? // How does James Bond order his martini? | Shaken, not stirred ; Stirred, not shaken ; On the rocks ; Extra dry
+
+@choice pixar
+mc Hoe heet de cowboy in Toy Story? // What is the cowboy in Toy Story called? | Woody ; Buzz ; Jessie ; Rex
+mc Welke vis zoekt zijn zoon in 'Finding Nemo'? // Which fish searches for his son in 'Finding Nemo'? | Marlin ; Dory ; Gill ; Bruce
+tf Toy Story was de eerste volledig computergeanimeerde langspeelfilm. // Toy Story was the first fully computer-animated feature film. | W
+rb 🏠🎈🎈 | Up ; Cars ; Coco ; Brave
+mc In welke Pixar-film is een rat een topkok? // In which Pixar film is a rat a top chef? | Ratatouille ; Luca ; Soul ; Wall-E
+
+@choice series
+mc In welke serie draait alles om de troon van Westeros? // Which series is all about the throne of Westeros? | Game of Thrones ; The Witcher ; Vikings ; The Crown
+mc Welke chemieleraar wordt drugsbaas in 'Breaking Bad'? // Which chemistry teacher becomes a drug lord in 'Breaking Bad'? | Walter White ; Jesse Pinkman ; Saul Goodman ; Hank Schrader
+tf 'Squid Game' is een Zuid-Koreaanse serie. // 'Squid Game' is a South Korean series. | W
+mc In welke stad speelt 'Stranger Things' zich af? // In which town is 'Stranger Things' set? | Hawkins ; Springfield ; Riverdale ; Twin Peaks
+rb 👑🇬🇧📺 | The Crown ; Downton Abbey ; Bridgerton ; Victoria
+
+@choice starwars
+tf Yoda is groen. // Yoda is green. | W
+@choice disney
+mc Hoe heet de leeuwenwelp in 'De Leeuwenkoning'? // What is the lion cub in 'The Lion King' called? | Simba ; Nala ; Mufasa ; Scar
+@choice marvel
+tf Captain America heet in het echt Steve Rogers. // Captain America's real name is Steve Rogers. | W
+
+@cat muziek
+@choice rock
+mc Wie was de zanger van Queen? // Who was the lead singer of Queen? | Freddie Mercury ; Mick Jagger ; Robert Plant ; Bono
+mc Uit welk land komt de band U2? // Which country is the band U2 from? | Ierland//Ireland ; Engeland//England ; Schotland//Scotland ; Australië//Australia
+tf AC/DC komt uit Australië. // AC/DC is from Australia. | W
+rb 💨🌊🎸 | Smoke on the Water ; Bohemian Rhapsody ; Stairway to Heaven ; Hotel California
+mc Welke band zong 'Smells Like Teen Spirit'? // Which band sang 'Smells Like Teen Spirit'? | Nirvana ; Pearl Jam ; Foo Fighters ; Green Day
+
+@choice eurovisie
+mc Welke groep won het Songfestival in 1974 met 'Waterloo'? // Which group won Eurovision in 1974 with 'Waterloo'? | ABBA ; Boney M ; Bucks Fizz ; Brotherhood of Man
+mc Welk land won het Songfestival het vaakst? // Which country has won Eurovision the most times? | Ierland of Zweden//Ireland or Sweden ; Frankrijk//France ; Verenigd Koninkrijk//United Kingdom ; Nederland//Netherlands
+tf België won het Songfestival één keer, in 1986. // Belgium won Eurovision once, in 1986. | W
+mc Met welk nummer won Duncan Laurence in 2019 voor Nederland? // With which song did Duncan Laurence win for the Netherlands in 2019? | Arcade ; Calm After the Storm ; Birds ; Euphoria
+
+@cat dieren
+@choice vissen
+@also sport/hengelsport
+mc Welke vis is de grootste roofvis van de Belgische zoete wateren? // Which fish is the largest predator in Belgian fresh waters? | Meerval//Wels catfish ; Snoek//Pike ; Baars//Perch ; Forel//Trout
+tf Een zander is een familielid van de baars. // A zander is related to the perch. | W
+
+@choice vogels
+mc Welke vogel kan achteruit vliegen? // Which bird can fly backwards? | Kolibrie//Hummingbird ; Zwaluw//Swallow ; Mus//Sparrow ; Kraai//Crow
+mc Welke is de grootste levende vogel? // Which is the largest living bird? | Struisvogel//Ostrich ; Emoe//Emu ; Condor ; Albatros//Albatross
+tf Pinguïns zijn vogels. // Penguins are birds. | W
+rb 🦉🌙 | Nachtuil//Night owl ; Vleermuis//Bat ; Vuurvlieg//Firefly ; Wolf
+ph Atlantic_puffin | Welke vogel is dit? // Which bird is this? | Papegaaiduiker//Puffin ; Toekan//Toucan ; Pinguïn//Penguin ; Zeekoet//Guillemot
+
+@choice insecten
+mc Hoeveel poten heeft een insect? // How many legs does an insect have? | 6 ; 8 ; 4 ; 10
+mc Welk insect maakt honing? // Which insect makes honey? | Bij//Bee ; Wesp//Wasp ; Mier//Ant ; Vlinder//Butterfly
+tf Een spin is een insect. // A spider is an insect. | N
+mc Hoe heet de rups die een vlinder wordt, in zijn tussenfase? // What is the in-between stage called when a caterpillar becomes a butterfly? | Pop//Pupa ; Larve//Larva ; Ei//Egg ; Nimf//Nymph
+rb 🐞🍀 | Lieveheersbeestje//Ladybird ; Kever//Beetle ; Klaver//Clover ; Sprinkhaan//Grasshopper
+
+@choice safari
+mc Welk dier wordt de 'koning van de dieren' genoemd? // Which animal is called the 'king of the jungle'? | Leeuw//Lion ; Tijger//Tiger ; Olifant//Elephant ; Gorilla
+tf Een zebra is zwart met witte strepen. // A zebra is black with white stripes. | W
+mc Welk dier heeft de zwaarste hersenen van alle landdieren? // Which land animal has the heaviest brain? | Olifant//Elephant ; Gorilla ; Neushoorn//Rhino ; Nijlpaard//Hippo
+ph Hippopotamus | Welk dier is dit? // Which animal is this? | Nijlpaard//Hippopotamus ; Neushoorn//Rhinoceros ; Tapir ; Zeekoe//Manatee
+wb Ik ben een Afrikaans dier // I am an African animal ;; Ik lach niet, maar het klinkt wel zo // I don't laugh, but it sounds like it ;; Ik ben een aaseter met vlekken // I am a spotted scavenger | Hyena ; Jakhals//Jackal ; Luipaard//Leopard ; Wilde hond//Wild dog
+
+@choice huisdieren
+mc Hoe noem je een jonge hond? // What is a young dog called? | Pup//Puppy ; Kitten ; Veulen//Foal ; Kalf//Calf
+@choice zeedieren
+tf Dolfijnen zijn zoogdieren. // Dolphins are mammals. | W
+
+@cat eten
+@choice italiaans
+mc Uit welke stad komt de pizza Margherita? // Which city does pizza Margherita come from? | Napels//Naples ; Rome ; Milaan//Milan ; Venetië//Venice
+mc Wat is het hoofdingrediënt van pesto? // What is the main ingredient of pesto? | Basilicum//Basil ; Peterselie//Parsley ; Spinazie//Spinach ; Rucola//Rocket
+tf Tiramisu bevat koffie. // Tiramisu contains coffee. | W
+mc Welke pastavorm lijkt op een vlinder of strikje? // Which pasta shape looks like a butterfly or bow tie? | Farfalle ; Penne ; Fusilli ; Rigatoni
+ph Tiramisu | Welk dessert is dit? // Which dessert is this? | Tiramisu ; Panna cotta ; Cannoli ; Cheesecake
+
+@choice aziatisch
+mc Uit welk land komt kimchi? // Which country does kimchi come from? | Korea ; Japan ; China ; Vietnam
+mc Wat is pho? // What is pho? | Vietnamese noedelsoep//Vietnamese noodle soup ; Thaise curry//Thai curry ; Japanse sushi//Japanese sushi ; Chinese dumpling
+tf Sushi bevat altijd rauwe vis. // Sushi always contains raw fish. | N
+rb 🥢🍜🇯🇵 | Ramen ; Pad thai ; Pho ; Dim sum
+ph Dim_sum | Hoe noem je dit Chinese gerecht? // What is this Chinese food called? | Dim sum ; Sushi ; Loempia//Spring roll ; Gyoza
+
+@choice zoet
+mc Uit welke boon wordt chocolade gemaakt? // Which bean is chocolate made from? | Cacaoboon//Cocoa bean ; Koffieboon//Coffee bean ; Vanilleboon//Vanilla bean ; Sojaboon//Soybean
+tf Belgische pralines werden uitgevonden door Jean Neuhaus. // Belgian pralines were invented by Jean Neuhaus. | W
+mc Wat is de hoofdsmaak van speculoos? // What is the main flavour of speculoos? | Kaneel//Cinnamon ; Vanille//Vanilla ; Citroen//Lemon ; Munt//Mint
+rb 🍩☕ | Koffie en donut//Coffee and doughnut ; Ontbijt//Breakfast ; Muffin ; Croissant
+
+@choice belgisch
+mc Waar komen 'Brusselse wafels' oorspronkelijk vandaan? // Where do 'Brussels waffles' originally come from? | België//Belgium ; Nederland//Netherlands ; Frankrijk//France ; Duitsland//Germany
+
+@cat geschiedenis
+@choice romeinen
+mc Hoe heette de Romeinse arena voor gladiatorengevechten in Rome? // What was the Roman arena for gladiator fights in Rome called? | Colosseum ; Pantheon ; Forum ; Circus Maximus
+tf Julius Caesar werd vermoord in 44 voor Christus. // Julius Caesar was assassinated in 44 BC. | W
+gs In welk jaar werd Rome volgens de legende gesticht (v. Chr.)? // In which year was Rome founded according to legend (BC)? | 753 | jaar v.Chr.//year BC
+
+@choice egypte
+tf De piramides van Gizeh waren grafmonumenten voor farao's. // The pyramids of Giza were tombs for pharaohs. | W
+@choice wereldoorlogen
+mc Welke slag in 1944 was de grote Duitse aanval in de Ardennen? // Which 1944 battle was the big German attack in the Ardennes? | Slag om de Ardennen//Battle of the Bulge ; Slag bij Waterloo//Battle of Waterloo ; Slag om Stalingrad//Battle of Stalingrad ; Slag bij Verdun//Battle of Verdun
+
+@choice middeleeuwen
+mc Hoe noem je een ruiter in harnas die een heer diende? // What do you call an armoured rider who served a lord? | Ridder//Knight ; Boer//Peasant ; Monnik//Monk ; Nar//Jester
+tf De Zwarte Dood was een pestepidemie in de 14e eeuw. // The Black Death was a plague epidemic in the 14th century. | W
+mc Welke Vlaamse slag van 1302 staat bekend als de Guldensporenslag? // Which 1302 Flemish battle is known as the Battle of the Golden Spurs? | Slag bij Kortrijk//Battle of Courtrai ; Slag bij Waterloo//Battle of Waterloo ; Slag bij Hastings//Battle of Hastings ; Slag om de IJzer//Battle of the Yser
+rb 🏰🐉⚔️ | Ridder en draak//Knight and dragon ; Koning Arthur//King Arthur ; Robin Hood ; Kruistocht//Crusade
+
+@choice ontdekkers
+mc Welke ontdekkingsreiziger leidde de eerste reis rond de wereld? // Which explorer led the first voyage around the world? | Ferdinand Magellaan//Ferdinand Magellan ; Christoffel Columbus//Christopher Columbus ; Vasco da Gama ; Marco Polo
+mc Welke Venetiaan reisde in de 13e eeuw naar China? // Which Venetian travelled to China in the 13th century? | Marco Polo ; Columbus ; Magellaan//Magellan ; James Cook
+tf Roald Amundsen bereikte als eerste de Zuidpool. // Roald Amundsen was the first to reach the South Pole. | W
+wb Ik ben een ontdekkingsreiziger // I am an explorer ;; Ik zeilde in 1492 westwaarts // I sailed west in 1492 ;; Ik dacht dat ik in Indië was aangekomen // I thought I had reached the Indies | Christoffel Columbus//Christopher Columbus ; Vasco da Gama ; Marco Polo ; Amerigo Vespucci
+
+@choice belgie
+mc Wie was de eerste koning der Belgen? // Who was the first King of the Belgians? | Leopold I ; Leopold II ; Albert I ; Boudewijn//Baudouin
+tf België werd onafhankelijk van Nederland. // Belgium became independent from the Netherlands. | W
+mc Welke koning regeerde België van 1951 tot 1993? // Which king reigned over Belgium from 1951 to 1993? | Boudewijn//Baudouin ; Albert II ; Leopold III ; Filip//Philippe
+gs In welk jaar vond de wereldtentoonstelling Expo 58 plaats in Brussel? // In which year was the Expo 58 World's Fair held in Brussels? | 1958 | jaar//year
+
+@cat wetenschap
+@choice computers
+mc Waar staat de afkorting 'www' voor? // What does 'www' stand for? | World Wide Web ; World Wireless Web ; Wide World Web ; Web World Wide
+mc Wie richtte Microsoft op samen met Paul Allen? // Who founded Microsoft together with Paul Allen? | Bill Gates ; Steve Jobs ; Mark Zuckerberg ; Elon Musk
+tf Een byte bestaat uit 8 bits. // A byte consists of 8 bits. | W
+rb 🍎💻 | Apple ; Microsoft ; Samsung ; Google
+mc In welk jaar kwam de eerste iPhone op de markt? // In which year was the first iPhone released? | 2007 ; 2005 ; 2009 ; 2010
+
+@choice natuurkunde
+mc Wat is de snelheid van het licht ongeveer? // What is the approximate speed of light? | 300.000 km/s ; 30.000 km/s ; 3.000 km/s ; 3 miljoen km/s//3 million km/s
+tf Water zet uit wanneer het bevriest. // Water expands when it freezes. | W
+mc In welke eenheid meet je elektrische spanning? // In which unit is electrical voltage measured? | Volt ; Ampère//Ampere ; Watt ; Ohm
+wb Ik ben een natuurkundige // I am a physicist ;; Een appel zou me op het idee gebracht hebben // An apple supposedly gave me the idea ;; Ik beschreef de zwaartekracht // I described gravity | Isaac Newton ; Albert Einstein ; Galileo Galilei ; Marie Curie
+
+@choice lichaam
+mc Welk orgaan pompt bloed door het lichaam? // Which organ pumps blood through the body? | Hart//Heart ; Lever//Liver ; Nieren//Kidneys ; Longen//Lungs
+@choice uitvindingen
+tf De Belg Zénobe Gramme vond de dynamo uit. // The Belgian Zénobe Gramme invented the dynamo. | W
+@choice scheikunde
+gs Hoeveel elementen bevat het periodiek systeem (afgerond)? // How many elements are in the periodic table? | 118 | elementen//elements
+
+@cat ruimte
+@choice ruimtevaart
+mc Wie was de eerste mens op de maan? // Who was the first person on the Moon? | Neil Armstrong ; Buzz Aldrin ; Joeri Gagarin//Yuri Gagarin ; Michael Collins
+mc Hoe heette het eerste kunstmatige satelliet in de ruimte (1957)? // What was the first artificial satellite in space (1957)? | Spoetnik//Sputnik ; Apollo ; Hubble ; Voyager
+tf Frank De Winne was de eerste Belgische commandant van het ISS. // Frank De Winne was the first Belgian commander of the ISS. | W
+mc Welk bedrijf van Elon Musk bouwt raketten? // Which Elon Musk company builds rockets? | SpaceX ; Tesla ; Blue Origin ; Boeing
+wb Ik ben een ruimtevaarder // I am a spacefarer ;; Ik was de eerste vrouw in de ruimte // I was the first woman in space ;; Ik vloog in 1963 voor de Sovjet-Unie // I flew for the Soviet Union in 1963 | Valentina Teresjkova//Valentina Tereshkova ; Sally Ride ; Svetlana Savitskaja//Svetlana Savitskaya ; Mae Jemison
+
+@choice maan
+mc Hoe heette de eerste bemande maanlanding? // What was the first crewed Moon landing called? | Apollo 11 ; Apollo 13 ; Gemini 4 ; Artemis I
+@choice sterren
+mc Wat is een 'vallende ster' eigenlijk? // What is a 'shooting star' really? | Een meteoor//A meteor ; Een ster die valt//A falling star ; Een komeet//A comet ; Een satelliet//A satellite
+
+@cat games
+@choice retro
+mc Welk spel met vallende blokken werd in de Sovjet-Unie bedacht? // Which falling-block game was invented in the Soviet Union? | Tetris ; Pac-Man ; Space Invaders ; Pong
+mc Welk bedrijf maakte de spelcomputer 'Mega Drive'? // Which company made the 'Mega Drive' console? | Sega ; Nintendo ; Sony ; Atari
+tf Pac-Man werd oorspronkelijk 'Puck-Man' genoemd. // Pac-Man was originally called 'Puck-Man'. | W
+rb 👾🚀 | Space Invaders ; Asteroids ; Galaga ; Star Wars
+mc Welk spel was een van de allereerste arcadehits, met een balletje en twee batjes? // Which early arcade hit had a ball and two paddles? | Pong ; Breakout ; Tetris ; Frogger
+
+@choice playstation
+mc Welk bedrijf maakt de PlayStation? // Which company makes the PlayStation? | Sony ; Microsoft ; Nintendo ; Sega
+gs In welk jaar kwam de eerste PlayStation uit in Japan? // In which year was the first PlayStation released in Japan? | 1994 | jaar//year
+tf De eerste PlayStation gebruikte cd's voor zijn spellen. // The first PlayStation used CDs for its games. | W
+mc Welke figuren staan op de knoppen van een PlayStation-controller? // Which shapes are on the buttons of a PlayStation controller? | Driehoek, cirkel, kruis, vierkant//Triangle, circle, cross, square ; A, B, X, Y ; 1, 2, 3, 4 ; Ster, maan, zon, hart//Star, moon, sun, heart
+
+@choice pokemon
+mc Hoe heet de trainer met de pet in de eerste Pokémon-tekenfilm? // What is the trainer with the cap called in the first Pokémon cartoon? | Ash ; Brock ; Gary ; Red
+@choice minecraft
+tf In Minecraft kun je diamanten vinden door te mijnen. // In Minecraft you can find diamonds by mining. | W
+
+@cat voertuigen
+@choice motoren
+mc Uit welk land komt het motormerk Harley-Davidson? // Which country is the motorcycle brand Harley-Davidson from? | Verenigde Staten//United States ; Japan ; Italië//Italy ; Duitsland//Germany
+mc Uit welk land komt het motormerk Ducati? // Which country is the motorcycle brand Ducati from? | Italië//Italy ; Spanje//Spain ; Japan ; Oostenrijk//Austria
+tf Yamaha maakt zowel motoren als muziekinstrumenten. // Yamaha makes both motorcycles and musical instruments. | W
+rb 🏍️🏁 | MotoGP ; Formule 1//Formula 1 ; Rally ; Tour de France
+gs Hoeveel wielen heeft een motorfiets met zijspan? // How many wheels does a motorcycle with a sidecar have? | 3 | wielen//wheels
+
+@choice autos
+mc Uit welk land komt het automerk Ferrari? // Which country is the car brand Ferrari from? | Italië//Italy ; Duitsland//Germany ; Frankrijk//France ; Spanje//Spain
+@choice vliegtuigen
+mc Welk merk bouwt de 'Dreamliner'? // Which manufacturer builds the 'Dreamliner'? | Boeing ; Airbus ; Embraer ; Bombardier
+@choice treinen
+mc Hoe heet de tunnel onder het Kanaal tussen Frankrijk en Engeland? // What is the tunnel under the Channel between France and England called? | Kanaaltunnel//Channel Tunnel ; Gotthardtunnel ; Mont Blanctunnel ; Kennedytunnel
+@choice boten
+mc Hoe noem je de voorkant van een schip? // What do you call the front of a ship? | Boeg//Bow ; Achtersteven//Stern ; Kiel//Keel ; Mast
