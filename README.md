@@ -16,6 +16,15 @@ Volledig gratis: statische website + PeerJS (rechtstreekse verbinding laptop ↔
 3. Kies het aantal vragen per ronde en de tijd per vraag → **Start de quiz**.
 4. Enter of spatie op de laptop = de gele hoofdknop (volgende vraag / ronde).
 
+Spelmodi
+- **All Time Quiz**: vragen over van alles en nog wat.
+- **This Year Quiz**: enkel vragen over het lopende jaar (tot half januari telt het vorige jaar nog).
+  Vragen voor een nieuw jaar moeten eerst toegevoegd worden (`data/src/jaarXXXX.txt` met `@year XXXX`).
+
+Tijdens het spel
+- **P** of de knop ⏸ = pauze. Valt een gsm weg, dan pauzeert het spel en kies je: wachten of verder zonder die speler.
+- 🔊 rechtsboven zet de geluidseffecten aan of uit.
+
 Tips
 - Laat de laptop en de gsm's bij voorkeur op **dezelfde wifi** zitten: dan is de verbinding het stabielst.
 - Sluit het laptopvenster niet tijdens het spel (dan stopt het spel).
