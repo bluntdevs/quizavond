@@ -224,7 +224,8 @@ function renderLobby() {
   const qrBox = el('div', { class: 'qr' });
   qrBox.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); // gegenereerde SVG, geen invoer van anderen
   const list = el('div', { class: 'plist' });
-  const perSel = el('select', { class: 'sel', onchange: (e) => { H.perRoundK = Number(e.target.value); } });
+  const perSel = el('select', { class: 'sel', onchange: (e) => { H.perRoundK = Number(e.target.value); refreshHostLive(); } });
+  const perHint = el('span', { class: 'muted small' });
   const secSel = el('select', { class: 'sel', onchange: (e) => { H.secs = Number(e.target.value); storeSet('nyq_secs', H.secs); } },
     [10, 15, 20, 25, 30, 45, 60].map((s) => el('option', { value: s, selected: s === H.secs }, s + ' s')));
   const startBtn = el('button', { class: 'btn primary big', onclick: startGame }, T('start'));
@@ -238,10 +239,10 @@ function renderLobby() {
     el('div', { class: 'lobby-right' },
       el('h2', null, T('players'), ' ', el('span', { class: 'pcount' })), list,
       el('div', { class: 'settings' },
-        el('label', null, T('perRound'), perSel),
+        el('label', null, T('perRound'), perSel, perHint),
         el('label', null, T('secsPerQ'), secSel)),
       startBtn, reason)));
-  lobbyEls = { list, perSel, startBtn, reason, count: app.querySelector('.pcount') };
+  lobbyEls = { list, perSel, perHint, startBtn, reason, count: app.querySelector('.pcount') };
   refreshHostLive();
 }
 
@@ -253,10 +254,18 @@ function refreshHostLive() {
       el('span', { class: 'pname' }, p.name), el('span', { class: 'flag' }, p.lang === 'en' ? '🇬🇧' : '🇧🇪'),
       el('span', { class: 'pstat ' + (p.topics ? 'ok' : '') }, !p.connected ? T('offline') : p.topics ? '✅ ' + T('ready') : '⏳ ' + T('choosingTopics')),
       el('button', { class: 'x', title: T('kick'), onclick: () => kick(p) }, '✕'))) : [el('p', { class: 'muted' }, T('noPlayers'))]));
-    const n = Math.max(ps.length, 1);
+    const n = ps.length;
     const prev = H.perRoundK;
-    lobbyEls.perSel.replaceChildren(...[1, 2, 3, 4, 5, 6].map((k) =>
-      el('option', { value: k, selected: k === prev }, `${k * n} (${T('perPlayer', { k })})`)));
+    if (n < 2) {
+      lobbyEls.perSel.disabled = true;
+      lobbyEls.perSel.replaceChildren(el('option', null, '—'));
+      lobbyEls.perHint.textContent = '';
+    } else {
+      lobbyEls.perSel.disabled = false;
+      lobbyEls.perSel.replaceChildren(...[1, 2, 3, 4, 5, 6, 7, 8].map((k) =>
+        el('option', { value: k, selected: k === prev }, String(k * n))));
+      lobbyEls.perHint.textContent = T('perPlayer', { k: prev }) + ' · ' + T('totalQ', { n: prev * n * ROUNDS.length });
+    }
     const ready = ps.length >= 2 && ps.every((p) => p.topics);
     lobbyEls.startBtn.disabled = !ready;
     lobbyEls.reason.textContent = ps.length < 2 ? T('needPlayers') : !ready ? T('waitTopics') : '';

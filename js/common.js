@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.1.0';
+const APP_VERSION = '0.1.1';
 
 const I18N = {
   nl: {
@@ -20,6 +20,7 @@ const I18N = {
     offline: 'offline',
     perRound: 'Vragen per ronde',
     perPlayer: '{k} per speler',
+    totalQ: '{n} vragen in totaal',
     secsPerQ: 'Seconden per vraag',
     start: 'Start de quiz',
     needPlayers: 'Minstens 2 spelers nodig',
@@ -106,6 +107,7 @@ const I18N = {
     offline: 'offline',
     perRound: 'Questions per round',
     perPlayer: '{k} per player',
+    totalQ: '{n} questions in total',
     secsPerQ: 'Seconds per question',
     start: 'Start the quiz',
     needPlayers: 'At least 2 players needed',
