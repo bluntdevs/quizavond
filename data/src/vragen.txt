@@ -1,0 +1,303 @@
+# Vragenbank-bron. Formaat:
+# @cat <id>            onderwerp
+# @choice <id>         keuze binnen onderwerp (tot volgende @cat/@choice); "@choice -" = algemeen
+# mc  vraag NL // EN | juist ; fout ; fout ; fout            (eerste optie = juist)
+# tf  stelling NL // EN | W of N
+# rb  emoji | juist ; fout ; fout ; fout
+# ph  Wikipedia_titel | vraag NL // EN | juist ; fout ; fout ; fout
+# gs  vraag NL // EN | getal | eenheid NL // EN
+# wb  hint1 NL // EN ;; hint2 ;; hint3 | juist ; fout ; fout ; fout
+# Tekst zonder " // " is in beide talen gelijk. Opties: "NL//EN" of gelijk.
+
+@cat sport
+mc Hoeveel spelers per ploeg staan er bij voetbal op het veld? // How many players per team are on the field in football? | 11 ; 10 ; 12 ; 9
+mc In welke stad vonden de Olympische Zomerspelen van 2024 plaats? // Which city hosted the 2024 Summer Olympics? | Parijs//Paris ; Londen//London ; Tokio//Tokyo ; Los Angeles
+mc Hoeveel ringen telt het olympisch symbool? // How many rings are in the Olympic symbol? | 5 ; 4 ; 6 ; 7
+tf In golf is een 'birdie' één slag onder par. // In golf, a 'birdie' is one stroke under par. | W
+tf Een marathon is precies 42 kilometer lang. // A marathon is exactly 42 kilometres long. | N
+tf Basketbal werd uitgevonden in Canada. // Basketball was invented in Canada. | N
+rb 🧊🏒 | IJshockey//Ice hockey ; Curling ; Schaatsen//Skating ; Hockey
+rb 🏊🚴🏃 | Triatlon//Triathlon ; Marathon ; Tienkamp//Decathlon ; Biatlon//Biathlon
+ph Wembley_Stadium | Welk stadion is dit? // Which stadium is this? | Wembley ; Camp Nou ; San Siro ; Allianz Arena
+ph Maracanã_Stadium | In welk land staat dit stadion? // In which country is this stadium? | Brazilië//Brazil ; Argentinië//Argentina ; Spanje//Spain ; Portugal
+gs In welk jaar werden de eerste moderne Olympische Spelen gehouden? // In which year were the first modern Olympic Games held? | 1896 | jaar//year
+gs Hoeveel meter lang is een olympisch zwembad? // How many metres long is an Olympic swimming pool? | 50 | meter//metres
+wb Ik ben een balsport // I am a ball sport ;; Ik word gespeeld met een ovale bal // I am played with an oval ball ;; De All Blacks uit Nieuw-Zeeland zijn er wereldberoemd in // New Zealand's All Blacks are world famous at me | Rugby ; American football ; Handbal//Handball ; Cricket
+wb Ik ben een Jamaicaanse atleet // I am a Jamaican athlete ;; Ik won 8 olympische gouden medailles // I won 8 Olympic gold medals ;; Ik liep de 100 m in 9,58 seconden // I ran the 100 m in 9.58 seconds | Usain Bolt ; Carl Lewis ; Yohan Blake ; Asafa Powell
+
+@choice voetbal
+mc Welk land won het WK voetbal van 2022? // Which country won the 2022 FIFA World Cup? | Argentinië//Argentina ; Frankrijk//France ; Brazilië//Brazil ; Kroatië//Croatia
+mc Hoe lang duurt een voetbalwedstrijd zonder verlengingen? // How long is a football match without extra time? | 90 minuten//90 minutes ; 80 minuten//80 minutes ; 100 minuten//100 minutes ; 120 minuten//120 minutes
+mc Wat is de bijnaam van de Belgische nationale voetbalploeg? // What is the nickname of Belgium's national football team? | Rode Duivels//Red Devils ; Oranje Leeuwen//Orange Lions ; Rode Leeuwen//Red Lions ; Gele Duivels//Yellow Devils
+tf Een doelman mag de bal met de handen nemen in zijn eigen strafschopgebied. // A goalkeeper may handle the ball inside his own penalty area. | W
+tf Het eerste WK voetbal werd in 1930 in Uruguay gespeeld. // The first FIFA World Cup was played in Uruguay in 1930. | W
+rb 🟥🃏 | Rode kaart//Red card ; Gele kaart//Yellow card ; Strafschop//Penalty ; Buitenspel//Offside
+ph Santiago_Bernabéu_Stadium | Van welke club is dit stadion? // Which club plays in this stadium? | Real Madrid ; FC Barcelona ; Atlético Madrid ; Sevilla
+ph Camp_Nou | Van welke club is dit stadion? // Which club plays in this stadium? | FC Barcelona ; Real Madrid ; Valencia ; Juventus
+gs Hoeveel keer won Brazilië het WK voetbal? // How many times has Brazil won the World Cup? | 5 | keer//times
+wb Ik ben een Argentijnse voetballer // I am an Argentine footballer ;; Ik speelde jarenlang bij FC Barcelona // I played for FC Barcelona for many years ;; Ik won het WK in 2022 // I won the World Cup in 2022 | Lionel Messi ; Diego Maradona ; Sergio Agüero ; Ángel Di María
+
+@choice tennis
+mc Op welke ondergrond wordt Roland Garros gespeeld? // On which surface is Roland Garros played? | Gravel//Clay ; Gras//Grass ; Hardcourt//Hard court ; Tapijt//Carpet
+mc Welke Belgische tennisster won de US Open drie keer? // Which Belgian tennis player won the US Open three times? | Kim Clijsters ; Justine Henin ; Elise Mertens ; Yanina Wickmayer
+mc Hoe noem je een score van nul in tennis? // What is a score of zero called in tennis? | Love ; Nil ; Zero ; Duck
+tf Wimbledon wordt op gras gespeeld. // Wimbledon is played on grass. | W
+tf In een set wordt de tiebreak gespeeld bij een stand van 5-5. // In a set, the tiebreak is played at 5-5. | N
+rb 🎾🏆🌱🍓 | Wimbledon ; Roland Garros ; US Open ; Australian Open
+ph Centre_Court | Op welk toernooi ligt dit court? // At which tournament is this court? | Wimbledon ; Roland Garros ; US Open ; Australian Open
+gs Hoeveel Grand Slam-toernooien zijn er per jaar? // How many Grand Slam tournaments are there each year? | 4 | toernooien//tournaments
+wb Ik ben een Zwitserse tennisser // I am a Swiss tennis player ;; Ik won Wimbledon acht keer // I won Wimbledon eight times ;; Mijn initialen zijn R.F. // My initials are R.F. | Roger Federer ; Rafael Nadal ; Novak Djokovic ; Stan Wawrinka
+
+@choice wielrennen
+mc Welke kleur trui draagt de leider van de Tour de France? // What colour jersey does the Tour de France leader wear? | Geel//Yellow ; Groen//Green ; Roze//Pink ; Rood//Red
+mc Welke koers wordt 'De Hel van het Noorden' genoemd? // Which race is called 'The Hell of the North'? | Parijs-Roubaix//Paris-Roubaix ; Ronde van Vlaanderen//Tour of Flanders ; Luik-Bastenaken-Luik//Liège-Bastogne-Liège ; Milaan-Sanremo//Milan-Sanremo
+tf Eddy Merckx won de Tour de France vijf keer. // Eddy Merckx won the Tour de France five times. | W
+tf De Giro d'Italia is een rittenkoers door Spanje. // The Giro d'Italia is a stage race through Spain. | N
+rb 🇫🇷🚴🟡 | Tour de France ; Giro d'Italia ; Vuelta ; Parijs-Roubaix//Paris-Roubaix
+ph Mont_Ventoux | Welke beroemde Tour-berg is dit? // Which famous Tour mountain is this? | Mont Ventoux ; Alpe d'Huez ; Col du Tourmalet ; Stelvio
+gs In welk jaar werd de eerste Tour de France gereden? // In which year was the first Tour de France held? | 1903 | jaar//year
+wb Ik ben een Belgische wielrenner // I am a Belgian cyclist ;; Mijn bijnaam is 'De Kannibaal' // My nickname is 'The Cannibal' ;; Ik won vijf keer de Tour de France // I won the Tour de France five times | Eddy Merckx ; Tom Boonen ; Remco Evenepoel ; Wout van Aert
+
+@choice basketbal
+mc Hoeveel punten is een schot van achter de driepuntlijn waard? // How many points is a shot from beyond the three-point line worth? | 3 ; 2 ; 4 ; 1
+mc Voor welke NBA-ploeg speelde Michael Jordan het langst? // Which NBA team did Michael Jordan play for the longest? | Chicago Bulls ; LA Lakers ; Boston Celtics ; Washington Wizards
+tf Een basketbalploeg heeft vijf spelers tegelijk op het veld. // A basketball team has five players on the court at once. | W
+tf De basketbalring hangt op 3,05 meter hoogte. // The basketball hoop is 3.05 metres high. | W
+rb 🐂🏀 | Chicago Bulls ; LA Lakers ; Boston Celtics ; Miami Heat
+ph Madison_Square_Garden | Welke beroemde arena in New York is dit? // Which famous New York arena is this? | Madison Square Garden ; Staples Center ; Barclays Center ; TD Garden
+gs Hoeveel minuten duurt een NBA-wedstrijd zonder verlenging? // How many minutes is an NBA game without overtime? | 48 | minuten//minutes
+wb Ik droeg rugnummer 23 // I wore number 23 ;; Ik won zes NBA-titels met de Bulls // I won six NBA titles with the Bulls ;; Mijn bijnaam begint met 'Air' // My nickname starts with 'Air' | Michael Jordan ; LeBron James ; Kobe Bryant ; Scottie Pippen
+
+@choice formule1
+mc Welk Formule 1-circuit ligt in België? // Which Formula 1 circuit is in Belgium? | Spa-Francorchamps ; Zandvoort ; Monza ; Silverstone
+mc Hoeveel wereldtitels won Michael Schumacher? // How many world titles did Michael Schumacher win? | 7 ; 5 ; 6 ; 8
+tf De Grand Prix van Monaco wordt op een stratencircuit gereden. // The Monaco Grand Prix is held on a street circuit. | W
+tf In de Formule 1 betekent een blauwe vlag dat de race stilgelegd wordt. // In Formula 1, a blue flag means the race is stopped. | N
+rb 🐎🔴🏎️ | Ferrari ; Red Bull ; McLaren ; Mercedes
+ph Circuit_de_Monaco | Welk circuit is dit? // Which circuit is this? | Monaco ; Spa-Francorchamps ; Monza ; Silverstone
+gs Hoeveel ronden telt de Grand Prix van Monaco? // How many laps does the Monaco Grand Prix have? | 78 | ronden//laps
+wb Ik ben een Nederlandse coureur // I am a Dutch racing driver ;; Mijn vader Jos reed ook Formule 1 // My father Jos also raced in F1 ;; Ik won mijn eerste wereldtitel in 2021 // I won my first world title in 2021 | Max Verstappen ; Lewis Hamilton ; Charles Leclerc ; Lando Norris
+
+@cat landen
+mc Wat is de hoofdstad van Australië? // What is the capital of Australia? | Canberra ; Sydney ; Melbourne ; Perth
+mc Wat is het grootste land ter wereld qua oppervlakte? // What is the largest country in the world by area? | Rusland//Russia ; Canada ; China ; Verenigde Staten//United States
+mc Welke rivier stroomt door Caïro? // Which river flows through Cairo? | Nijl//Nile ; Amazone//Amazon ; Kongo//Congo ; Niger
+tf Zwitserland is lid van de Europese Unie. // Switzerland is a member of the European Union. | N
+tf IJsland heeft geen eigen leger. // Iceland has no standing army. | W
+tf De Sahara is de grootste hete woestijn ter wereld. // The Sahara is the largest hot desert in the world. | W
+rb 🗽🍎 | New York ; Washington ; Chicago ; Boston
+rb 🌷🧀🚲 | Nederland//Netherlands ; Zwitserland//Switzerland ; Denemarken//Denmark ; België//Belgium
+ph Taj_Mahal | In welk land staat dit? // In which country is this? | India ; Pakistan ; Iran ; Bangladesh
+ph Machu_Picchu | In welk land ligt dit? // In which country is this? | Peru ; Mexico ; Bolivia ; Chili//Chile
+ph Christ_the_Redeemer_(statue) | In welke stad staat dit beeld? // In which city is this statue? | Rio de Janeiro ; São Paulo ; Lissabon//Lisbon ; Buenos Aires
+gs Hoeveel lidstaten telt de Europese Unie? // How many member states does the European Union have? | 27 | landen//countries
+gs Hoe hoog is de Mount Everest? // How high is Mount Everest? | 8849 | meter//metres
+wb Ik ben een land in Afrika // I am a country in Africa ;; Ik ben bekend om mijn piramides // I am known for my pyramids ;; Mijn hoofdstad is Caïro // My capital is Cairo | Egypte//Egypt ; Marokko//Morocco ; Soedan//Sudan ; Libië//Libya
+wb Ik ben een land op het zuidelijk halfrond // I am a country in the southern hemisphere ;; Ik ben ook een continent // I am also a continent ;; Mijn hoofdstad is Canberra // My capital is Canberra | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Argentinië//Argentina
+
+@choice belgie
+mc Hoeveel provincies telt België? // How many provinces does Belgium have? | 10 ; 9 ; 11 ; 12
+mc Wat is het hoogste punt van België? // What is the highest point in Belgium? | Signaal van Botrange//Signal de Botrange ; Kemmelberg ; Baraque de Fraiture ; Muur van Geraardsbergen
+mc Welke talen zijn officieel in België? // Which languages are official in Belgium? | Nederlands, Frans en Duits//Dutch, French and German ; Nederlands en Frans//Dutch and French ; Nederlands, Frans en Engels//Dutch, French and English ; Alleen Nederlands//Only Dutch
+tf Het Atomium werd gebouwd voor de wereldtentoonstelling van 1958. // The Atomium was built for the 1958 World's Fair. | W
+tf De Slag bij Waterloo vond plaats op Belgisch grondgebied. // The Battle of Waterloo took place on what is now Belgian soil. | W
+rb 🍟🧇🍫🍺 | België//Belgium ; Nederland//Netherlands ; Frankrijk//France ; Duitsland//Germany
+ph Atomium | Welk Belgisch monument is dit? // Which Belgian landmark is this? | Atomium ; Manneken Pis ; Belfort van Brugge//Belfry of Bruges ; Mini-Europa
+ph Manneken_Pis | In welke stad staat dit beeldje? // In which city is this statue? | Brussel//Brussels ; Antwerpen//Antwerp ; Gent//Ghent ; Luik//Liège
+gs In welk jaar werd België onafhankelijk? // In which year did Belgium become independent? | 1830 | jaar//year
+wb Ik ben een Belgische stad // I am a Belgian city ;; Ik heb een beroemd belfort en veel reien // I have a famous belfry and many canals ;; Mijn bijnaam is 'Venetië van het Noorden' // My nickname is 'Venice of the North' | Brugge//Bruges ; Gent//Ghent ; Antwerpen//Antwerp ; Mechelen
+
+@choice thailand
+mc Wat is de hoofdstad van Thailand? // What is the capital of Thailand? | Bangkok ; Chiang Mai ; Phuket ; Pattaya
+mc Wat is de munteenheid van Thailand? // What is the currency of Thailand? | Baht ; Roepie//Rupee ; Yen ; Dong
+tf Thailand werd nooit door een Europees land gekoloniseerd. // Thailand was never colonised by a European country. | W
+tf In Thailand rijdt men links op de weg. // In Thailand people drive on the left. | W
+rb 🙏🛕🐘 | Thailand ; India ; Japan ; China
+ph Wat_Arun | In welke stad staat deze tempel? // In which city is this temple? | Bangkok ; Chiang Mai ; Phuket ; Ayutthaya
+ph Pad_thai | Welk Thais gerecht is dit? // Which Thai dish is this? | Pad thai ; Tom yum ; Groene curry//Green curry ; Som tam
+gs Hoeveel miljoen inwoners heeft Thailand ongeveer? // About how many million people live in Thailand? | 70 | miljoen//million
+wb Ik ben een Thais eiland // I am a Thai island ;; Ik ben het grootste eiland van Thailand // I am Thailand's largest island ;; Patong Beach ligt op mij // Patong Beach is on me | Phuket ; Koh Samui ; Koh Phangan ; Koh Lipe
+
+@choice italie
+mc In welke stad staat de scheve toren? // In which city is the leaning tower? | Pisa ; Rome ; Florence ; Venetië//Venice
+mc Welke vulkaan verwoestte Pompeii? // Which volcano destroyed Pompeii? | Vesuvius ; Etna ; Stromboli ; Vulcano
+tf Vaticaanstad ligt volledig omringd door Rome. // Vatican City is completely surrounded by Rome. | W
+tf Pizza Margherita komt oorspronkelijk uit Milaan. // Pizza Margherita originally comes from Milan. | N
+rb 🚤🏛️🎭 | Venetië//Venice ; Rome ; Napels//Naples ; Milaan//Milan
+ph Colosseum | Welk monument is dit? // Which landmark is this? | Colosseum ; Pantheon ; Forum Romanum//Roman Forum ; Arena van Verona//Verona Arena
+ph Leaning_Tower_of_Pisa | In welke stad staat deze toren? // In which city is this tower? | Pisa ; Bologna ; Florence ; Siena
+gs In welk jaar verwoestte de Vesuvius Pompeii? // In which year did Vesuvius destroy Pompeii? | 79 | jaar (n.Chr.)//year (AD)
+wb Ik ben een Italiaanse stad // I am an Italian city ;; In mijn centrum rijden geen auto's // No cars drive in my centre ;; Gondels varen door mijn kanalen // Gondolas sail my canals | Venetië//Venice ; Florence ; Rome ; Napels//Naples
+
+@choice frankrijk
+mc In welk jaar werd de Eiffeltoren geopend? // In which year did the Eiffel Tower open? | 1889 ; 1900 ; 1850 ; 1925
+mc In welk museum hangt de Mona Lisa? // In which museum is the Mona Lisa? | Louvre ; Musée d'Orsay ; Centre Pompidou ; Prado
+tf Mont Blanc is de hoogste berg van de Alpen. // Mont Blanc is the highest mountain in the Alps. | W
+tf Napoleon werd geboren in Parijs. // Napoleon was born in Paris. | N
+rb 🗼🥖🧀 | Frankrijk//France ; Italië//Italy ; Spanje//Spain ; België//Belgium
+ph Mont-Saint-Michel | Welke Franse plaats is dit? // Which French place is this? | Mont-Saint-Michel ; Carcassonne ; Versailles ; Saint-Tropez
+ph Palace_of_Versailles | Welk paleis is dit? // Which palace is this? | Versailles ; Louvre ; Fontainebleau ; Élysée
+gs Hoe hoog is de Eiffeltoren (met antenne)? // How tall is the Eiffel Tower (with antenna)? | 330 | meter//metres
+wb Ik ben een Franse keizer // I am a French emperor ;; Ik werd geboren op Corsica // I was born on Corsica ;; Ik verloor bij Waterloo // I lost at Waterloo | Napoleon ; Lodewijk XIV//Louis XIV ; Karel de Grote//Charlemagne ; De Gaulle
+
+@choice australie
+mc In welke stad staat het bekende Opera House? // In which city is the famous Opera House? | Sydney ; Melbourne ; Brisbane ; Perth
+mc Wat is het grootste koraalrif ter wereld? // What is the largest coral reef in the world? | Great Barrier Reef ; Ningaloo Reef ; Belize Barrier Reef ; Red Sea Reef
+tf Australië is zowel een land als een continent. // Australia is both a country and a continent. | W
+tf In Australië rijdt men rechts op de weg. // In Australia people drive on the right. | N
+rb 🦘🐨 | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Indonesië//Indonesia
+ph Uluru | Welke rots is dit? // Which rock is this? | Uluru ; Monument Valley ; Wave Rock ; Table Mountain
+ph Sydney_Opera_House | Welk gebouw is dit? // Which building is this? | Sydney Opera House ; Elbphilharmonie ; Guggenheim Bilbao ; Royal Albert Hall
+gs Hoeveel miljoen inwoners heeft Australië ongeveer? // About how many million people live in Australia? | 27 | miljoen//million
+wb Ik ben een Australisch dier // I am an Australian animal ;; Ik slaap tot 20 uur per dag // I sleep up to 20 hours a day ;; Ik eet eucalyptusbladeren // I eat eucalyptus leaves | Koala ; Wombat ; Kangoeroe//Kangaroo ; Vogelbekdier//Platypus
+
+@cat hobbys
+mc Hoeveel vakjes heeft een schaakbord? // How many squares does a chessboard have? | 64 ; 81 ; 100 ; 49
+mc Hoe heet de Japanse kunst van papier vouwen? // What is the Japanese art of paper folding called? | Origami ; Ikebana ; Bonsai ; Kirigami
+tf Om te breien gebruik je een haaknaald. // You use a crochet hook to knit. | N
+tf Een standaard sudoku heeft 81 vakjes. // A standard sudoku has 81 cells. | W
+rb ♟️👑❌ | Schaakmat//Checkmate ; Rokade//Castling ; Pat//Stalemate ; Remise//Draw
+ph Rubik's_Cube | Hoe heet deze puzzel? // What is this puzzle called? | Rubiks kubus//Rubik's Cube ; Tangram ; Pyraminx ; Sudoku
+gs Met hoeveel stukken begint elke speler bij schaken? // How many pieces does each player start with in chess? | 16 | stukken//pieces
+wb Ik ben een hobby // I am a hobby ;; Je hebt naald en draad nodig // You need needle and thread ;; Kruissteek is een bekende techniek // Cross-stitch is a well-known technique | Borduren//Embroidery ; Breien//Knitting ; Haken//Crochet ; Quilten//Quilting
+
+@choice vissen
+mc Welke vis wordt vaak gevangen met boilies? // Which fish is often caught with boilies? | Karper//Carp ; Snoek//Pike ; Forel//Trout ; Zalm//Salmon
+mc Wat betekent 'catch and release'? // What does 'catch and release' mean? | Vangen en terugzetten//Catch and put back ; Vangen en meenemen//Catch and keep ; Vissen zonder haak//Fishing without a hook ; Vissen vanop een boot//Fishing from a boat
+tf Een snoek is een roofvis. // A pike is a predatory fish. | W
+tf Zalm leeft zijn hele leven in zoet water. // Salmon spend their whole life in fresh water. | N
+rb 🌙🎣⛺ | Nachtvissen//Night fishing ; IJsvissen//Ice fishing ; Vliegvissen//Fly fishing ; Zeevissen//Sea fishing
+ph Northern_pike | Welke vis is dit? // Which fish is this? | Snoek//Pike ; Karper//Carp ; Baars//Perch ; Zander
+ph Common_carp | Welke vis is dit? // Which fish is this? | Karper//Carp ; Brasem//Bream ; Voorn//Roach ; Meerval//Catfish
+wb Ik ben een zoetwatervis // I am a freshwater fish ;; Ik heb donkere strepen en een stekelige rugvin // I have dark stripes and a spiny dorsal fin ;; Ik ben een roofvis die vaak in scholen zwemt // I am a predator that often swims in schools | Baars//Perch ; Snoek//Pike ; Zander ; Karper//Carp
+
+@choice koken
+mc Wat is het hoofdingrediënt van guacamole? // What is the main ingredient of guacamole? | Avocado ; Erwten//Peas ; Komkommer//Cucumber ; Courgette
+mc Bij hoeveel graden kookt water op zeeniveau? // At what temperature does water boil at sea level? | 100 °C ; 90 °C ; 110 °C ; 120 °C
+tf 'Al dente' betekent dat pasta heel zacht gekookt is. // 'Al dente' means pasta is cooked very soft. | N
+tf Saffraan is per gewicht de duurste specerij ter wereld. // Saffron is the most expensive spice in the world by weight. | W
+rb 🍳🥓 | Spek met eieren//Bacon and eggs ; Omelet//Omelette ; Pannenkoek//Pancake ; Croque monsieur
+ph Wok | Welk kookgerei is dit? // Which cookware is this? | Wok ; Paellapan//Paella pan ; Tajine ; Braadpan//Casserole
+wb Ik ben een kooktechniek // I am a cooking technique ;; Mijn naam is Frans // My name is French ;; Je gaart vacuüm verpakt eten in een waterbad // You cook vacuum-sealed food in a water bath | Sous-vide ; Flamberen//Flambé ; Blancheren//Blanching ; Pocheren//Poaching
+
+@choice tuinieren
+mc Welke bloem is het bekende symbool van Nederland? // Which flower is the famous symbol of the Netherlands? | Tulp//Tulip ; Roos//Rose ; Narcis//Daffodil ; Lelie//Lily
+mc Welk insect is het belangrijkst voor het bestuiven van fruitbomen? // Which insect is most important for pollinating fruit trees? | Bij//Bee ; Mier//Ant ; Lieveheersbeestje//Ladybird ; Mug//Mosquito
+tf Botanisch gezien is een tomaat een vrucht. // Botanically, a tomato is a fruit. | W
+tf Regenwormen zijn slecht voor de tuin. // Earthworms are bad for the garden. | N
+rb 🌻☀️ | Zonnebloem//Sunflower ; Paardenbloem//Dandelion ; Madeliefje//Daisy ; Goudsbloem//Marigold
+ph Venus_flytrap | Welke plant is dit? // Which plant is this? | Venusvliegenval//Venus flytrap ; Zonnedauw//Sundew ; Bekerplant//Pitcher plant ; Aloë vera//Aloe vera
+wb Ik ben tuingereedschap // I am a garden tool ;; Ik heb één wiel // I have one wheel ;; Je vervoert aarde of stenen met mij // You move soil or stones with me | Kruiwagen//Wheelbarrow ; Schop//Spade ; Hark//Rake ; Grasmaaier//Lawnmower
+
+@choice fotografie
+mc Wat regelt de ISO-waarde van een camera? // What does a camera's ISO setting control? | Lichtgevoeligheid//Light sensitivity ; Scherpstelling//Focus ; Zoom ; Witbalans//White balance
+mc Welke compositieregel verdeelt het beeld in negen vakken? // Which composition rule divides the frame into nine parts? | Regel van derden//Rule of thirds ; Gulden snede//Golden ratio ; Leidende lijnen//Leading lines ; Symmetrie//Symmetry
+tf Een hoger diafragmagetal (bv. f/16) betekent een kleinere lensopening. // A higher f-number (e.g. f/16) means a smaller aperture. | W
+tf De eerste foto ooit werd in de 20e eeuw gemaakt. // The first photograph ever was taken in the 20th century. | N
+rb 🤳📸 | Selfie ; Panorama ; Portret//Portrait ; Timelapse
+ph Instant_camera | Wat voor camera is dit? // What kind of camera is this? | Instantcamera//Instant camera ; Spiegelreflex//DSLR ; Actiecamera//Action camera ; Webcam
+wb Ik ben een camera-instelling // I am a camera setting ;; Ik bepaal hoe lang de sluiter open blijft // I decide how long the shutter stays open ;; Ik word geschreven als bv. 1/250 // I am written as e.g. 1/250 | Sluitertijd//Shutter speed ; Diafragma//Aperture ; ISO ; Witbalans//White balance
+
+@cat films
+mc Wie regisseerde Titanic (1997)? // Who directed Titanic (1997)? | James Cameron ; Steven Spielberg ; Christopher Nolan ; Ridley Scott
+mc Hoe heet de tovenaarsschool in Harry Potter? // What is the wizarding school in Harry Potter called? | Zweinstein//Hogwarts ; Beauxbatons ; Durmstrang ; Klammfels//Ilvermorny
+mc In welke serie werken de personages bij Dunder Mifflin? // In which series do the characters work at Dunder Mifflin? | The Office ; Parks and Recreation ; Friends ; Brooklyn Nine-Nine
+tf Friends speelt zich af in Los Angeles. // Friends is set in Los Angeles. | N
+tf De eerste Star Wars-film kwam uit in 1977. // The first Star Wars film was released in 1977. | W
+tf Shrek is een oger. // Shrek is an ogre. | W
+rb 🦁👑 | De Leeuwenkoning//The Lion King ; Madagascar ; Jungle Book ; Tarzan
+rb 🚢🧊💔 | Titanic ; Pirates of the Caribbean ; Jaws ; Poseidon
+rb 🧙💍🌋 | The Lord of the Rings ; Harry Potter ; The Hobbit ; Narnia
+ph Hollywood_Sign | Waar staat dit beroemde teken? // Where is this famous sign? | Los Angeles ; New York ; Las Vegas ; Miami
+ph Hobbiton_Movie_Set | Uit welke filmreeks komt deze filmset? // Which film series is this set from? | The Lord of the Rings ; Harry Potter ; Narnia ; Game of Thrones
+gs In welk jaar kwam de eerste Harry Potter-film uit? // In which year was the first Harry Potter film released? | 2001 | jaar//year
+gs Hoeveel seizoenen telt Friends? // How many seasons does Friends have? | 10 | seizoenen//seasons
+wb Ik ben een tekenfilmfiguur // I am a cartoon character ;; Ik woon in een ananas onder de zee // I live in a pineapple under the sea ;; Mijn beste vriend is Patrick // My best friend is Patrick | SpongeBob ; Nemo ; Octo//Squidward ; Bart Simpson
+wb Ik ben een filmheld // I am a film hero ;; Ik ben archeoloog // I am an archaeologist ;; Ik draag een hoed en een zweep // I wear a hat and carry a whip | Indiana Jones ; James Bond ; Lara Croft ; Han Solo
+
+@cat muziek
+mc Uit welk land komt ABBA? // Which country is ABBA from? | Zweden//Sweden ; Noorwegen//Norway ; Denemarken//Denmark ; Finland
+mc Hoeveel snaren heeft een standaardgitaar? // How many strings does a standard guitar have? | 6 ; 4 ; 5 ; 7
+mc Wie wordt de 'King of Pop' genoemd? // Who is called the 'King of Pop'? | Michael Jackson ; Elvis Presley ; Prince ; Justin Timberlake
+tf Beethoven werd op latere leeftijd doof. // Beethoven became deaf later in life. | W
+tf The Beatles kwamen uit Manchester. // The Beatles came from Manchester. | N
+tf Stromae is een Belgische artiest. // Stromae is a Belgian artist. | W
+rb 🌧️💜 | Purple Rain ; November Rain ; Purple Haze ; Singing in the Rain
+rb 👑🎤🕺 | King of Pop ; Queen ; Prince ; Rock 'n' Roll
+ph Tomorrowland_(festival) | Welk Belgisch festival is dit? // Which Belgian festival is this? | Tomorrowland ; Rock Werchter ; Pukkelpop ; Graspop
+ph Theremin | Welk instrument is dit? // Which instrument is this? | Theremin ; Synthesizer ; Harp ; Xylofoon//Xylophone
+gs In welk jaar overleed Elvis Presley? // In which year did Elvis Presley die? | 1977 | jaar//year
+wb Ik ben een band // I am a band ;; Mijn vier leden kwamen uit Liverpool // My four members came from Liverpool ;; Ik zong over een gele duikboot // I sang about a yellow submarine | The Beatles ; The Rolling Stones ; Queen ; The Who
+
+@cat dieren
+mc Wat is het grootste dier ter wereld? // What is the largest animal in the world? | Blauwe vinvis//Blue whale ; Afrikaanse olifant//African elephant ; Walvishaai//Whale shark ; Potvis//Sperm whale
+mc Hoeveel poten heeft een spin? // How many legs does a spider have? | 8 ; 6 ; 10 ; 12
+mc Wat is het snelste landdier? // What is the fastest land animal? | Jachtluipaard//Cheetah ; Leeuw//Lion ; Antilope//Antelope ; Paard//Horse
+tf Pinguïns leven in het wild op de Noordpool. // Penguins live in the wild at the North Pole. | N
+tf Een octopus heeft drie harten. // An octopus has three hearts. | W
+tf Een koe heeft één maag met vier compartimenten. // A cow has one stomach with four compartments. | W
+rb 🐻‍❄️🧊 | IJsbeer//Polar bear ; Pinguïn//Penguin ; Zeehond//Seal ; Walrus
+rb 🐝🏠 | Bijenkorf//Beehive ; Mierenhoop//Anthill ; Vogelnest//Bird's nest ; Spinnenweb//Spider web
+ph Okapi | Welk dier is dit? // Which animal is this? | Okapi ; Zebra ; Giraf//Giraffe ; Tapir
+ph Axolotl | Welk dier is dit? // Which animal is this? | Axolotl ; Salamander ; Gekko//Gecko ; Kikkervisje//Tadpole
+gs Hoeveel tanden heeft een volwassen hond? // How many teeth does an adult dog have? | 42 | tanden//teeth
+wb Ik ben een dier // I am an animal ;; Ik heb een heel lange nek // I have a very long neck ;; Ik ben het hoogste dier ter wereld // I am the tallest animal in the world | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
+
+@cat eten
+mc Uit welk land komt sushi? // Which country does sushi come from? | Japan ; China ; Korea ; Thailand
+mc Wat is het hoofdingrediënt van hummus? // What is the main ingredient of hummus? | Kikkererwten//Chickpeas ; Linzen//Lentils ; Witte bonen//White beans ; Erwten//Peas
+mc Welke kaas staat bekend om zijn gaten? // Which cheese is known for its holes? | Emmentaler//Emmental ; Brie ; Gouda ; Mozzarella
+tf Belgische frieten worden traditioneel twee keer gebakken. // Belgian fries are traditionally fried twice. | W
+tf Piña colada bevat ananas en kokos. // A piña colada contains pineapple and coconut. | W
+tf Witte chocolade bevat cacaopoeder. // White chocolate contains cocoa powder. | N
+rb 🥥🍍🍹 | Piña colada ; Mojito ; Margarita ; Daiquiri
+rb 🐟🍟 | Fish and chips ; Sushi ; Paella ; Bouillabaisse
+ph Paella | Welk gerecht is dit? // Which dish is this? | Paella ; Risotto ; Nasi goreng ; Jambalaya
+ph Croissant | Hoe heet dit gebak? // What is this pastry called? | Croissant ; Brioche ; Pain au chocolat ; Kaneelbroodje//Cinnamon roll
+gs Hoeveel kilocalorieën levert één gram vet? // How many kilocalories does one gram of fat provide? | 9 | kcal
+wb Ik ben een gerecht // I am a dish ;; Ik kom uit Italië // I come from Italy ;; Ik ben plat deeg met tomatensaus en kaas // I am flat dough with tomato sauce and cheese | Pizza ; Lasagne ; Calzone ; Focaccia
+
+@cat geschiedenis
+mc In welk jaar viel de Berlijnse Muur? // In which year did the Berlin Wall fall? | 1989 ; 1991 ; 1985 ; 1979
+mc Wie zette als eerste mens voet op de maan? // Who was the first person to walk on the Moon? | Neil Armstrong ; Buzz Aldrin ; Joeri Gagarin//Yuri Gagarin ; Michael Collins
+mc Welk schip zonk in 1912 op zijn eerste reis? // Which ship sank on its maiden voyage in 1912? | Titanic ; Lusitania ; Britannic ; Queen Mary
+tf De Chinese Muur is met het blote oog vanuit de ruimte te zien. // The Great Wall of China is visible from space with the naked eye. | N
+tf Cleopatra leefde dichter bij de maanlanding dan bij de bouw van de Grote Piramide. // Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. | W
+tf De Romeinen spraken Latijn. // The Romans spoke Latin. | W
+rb 🐴🪵🏛️ | Paard van Troje//Trojan Horse ; Olympische Spelen//Olympic Games ; Colosseum ; Akropolis//Acropolis
+rb 🧱🇩🇪 | Berlijnse Muur//Berlin Wall ; Chinese Muur//Great Wall ; Muur van Hadrianus//Hadrian's Wall ; Klaagmuur//Western Wall
+ph Stonehenge | Welk monument is dit? // Which monument is this? | Stonehenge ; Carnac ; Newgrange ; Avebury
+ph Great_Pyramid_of_Giza | In welk land staat dit? // In which country is this? | Egypte//Egypt ; Mexico ; Soedan//Sudan ; Irak//Iraq
+gs In welk jaar eindigde de Tweede Wereldoorlog? // In which year did World War II end? | 1945 | jaar//year
+gs In welk jaar bereikte Columbus Amerika? // In which year did Columbus reach America? | 1492 | jaar//year
+wb Ik ben een historisch figuur // I am a historical figure ;; Ik was koningin van Egypte // I was queen of Egypt ;; Ik had een relatie met Julius Caesar en Marcus Antonius // I had relationships with Julius Caesar and Mark Antony | Cleopatra ; Nefertiti ; Hatsjepsoet//Hatshepsut ; Elizabeth I
+
+@cat wetenschap
+mc Welke planeet staat het dichtst bij de zon? // Which planet is closest to the Sun? | Mercurius//Mercury ; Venus ; Mars ; Aarde//Earth
+mc Wat is het chemisch symbool van goud? // What is the chemical symbol for gold? | Au ; Ag ; Go ; Gd
+mc Hoeveel botten heeft een volwassen mens? // How many bones does an adult human have? | 206 ; 186 ; 226 ; 306
+tf Geluid gaat sneller dan licht. // Sound travels faster than light. | N
+tf Venus is de heetste planeet van ons zonnestelsel. // Venus is the hottest planet in our solar system. | W
+tf Een bliksemschicht is heter dan het oppervlak van de zon. // A lightning bolt is hotter than the surface of the Sun. | W
+rb 🍎⬇️🧠 | Zwaartekracht//Gravity ; Magnetisme//Magnetism ; Evolutie//Evolution ; Fotosynthese//Photosynthesis
+rb ☀️🔋 | Zonne-energie//Solar power ; Windenergie//Wind power ; Kernenergie//Nuclear power ; Waterkracht//Hydropower
+ph Saturn | Welke planeet is dit? // Which planet is this? | Saturnus//Saturn ; Jupiter ; Uranus ; Neptunus//Neptune
+ph International_Space_Station | Wat zie je hier? // What is this? | ISS (ruimtestation)//ISS (space station) ; Hubble-telescoop//Hubble telescope ; Spaceshuttle//Space Shuttle ; Satelliet van GPS//GPS satellite
+gs Hoeveel planeten telt ons zonnestelsel? // How many planets are in our solar system? | 8 | planeten//planets
+gs Hoeveel graden Celsius is het absolute nulpunt (afgerond)? // What is absolute zero in degrees Celsius (rounded)? | -273 | °C
+wb Ik ben een wetenschapper // I am a scientist ;; Ik bedacht de relativiteitstheorie // I came up with the theory of relativity ;; E = mc² is mijn bekendste formule // E = mc² is my most famous formula | Albert Einstein ; Isaac Newton ; Stephen Hawking ; Niels Bohr
+
+@cat games
+mc Hoe heet de broer van Mario? // What is the name of Mario's brother? | Luigi ; Wario ; Toad ; Yoshi
+mc Uit welk land komt Nintendo? // Which country is Nintendo from? | Japan ; Verenigde Staten//United States ; Zuid-Korea//South Korea ; China
+mc Welke Pokémon is nummer 1 in de Pokédex? // Which Pokémon is number 1 in the Pokédex? | Bulbasaur ; Pikachu ; Charmander ; Mew
+tf Pac-Man werd oorspronkelijk in de Verenigde Staten ontwikkeld. // Pac-Man was originally developed in the United States. | N
+tf In Tetris bestaat elk blok uit vier vakjes. // In Tetris every piece is made of four squares. | W
+tf Minecraft is het best verkochte videospel ooit. // Minecraft is the best-selling video game of all time. | W
+rb 🍄⭐🔧 | Super Mario ; Zelda ; Donkey Kong ; Kirby
+rb 🦔💨 | Sonic ; Crash Bandicoot ; Spyro ; Rayman
+rb 🧱⛏️ | Minecraft ; Roblox ; Fortnite ; Terraria
+ph Game_Boy | Welke spelcomputer is dit? // Which games console is this? | Game Boy ; Game Gear ; PlayStation Portable ; Nintendo DS
+ph Nintendo_Entertainment_System | Welke spelcomputer is dit? // Which games console is this? | NES ; Sega Mega Drive ; Atari 2600 ; Super Nintendo
+gs In welk jaar kwam het spel Pong uit? // In which year was the game Pong released? | 1972 | jaar//year
+wb Ik ben een gamepersonage // I am a video game character ;; Ik ben geel en rond // I am yellow and round ;; Ik eet bolletjes en vlucht voor spookjes // I eat dots and run from ghosts | Pac-Man ; Kirby ; Pikachu ; Q*bert
