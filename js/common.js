@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.4.1';
+const APP_VERSION = '0.4.2';
 
 const I18N = {
   nl: {
@@ -24,7 +24,7 @@ const I18N = {
     secsPerQ: 'Seconden per vraag',
     start: 'Start de quiz',
     needPlayers: 'Minstens {n} speler(s) nodig',
-    waitTopics: 'Wachten tot iedereen onderwerpen gekozen heeft',
+    waitTopics: 'Wachten tot alle spelers klaar zijn',
     maxPlayers: 'Maximum 16 spelers',
     round: 'Ronde',
     of: 'van',
@@ -92,15 +92,17 @@ const I18N = {
     thanks: 'Bedankt om mee te spelen! 🥂',
     rulesTitle: 'Spelregels',
     rules1: 'De quiz heeft 5 rondes: algemene kennis, fun facts, raadsels, foto’s en een gokronde.',
-    rules2: 'De vraag staat alleen op dit scherm. Op je gsm kies je enkel je antwoord.',
+    rules2: 'De vraag staat op dit scherm. Op je gsm kies je je antwoord (foto’s zie je ook op je gsm).',
+    rules2phone: 'De vraag staat op dit scherm én op je gsm. Kies je antwoord op je gsm.',
     rules3: 'Juist antwoord = 1 punt. Het snelste juiste antwoord krijgt 1 punt extra.',
-    rules4: 'Bij schatvragen krijgt wie het dichtst zit het punt (+1 voor de snelste).',
+    rules4: 'Gokronde: bij schatvragen krijgt wie het dichtst zit het punt. Bij “wie of wat ben ik” verschijnen 3 tips na elkaar.',
     rules5: 'Tijdens een ronde zie je niet of je juist was. Na elke ronde overlopen we de antwoorden.',
     rules6: 'Je jokervraag: één vraag over het onderwerp dat jij koos, gegarandeerd.',
     rules7: 'Na de tussenstand bevestig je op je gsm dat je klaar bent voor de volgende ronde.',
     readyCount: '{a}/{b} klaar',
     goAnyway: 'Toch verder gaan',
     nextQIn: 'Volgende vraag over',
+    roundEnd: 'Einde van ronde {n}!', roundEndSub: 'Zo meteen overlopen we de antwoorden', reviewIn: 'Antwoorden over',
     roundStartsIn: 'Start over',
     review: 'Antwoorden ronde {n}',
     joker: 'Jokervraag',
@@ -178,7 +180,7 @@ const I18N = {
     secsPerQ: 'Seconds per question',
     start: 'Start the quiz',
     needPlayers: 'At least {n} player(s) needed',
-    waitTopics: 'Waiting for everyone to choose topics',
+    waitTopics: 'Waiting for all players to be ready',
     maxPlayers: 'Maximum 16 players',
     round: 'Round',
     of: 'of',
@@ -245,15 +247,17 @@ const I18N = {
     thanks: 'Thanks for playing! 🥂',
     rulesTitle: 'Rules',
     rules1: 'The quiz has 5 rounds: general knowledge, fun facts, riddles, photos and a guessing round.',
-    rules2: 'The question is only shown on this screen. On your phone you only pick your answer.',
+    rules2: 'The question is shown on this screen. On your phone you pick your answer (photos are on your phone too).',
+    rules2phone: 'The question is shown on this screen and on your phone. Pick your answer on your phone.',
     rules3: 'Correct answer = 1 point. The fastest correct answer gets 1 extra point.',
-    rules4: 'For estimation questions, the closest guess gets the point (+1 for the fastest).',
+    rules4: 'Guessing round: for estimates the closest guess gets the point. For “who or what am I” 3 hints appear one after another.',
     rules5: 'During a round you won’t see whether you were right. After each round we go over the answers.',
     rules6: 'Your joker question: one question about the topic you chose, guaranteed.',
     rules7: 'After the standings, confirm on your phone that you are ready for the next round.',
     readyCount: '{a}/{b} ready',
     goAnyway: 'Continue anyway',
     nextQIn: 'Next question in',
+    roundEnd: 'End of round {n}!', roundEndSub: 'In a moment we go over the answers', reviewIn: 'Answers in',
     roundStartsIn: 'Starts in',
     review: 'Answers round {n}',
     joker: 'Joker question',
@@ -334,8 +338,8 @@ const MONTHS = {
 // This Year Quiz: de fotoronde wordt een maandronde
 const MONTH_ROUND = { id: 'maand', types: ['mo'], nl: 'Maandronde', en: 'Month round', icon: '📅',
   rules: { nl: 'In welke maand gebeurde dit? Kies de juiste maand.', en: 'In which month did this happen? Pick the right month.' } };
-const DEFAULT_ROUND_SECS = { kennis: 10, fun: 10, raadsel: 15, foto: 15, maand: 15, gok: 20 };
-const SECS_OPTIONS = [5, 10, 15, 20, 25, 30];
+const DEFAULT_ROUND_SECS = { kennis: 15, fun: 15, raadsel: 15, foto: 15, maand: 15, gok: 20 };
+const SECS_OPTIONS = [10, 15, 20, 25, 30];
 // This Year: voorlopig 4 rondes (geen foto-/maandronde); MONTH_ROUND blijft klaar voor later
 function roundsFor(mode) { return mode === 'year' ? ROUNDS.filter((r) => r.id !== 'foto') : ROUNDS; }
 
@@ -347,7 +351,8 @@ const OPT_STYLE = [
 const MAX_PLAYERS = 16;
 const MIN_PLAYERS = 1; // TODO: terug naar 2 na het testen
 const COUNTDOWN_MS = 5000;
-const REVIEW_MS = 8000;
+const REVIEW_MS = 13000;
+const ROUND_END_MS = 10000;
 const HEARTBEAT_MS = 3000;
 const DROP_AFTER_MS = 12000;
 

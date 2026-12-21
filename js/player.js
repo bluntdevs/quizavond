@@ -185,7 +185,7 @@ function renderView() {
   }
   if (v.phase === 'countdown') {
     const num = el('div', { class: 'cdnum small' });
-    screen(el('p', { class: 'lead' }, v.label), el('p', { class: 'muted' }, PT('lookScreen')), num);
+    screen(el('p', { class: 'lead' }, v.label), v.sub ? el('p', { class: 'muted' }, v.sub) : null, el('p', { class: 'muted small' }, v.wait || ''), num);
     const end = v._recv + v.left;
     const step = () => { const left = end - Date.now(); num.textContent = Math.max(0, Math.ceil(left / 1000)); if (left > 0) pTimer = setTimeout(step, 100); };
     return step();

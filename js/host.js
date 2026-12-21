@@ -3,7 +3,7 @@
 
 const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
-  roundSecs: Object.assign({}, DEFAULT_ROUND_SECS, storeGet('nyq_rsecs', {})),
+  roundSecs: (() => { const s = Object.assign({}, DEFAULT_ROUND_SECS, storeGet('nyq_rsecs', {})); for (const k in s) s[k] = Math.min(30, Math.max(10, Number(s[k]) || 15)); return s; })(),
   mode: storeGet('nyq_mode', 'all'), // 'all' | 'year'
   jokerOn: storeGet('nyq_joker', true),
   randomTopics: storeGet('nyq_random', false),
@@ -70,7 +70,7 @@ function renderSetup(msg) {
   H.phase = 'setup';
   const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
     onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
-  const yearN = H.bank.questions.filter((q) => q.year === H.year).length;
+  const yearN = H.bank.questions.filter((q) => q.year === H.year && q.type !== 'mo').length;
   const allN = H.bank.questions.length;
   const modeCard = (m, title, desc, extra) => el('button', { class: 'modecard' + (H.mode === m ? ' on' : ''),
     onclick: () => { H.mode = m; storeSet('nyq_mode', m); applySettings(); } },
@@ -82,10 +82,10 @@ function renderSetup(msg) {
   const qrSide = el('div', { class: 'setup-qr' }, el('h2', null, T('scanToJoin')),
     H.peer && H.peer.open ? qrBox() : el('p', { class: 'muted' }, T('connecting')),
     H.code ? el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code)) : null,
-    el('p', { class: 'muted small' }, T('playersJoined', { n: H.players.size })));
+    el('p', { class: 'muted small' }, T('playersJoined', { n: H.players.size })),
+    el('button', { class: 'btn primary big', disabled: H.mode === 'year' && yearN === 0, onclick: goLobby }, T('toPlayers') + ' →'));
   app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
-    el('div', { class: 'logo' }, '🎉'),
-    el('h1', null, T('title')),
+    el('h1', null, '🎉 ' + T('title')),
     el('div', { class: 'row' }, el('span', null, T('screenLang') + ':'), langBtn('nl', '🇧🇪 Nederlands'), langBtn('en', '🇬🇧 English')),
     el('h3', { class: 'muted' }, T('modeTitle')),
     el('div', { class: 'modes' },
@@ -97,7 +97,6 @@ function renderSetup(msg) {
       toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
       toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSetup(); }, T('on'), T('off'), T('phoneQDesc')),
       H.mode === 'all' ? toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc')) : null),
-    el('button', { class: 'btn primary big', disabled: H.mode === 'year' && yearN === 0, onclick: goLobby }, T('toPlayers') + ' →'),
     el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
       e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
     } }, '🔄 ' + T('checkUpdates')),
@@ -266,6 +265,7 @@ function onMessage(conn, m) {
   }
 }
 
+function modeTypes() { return roundsFor(H.mode).flatMap((r) => r.types); }
 function availableCats() {
   return H.bank.categories.filter((c) => H.pool.some((q) => qInCat(q, c.id))).map((c) => c.id);
 }
@@ -274,7 +274,8 @@ function availableChoices() {
   const out = {};
   for (const c of H.bank.categories) {
     if (!c.choices) continue;
-    out[c.id] = c.choices.filter((ch) => H.pool.some((q) => qInChoice(q, c.id, ch.id))).map((ch) => ch.id);
+    const ts = modeTypes();
+    out[c.id] = c.choices.filter((ch) => H.pool.some((q) => qInChoice(q, c.id, ch.id) && ts.includes(q.type))).map((ch) => ch.id);
   }
   return out;
 }
@@ -330,7 +331,7 @@ function viewFor(p) {
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
   if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn, randomTopics: isRandom(), cats: availableCats(), available: availableChoices() });
   if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid) });
-  if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang) });
+  if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang), wait: cdWaitText(H.cdOpts, lang), sub: H.cdOpts.phoneSub ? H.cdOpts.phoneSub(lang) : null });
   if (H.phase === 'question' && H.cur) {
     const c = H.cur;
     const a = H.answers.get(p.pid);
@@ -470,15 +471,16 @@ function fillSlot(slot) {
   if (slot.joker) {
     const mine = (x) => qInChoice(x, slot.cat, slot.joker) && !ex.has(x.id);
     for (const t of types) { q = pickFrom(qs.filter((x) => mine(x) && x.type === t)); if (q) break; }
-    if (!q) q = pickFrom(qs.filter((x) => mine(x) && x.type !== 'ph'));
-    if (!q) q = pickFrom(qs.filter(mine));
   }
+  // Altijd het type van de ronde (foto in de fotoronde, emoji's in de raadselronde).
+  // Liever een vraag uit een ander onderwerp dan een vraag van het verkeerde type.
   const inC = slot.cat ? (x) => qInCat(x, slot.cat) : () => true;
+  const ok = (x) => slot.types.includes(x.type);
   if (!q) for (const t of types) { q = pickFrom(qs.filter((x) => inC(x) && x.type === t && !ex.has(x.id))); if (q) break; }
-  if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type) && !ex.has(x.id)));
-  if (!q) q = pickFrom(qs.filter((x) => inC(x) && x.type !== 'ph' && !ex.has(x.id)));
+  if (!q) q = pickFrom(qs.filter((x) => ok(x) && !ex.has(x.id)));
+  if (!q) q = pickFrom(qs.filter((x) => inC(x) && ok(x)));
+  if (!q) q = pickFrom(qs.filter(ok));
   if (!q) q = pickFrom(qs.filter((x) => x.type !== 'ph' && !ex.has(x.id)));
-  if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type)));
   slot.q = q;
   slot.img = null;
   if (q) ex.add(q.id);
@@ -490,7 +492,21 @@ function buildPlan() {
   const R = roundsFor(H.mode).length;
   // All Time: elk onderwerp van elke speler 1 ronde. This Year: alles gemengd, geen eigen onderwerpen.
   const perms = H.mode === 'all' ? assignRounds(players) : null;
-  const jokerRound = new Map(players.map((p) => [p.pid, Math.floor(Math.random() * R)]));
+  const defs = roundsFor(H.mode);
+  const fits = (p, r) => H.pool.some((q) => qInChoice(q, p.joker.cat, p.joker.choice) && defs[r].types.includes(q.type));
+  const jokerRound = new Map();
+  players.forEach((p, i) => {
+    if (!H.jokerOn || !p.joker) return;
+    const good = defs.map((d, r) => r).filter((r) => fits(p, r));
+    if (H.mode === 'all') {
+      // de ronde van het jokeronderwerp moet een vraagtype hebben dat bij de jokerkeuze bestaat: zo nodig wisselen
+      const rJ = perms[i].findIndex((ti) => p.topics[ti] === p.joker.cat);
+      if (rJ >= 0 && good.length && !good.includes(rJ)) {
+        const r2 = pick(good);
+        [perms[i][rJ], perms[i][r2]] = [perms[i][r2], perms[i][rJ]];
+      }
+    } else jokerRound.set(p.pid, good.length ? pick(good) : Math.floor(Math.random() * R));
+  });
   return roundsFor(H.mode).map((def, r) => {
     const slots = [];
     players.forEach((p, i) => {
@@ -563,7 +579,7 @@ function renderRules() {
   H.phase = 'rules';
   H.ready = new Set();
   readyBox = el('div', { class: 'readybox' });
-  const rules = [H.mode === 'year' ? 'rules1year' : 'rules1', 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
+  const rules = [H.mode === 'year' ? 'rules1year' : 'rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
   app.replaceChildren(el('div', { class: 'center rules' },
     el('h1', null, '📜 ' + T('rulesTitle')),
     el('ol', { class: 'rlist-rules' }, rules.map((k) => el('li', null, T(k)))),
@@ -611,11 +627,12 @@ function startRound() {
 }
 
 /* aftellen 5 → 0, met geluid en pauzeknop */
+function cdWaitText(opts, l) { return opts.waitText ? opts.waitText(l) : tr(l, opts.big ? 'roundStartsIn' : 'nextQIn'); }
 function countdown(opts) {
   clearTimers();
   H.phase = 'countdown';
   H.cdOpts = opts;
-  H.cd = { until: Date.now() + COUNTDOWN_MS };
+  H.cd = { until: Date.now() + (opts.ms || COUNTDOWN_MS) };
   H.cdLastSec = null;
   const num = el('div', { class: 'cdnum' });
   H.cdOpts.num = num;
@@ -623,7 +640,7 @@ function countdown(opts) {
   app.replaceChildren(el('div', { class: 'center countdown' + (opts.big ? ' big' : '') },
     el('h1', null, opts.labelFor(H.lang)),
     opts.sub ? el('p', { class: 'lead' }, opts.sub()) : null,
-    el('div', { class: 'muted' }, opts.big ? T('roundStartsIn') : T('nextQIn')),
+    el('div', { class: 'muted' }, cdWaitText(opts, H.lang)),
     num, pauseBtn));
   setPrimary(null);
   broadcastViews();
@@ -638,8 +655,9 @@ function runCountdown() {
     const sec = Math.max(0, Math.ceil(left / 1000));
     H.cdOpts.num.textContent = sec;
     if (sec !== H.cdLastSec) {
+      // geen piep op het eerste getal: anders klinkt die samen met het eindgeluid van de vraag als een dubbele piep
+      if (sec > 0 && H.cdLastSec !== null) Sound.tick();
       H.cdLastSec = sec;
-      if (sec > 0) Sound.tick();
     }
     if (left <= 0) { Sound.go(); H.cd = null; H.cdOpts.then(); return; }
     H.cdTimer = setTimeout(stepCd, 100);
@@ -670,6 +688,15 @@ async function preloadImages(slots) {
       if (src) { s.img = src; return; }
       H.usedThisGame.add(s.q.id);
       fillSlot(s);
+    }
+    for (let i = 0; i < 6 && s.q && s.q.type === 'ph' && !s.img; i++) {
+      H.usedThisGame.add(s.q.id);
+      const alt = Object.assign({}, s, { cat: null, joker: null });
+      fillSlot(alt);
+      if (!alt.q || alt.q.type !== 'ph') break;
+      s.q = alt.q;
+      const src = await withTimeout(wikiImage(s.q.wiki), 8000);
+      if (src) { s.img = src; return; }
     }
     if (s.q && s.q.type === 'ph' && !s.img) {
       const alt = Object.assign({}, s, { types: ['mc'] });
@@ -723,10 +750,7 @@ function catChoiceLabel(cat, choice) {
 
 /* tijdens de vraag: jokervraag zonder naam; bij het overlopen: met naam */
 function topicTag(slot, withName) {
-  if (slot.joker) {
-    return el('span', { class: 'topic jokertag' }, '🃏 ' + T('jokerQ') + ' · ' + catChoiceLabel(slot.cat, slot.joker),
-      withName ? el('small', null, ' — ' + T('jokerOf', { name: slot.owner })) : null);
-  }
+  if (slot.joker) return el('span', { class: 'topic jokertag' }, '🃏 ' + T('jokerQ'));
   if (!slot.cat) return el('span', { class: 'topic' }, catChoiceLabel(slot.q.cat, null));
   return el('span', { class: 'topic' }, catChoiceLabel(slot.cat, null),
     el('small', null, ' — ' + T('topicOf', { name: slot.owner })));
@@ -734,6 +758,10 @@ function topicTag(slot, withName) {
 
 function qVisual(c, showAllHints) {
   const q = c.q, body = el('div', { class: 'qbody' });
+  if (c.slot.joker) {
+    body.append(el('div', { class: 'jokerbanner' }, '🃏 ' + T('jokerQ') + ' · ' + catChoiceLabel(c.slot.cat, c.slot.joker),
+      showAllHints ? el('span', { class: 'jbname' }, ' — ' + T('jokerOf', { name: c.slot.owner })) : null));
+  }
   if (q.type === 'rb') body.append(el('div', { class: 'emoji-big' }, q.emoji));
   if (q.type === 'ph' && c.slot.img) body.append(el('div', { class: 'photo' }, el('img', { src: c.slot.img, alt: '' })));
   if (c.subFor && c.subFor(H.lang)) body.append(el('div', { class: 'qtext smaller muted' }, '📅 ' + c.subFor(H.lang)));
@@ -867,7 +895,9 @@ function afterQuestion() {
     const total = H.plan[H.r].slots.length;
     countdown({ labelFor: (l) => `${tr(l, 'question')} ${next + 1}/${total}`, then: showQuestion });
   } else {
-    startReview();
+    const n = H.r + 1;
+    countdown({ ms: ROUND_END_MS, labelFor: (l) => '🏁 ' + tr(l, 'roundEnd', { n }), sub: () => T('roundEndSub'),
+      waitText: (l) => tr(l, 'reviewIn'), phoneSub: (l) => tr(l, 'roundEndSub'), then: startReview });
   }
 }
 
