@@ -1,0 +1,49 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat games
+@choice -
+mc Welke van deze dobbelstenen bestaat NIET in rollenspellen? // Which of these dice does NOT exist in role-playing games? | d18 ; d10 ; d100 ; d4
+tf Master Chief is de hoofdpersoon van de gameserie Halo. // Master Chief is the protagonist of the Halo video game. | W
+tf In Animal Crossing kun je fossielen opgraven. // In the video game Animal Crossing the player can dig up fossils. | W
+tf De Horde en de Alliance zijn de twee speelbare kampen in World of Warcraft. // The Horde and the Alliance are the two playable factions in World of Warcraft. | W
+mc Welk kamp bestuurt de AT-AT's op de ijsplaneet Hoth in Star Wars: Battlefront? // Who controls the AT-ATs on Hoth in Star Wars: Battlefront? | Het Keizerrijk//The Empire ; De Rebellen//The Rebels ; De Republiek//The Republic ; De Separatisten//The Separatists
+tf In Animal Crossing veranderen de seizoenen tegelijk met de seizoenen in het echt. // The seasons in the game Animal Crossing change as the seasons actually change in real life. | W
+mc Op welk game-personage is Ash Ketchum uit de Pokémon-serie losjes gebaseerd? // Which game character is Ash Ketchum loosely based on? | Red ; Blue ; Yellow ; Green
+mc Welk personage zat in Super Smash Bros. Brawl maar NIET in Super Smash Bros. Melee? // What character from Super Smash Bros. Brawl was not in Super Smash Bros. Melee? | Ike ; Pikachu ; Falco ; Link
+mc In welk land speelt de horrorgame Resident Evil 4 zich af? // The action in the survival horror game Resident Evil 4 takes place in what country? | Spanje//Spain ; Duitsland//Germany ; Frankrijk//France ; VS//USA
+mc In welke GTA-game is Tommy Vercetti de hoofdpersoon? // Which GTA game stars Tommy Vercetti? | Vice City ; Grand Theft Auto III ; San Andreas ; GTA IV
+mc Welk nummer van Iron Maiden zit in Guitar Hero III? // What is the Iron Maiden song performed in Guitar Hero 3? | The Number of the Beast ; The Metal ; Enter Sandman ; One
+mc Welk Final Fantasy-personage vecht met het enorme Buster Sword? // What character from the Final Fantasy series used a weapon called the Buster Sword? | Cloud Strife ; Sephiroth ; Squall Leonhart ; Seifer Almasy
+mc Waar staat de gametitel KOTOR voor? // What does the game title KOTOR stand for? | Knights of the Old Republic ; Kings Of The Old Realm ; Know One Tells Our Ruses ; Kin Of Time Or Rain
+@choice pokemon
+tf Gengar is een Pokémon van het type Spook/Duister. // Gengar is a Ghost/Dark type Pokémon. | N
+mc In welke Pokémon-versie kun je de legendarische Palkia vangen? // In what Pokemon version can Palkia be obtained? | Pearl ; Blue ; Diamond ; Red
+mc Van welk type is de Pokémon Tyranitar? // What type is the Pokémon Tyranitar? | Gesteente/Duister//Rock/Dark ; Grond/Duister//Ground/Dark ; Grond//Ground ; Grond/Gesteente//Ground/Rock
+mc Van welk type is de Pokémon Sableye? // What type is the Pokémon Sableye? | Spook/Duister//Ghost/Dark ; Spook//Ghost ; Spook/Psychisch//Ghost/Psychic ; Spook/Gif//Ghost/Poison
+mc Hoe heet de 'god-Pokémon' in Pokémon Pearl en Diamond? // What is the 'god Pokémon' called in Pokémon Pearl and Diamond? | Arceus ; Giratina ; Dialga ; Cresselia
+@choice nintendo
+tf In Super Mario Kart is het groene schild een raket die zijn doel automatisch volgt. // In Super Mario Kart, the green shell is a heat-seeking missile. | N
+tf Mario gebruikt in de Mario-games nooit wapens. // In the Mario series of video games, Mario never uses any weapons. | N
+tf Sonic the Hedgehog is het gezicht van een gameserie van Nintendo. // Sonic the Hedgehog is the star of a Nintendo video game series. | N
+mc Wat was Birdo, het roze personage uit de Mario-games, oorspronkelijk? // What was Birdo from the Mario games originally? | Een jongen//A boy ; Een hond//A dog ; Een meisje//A girl ; Een vogel//A bird
+mc Wat voor dier is een Paratroopa in de Mario-games? // What animal is a Paratroopa in the Mario games? | Een schildpad//A turtle ; Een vogel//A bird ; Een hagedis//A lizard ; Een tijger//A tiger
+mc Wat is het betaalmiddel in de Zelda-games? // What is the currency in The Legend of Zelda games? | Rupees ; Munten//Coins ; Driehoeken//Triangles ; Ringen//Rings
+mc Wat is het beroep van Mario? // What is Mario's job? | loodgieter//plumber ; ingenieur//engineer ; dokter//doctor ; elektricien//electrician
+mc Welke van deze spelcomputers is van Nintendo? // Which of these game consoles was made by Nintendo? | SNES ; PlayStation ; Geen van deze//None of these ; Xbox
+mc Uit welk volk komt Ganondorf in de Zelda-games? // Which tribe does Ganondorf come from in the Zelda games? | Gerudo ; Zora ; Goron ; Hylian
+mc Hoe heet de Italiaanse loodgieter die de mascotte van Nintendo is? // What is the name of the Italian plumber who is Nintendo's mascot? | Mario ; Luigi ; Donkey Kong ; Sonic
+mc Over welk volk is Bowser koning in de Mario-games? // In the Mario games, Bowser is the king of what? | De Koopa's//Koopas ; De Bowsers//Bowsers ; De jungle//The Jungle ; Het Paddenstoelenrijk//Mushroom Kingdom
+mc Tot welk volk behoort Link uit de Zelda-games? // Link from the Zelda games belongs to which race? | Hylianen//Hylians ; Kokiri ; Zora ; Goron
+mc In welke game verscheen Mario voor het eerst? // In which game did Mario first appear? | Donkey Kong ; Mario ; The Mario Bros. ; Super Mario
+mc Hoe heet de jonkvrouw die je moet redden in de klassieke arcadegame Donkey Kong? // What is the name of the woman you rescue in the classic arcade game Donkey Kong? | Pauline ; Peach ; Daisy ; Dixie Kong
+mc Hoe heet het land waar de meeste Zelda-games zich afspelen? // What is the name of the land where most Zelda games take place? | Hyrule ; Hylia ; Sacred Realm ; Termania
+mc Hoe heet het kleine hulpje van Donkey Kong? // What is the name of Donkey Kong's little sidekick? | Diddy Kong ; Tiny Kong ; Donkey Kong Jr. ; Mini Donkey Kong
+mc Welk deel van de Triforce bezit prinses Zelda? // Which piece of the Triforce does Princess Zelda hold? | Wijsheid//Wisdom ; Kracht//Power ; Allemaal//All of them ; Moed//Courage
+mc Op welk eiland begin je in Super Mario World? // In Super Mario World, you start the game on which island? | Yoshi's Island ; Toad's Island ; Peach's Island ; Bowser's Island
+mc Wie componeerde de bekende muziek van Super Mario Bros.? // Who composed the famous Super Mario Bros. theme? | Koji Kondo ; Nobuo Uematsu ; Yasunori Mitsuda ; Shigeru Miyamoto
+mc Wie is Zelda in de gameserie The Legend of Zelda? // Who is Zelda in The Legend of Zelda series? | De prinses//The princess ; De grote schurk//The main villain ; Een oude vrouw//The old lady ; De elfachtige held//The elfin hero
+mc Waar woont Mario? // Where does Mario live? | Het Paddenstoelenrijk//The Mushroom Kingdom ; Het Koopa-rijk//The Koopa Kingdom ; Sarasaland ; Yoshi's Island
+mc Wat doet de vuurbloem met Mario? // What does the Fire Flower do to Mario? | Hij kan vuurballen gooien//He can throw fireballs ; Hij kan vuur spuwen//He can breathe fire ; Niets//Nothing ; Hij wordt onkwetsbaar//He becomes invincible
+mc Wat doet de Super Mushroom met Mario? // What does the Super Mushroom do to Mario? | Hij wordt groter//He grows bigger ; Niets//Nothing ; Hij wordt onkwetsbaar//He becomes invincible ; Hij kan vliegen//He can fly
+mc Hoeveel rode munten moest Mario in Super Mario 64 verzamelen om een ster te krijgen? // How many red coins did Mario have to collect in Super Mario 64 in order to gain a star? | 8 ; 100 ; 50 ; 10
+@choice retro
+mc In welk jaar verscheen de eerste Final Fantasy-game in Japan? // What year was the first Final Fantasy game released in Japan? | 1987 ; 1989 ; 1988 ; 1990

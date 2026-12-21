@@ -1,0 +1,128 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat dieren
+@choice vissen
+tf Kwallen zijn vissen. // Jellyfish are fish. | N
+tf Haaien hebben geen botten. // Sharks have no bones. | W
+tf Een zeester is een soort vis. // A starfish is a type of fish. | N
+tf Haaien leven alleen in zout water. // Sharks can only be found in salt water. | N
+tf De hondshaai is eigenlijk een kleine haaiensoort. // The dogfish is actually a small species of shark. | W
+mc Wat voor dier is een prik (lamprei)? // What type of animal is a lamprey? | Een vis//A fish ; Een worm//A worm ; Een insect//An insect ; Een amfibie//An amphibian
+mc Welke haai is de snelste zwemmer? // Which shark is the fastest swimmer? | Mako//Mako shark ; Kabouterhaai//Goblin shark ; Verpleegsterhaai//Nurse shark ; Zandtijgerhaai//Sand tiger shark
+@choice insecten
+mc Hoeveel poten heeft een mier? // How many legs do ants have? | 6 ; 10 ; 8 ; 4
+tf Mieren communiceren met geurstoffen (feromonen). // Ants communicate through pheromones. | W
+tf De vlinder is familie van de krab en de kreeft (geleedpotigen). // The butterfly is related to the crab and the lobster (arthropods). | W
+tf In Australië leven ongeveer twee keer zoveel kangoeroes als mensen. // It has been estimated that in Australia, there are about twice as many kangaroos as there are people. | W
+@choice zeedieren
+mc Hoeveel armen heeft een octopus? // How many arms do octopuses have? | 8 ; 5 ; 0 ; 2
+mc Hoeveel harten heeft een octopus? // How many hearts does an octopus have? | 3 ; 2 ; 1 ; 0
+tf Inktvissen en octopussen zijn weekdieren. // Squid and octopus are mollusks. | W
+tf Dolfijnen leven alleen in de zee. // Dolphins are only found in the ocean. | N
+tf De octopus geldt als het slimste ongewervelde dier. // The octopus is considered the smartest invertebrate. | W
+tf Nijlpaarden zijn familie van walvissen en dolfijnen. // Hippos are related to cetaceans (whales and porpoises). | W
+tf De orka is de grootste dolfijnsoort. // The Orca (Killer Whale) is the largest species of dolphin. | W
+tf Net als mensen, apen en dolfijnen herkennen olifanten zichzelf in een spiegel. // Just like humans, apes and dolphins, elephants can recognize themselves in a mirror. | W
+mc Waar leeft de boto, de roze rivierdolfijn? // Where does the boto, the pink river dolphin, live? | Zuid-Amerika//South America ; Azië//Asia ; Australië//Australia ; Noord-Amerika//North America
+@choice -
+tf Het vogelbekdier is giftig. // The platypus is venomous. | W
+tf Schubdieren (pangolins) hebben geen tanden. // Pangolins have no teeth. | W
+tf Alle zeesterren hebben vijf armen. // All starfish have 5 arms. | N
+tf Een ijsbeer heeft witte vacharen. // A polar bear has white fur. | N
+tf De komodovaraan is giftig. // The Komodo Dragon is venomous. | W
+tf De zeekoe (lamantijn) is een zeezoogdier. // The manatee is a marine mammal. | W
+tf Zoöfobie is de angst voor dieren. // Zoophobia is the fear of animals. | W
+tf Er leefden al zoogdieren in de tijd van de dinosaurussen. // Mammals lived alongside dinosaurs. | W
+mc Hoeveel soorten beren leven er vandaag op aarde? // How many living species of bears are there? | 8 ; 4 ; 10 ; 6
+tf Een zeester kan een verloren arm niet teruggroeien. // A starfish cannot regenerate a lost arm. | N
+tf Alle dinosaurussen waren koudbloedige reptielen. // All dinosaurs were cold-blooded reptiles. | N
+tf Pterodactylussen waren grote vliegende dinosaurussen. // Pterodactyls were large flying dinosaurs. | N
+tf Tyrannosaurus rex betekent 'tirannenhagedis-koning'. // Tyrannosaurus rex means 'tyrant lizard king'. | W
+tf Bij rendieren krijgen zowel mannetjes als vrouwtjes een gewei. // Both male and female reindeer grow antlers. | W
+tf De kalkoen dankt zijn Engelse naam ('turkey') aan het land Turkije. // The turkey is named after the country of Turkey. | W
+tf De Tyrannosaurus rex was een planteneter. // The species Tyrannosaurus Rex  was herbivorous. | N
+tf De Sumatraanse tijger is de kleinste tijgersoort. // The Sumatran tiger is the smallest of all tigers. | W
+tf De grizzlybeer is een ondersoort van de bruine beer. // The grizzly bear is a subspecies of the brown bear. | W
+mc Hoe heet een groep hyena's in het Engels? // What is a group of hyenas called? | Clan ; Pack ; Posse ; Giggle
+mc Welke kleur heeft de huid van een ijsbeer? // What colour is a polar bear's skin? | Zwart//Black ; Wit//White ; Roze//Pink ; Geel//Yellow
+mc Rond welk jaar stierf de dodo uit? // Around what year did the dodo become extinct? | 1681 ; 1705 ; 1789 ; 1803
+mc Hoe noem je een vrouwelijk schaap? // What is a female sheep called? | Ooi//Ewe ; Veulen//Colt ; Vacht//Fleece ; Ram
+tf Er bestaan kikkers die kunnen zweven van boom tot boom. // There are frogs that can glide from tree to tree. | W
+mc Welke kleur hebben wilde goudvissen? // What color are wild goldfish? | Groenachtig//Greenish ; Zilver//Silver ; Oranje//Orange ; Geel//Yellow
+tf Alle dinosaurussen stierven uit door de inslag van een meteoriet. // All dinosaurs died out due to a meteor hitting the Earth. | N
+mc Wat voor dier is een 'cottonmouth' (watermoccasin)? // What type of animal is a cottonmouth? | Een slang//A snake ; Een muis//A mouse ; Een vleermuis//A bat ; Een hagedis//A lizard
+tf De kleur van de veren van een flamingo hangt af van wat hij eet. // A flamingo’s feathers can change color depending on its diet. | W
+tf Bij krokodillen bepaalt de temperatuur van het nest of de jongen mannetjes of vrouwtjes worden. // Crocodiles sex is determined by the temperature of their nest. | W
+tf Vrouwelijke komodovaranen kunnen eieren leggen zonder ooit een mannetje te ontmoeten. // Female Komodo Dragons can lay eggs without any contact with males. | W
+tf De panda heeft een vergroot polsbeentje dat werkt als een soort duim. // The panda has an enlarged wristbone that works as an opposable thumb. | W
+tf De tong van een schubdier is zo lang dat ze helemaal tot bij het bekken vastzit. // The tongue of a pangolin is so long that it is anchored to its pelvis. | W
+mc Wat voor dier is een serval? // What type of animal is the serval? | Een katachtige//A feline ; Een hondachtige//A canine ; Een hoefdier//An ungulate ; Een reptiel//A reptile
+mc Welke kleur had de miereneter uit de tekenfilms van de Pink Panther? // What colour was the aardvark in the Pink Panther cartoons? | Blauw//Blue ; Rood//Red ; Roze//Pink ; Grijs//Grey
+mc Wat zit er aan het uiteinde van elke arm van een zeester? // What is at the end of every arm of a starfish? | Een oog//An eye ; Een oor//An ear ; Een snorhaar//A whisker ; Een mond//A mouth
+mc Hoe noem je een kangoeroejong? // What is a baby kangaroo called? | Joey ; Mary ; Jack ; Wally
+tf De koningscobra eet bijna uitsluitend andere slangen, zelfs giftige. // The King Cobra feeds almost exclusively on other snakes, even toxic ones. | W
+mc Drie van deze dieren houden een winterslaap. Welk NIET? // Three of these animals hibernate. Which one does NOT? | Luiaard//Sloth ; Muis//Mouse ; Kikker//Frog ; Slang//Snake
+mc In welk land werd de goudvis voor het eerst als huisdier gehouden? // In what country was the goldfish first domesticated? | China ; Egypte//Egypt ; Japan ; India
+tf Postduiven waren in oorlogstijd zo waardevol dat sommige een medaille kregen. // Pigeons were so valuable in wartime that some won medals for their service. | W
+mc Uit welk land komt de reuzenpanda? // To which Asian country is the Giant Panda native? | China ; Indonesië//Indonesia ; India ; Japan
+mc Hoeveel tenen heeft een struisvogel aan elke poot? // How many toes does an ostrich have on each foot? | Twee//Two ; Eén//One ; Drie//Three ; Vijf//Five
+tf Net als koeien hebben schapen een maag met vier delen. // Sheep are similar to cows in that they have a stomach which contains four chambers. | W
+mc Tot welke stam behoren kwallen? // To which phylum do jellyfish belong? | Neteldieren//Cnidaria ; Geleedpotigen//Arthropoda ; Chordadieren//Chordata ; Weekdieren//Mollusca
+mc Op welk continent leeft het aardvarken? // On what continent can aardvarks be found? | Afrika//Africa ; Azië//Asia ; Zuid-Amerika//South America ; Australië//Australia
+mc Op welk continent leven geen hagedissen? // No lizard species live on which continent? | Antarctica ; Zuid-Amerika//South America ; Europa//Europe ; Azië//Asia
+mc Op welk continent leeft de manenwolf? // To what continent is the unique Maned Wolf endemic? | Zuid-Amerika//South America ; Azië//Asia ; Afrika//Africa ; Europa//Europe
+mc In welk geologisch tijdperk leefden de dinosaurussen? // Dinosaurs lived during which geologic era? | Mesozoïcum//Mesozoic ; Cretazoïcum//Cretazoic ; Protozoïcum//Protozoic ; Holozoïcum//Holozoic
+mc Welke dieren zijn de naaste levende verwanten van de uitgestorven dodo? // What were the dodos closest living relatives in nature? | Duiven//Pigeons ; Kippen//Chickens ; Papegaaien//Parrots ; Kalkoenen//Turkeys
+tf Een bever begint zelfs in een droge bedding een dam te bouwen als je het geluid van stromend water afspeelt. // A beaver will build a dam even in dried up waterways if a recording of rushing water is played. | W
+mc In welk land leefde de uitgestorven reuzenvogel moa? // What country was home to the Moa? | Nieuw-Zeeland//New Zealand ; Puerto Rico ; Indonesië//Indonesia ; Madagascar
+mc Wat voor dier is een dikdik? // What type of animal is the dik-dik, indigenous to Africa? | Een antilope//An antelope ; Een krekel//A cricket ; Een wilde kat//A wild cat ; Een knaagdier//A rodent
+mc Waarvan leeft de koala vooral? // The diet of the koala consists mainly of what plant species? | Eucalyptus ; Bamboe//Bamboo ; Wilg//Willow ; Kurkeik//Cork oak
+mc Hoe noem je in het Engels een groep kraaien? // What is a group of crows called? | A murder ; A mug ; A plunder ; A gaggle
+mc Welke van deze beren is de grootste? // What of these members of the bear family is the largest? | IJsbeer//Polar bear ; Zwarte beer//Black bear ; Panda ; Grizzlybeer//Grizzly bear
+mc Wat betekent de naam 'Stegosaurus'? // What is the meaning of the name Stegosaurus? | Dakhagedis//Roof lizard ; Tankhagedis//Tank lizard ; Stekelhagedis//Spike lizard ; Stekelstaart//Spike tail
+mc Van welk continent komt de wasbeer oorspronkelijk? // To what continent are raccoons native? | Noord-Amerika//North America ; Zuid-Amerika//South America ; Australië//Australia ; Beide Amerika's//Both Americas
+mc Welke kikker is het giftigst? // What frog is the most poisonous? | Pijlgifkikker//Poison dart frog ; Rietpad//Cane toad ; Corroboreekikker//Corroboree frog ; Roodoogmakikikker//Red-eyed tree frog
+mc Naar welk continent trekt de tortelduif in de winter? // Which continent does the turtle-dove migrate to in the colder winter months? | Afrika//Africa ; Australië//Australia ; Noord-Amerika//North America ; Azië//Asia
+@choice safari
+tf Bij leeuwen jagen vooral de vrouwtjes, in groep. // Among lions, mainly the females hunt, in groups. | W
+tf Jachtluipaarden komen alleen in Afrika voor. // Cheetahs are only found in Africa. | N
+tf Olifanten krijgen altijd een tweeling. // Elephants always give birth to twins. | N
+mc Hoeveel soorten neushoorns leven er nog in het wild? // How many species of rhinoceros survive in the wild? | 5 ; 2 ; 4 ; 3
+tf Mammoeten behoren tot de familie van de olifanten. // Mammoths are members of the elephant family. | W
+tf De leeuw is de grootste katachtige. // The lion is the largest member of the cat family. | N
+tf Giraffen hebben minder slaap nodig dan bijna alle andere dieren. // Giraffes need less sleep than nearly every other animal. | W
+tf In tegenstelling tot de meeste katachtigen jaagt het jachtluipaard liefst overdag. // Unlike most cats, cheetahs prefer to hunt during the day. | W
+mc Hoe noem je een groep leeuwen? // What is a group of lions called? | Een roedel//A pride ; Een familie//A family ; Een groep//A group ; Een school//A school
+tf Bij het zwemmen gebruikt een olifant zijn slurf als snorkel. // When swimming, an elephant will use its trunk as a snorkel. | W
+tf Men dacht vroeger dat de giraf een kruising was tussen een kameel en een luipaard. // Giraffes were once thought to be a cross between a camel and a leopard. | W
+mc Uit hoeveel spieren bestaat de slurf van een olifant ongeveer? // How many individual muscles are in an elephants trunk? | 40.000//40,000 ; 2000//2,000 ; 10.000//10,000 ; 500
+tf Nijlpaarden lopen sneller dan mensen. // Hippos can run faster than humans. | W
+mc Wat is de grootste natuurlijke vijand van de zebra? // What animal is the number one predator of zebras? | De leeuw//The lion ; De jakhals//The jackal ; De hyena//The hyena ; De krokodil//The crocodile
+tf Nijlpaarden scheiden een rode stof af die hen tegen de zon beschermt. // Hippos secrete a red substance known as blood sweat that protects them from the sun. | W
+tf De naam 'witte neushoorn' komt van een vertaalfout (van het Nederlandse woord 'wijd'). // The name 'white rhinoceros' comes from a mistranslation (of the Dutch word 'wijd', meaning wide). | W
+mc Hoeveel hoorns heeft de Indische neushoorn? // How many horns does the Indian Rhinoceros, found only in Asia, have on its snout? | Eén//One ; Geen//None ; Twee//Two ; Drie//Three
+mc Wat betekent het woord 'hippopotamus' (nijlpaard) letterlijk? // What does the word “hippopotamus” mean? | Rivierpaard//River horse ; Waterzwijn//Water pig ; Dik paard//Fat horse ; Rivierzwijn//River pig
+mc Wat is de belangrijkste oorzaak van de achteruitgang van neushoorns? // What is the #1 reason for the rhinos decline worldwide? | Stroperij//Poaching ; Ziekte//Disease ; Landbouw//Farming ; Roofdieren//Predators
+mc Hoe noem je de kruising van een mannelijke leeuw en een vrouwelijke tijger? // What is the breed of animal created from the crossing of a male lion and a female tiger? | Liger ; Tigon ; Tiges ; Ligon
+@choice huisdieren
+tf Binnenkatten leven gemiddeld langer dan buitenkatten. // Indoor cats tend to live longer than outdoor cats. | W
+tf Katten spinnen alleen als ze blij zijn. // Cats only purr when they are happy. | N
+tf Honden zweten net als mensen via hun hele huid. // Dogs sweat through their skin, like humans. | N
+tf De chihuahua is het kleinste hondenras ter wereld. // The Chihuahua is the smallest dog breed in the world. | W
+tf Een kat heeft vijf tenen aan de voorpoten en vier aan de achterpoten. // A cats front paws have 5 toes and their back paws have 4. | W
+tf De neus van een kat is uniek, net als een vingerafdruk bij mensen. // The nose pad of a cat is unique like the human fingerprint. | W
+mc Wat voor dier is een modderhond (mudpuppy)? // What type of animal is a mudpuppy? | Een salamander//A salamander ; Een skink//A skink ; Een paling//An eel ; Een vis//A fish
+tf Wolven kwispelen niet met hun staart zoals honden. // Wolves do not wag their tails as dogs do when they are happy. | N
+tf De Yorkshire terriër is het kleinste hondenras ter wereld. // Yorkshire Terriers are the smallest breed of dog in the world. | N
+mc Welk soort kat is bijna altijd een vrouwtje? // Which type of cat is almost always female? | Lapjeskat//Calico ; Witte kat//White ; Perzische kat//Persian ; Siamese kat//Siamese
+mc Uit welk Europees land komt de langharige collie (Lassie-hond)? // In what European country did the Rough Collie dog breed originate? | Schotland//Scotland ; Duitsland//Germany ; Ierland//Ireland ; Frankrijk//France
+mc Uit welk Europees land komt de dalmatiër? // In which European country did the Dalmatian dog breed originate? | Kroatië//Croatia ; Nederland//Netherlands ; Italië//Italy ; Denemarken//Denmark
+mc Uit welk Latijns-Amerikaans land komt de chihuahua? // In what Latin American country did the Chihuahua dog breed originate? | Mexico ; Cuba ; Guatemala ; Nicaragua
+mc Voor welke dieren zijn knoflook en ui giftig? // Garlic and onions are considered toxic for which animals? | Katten en honden//Cats and dogs ; Konijnen en hazen//Rabbits and hares ; Schapen en geiten//Sheep and goats ; Paarden en ezels//Horses and donkeys
+@choice vogels
+tf Vogels stammen af van dinosaurussen. // All birds are descendants of dinosaurs. | W
+tf Pinguïns scheiden zout af via hun neusgaten. // Penguins secrete salt from their nostrils. | W
+tf De kolibrie is de kleinste vogel ter wereld. // The hummingbird is the world's smallest bird. | W
+tf IJsberen zijn de gevaarlijkste natuurlijke vijanden van pinguïns. // Polar bears are among penguins’ most dangerous natural enemies. | N
+mc De 'puggle' is een kruising tussen een beagle en welke hond? // The puggle is a cross between a beagle and which dog? | mopshond//pug ; papillon ; puli ; poedel//poodle
+mc Tot welke groep honden behoort de beagle? // Which group of dogs does the beagle belong to? | jachthonden (lopende honden)//hounds ; retrievers ; setters ; terriërs//terriers
+mc Wat was de grootste arend die ooit op aarde leefde? // What was the largest  eagle ever found on Earth? | Haasts arend//Haast's eagle ; Steenarend//Golden eagle ; Harpij//Harpy eagle ; Zeearend//Bald eagle

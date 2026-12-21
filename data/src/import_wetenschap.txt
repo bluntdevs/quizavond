@@ -1,0 +1,141 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat wetenschap
+@choice scheikunde
+mc In welk onderzoekscentrum staat de gigantische deeltjesversneller die de omstandigheden van de oerknal kan nabootsen? // The giant sub atomic particle collider, capable of reproducing the big bang conditions, is located in which research facility? | CERN ; NASA ; Geen van deze//None of these ; KAOS
+tf Het atoomnummer van zuurstof is 8. // Oxygens atomic number is 8. | W
+tf Het chemische symbool van fluor is Fl. // The chemical symbol of Fluorine is Fl. | N
+tf Het atoomnummer van tin is 50. // The atomic number of the chemical element Tin is 50. | W
+mc Welke molecule heeft de formule O3? // What molecule has the formula O3? | Ozon//Ozone ; Tritium ; Deuterium ; Peroxide
+mc Welk metaal probeerden alchemisten meestal in goud te veranderen? // What element was usually the subject of transformation in alchemy? | Lood//Lead ; Koper//Copper ; Lithium ; Tin
+mc Welk edelgas heeft atoomnummer 54? // Inert gases are found in Group 18 of the Periodic Table. Which is the inert gas with atomic number 54? | Xe (xenon) ; Rn (radon) ; Kr (krypton) ; Ar (argon)
+mc Wat betekent het Griekse woord 'atomos', waar 'atoom' van komt? // The word atom comes from the Greek atomos which means what? | Ondeelbaar//Uncuttable ; Piepklein//Miniature ; Snel//Fast ; Onzichtbaar//Invisible
+mc Hoe noem je alle chemische reacties die in het lichaam plaatsvinden samen? // What is the name for all the chemical reactions that take place in the body? | stofwisseling (metabolisme)//metabolism ; voeding//nutrition ; opname//absorption ; vertering//digestion
+@choice -
+mc Hoe noem je de opwarming van de aarde doordat de atmosfeer warmtestraling vasthoudt? // What is the warming of the planet caused by the atmosphere trapping heat called? | Broeikaseffect//Greenhouse effect ; Afbraak van de ozonlaag//Ozone depletion ; Atmosferische thermostijging//Atmospheric heat rise ; Global dimming
+tf Elk zoogdier heeft tanden. // Every mammal has teeth. | N
+mc Wat is het chemische symbool van goud? // What is the symbol for Gold? | Au ; Ao ; G ; Gd
+mc Wat is het chemische symbool van ijzer? // What is the symbol for Iron? | Fe ; I ; Ir ; Fi
+mc Wat is het chemische symbool van koper? // What is the symbol for Copper? | Cu ; Cp ; Co ; C
+mc Wat is het chemische symbool van helium? // What is the symbol for Helium? | He ; Hi ; Hl ; H
+mc Wat is het chemische symbool van platina? // What is the symbol for Platinum? | Pt ; Pl ; P ; Pa
+mc Hoeveel eieren zitten er in een 'gros'? // How many eggs are in a gross? | 144 ; 96 ; 12 ; 48
+mc Welk Romeins cijfer staat voor 1000? // In Roman numerals, what is the symbol for 1000? | M ; L ; C ; D
+mc Welk getal heeft geen omgekeerde (1 gedeeld door dat getal bestaat niet)? // Which is the only number with no reciprocal? | 0 ; 1 ; -1 ; Pi
+mc Hoeveel tanden heeft een volwassen mens normaal? // How many teeth does an adult human normally have? | 32 ; 28 ; 29 ; 34
+tf De moeder bepaalt het geslacht van de baby. // The mother determines the sex of the baby. | N
+mc Hoe heet het grondtal van de natuurlijke logaritme? // What do we call the base for natural logarithms ? | e ; i ; Pi ; 3^2
+mc Wat bestudeert een cetoloog? // What does a cetologist study? | walvissen//whales ; wijn//wine ; woorden//words ; kunst//art
+mc In welk jaar kwam de eerste iPod op de markt? // What year was the iPod introduced? | 2001 ; 2003 ; 2008 ; 2007
+tf Tandglazuur is de hardste stof in het menselijk lichaam. // Tooth enamel is the hardest substance in the body. | W
+mc In welk jaar stierf Albert Einstein? // In what year did Einstein pass away? | 1955 ; 1960 ; 1954 ; 1956
+mc Hoe noem je de vierkantswortel van min één in de wiskunde? // What do we call the square root of negative one? | i ; log(x) ; e ; Pi
+tf Neanderthalers zijn de rechtstreekse voorouders van de moderne mens. // Neanderthals are the ancestors of modern-day humans. | N
+mc In welk jaar werd Albert Einstein geboren? // In which year was Albert Einstein born? | 1879 ; 1869 ; 1899 ; 1889
+mc Hoeveel procent van het lichaam van een volwassene bestaat ongeveer uit water? // About how much of an adult humans body is water? | 60% ; 40% ; 30% ; 70%
+mc Hoeveel chromosomenparen heeft een mens? // How many pairs of chromosomes does a human have? | 23 ; 18 ; 20 ; 24
+mc Wat betekent het voorvoegsel 'kilo'? // What does the metric prefix kilo mean? | 1000 ; 10.000//10000 ; 100 ; 1.000.000//1000000
+mc In welk land werd voor het eerst zijde gemaakt? // In what country was silk first produced? | China ; Iran ; Japan ; India
+mc In welke stad werd Albert Einstein geboren? // In which city was Albert Einstein born ? | Ulm ; Berlijn//Berlin ; Bonn ; München//Munich
+mc Wat betekent het voorvoegsel 'milli'? // What does the  prefix milli mean? | 1/1000 ; 1000 ; 1/100.000//1/100000 ; 1/100
+tf De tanden van een knaagdier blijven zijn hele leven groeien. // A rodents teeth will grow continuously for its entire lifetime. | W
+tf Kinine, dat in tonic zit, wordt gebruikt om malaria te behandelen. // Found in tonic water, quinine is commonly used to treat malaria. | W
+mc Waaruit groeit een tulp? // What type of structure do tulips grow out from? | Een bol//A bulb ; Een wortelstok//A rhizome ; Een wortel//A root ; Een knol//A tuber
+mc Hoe noem je de verhouding tussen de omtrek en de diameter van een cirkel? // What do we call the ratio of a circles circumference to its diameter? | Pi ; i ; e ; log(x)
+mc Welke B-vitamine haal je niet uit plantaardig voedsel? // Which is the only B vitamin that cannot be obtained from plant products? | B12 ; B7 ; B1 ; B6
+mc Met welk ander zintuig is smaak nauw verbonden? // Taste is related to what other basic sense? | Reuk//Smell ; Evenwicht//Balance ; Zicht//Vision ; Gehoor//Hearing
+tf Met de chromosomen XY ontwikkelt een embryo zich tot een meisje. // The XY chromosome(s) determines that an embryo is developed into a baby girl. | N
+mc Hoe noem je een hoek van minder dan 90 graden? // What do we call an angle of less than 90 degrees? | scherpe hoek//acute ; inspringende hoek//reflex ; schuine hoek//oblique ; stompe hoek//obtuse
+mc Wat betekent het woord 'tornado' oorspronkelijk? // What does the word tornado literally mean? | Onweer//Thunderstorm ; Duivel//Devil ; Dood//Death ; Gevaar//Danger
+mc Uit welke taal komt het woord 'algebra'? // From which language does the word  algebra derive? | Arabisch//Arabic ; Grieks//Greek ; Latijn//Latin ; Sanskriet//Sanskrit
+tf Wie 'dubbelgewricht' is, heeft twee gewrichten waar anderen er één hebben. // If you're double-jointed, you have two joints where others have one. | N
+mc Wat betekent de naam van de bloem 'iris' in het Grieks? // What does the name of the iris flower literally mean in Greek? | Regenboog//Rainbow ; Bloem//Flower ; Hemel//Sky ; Oog//Eye
+mc Op welke extensie eindigt een Nederlands e-mailadres het vaakst? // What is the most likely ending of a Dutch email address? | .nl ; .hl ; .ho ; .du
+mc Als je zoutzuur (HCl) en natronloog (NaOH) mengt, wat ontstaat er naast water? // What is produced besides water when HCl and NaOH are combined? | NaCl (keukenzout)//NaCl (table salt) ; HNa ; HOH ; ClOH
+mc Hoeveel DNA-letters (nucleotiden) coderen samen voor één aminozuur? // How many DNA nucleotides code for a single amino acid? | 3 ; 10 ; 25 ; 1
+mc Van hoeveel tot hoeveel loopt de pH-schaal? // What is the range of the pH scale? | 0 tot 14//0 to 14 ; 14 tot 20//14 to 20 ; 0 tot 7//0 to 7 ; -7 tot 0//-7 to 0
+mc Waarin verandert een rups? // What does a caterpillar turn into? | In een vlinder of mot//A butterfly or moth ; Alleen in een vlinder//A butterfly only ; Alleen in een mot//A moth only ; In een larve//A larva
+mc Hoe heet de studie van honden? // What is the study of dogs called? | Kynologie//Cynology ; onerology ; carnaology ; tocology
+mc Welk eiwit is het belangrijkste bestanddeel van haar? // What protein is the main component of the hair fiber? | Keratine//Keratin ; Fibrine//Fibrin ; Carnitine ; Chitine//Chitin
+mc Wat betekent '-lithicum' (zoals in Neolithicum)? // What does the suffix 'lith' (as in Neolithic) mean? | Steen//Stone ; IJzer//Iron ; Koper//Copper ; Vroege werktuigen//Early tools
+mc Wie schreef het eerste leerboek over meetkunde? // Who wrote the first textbook on Geometry? | Euclides//Euclid ; Thales ; Archimedes ; Van Nostrand
+mc Prometea, een van de eerste gekloonde zoogdieren, was welk dier? // Prometea, an example of successfully cloned mammal, was what type of animal? | Een paard//A horse ; Een kat//A cat ; Een varken//A pig ; Een konijn//A rabbit
+mc Wat bestudeer je in de petrologie? // If you studied petrology, where would your interests lie? | gesteenten//rocks ; aardolie//petroleum ; microben//microbes ; aders//veins
+mc Hoe noem je de botjes van de vingers en tenen? // Human toes and  fingers go by what common name? | Kootjes (falangen)//Phalanges ; Voetwortelbeentjes//Tarsals ; Handwortelbeentjes//Carpals ; Wervels//Vertebrae
+tf Lagere frequenties hebben langere golflengtes, hogere frequenties kortere. // Lower frequencies have longer wavelengths, while higher frequencies have shorter wavelengths. | W
+mc Welk land voerde als eerste het metrieke stelsel in? // Which was the first nation to adopt a metric system? | Frankrijk//France ; Italië//Italy ; Oostenrijk//Austria ; Vaticaanstad//Vatican City
+tf De 'Ring van Vuur', een gebied vol vulkanen en aardbevingen, ligt rond de Stille Oceaan. // The geological area called The Ring of Fire is located along the borders of the Pacific Ocean. | W
+mc Wat bestudeer je in de entomologie? // If you were taking a course in entomology, what would you be studying? | Insecten//Insects ; Gesteenten//Rocks ; Slangen//Snakes ; Schimmels//Mould
+mc Hoe noem je cellen met een celkern? // What do we call cells with a nucleus? | Eukaryote cellen//Eukaryotic ; Mitochondriale cellen//Mitochondrial ; Golgicellen//Golgi ; Prokaryote cellen//Prokaryotic
+mc Welke 'koekjes' bewaart een internetbrowser? // What 'sweets' are stored by a web browser? | Cookies ; Biscuits ; Repen//Candy bars ; Pralines//Chocolates
+mc Hoe worden cd's en dvd's gelezen? // How are CDs and DVDs read? | Met een laser//Laser ; Met een sensor//Sensor ; Met radioactieve straling//Nuclear radiation beam ; Magnetisch//Magnetically
+mc Hoe noem je een driehoek met drie ongelijke zijden? // What do we call a triangle that has three unequal sides? | ongelijkzijdige driehoek//scalene ; Heronische driehoek//heronian ; gelijkzijdige driehoek//equilateral ; gelijkbenige driehoek//isosceles
+mc Welk deel van het oog werkt als het diafragma van een camera? // Which part of the eye works like a camera's aperture? | De pupil//Pupil ; De iris//Iris ; De kegeltjes//The cones ; De oogzenuw//Optic nerve
+mc Van welk land is de domeinnaam .ie? // Which country owns the .ie domain name? | Ierland//Ireland ; Noord-Ierland//Northern Ireland ; Israël//Israel ; IJsland//Iceland
+mc Welke kleur van het zichtbare spectrum heeft de kortste golflengte? // Which is the color from the visible spectrum produced by waves of the smallest wavelength? | Violet ; Geel//Yellow ; Rood//Red ; Groen//Green
+mc Wat krijg je als je alle gehele getallen met elkaar vermenigvuldigt? // What do you get if you multiply all whole numbers together? | 0 ; aleph nul//aleph zero ; oneindig groot//infinite ; oneindig//infinity
+mc Wat bestudeert de thanatologie? // What is the subject of study of thanatology, personified in Greek mythology by Thanatos? | de dood//death ; de pest//plague ; de geboorte//birth ; het graf//grave
+mc Wat is de buitenste laag van de atmosfeer van de aarde? // Which is the highest layer of the Earth’s atmosphere? | Exosfeer//Exosphere ; Iconosfeer//Iconosphere ; Ectosfeer//Ectosphere ; Endosfeer//Endosphere
+mc Als de website 123facts.de bestond, in welke taal zouden de quizzen dan meestal zijn? // If 123facts.de existed, in which language would its quizzes most likely be? | Duits//German ; Frans//French ; Deens//Danish ; Spaans//Spanish
+mc Wat bestudeert de vexillologie? // What national symbols are subject of study of vexillology? | vlaggen//flags ; zegels//seals ; nationale emblemen//national emblems ; wapenschilden//coats of arms
+mc Bakkebaarden ('sideburns') zijn genoemd naar generaal Burnside. Wat was zijn beroep? // Sideburns are named after Burnside. What was his job? | Soldaat//Soldier ; Piloot//Aviator ; Schilder//Painter ; Chirurg//Surgeon
+mc Wat maakt de cel bij transcriptie aan op basis van DNA? // Transcription is the process of creating what from the DNA template? | RNA ; Vetzuren//Fatty acids ; Eiwit//Protein ; Een dubbele helix//A double helix
+mc Waar worden de meeste voedingsstoffen opgenomen? // Where does the majority of nutrient absorption take place? | Dunne darm//Small intestine ; Mond//Mouth ; Lever//Liver ; Dikke darm//Large intestine
+mc Hoe heet de tak van de biologie die schimmels bestudeert? // How is the discipline of biology dedicated to the study of fungi called? | Mycologie//Mycology ; Fungitica//Fungitics ; Myologie//Myology ; Fungologie//Fungology
+mc Welk lichaamsdeel wordt, met een kleur erbij, een draadloze verbinding? // Which body part becomes a wireless connection when coloured? | Bluetooth ; Groene tong//Green tongue ; Blond haar//Blond hair ; Rode ogen//Red-eye
+mc Je gooit met twee dobbelstenen. Hoe groot is de kans dat je samen 7 gooit? // You roll two fair dice. What is the chance of rolling a total of 7? | 1 op 6//1 in 6 ; 7 op 6//7 in 6 ; 6 op 7//6 in 7 ; 7 op 36//7 in 36
+mc Welke insecten bestudeert de coleopterologie? // Which insects does the science called Coleopterology study? | Kevers//Beetles ; Muggen//Mosquitoes ; Bidsprinkhanen//Mantises ; Parasieten//Parasitic insects
+mc Welke vrucht is ook de naam van een bekend merk smartphones? // Which fruit is also the name of a well-known brand of handheld devices? | Blackberry (braam)//Blackberry ; Strawberry (aardbei)//Strawberry ; Blueberry (bosbes)//Blueberry ; Gooseberry (kruisbes)//Gooseberry
+mc Welke fossiele vondst bleek vervalst te zijn? // Which fossil was proved to be a hoax? | De Piltdownmens//Piltdown Man ; De Cro-Magnonmens//Cro-Magnon Man ; De Neanderthaler//Neanderthal Man ; De Kennewickmens//Kennewick Man
+mc Hoeveel procent van het aardoppervlak is bedekt met water? // What percentage of the Earths surface is covered by water? | Ongeveer 70%//Roughly 70% ; Precies 50%//Exactly 50% ; Ongeveer 25%//Roughly 25% ; Ongeveer 50%//Roughly 50%
+mc Welke wetenschap bestudeert zowel een koningscobra als een kikker? // A King Cobra and a frog would be subjects of study of what science? | herpetologie//herpetology ; autecologie//autecology ; astacologie//astacology ; reptologie//reptology
+mc Welk soort elektromagnetische straling heeft de meeste energie? // According to the electromagnetic spectrum, which region is the most energetic? | gammastraling//gamma ; infrarood//infrared ; ultraviolet ; radiogolven//radio
+mc Hoe noem je het aantal trillingen van wisselstroom per seconde? // Which term refers to the number of complete cycles of an alternating current that occur per second? | Frequentie//Frequency ; Watt ; Golflengte//Wavelength ; Ohm
+mc Waar staat 'ROM' voor in CD-ROM? // What does the ROM part of a CD-ROM stand for? | Read Only Memory ; Erase Only Memory ; Niets//Nothing ; Romial Memory
+mc Wat bestudeert de oölogie? // What is the subject of study of the science called oology? | Eieren//Eggs ; Voortplantingsorganen//Reproductive organs ; Vogelveren//Bird feathers ; Palingen//Eels
+@choice natuurkunde
+mc Met welk symbool duid je de lichtsnelheid aan? // What is the symbol for the speed of light? | c ; los ; q ; sol
+tf Zuiver water is een uitstekende geleider van elektriciteit. // Pure water is an excellent conductor of electricity. | N
+tf De lucht is blauw door de breking (refractie) van het licht. // The sky appears to be blue because of the refraction of light. | N
+mc Wat is het lichtste metaal? // What is the lightest metal? | Lithium ; Titanium ; Kobalt//Cobalt ; Boor//Boron
+mc Wat is de eenheid van elektrische spanning? // What is the unit of electrical voltage? | Volt ; Stroom//Current ; Ampère//Amp ; Watt
+mc Welk rendier van de Kerstman heeft een naam die 'bliksem' betekent? // Which of Santa Klaus reindeers’ name means lightning? | Blitzen ; Dasher ; Prancer ; Donder//Donner
+mc Wie stelde de wetten van de zwaartekracht op? // Who came up with the laws of gravity? | Newton ; Pythagoras ; Einstein ; Archimedes
+mc Wat betekent het Griekse woord 'physis', waar 'fysica' van komt? // What does the Greek word physis, the root of physics, mean? | Natuur//Nature ; Aarde//Earth ; Materie//Matter ; Kracht//Force
+mc In welke eenheid druk je elektrisch vermogen uit? // Which unit shows how fast a circuit uses electrical energy? | Watt ; Frequentie//Frequency ; Volt//Voltage ; Ampère//Amp
+mc Welk deel van het oog vangt licht op en zet het om in zenuwsignalen? // Which part of th eye captures light rays and converts the rays into electrical impulses? | Het netvlies//Retina ; De iris//Iris ; Het hoornvlies//Cornea ; De pupil//Pupil
+mc Hoe snel gaat het licht in het luchtledige ongeveer? // What is the speed of light in a vacuum? | 300.000 km/s//300 000 km/s ; 500.000 km/s//500 000 km/s ; 200.000 km/s//200 000 km/s ; 400.000 km/s//400 000 km/s
+mc Welke kleur lijkt rode verf onder blauw licht? // What colour does red paint look under blue light? | Zwart//Black ; Doorzichtig//Transparent ; Wit//White ; Paars//Purple
+mc Welke kleur lijkt een voorwerp dat alle golflengtes van het licht weerkaatst? // What colour is an object that scatters all wavelengths of light? | Wit//White ; Doorzichtig//Transparent ; Zwart//Black ; Onzichtbaar//Invisible
+tf Op de top van de Mount Everest is de zwaartekracht iets kleiner dan op zeeniveau. // If we measure the acceleration due to gravity at the top of Mount Everest, it will be less than the acceleration at sea level. | W
+@choice lichaam
+mc Welke bloedgroep wordt de 'universele ontvanger' genoemd? // Which blood type is called the universal recipient? | AB ; O ; A ; B
+tf Het menselijk hart is ongeveer zo groot als een vuist. // The human heart is about the size of a fist. | W
+tf De eicel is de kleinste cel in het menselijk lichaam. // The smallest cell in the human body is the ovum. | N
+tf Het spaakbeen (radius) is een bot in het been. // The radius is a bone in the leg. | N
+tf Het stuitbeen heet in de wetenschap de coccyx. // The tail bone is scientifically known as the coccyx. | W
+mc Uit hoeveel botten bestaat het skelet van een volwassen mens? // How many bones are in the adult human body? | 206 ; 207 ; 208 ; 205
+tf Alle slagaders vervoeren zuurstofrijk bloed. // All arteries carry oxygen-rich blood. | N
+mc Wat verbindt spieren met botten? // What connects muscles to bones? | Pezen//Tendons ; Niets//Nothing ; Kraakbeen//Cartilage ; Banden (ligamenten)//Ligaments
+mc Wat is de grootste slagader van het menselijk lichaam? // What is the biggest artery in the human body? | aorta ; navelstrengslagader//umbilical artery ; longslagader//pulmonary artery ; systemic
+mc Hoe heet de studie van botten? // Which word refers to the study of bones? | osteologie//osteology ; otologie//otology ; endocrinologie//endocrinology ; neuropathie//neuropathy
+mc In welk orgaan liggen de eilandjes van Langerhans? // In what internal human organ are the islets of Langerhans located? | Alvleesklier//Pancreas ; Milt//Spleen ; Lever//Liver ; Nier//Kidney
+tf De kleine hersenen sturen onder meer de fijne motoriek en het evenwicht. // The cerebellum section of the brain controls the fine movement and equilibrium, among other things. | W
+tf Slagaderlijk bloed is blauw en aderlijk bloed is helderrood. // Arterial blood is blue and venous blood is bright red. | N
+mc Naar welk orgaan verwijst het Griekse 'cardio'? // The medical term cardio, deriving from a Greek word, refers to which organ of the human body? | Hart//Heart ; Hersenen//Brain ; Lever//Liver ; Longen//Lungs
+mc Welk pigment bepaalt de kleur van de menselijke huid? // What is the name of the pigment that determines the color of human skin? | Melanine//Melanin ; Melamine ; Anthocyaan//Anthocyanin ; Melatonine//Melatonin
+mc Waarvoor is het gebied van Broca in de hersenen verantwoordelijk? // Brocas area is located in the human brain. What is it responsible for? | Spraak//Speech ; Gehoor//Hearing ; Slaap//Sleep patterns ; Zicht//Eyesight
+mc Welke cellen vervoeren zuurstof door je lichaam? // What kind of cells carry oxygen around your body? | rode bloedcellen//red blood cells ; vetcellen//fat cells ; zuurstofcellen//oxygen cells ; blauwe cellen//blue cells
+mc Welk beenmerg maakt bloedcellen aan? // What marrow produces blood cells in the human body? | Rood beenmerg//Red marrow ; Blauw beenmerg//Blue marrow ; Geel beenmerg//Yellow marrow ; Groen beenmerg//Green marrow
+tf Barbiers hebben traditioneel een rood-witte paal aan hun zaak omdat ze in de middeleeuwen ook aderlatingen deden. // Barbers traditionally have red and white poles in front of their stores because in the Middle Ages they did the blood letting. | W
+mc Wat betekent 'erythro' in erytrocyt (rode bloedcel)? // Erythrocytes are a type of blood cells, consisting mainly of hemoglobin. What does the word erythro mean? | Rood//Red ; Kennis//Knowledge ; Cel//Cell ; Wit//White
+mc Welk rekenhulpmiddel werd in 1617 uitgevonden? // What computational device was invented in 1617? | De rekenstaafjes van Napier//Napier's bones ; Het telraam//Abacus ; Het weefgetouw van Jacquard//Jacquard's loom ; De analytische machine//Analytical engine
+@choice computers
+mc Welk 'dier' kun je in de USB-poort van een computer steken? // Which 'animal' can you plug into a computer's USB port? | Muis//Mouse ; Hond//Dog ; Rat ; Kat//Cat
+mc Welke letter van het alfabet is ook de naam van een bekende programmeertaal? // Which letter of the alphabet is also the name of a popular computer programming language? | C ; E ; B ; A
+mc Welke meisjesnaam is ook de naam van een programmeertaal? // Which girls name is also a the name of a computer programming language? | Ada ; Amelia ; Anna ; Agnes
+mc Welk eiland draagt ook de naam van een programmeertaal? // The name of which island is also a computer programming language name? | Java ; Cuba ; Jamaica ; Malta
+mc Welke diergroep geeft ook haar naam aan fouten in software? // Which animal group also names software errors? | Bugs (beestjes)//Bugs ; Insecten//Insects ; Spinnen//Spiders ; Mieren//Ants
+mc Wat is het langetermijngeheugen van een computer? // What is the long term memory of the computer? | De harde schijf//Hard drive ; De netwerkkaart//Network card ; Het RAM-geheugen//RAM ; Het moederbord//Motherboard
+mc Hoe heet de grote (vaak groene) printplaat in een computer? // What is the big green board in the computer called? | Moederbord//Motherboard ; Dochterkaart//Daughter card ; Vaderkaart//Father card ; Zoonbord//Son board
+mc Waar staat 'IC' voor in een computer? // What does IC stand for in a computer? | Integrated Circuit (geïntegreerde schakeling)//Integrated Circuit ; Integrated Chip ; InterChip ; InterCircuit
+tf In 1936 beschreef Alan Turing een denkbeeldige machine die de logica van een computer kan nabootsen. // In 1936 Alan Turing described the a-machine (later renamed Turing Machine) as a device that can simulate the logic of a computer. | W

@@ -1,0 +1,141 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat films
+@choice -
+mc Welke tekenfilmhond is een van de beste vrienden van Mickey Mouse? // Which cartoon dog is one of Mickey Mouses best friends? | Goofy ; Happy ; Minnie ; Doggie
+mc Welke langharige collie kreeg een ster op de Hollywood Walk of Fame? // Which Rough Collie was awarded a star on the Hollywood Walk of Fame? | Lassie ; Odie ; Honey ; Beauty
+mc Hoe heet de Tasmaanse duivel uit de Looney Tunes? // What is the name of the Tasmanian devil cartoon character from Looney Tunes by Warner Bros.? | Taz ; Tess ; Devlin ; Tassie
+mc Welk tekenfilmpersonage uit een Disneyfilm van 1995 heeft een wasbeer als vriendje? // What popular cartoon character from a 1995 animated movie keeps a raccoon as a pet? | Pocahontas ; Simba ; Shrek ; Mulan
+tf In de beroemde douchescène van 'Psycho' (1960) werd chocoladesiroop als nepbloed gebruikt. // Chocolate syrup was used as fake blood in the famous shower scene in the 1960 movie Psycho. | W
+mc Naar welk snoepgoed vraagt Edmund aan de Witte Heks in 'De Leeuw, de Heks en de Kleerkast'? // In the movie The Lion, the Witch and the Wardrobe Edmund asked if the White Witch had what candy? | Turks fruit//Turkish Delight ; Laffy Taffy ; Jolly Rancher ; Turkse vreugde//Turkish Joy
+mc Hoeveel Oscars won de film 'Titanic' (1997)? // The 1997 movie Titanic won how many Oscars? | 11 ; 14 ; 13 ; 12
+mc Hoeveel Oscars won Alfred Hitchcock voor beste regie? // How many Oscars did Alfred Hitchcock win for Best Director? | 0 ; 4 ; 5 ; 2
+mc Hoeveel ringen gaf Sauron in 'In de ban van de ring' aan de mensen? // How many rings were given to Men in The Lord of the Rings? | 9 ; 5 ; 7 ; 11
+tf Zanger Huey Lewis heeft een gastrolletje in de film 'Back to the Future'. // Musician Huey Lewis appeared in the movie Back to the Future. | W
+tf In de film 'Superman Returns' is Lois Lane getrouwd met Superman. // In the movie Superman Returns, Lois Lane is married to Superman. | N
+mc In welk jaar speelt het begin van de eerste 'Back to the Future'-film zich af? // In what year is the first Back to the Future initially set? | 1985 ; 1986 ; 1984 ; 1982
+mc In welk jaar kwam 'Jurassic Park' in de bioscoop? // In what year was Jurassic Park released on the big screen? | 1993 ; 1994 ; 1997 ; 1995
+mc In welk jaar overleed regisseur Alfred Hitchcock? // What year did British film maker Alfred Hitchcock pass away? | 1980 ; 1977 ; 1975 ; 1984
+mc Wie veroorzaakte de schade aan de familieauto in 'Back to the Future'? // Who wrecked the family car in Back to the Future? | Biff ; Jennifer ; Marty ; George
+mc Hoe heet het restaurant van Rocky Balboa? // What is the name of Rocky Balboas restaurant? | Adrian's ; Rocky's ; Mickey's ; Apollo's
+mc Welk fruit voorspelt de dood in de Godfather-films? // What is the food of death in The Godfather movies? | Sinaasappels//Oranges ; Cannoli ; Taart//Cake ; Spaghetti
+mc Hoeveel kinderen krijgt Shrek aan het eind van 'Shrek the Third'? // How many children does Shrek have at the end of Shrek the Third? | 3 ; 4 ; 1 ; 2
+tf Leonardo DiCaprio was niet de eerste keuze voor de rol van Jack in 'Titanic'. // Leonardo DiCaprio was not the first choice for the role of Jack in the movie Titanic. | W
+mc Wat is de bijnaam van de peperkoekman uit de Shrek-films? // What is the Gingerbread Man's nickname in Shrek? | Gingy ; Baby ; Sugar ; Candy
+tf Saroeman de Witte is een vijand van Sauron in 'In de ban van de ring'. // Saruman the White is an enemy of Sauron in The Lord of the Rings. | N
+mc Waar is Ezel uit de Shrek-films het gekst op? // What does Donkey from Shrek love most? | Snoep//Sweets ; Pizza ; Distels//Thistle ; Uien//Onions
+mc Wat voor dier is koning Harold, de vader van Fiona in de Shrek-films? // What kind of animal is King Harold, Fionas father in the Shrek movies? | Een kikker//Frog ; Een beer//Bear ; Een vos//Fox ; Een kameleon//Chameleon
+mc Hoe heet de jongere broer van Boromir in 'In de ban van de ring'? // In Lord of the Rings, what is Boromir’s younger brother’s name? | Faramir ; Haldir ; Albert ; Eomer
+tf Alle dinosaurussen in 'Jurassic Park' werden met de computer gemaakt. // All of the dinosaurs in the blockbuster film Jurassic Park were created by computer animation. | N
+mc Hoe heet de hond van Doc Brown in 'Back to the Future'? // What was the name of Doc Browns dog in the film Back to the Future? | Einstein ; Shep ; Edsel ; Shaggy
+mc Welk wapen draagt de Gelaarsde Kat altijd bij zich in de Shrek-films? // What weapon does Puss in Boots always carry? | Een degen//A sword ; Een mes//A knife ; Een revolver//A revolver ; Een zweep//A whip
+mc Hoeveel Oscars won 'Gone with the Wind' (1939) van de 13 nominaties? // How many Academy Awards did the 1939 film Gone with the Wind win out of 13 nominations? | Tien//Ten ; Twee//Two ; Geen//None ; Vijf//Five
+mc In welke Rocky-film speelde Hulk Hogan mee? // In which of the Rocky movies did Hulk Hogan have a part? | Rocky III ; Rocky ; Rocky IV ; Rocky II
+tf Doc Brown bouwt in 'Back to the Future' een tijdmachine uit een Lamborghini. // Doc Brown, the inventor in the movie Back to the Future, makes a time machine out of a Lamborghini. | N
+mc Welke filmstudio bracht 'Shrek the Third' uit? // What film company released the film Shrek the Third? | Dreamworks ; Disney ; Universal ; New Line
+mc In welk jaar kwam de film 'Home Alone' uit? // What year did the classic movie Home Alone first hit the theatres in the United States? | 1990 ; 1991 ; 1992 ; 1993
+mc Wie wordt erkend als bedenker van Batman? // Who is credited with creating Batman? | Bob Kane ; Joe Shuster ; Jack Kirby ; Jerry Siegel
+mc Welk merk loopschoenen droeg Forrest Gump het liefst? // What brand of running shoes did fictional character Forrest Gump like to wear? | Nike ; Puma ; Reebok ; Saucony
+mc Hoe heet de plagerige broer van Kevin McCallister in 'Home Alone'? // What is the name of Kevin McCallisters wise cracking brother in the movie Home Alone? | Buzz ; Marty ; Spike ; Bizz
+tf De robijnrode schoentjes van Dorothy in 'The Wizard of Oz' waren bezet met echte robijnen. // The ruby slippers Dorothy wears in the film The Wizard of Oz were actually encrusted with genuine rubies. | N
+mc In welk seizoen wordt de moeder van Bambi neergeschoten? // What season is it when Bambis mother is shot by the poachers in the movie Bambi? | winter ; lente//spring ; herfst//fall ; zomer//summer
+mc Hoe heet het gekke sabeltandeekhoorntje uit de Ice Age-films? // What is the name of the nutty saber-toothed male squirrel from Ice Age: Dawn of the Dinosaurs? | Scrat ; Sid ; Steve ; Scott
+mc Hoeveel Oscars won 'Dances with Wolves' (1990)? // How many Academy Awards did the 1990 movie Dances with Wolves win out of twelve nominations? | Zeven//Seven ; Geen//None ; Twaalf//Twelve ; Vijf//Five
+mc Wat betekent het Duitse woord 'Schreck', waar de naam Shrek van komt? // What is the meaning of the German word Schreck from which Shreks name is derived? | Schrik//Terror ; Monster ; Groen//Green ; Vampier//Vampire
+mc Welk dier sprak Whoopi Goldberg in in 'The Lion King' (1994)? // What animal did Whoopi Goldberg voice in the 1994 animated movie The Lion King? | Een hyena//A hyena ; Een neushoornvogel//A hornbill ; Een stokstaartje//A meerkat ; Een leeuwin//A lioness
+mc Uit welke film komt de uitspraak 'I'm the king of the world!'? // From what famous movie is the quote Im the king of the world!? | Titanic ; Rocky ; Raging Bull ; Jerry Maguire
+mc Welke film uit 2000 won vijf Oscars, waaronder die voor beste film? // Which movie, released in 2000, won 5 Academy Awards? | Gladiator ; Memento ; Requiem for a Dream ; Traffic
+mc Wie spreekt prinses Fiona in in 'Shrek 2'? // Who voices Princess Fiona in Shrek 2? | Cameron Diaz ; Kirsten Dunst ; Katie Holmes ; Keira Knightley
+mc Tegen welke schurk vocht Michael Keaton in zijn eerste Batmanfilm? // What villain did Michael Keaton face in his first Batman movie? | The Joker ; Catwoman ; The Penguin ; The Riddler
+mc Welk personage sprak Rowan Atkinson (Mr. Bean) in in 'The Lion King' (1994)? // What character did actor and comedian Rowan Atkinson voice in the 1994 animated movie The Lion King? | Zazu ; Pumbaa ; Timon ; Mufasa
+mc Hoe heette de sheriff met waterangst in 'Jaws' (1975)? // What was the name of the water-fearing sheriff and his family in the 1975 thriller Jaws? | Brody ; Brandford ; Brophy ; Bradley
+mc Hoe heette het brood dat de elfen aan het reisgenootschap gaven in 'In de ban van de ring'? // In Lord of the Rings, what was the name of the bread given by the Elves to the Fellowship? | Lembas ; Sindarin ; Athelas ; Quenya
+mc Hoe heet de reusachtige handlanger met stalen tanden in de Bondfilm 'The Spy Who Loved Me'? // Who is the villains gigantic steel-toothed henchman in the movie The Spy Who Loved Me? | Jaws ; Crushclaw ; Sabretooth ; Bigfoot
+mc In welk deel van Italië werd Don Vito Corleone geboren in 'The Godfather'? // In what part of Italy was Don Vito Corleone born in Francis Ford Coppolas 1972 film The Godfather? | Sicilië//Sicily ; Venetië//Venice ; Sardinië//Sardinia ; Rome
+mc Wie regisseerde de film 'Transformers' uit 2007? // Who directed the 2007 smash hit Transformers? | Michael Bay ; George Lucas ; James Cameron ; John Turteltaub
+mc Hoe heet het groene spook dat de Ghostbusters als eerste vangen? // What is the name of the green ghost captured first by the Ghostbusters in the 1984 comedy movie Ghostbusters? | Slimer ; Oozy ; Gozer ; Zuul
+mc 'Why so serious?' is de slogan van welke Batmanfilm? // Why so serious? is a tagline from this Batman movie. | The Dark Knight ; Batman Begins ; Batman Returns ; Batman
+mc Wat voor vis is Nemo uit 'Finding Nemo'? // What type of fish is Nemo from the 2003 animated film Finding Nemo? | Een clownvis//A clownfish ; Een vlindervis//A butterflyfish ; Een maanvis//A moonfish ; Een doktersvis//A regal tang
+mc Wie speelde Lex Luthor in 'Superman: The Movie' (1978)? // Who played Lex Luthor in Superman: The Movie? | Gene Hackman ; Lyle Talbot ; Kevin Spacey ; Michael Rosenbaum
+mc Welk personage wordt aan het eind van Episode V ingevroren in carboniet? // Which character is frozen in carbonite near the end of Episode V? | Han Solo ; Leia Organa ; Chewbacca ; Luke Skywalker
+mc Door welke dieren werd Tarzan grootgebracht? // What animals raised Tarzan, one of the greatest movie heroes according to the American Film Institute? | Apen//Apes ; Tijgers//Tigers ; Wolven//Wolves ; Panters//Panthers
+mc Welke film uit 1997 kreeg 14 Oscarnominaties? // Which 1997  movie was nominated for 14 Academy Awards? | Titanic ; Shakespeare in Love ; Gandhi ; The Last  Emperor
+mc Wie regisseerde 'The Godfather'? // Who directed the movie The Godfather? | Francis Ford Coppola ; Al Pacino ; Vito Corleone ; Steven Spielberg
+mc Wie was de geliefde van Batman in de eerste Batmanfilm (1989)? // Who was Batmans love interest in the first Batman movie? | Vicki Vale ; Selina Kyle ; Chase Meridian ; Barbara Gordon
+mc Wie regisseerde 'Forrest Gump'? // Who directed the blockbuster movie Forrest Gump? | Robert Zemeckis ; Steven Soderbergh ; Tony Scott ; John Hughes
+mc Welke superschurk brak ooit de rug van Batman? // What super villain once broke Batmans back, leaving him crippled and wheelchair-bound? | Bane ; Clayface ; Killer Croc ; Ras Al Ghul
+mc Hoeveel Oscars won 'The Lord of the Rings: The Return of the King' van de 11 nominaties? // How many Academy Awards did the 2003 movie The Lord of the Rings: The Return of the King win out of eleven nominations? | Elf (allemaal)//Eleven ; Negen//Nine ; Geen//None ; Vijf//Five
+mc Welk onvergetelijk personage speelde Heath Ledger in 'The Dark Knight' (2008)? // What unforgettable character did actor Heath Ledger portray in the 2008 Batman movie The Dark Knight? | The Joker ; Batman ; Two-Face ; Robin
+mc Welke acteur speelt de hoofdrol in de komedie 'Big' (1988)? // What Academy Award-winning actor stars in the 1988 comedy movie Big? | Tom Hanks ; Robin Williams ; Dustin Hoffman ; Sean Penn
+mc Wie speelde de 'onzinkbare Molly Brown' in 'Titanic'? // Who played the unsinkable Molly Brown in the movie Titanic? | Kathy Bates ; Gloria Stuart ; Kate Winslet ; Frances Fischer
+mc Met welke Shakespeare-rol won Laurence Olivier in 1948 de Oscar voor beste acteur? // The portrayal of what Shakespearean character brought Laurence Olivier an Academy Award for Best Actor in 1948? | Hamlet ; Othello ; Henry V ; Romeo
+mc Hoe heet het openingsnummer van de Disneyfilm 'Aladdin'? // What is the name of the theme song for the movie Aladdin? | Arabian Nights ; Friend Like Me ; A Whole New World ; Aladdin
+mc Welke actiefilm maakte Bruce Willis wereldberoemd? // What celebrated action movie made actor Bruce Willis world famous? | Die Hard ; The Last Boy Scout ; In Country ; Pulp Fiction
+mc Wie speelde butler Alfred in 'Batman Begins' (2005)? // Who played Alfred in the 2005 movie Batman Begins? | Michael Caine ; Efrem Zimbalist Jr. ; Ian McKellen ; Bernard Hill
+mc Welke actrice speelde de oude Rose in 'Titanic'? // Which actress played Old Rose in the 1997 movie Titanic? | Gloria Stuart ; Kate Winslet ; Gloria Esteban ; Lynn Hollowell
+mc Wie schreef het oorspronkelijke verhaal waarop 'Bambi' gebaseerd is? // Who wrote the original story on which the movie Bambi is based? | Felix Salten ; Lance Rentzel ; Ken Anderson ; Carlo Collodi
+mc Welke actrice speelde Catwoman in 'Batman Returns' (1992)? // What actress portrayed Catwoman in the 1992 movie Batman Returns? | Michelle Pfeiffer ; Meg Ryan ; Nicole Kidman ; Kim Basinger
+mc Welke acteur speelde Michael Corleone in de Godfather-trilogie? // Which Oscar-winning actor portrayed Michael Corleone in The Godfather trilogy? | Al Pacino ; Joe Pesci ; Ashton Kutcher ; Russell Crowe
+mc Wie regisseerde 'North by Northwest' (1959)? // Who directed the 1959 mystery movie North by Northwest? | Alfred Hitchcock ; Stanley Kubrick ; Geen van deze//None of these ; Milos Forman
+mc In wat verandert prinses Fiona elke nacht door een vloek in 'Shrek'? // What is Princess Fiona transformed into every night as a result of a curse in the 2001 movie Shrek? | In een ogre (monster)//A monster ; In een kikker//A frog ; In een weerwolf//A werewolf ; In een vuurvliegje//A firefly
+mc Wat was de bijnaam van het personage van Tom Cruise in 'Top Gun'? // What was the nickname of Tom Cruises character in Top Gun? | Maverick ; Goose ; Iceman ; Viper
+mc Welk tekenfilmfiguurtje maakte op 9 juni 1934 zijn filmdebuut? // What cartoon character made his film debut on June 9, 1934? | Donald Duck ; Daffy Duck ; Mickey Mouse ; Pluto
+mc Wie regisseerde de oorlogsfilm 'Full Metal Jacket' (1987)? // Who directed the 1987 film Full Metal Jacket? | Stanley Kubrick ; Oliver Stone ; Roy Kovic ; Brian DePalma
+mc In welk land werd actieheld Bruce Lee geboren? // In what country was action star Bruce Lee born? | Verenigde Staten//United States ; Japan ; China ; Vietnam
+mc In welke biografische film speelt Jamie Foxx de titelrol? // Which biographic film stars Jamie Foxx in the title role? | Ray ; La Bamba ; Brian's Song ; The Buddy Holly Story
+mc In welke misdaadfilm uit 1995 speelt Robert De Niro de rol van Sam 'Ace' Rothstein? // In which 1995 crime film does Robert De Niro play Sam 'Ace' Rothstein? | Casino ; Everybody's Fine ; Men of Honor ; What Just Happened
+mc In welke film uit 1995 speelt Val Kilmer naast Al Pacino en Robert De Niro? // In what 1995 movie did Val Kilmer star alongside Al Pacino and Robert De Niro? | Heat ; The Island of Dr. Moreau ; Top Secret! ; Billy the Kid
+mc In welke film speelt Max Schreck de vampier graaf Orlok? // What movie stars Max Schreck as the vampire Count Orlok? | Nosferatu ; Interview with the Vampire ; Salem’s Lot ; Buffy the Vampire Slayer
+mc Wie speelt de privédetective en ex-geheim agent in de actiefilm 'The Last Boy Scout'? // Who stars as a private eye and former Secret Service agent in Tony Scotts action movie The Last Boy Scout? | Bruce Willis ; Russell Crowe ; Mel Gibson ; John Travolta
+mc Welke actieheld speelde de hoofdrol in de film 'Bloodsport' uit 1988? // What action star played the lead role in the 1988 movie Bloodsport? | Jean-Claude Van Damme ; Arnold Schwarzenegger ; Sylvester Stallone ; Bruce Willis
+mc Welke acteur speelt de gepensioneerde juwelendief naast Grace Kelly in Hitchcocks 'To Catch a Thief'? // What actor stars as retired jewel thief opposite Grace Kelly in Alfred Hitchcocks romantic thriller To Catch a Thief? | Cary Grant ; Gregory Peck ; Humphrey Bogart ; Clark Gable
+mc In welke film naar een roman van Anne Rice spelen Tom Cruise, Brad Pitt en Kirsten Dunst? // What film based on a novel by Anne Rice stars Tom Cruise, Brad Pitt and Kirsten Dunst? | Interview with the Vampire ; Blade ; Bram Stoker’s Dracula ; 30 Days of Night
+mc Hoe heet het personage van Kate Winslet in de film 'Titanic' uit 1997? // What is the name of the character portrayed by Kate Winslet in the 1997 blockbuster Titanic? | Rose ; Mary ; Iris ; Pearl
+mc Hoe heet het zwarte piratenschip in de eerste film van 'Pirates of the Caribbean'? // What is the name of the black pirate ship in the first Pirates of the Caribbean film? | The Black Pearl ; Nautilus ; Neptune ; Echo
+mc Hoe heet de vissersboot van haaienjager Quint in de film 'Jaws'? // What is the name of the fishing boat of the local shark hunter Quint in the legendary movie Jaws? | The Orca ; The Hydra ; Estella ; Aphrodite
+mc Welke acteur speelde de jonge Vito Corleone in 'The Godfather Part II' (1974)? // Which actor played the young Vito Corleone in The Godfather Part II (1974)? | Robert De Niro ; Al Pacino ; Robert Duvall ; Marlon Brando
+mc In Frankrijk heet een bekende film 'Maman, j'ai raté l'avion' (Mama, ik heb het vliegtuig gemist). Welke film is dat? // In France a famous film is called 'Mum, I Missed the Plane'. Which film is it? | Home Alone ; Last Plane Out ; No Trains No Planes ; Last Plane to Baalbek
+mc Hoe heet de fictieve blauwe diamant uit de film 'Titanic'? // What is the name of the fictional blue diamond in the film Titanic? | The Heart of the Ocean ; The Blue Hope ; The Eye of the Ocean ; The Soul of the Sea
+mc Tegen welke boom crashen Harry en Ron met de vliegende Ford Anglia in 'De Geheime Kamer'? // Which tree do Harry and Ron crash into with the flying Ford Anglia in the Chamber of Secrets? | De Beukwilg//The Whomping Willow ; Een zwarte wilg//A black willow ; Een dode boom//A deadwood tree ; Een treurwilg//A weeping willow
+mc Welke fictieve held heeft een paard dat Tornado heet? // Which fictional hero has a horse called Tornado? | Zorro ; Don Quichot//Don Quixote ; Don Juan ; D'Artagnan//d'Artagnan
+mc Welke kleur hebben de eieren in het beroemde kinderboek van Dr. Seuss ('Green Eggs and Ham')? // What colour are the eggs in the Dr. Seuss book with Sam-I-am? | Groen//Green ; Geel//Yellow ; Blauw//Blue ; Rood//Red
+mc Welke actrice speelde de hoofdrol in de rampenfilm 'Twister' (1996)? // What actress starred in the 1996 disaster movie Twister? | Helen Hunt ; Meg Ryan ; Jodie Foster ; Michelle Pfeiffer
+@choice harrypotter
+mc Welk snoepje bood Perkamentus aan professor Anderling aan? // What sweet did Dumbledore offer Professor McGonagall? | Een citroensnoepje//A lemon drop ; Smekkies in alle smaken//Every Flavour Beans ; Kakkerlakkenkluitjes//Cockroach Clusters ; Mr. Goodbar
+mc Wat is de bijnaam van professor Alastor Dolleman in 'Harry Potter en de Vuurbeker'? // What is the nickname of Alastor Moody in Harry Potter and the Goblet of Fire? | Dwaaloog//Mad-Eye ; Nesthaar//Nest-Hair ; Luiebrein//Lazybrains ; Dikke Lip//Fat-Lip
+mc In de wereld van Harry Potter is een hippogrief een kruising van welke twee dieren? // In the Harry Potter universe, a hippogriff is a hybrid of what two animals? | Een adelaar en een paard//An eagle and a horse ; Een nijlpaard en een gier//A hippo and a vulture ; Een adelaar en een leeuw//An eagle and a lion ; Een havik en een ezel//A hawk and a donkey
+mc Met welk voertuig vlogen Harry Potter en Ron van Londen naar Zweinstein? // In what vehicle did Harry and Ron fly from London to Hogwarts? | Een Ford Anglia//A Ford Anglia ; Een Apache-helikopter//An Apache helicopter ; Een Boeing 767//A Boeing 767 ; Een vliegend tapijt//A flying carpet
+mc Van welk perron vertrekt de Zweinsteinexpres in Harry Potter? // From which platform does the Hogwarts Express leave? | negen-driekwart//nine and three-quarters ; vijftien en acht elfde//fifteen and eight-elevenths ; zeven en een vijfde//seven and a fifth ; twee en een half//two and a half
+@choice jamesbond
+mc Welke champagne drinkt James Bond het liefst? // Which champagne does James Bond prefer? | Bollinger ; Ruinart ; Dom Pérignon ; Moët & Chandon
+mc Welk pistool krijgt James Bond in 'Dr. No'? // James Bond is assigned what  weapon in the movie Dr. No? | Walther PPK ; Makarov ; Colt ; Luger
+mc Welk dier wordt op James Bond afgestuurd om hem te doden in 'Dr. No'? // What creature is sent to kill James Bond in Dr. No? | Een vogelspin//A tarantula ; Een krokodil//A crocodile ; Een gorilla//A gorilla ; Een slang//A snake
+mc In welk spel verslaat James Bond de schurk in 'Goldfinger'? // James Bond beats the villain at what game in the movie Goldfinger? | Golf ; Boogschieten//Archery ; Schermen//Fencing ; Tennis
+mc Wie bedacht het personage James Bond? // Who created the character of James Bond? | Ian Fleming ; Alistair McLean ; George Sand ; Louis Bromfield
+mc In welke van deze Bondfilms rijdt James Bond NIET met een Aston Martin DB5? // In three of these movies James Bond drove an Aston Martin DB5. Can you spot the odd one? | Dr. No ; Goldfinger ; GoldenEye ; Thunderball
+mc Met welke trein reist James Bond in 'From Russia with Love'? // James Bond travels on what train, in From Russia With Love? | Orient Express ; Western Pacific ; Flying Scotsman ; Mallard
+mc Wie zong de titelsong van de Bondfilm 'Thunderball' (1965)? // Who sang the theme song to 1965 James Bond movie, Thunderball? | Tom Jones ; Dean Torrence ; Englebert Humperdinck ; Paul Anka
+@choice starwars
+tf Darth Vader sterft in Star Wars: Episode VI - Return of the Jedi. // Darth Vader dies in Star Wars: Episode VI - Return of the Jedi. | W
+tf De stemacteur van Darth Vader sprak ook een personage in 'The Lion King' in. // The actor who lent his voice to Darth Vader also lent his voice to a character in The Lion King! | W
+mc Welk Star Wars-personage zei: 'The dark side I sense in you'? // Which Star Wars character says 'The dark side I sense in you'? | Yoda ; Obi-Wan ; Mace Windu ; Anakin
+mc Welke planeet uit Star Wars werd omgedoopt tot 'Imperial Center'? // Which planet featured in Star Wars was renamed Imperial Center? | Coruscant ; Jabiim ; Kashyyyk ; Byss
+mc Hoe oud zegt Yoda uit Star Wars dat hij is? // How old does Star Wars character Yoda say he is? | 900 jaar//900 years ; 400 jaar//400 years ; 100 jaar//100 years ; 500 jaar//500 years
+mc Van welke planeet is Padmé Amidala koningin in Star Wars? // Padme Amidala is the queen of which planet in the Star Wars universe? | Naboo ; Coruscant ; Alderaan ; Corellia
+mc Welk Star Wars-personage werd gekloond om het kloonleger van de Republiek te maken? // What Star Wars character did the Kaminoans clone to make the clone army for the Republic? | Jango Fett//Jango ; Greedo ; Boba Fett//Boba ; Han Solo
+mc Wie is de smokkelpartner van Han Solo in Star Wars? // Who is Han Solos partner in smuggling in the Star Wars saga? | Chewbacca ; Greedo ; Boba Fett ; Jabba the Hutt
+mc Welk Star Wars-personage zegt: 'Luke, I am your father'? // Which Star Wars character says 'Luke, I am your father'? | Darth Vader ; The Emperor ; Count Dooku ; Darth Maul
+mc Wie speelt Luke Skywalker in de eerste Star Wars-film (Episode IV)? // Who plays Luke Skywalker in Star Wars: Episode 4? | Mark Hamill ; Paul Bacon ; Ewan McGregor ; Samuel L Jackson
+mc Welk typisch geluid maakt Darth Vader? // What characteristic sound does Darth Vader from the Star Wars movie series produce? | Zware ademhaling//Heavy breathing ; Gezoem//Buzzing ; Gekrijs//Screeching ; Gesis//Hissing
+mc Wie had het bevel over de eerste Death Star in Star Wars? // Which Star Wars character commanded the first Death Star? | Grand Moff Tarkin ; Darth Vader ; Colonel Veers ; The Emperor
+mc Welke Star Wars-schurk vecht met een dubbel lichtzwaard? // What Star Wars character on the Dark Side has a double lightsaber? | Darth Maul ; Count Dooku ; Emperor Palpatine ; Darth Vader
+mc Welk bevel gaf opdracht om alle Jedi uit te roeien in Star Wars? // What directive ordered the Clone Troopers to destroy all of the Jedi in Star Wars? | Order 66 ; Operation 501 ; Operation 66 ; Order 501
+mc Welke kaskraker kwam uit op 25 mei 1977? // What blockbuster movie opened on May 25, 1977? | Star Wars ; The Godfather ; The Godfather Part II ; Jaws
+@choice disney
+mc Hoe heet de papegaai van Jafar in de Disneyfilm 'Aladdin'? // What was the name of Jafars parrot in the Disney movie Aladdin? | Iago ; Abu ; Birdbrain ; Pauly
+mc Wat voor dier is Meeko, het vriendje van Pocahontas? // What kind if animal is Pocahontas pet called Meeko in Walt Disneys 1995 animated movie Pocahontas? | Een wasbeer//A raccoon ; Een adelaar//An eagle ; Een chinchilla//A chinchilla ; Een stekelvarken//A porcupine
+mc Wie verandert Pinokkio in een echte jongen? // Who turns Pinocchio into a real boy in the 1940 animated Disney movie Pinocchio? | De Blauwe Fee//The Blue Fairy ; Japie Krekel//Jiminy Cricket ; Geppetto ; Cleo
+mc Hoe noemt Disney World zijn werknemers? // What is the title, given to employees at Disney World? | Cast Members ; Disney Friends ; Directors ; Mickey Mouse Helpers
+@choice pixar
+mc Welk personage spreekt Tom Hanks in in de Toy Story-films? // What is the name of the character voiced by Tom Hanks in the Toy Story movies? | Woody ; Slinky Dog ; Buzz Lightyear ; Rex
+@choice marvel
+mc Bij welke film hoort de slogan 'With great power comes great responsibility'? // Which movie features With great power comes great responsibility. as a tag line? | Spider-Man ; Dare Devil ; Superman ; Batman

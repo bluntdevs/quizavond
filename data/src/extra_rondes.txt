@@ -1,0 +1,300 @@
+# Zelf geschreven aanvulling (dec 2026): rebus-, foto-, schat- en wie-ben-ik-vragen + fun facts
+@cat dieren
+@choice -
+rb 🦁👑 | De Leeuwenkoning//The Lion King ; Koning Leeuw//King Lion ; Leeuwenhart//Lionheart ; Kroonleeuw//Crown lion
+rb 🐝🍯 | Honingbij//Honey bee ; Hommel//Bumblebee ; Wesp//Wasp ; Imker//Beekeeper
+rb 🐘🦷 | Slagtand (ivoor)//Tusk (ivory) ; Olifantenoor//Elephant ear ; Kies//Molar ; Slurf//Trunk
+rb 🐦🌙 | Nachtegaal//Nightingale ; Uil//Owl ; Maanvogel//Moon bird ; Vleermuis//Bat
+rb 🐸👑 | De Kikkerkoning//The Frog Prince ; Kikkerland//Frogland ; Kroonkikker//Crown frog ; Pad//Toad
+rb 🦓🚶 | Zebrapad//Zebra crossing ; Safari//Safari ; Zebrastreep//Zebra stripe ; Wandelpad//Footpath
+rb 🐻❄️ | IJsbeer//Polar bear ; Bruine beer//Brown bear ; Panda//Panda ; Koala//Koala
+ph Giraffe | Welk dier is dit? // Which animal is this? | Giraf//Giraffe ; Okapi ; Zebra ; Kameel//Camel
+ph Red_panda | Welk dier is dit? // Which animal is this? | Rode panda//Red panda ; Vos//Fox ; Wasbeer//Raccoon ; Stokstaartje//Meerkat
+ph Meerkat | Welk dier is dit? // Which animal is this? | Stokstaartje//Meerkat ; Prairiehond//Prairie dog ; Mangoest//Mongoose ; Fret//Ferret
+ph Capybara | Welk dier is dit? // Which animal is this? | Capibara//Capybara ; Bever//Beaver ; Cavia//Guinea pig ; Wombat
+ph Emperor_penguin | Welke pinguïn is dit? // Which penguin is this? | Keizerspinguïn//Emperor penguin ; Koningspinguïn//King penguin ; Ezelspinguïn//Gentoo penguin ; Adeliepinguïn//Adélie penguin
+ph Mandrill | Welk dier is dit? // Which animal is this? | Mandril//Mandrill ; Baviaan//Baboon ; Gorilla ; Orang-oetan//Orangutan
+ph Chameleon | Welk dier is dit? // Which animal is this? | Kameleon//Chameleon ; Leguaan//Iguana ; Gekko//Gecko ; Salamander
+ph Koala | Welk dier is dit? // Which animal is this? | Koala ; Wombat ; Luiaard//Sloth ; Panda
+ph Peafowl | Welke vogel is dit? // Which bird is this? | Pauw//Peafowl ; Fazant//Pheasant ; Kalkoen//Turkey ; Paradijsvogel//Bird of paradise
+gs Hoeveel kilo weegt een volwassen Afrikaanse olifant ongeveer? // About how many kilos does an adult African elephant weigh? | 6000 | kilo//kg
+gs Hoe snel kan een jachtluipaard maximaal lopen? // What is the top speed of a cheetah? | 110 | km/u//km/h
+gs Hoeveel jaar kan een reuzenschildpad oud worden? // How many years can a giant tortoise live? | 150 | jaar//years
+gs Hoe lang is een volwassen blauwe vinvis ongeveer? // How long is an adult blue whale? | 30 | meter//metres
+gs Hoeveel poten heeft een spin? // How many legs does a spider have? | 8 | poten//legs
+gs Hoeveel tanden heeft een volwassen hond? // How many teeth does an adult dog have? | 42 | tanden//teeth
+wb Ik ben een zoogdier // I am a mammal ;; Ik kan als enige zoogdier echt vliegen // I am the only mammal that can truly fly ;; Ik hang overdag ondersteboven te slapen // I sleep upside down during the day | Vleermuis//Bat ; Vliegende eekhoorn//Flying squirrel ; Uil//Owl ; Kolibrie//Hummingbird
+wb Ik leef in Australië // I live in Australia ;; Ik ben een buideldier // I am a marsupial ;; Ik slaap tot 20 uur per dag en eet eucalyptus // I sleep up to 20 hours a day and eat eucalyptus | Koala ; Kangoeroe//Kangaroo ; Wombat ; Vogelbekdier//Platypus
+wb Ik ben een vogel // I am a bird ;; Ik kan niet vliegen, maar wel heel snel lopen // I can't fly but I can run very fast ;; Ik leg de grootste eieren ter wereld // I lay the biggest eggs in the world | Struisvogel//Ostrich ; Emoe//Emu ; Pinguïn//Penguin ; Kiwi
+wb Ik leef in zee // I live in the sea ;; Ik heb acht armen // I have eight arms ;; Ik spuit inkt als ik bang ben // I squirt ink when I'm scared | Octopus ; Kwal//Jellyfish ; Zeester//Starfish ; Krab//Crab
+tf Koeien hebben beste vrienden en worden gestrest als ze gescheiden worden. // Cows have best friends and get stressed when separated. | W
+tf Een flamingo is van nature roze. // A flamingo is naturally pink. | N
+tf Haaien bestonden al vóór de bomen. // Sharks existed before trees. | W
+tf Een goudvis heeft een geheugen van maar drie seconden. // A goldfish only has a three-second memory. | N
+
+@cat eten
+@choice -
+rb 🍕🇮🇹 | Italiaanse pizza//Italian pizza ; Spaghetti ; Lasagne//Lasagna ; Risotto
+rb 🧀🕳️ | Emmentaler//Emmental ; Gouda ; Brie ; Mozzarella
+rb 🍔🍟 | Fastfood//Fast food ; Picknick//Picnic ; Barbecue ; Brunch
+rb 🥔🍟🇧🇪 | Belgische frieten//Belgian fries ; Stoemp ; Kroketten//Croquettes ; Aardappelpuree//Mashed potatoes
+rb 🍫🐰 | Paashaas//Easter bunny ; Chocoladetaart//Chocolate cake ; Sinterklaas//Saint Nicholas ; Konijnenstoofpot//Rabbit stew
+rb 🍳🥓 | Spek met eieren//Bacon and eggs ; Omelet//Omelette ; Pannenkoek//Pancake ; Croque monsieur
+rb 🍿🎬 | Popcorn ; Chips//Crisps ; Nacho's//Nachos ; Snoep//Sweets
+rb 🌶️🔥 | Pikant//Spicy ; Barbecue ; Vuurwerk//Fireworks ; Peperkoek//Gingerbread
+ph Waffle | Wat is dit? // What is this? | Wafel//Waffle ; Pannenkoek//Pancake ; Beignet ; Croissant
+ph Sushi | Welk gerecht is dit? // Which dish is this? | Sushi ; Dim sum ; Loempia//Spring roll ; Onigiri
+ph Pretzel | Wat is dit? // What is this? | Pretzel ; Croissant ; Bagel ; Donut
+ph Ramen | Welk gerecht is dit? // Which dish is this? | Ramen ; Pho ; Laksa ; Udon
+ph Macaron | Wat is dit? // What is this? | Macaron ; Bonbon//Praline ; Meringue ; Cupcake
+ph Avocado | Welke vrucht is dit? // Which fruit is this? | Avocado ; Mango ; Kiwi ; Limoen//Lime
+ph Pomegranate | Welke vrucht is dit? // Which fruit is this? | Granaatappel//Pomegranate ; Lychee ; Passievrucht//Passion fruit ; Vijg//Fig
+ph Dragon_fruit | Welke vrucht is dit? // Which fruit is this? | Drakenvrucht//Dragon fruit ; Papaja//Papaya ; Ramboetan//Rambutan ; Kiwano
+gs Hoeveel kilo chocolade eet een Belg gemiddeld per jaar? // How many kilos of chocolate does a Belgian eat per year on average? | 6 | kilo//kg
+gs Hoeveel liter melk heb je ongeveer nodig voor 1 kilo kaas? // About how many litres of milk do you need for 1 kilo of cheese? | 10 | liter//litres
+gs Hoeveel calorieën zitten er ongeveer in een glas cola van 330 ml? // About how many calories are in a 330 ml can of cola? | 140 | kcal//kcal
+gs Bij hoeveel graden Celsius kookt water op zeeniveau? // At what temperature does water boil at sea level? | 100 | °C//°C
+gs Hoeveel kilo aardappelen eet een Belg gemiddeld per jaar? // How many kilos of potatoes does a Belgian eat per year on average? | 80 | kilo//kg
+wb Ik ben een groente // I am a vegetable ;; Konijnen zijn dol op mij // Rabbits love me ;; Ik ben oranje en zou goed zijn voor je ogen // I am orange and supposedly good for your eyes | Wortel//Carrot ; Pompoen//Pumpkin ; Paprika//Pepper ; Zoete aardappel//Sweet potato
+wb Ik ben een Italiaans gerecht // I am an Italian dish ;; Ik besta uit laagjes // I am made of layers ;; Tussen mijn pastavellen zit gehakt en bechamelsaus // Between my pasta sheets are mince and béchamel | Lasagne//Lasagna ; Pizza ; Tiramisu ; Cannelloni
+wb Ik ben een drank // I am a drink ;; Ik word gemaakt van gemalen bonen // I am made from ground beans ;; Veel mensen kunnen 's ochtends niet zonder mij // Many people can't do without me in the morning | Koffie//Coffee ; Thee//Tea ; Warme chocolade//Hot chocolate ; Sojamelk//Soy milk
+tf Ketchup werd vroeger als medicijn verkocht. // Ketchup was once sold as a medicine. | W
+tf Pinda's zijn eigenlijk noten. // Peanuts are actually nuts. | N
+tf Aardbeien zijn botanisch gezien geen bessen, bananen wel. // Botanically, strawberries are not berries but bananas are. | W
+tf Witte chocolade bevat cacaoboter. // White chocolate contains cocoa butter. | W
+tf Belgische frieten worden traditioneel één keer gebakken. // Belgian fries are traditionally fried only once. | N
+tf Honing in de piramides van Egypte was na duizenden jaren nog eetbaar. // Honey found in Egyptian tombs was still edible after thousands of years. | W
+tf Wortelen waren oorspronkelijk paars. // Carrots were originally purple. | W
+tf Een tomaat is een groente. // A tomato is a vegetable. | N
+
+@cat films
+@choice -
+rb ⭐⚔️ | Star Wars ; Star Trek ; Starship Troopers ; Stargate
+rb 🦈🌊 | Jaws ; Finding Nemo ; The Meg ; Deep Blue Sea
+rb 🧙‍♂️⚡👓 | Harry Potter ; The Lord of the Rings ; The Hobbit ; Merlin
+rb 🦖🏝️ | Jurassic Park ; King Kong ; Lost World ; Godzilla
+rb 👻🚫 | Ghostbusters ; Casper ; The Others ; Poltergeist
+rb 🏠👦🎄 | Home Alone ; The Grinch ; Elf ; The Polar Express
+rb 🦁👑 | The Lion King ; Madagascar ; Jungle Book ; Tarzan
+rb 🐀👨‍🍳 | Ratatouille ; Stuart Little ; Chicken Run ; Flushed Away
+rb 🎈🏠👴 | Up ; Coco ; Soul ; Luca
+ph Hollywood_Walk_of_Fame | Waar is dit? // Where is this? | Hollywood Walk of Fame ; Broadway ; Cannes ; Venetië//Venice
+ph Clapperboard | Hoe heet dit voorwerp? // What is this object called? | Klapbord//Clapperboard ; Regieboek//Script ; Filmrol//Film reel ; Lichtmeter//Light meter
+gs Hoeveel Star Wars-films verschenen in de 'Skywalker-saga' (episodes)? // How many films are in the Star Wars Skywalker saga (episodes)? | 9 | films//films
+gs Hoe lang duurt 'Titanic' (1997) in minuten? // How long is Titanic (1997) in minutes? | 195 | minuten//minutes
+gs In welk jaar kwam de eerste Toy Story-film uit? // In what year was the first Toy Story film released? | 1995 | jaar//year
+gs Hoeveel dwergen helpen Sneeuwwitje? // How many dwarfs help Snow White? | 7 | dwergen//dwarfs
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben groen en woon in een moeras // I am green and live in a swamp ;; Mijn beste vriend is een pratende ezel // My best friend is a talking donkey | Shrek ; Hulk ; Yoda ; Kermit
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben archeoloog // I am an archaeologist ;; Ik draag een hoed en een zweep en heb schrik van slangen // I wear a hat and a whip and I'm afraid of snakes | Indiana Jones ; Lara Croft ; Han Solo ; Zorro
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een cowboy-speelgoedpop // I am a cowboy toy ;; Mijn rivaal en vriend is een ruimtevaarder // My rival and friend is a space ranger | Woody ; Buzz Lightyear ; Jessie ; Sheriff Callie
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een sneeuwkoningin // I am a snow queen ;; Ik zing 'Let It Go' // I sing 'Let It Go' | Elsa ; Anna ; Olaf ; Rapunzel
+tf In 'Home Alone' is Kevin acht jaar oud. // In Home Alone, Kevin is eight years old. | W
+tf De haai in 'Jaws' werd tijdens de opnames vaak 'Bruce' genoemd. // The shark in Jaws was nicknamed Bruce during filming. | W
+tf Mickey Mouse werd oorspronkelijk Mortimer Mouse genoemd. // Mickey Mouse was originally going to be called Mortimer Mouse. | W
+tf 'Frozen' is gebaseerd op een sprookje van de gebroeders Grimm. // Frozen is based on a fairy tale by the Brothers Grimm. | N
+tf De eerste James Bond-film was 'Goldfinger'. // The first James Bond film was Goldfinger. | N
+tf In 'The Wizard of Oz' zijn de schoentjes van Dorothy in het boek zilver. // In the Wizard of Oz book, Dorothy's shoes are silver. | W
+
+@cat games
+@choice -
+rb 🍄👨‍🔧 | Super Mario ; Luigi's Mansion ; Wario ; Toad
+rb 🟨⚫👻 | Pac-Man ; Tetris ; Space Invaders ; Frogger
+rb ⛏️🧱 | Minecraft ; Roblox ; Terraria ; Lego
+rb 🚗🏁🍌 | Mario Kart ; Need for Speed ; Gran Turismo ; Forza
+rb 🎯🏹 | Darts ; Boogschieten//Archery ; Bowling ; Golf
+rb ♟️👑 | Schaken//Chess ; Dammen//Draughts ; Monopoly ; Risk
+rb 🧱🧱⬇️ | Tetris ; Minecraft ; Jenga ; Lego
+ph Chessboard | Bij welk spel hoort dit bord? // Which game uses this board? | Schaken//Chess ; Backgammon ; Go ; Ganzenbord//Game of the Goose
+ph Joystick | Wat is dit? // What is this? | Joystick ; Muis//Mouse ; Stuur//Steering wheel ; Gamepad
+gs In welk jaar verscheen de eerste Pokémon-game in Japan? // In what year was the first Pokémon game released in Japan? | 1996 | jaar//year
+gs Hoeveel velden heeft een schaakbord? // How many squares does a chessboard have? | 64 | velden//squares
+gs In welk jaar kwam Minecraft officieel uit (versie 1.0)? // In what year was Minecraft officially released (version 1.0)? | 2011 | jaar//year
+gs Hoeveel Pokémon zaten er in de allereerste Pokédex? // How many Pokémon were in the very first Pokédex? | 151 | Pokémon//Pokémon
+gs Hoeveel stenen heeft elke speler bij het begin van een partij dammen (10x10)? // How many pieces does each player start with in international draughts? | 20 | stenen//pieces
+wb Ik ben een gamepersonage // I am a game character ;; Ik ben een blauwe egel // I am a blue hedgehog ;; Ik ben supersnel en verzamel gouden ringen // I am super fast and collect gold rings | Sonic ; Mario ; Crash Bandicoot ; Spyro
+wb Ik ben een Pokémon // I am a Pokémon ;; Ik ben geel // I am yellow ;; Ik ben de beste vriend van Ash // I am Ash's best friend | Pikachu ; Psyduck ; Raichu ; Jigglypuff
+wb Ik ben een bordspel // I am a board game ;; Je koopt straten en bouwt huizen en hotels // You buy streets and build houses and hotels ;; Je kunt in de gevangenis belanden // You can end up in jail | Monopoly ; Cluedo ; Risk ; Ganzenbord//Game of the Goose
+tf Mario heette oorspronkelijk 'Jumpman'. // Mario was originally called Jumpman. | W
+tf Tetris werd uitgevonden in Japan. // Tetris was invented in Japan. | N
+tf De Nintendo Switch kwam uit in 2017. // The Nintendo Switch was released in 2017. | W
+tf In schaken kan een pion nooit een koningin worden. // In chess a pawn can never become a queen. | N
+tf Pikachu is een elektrische Pokémon. // Pikachu is an Electric-type Pokémon. | W
+tf Monopoly werd oorspronkelijk bedacht om te tonen hoe oneerlijk grondbezit kan zijn. // Monopoly was originally designed to show how unfair land ownership can be. | W
+
+@cat geschiedenis
+@choice -
+rb 🏰⚔️🐉 | Middeleeuwen//Middle Ages ; Romeinen//Romans ; Vikingen//Vikings ; Renaissance
+rb 🔺🐫☀️ | Oude Egypte//Ancient Egypt ; Mesopotamië//Mesopotamia ; Perzië//Persia ; Petra
+rb 🛡️⚔️🛶 | Vikingen//Vikings ; Ridders//Knights ; Piraten//Pirates ; Romeinen//Romans
+rb 🧱🇩🇪💥 | Val van de Berlijnse Muur//Fall of the Berlin Wall ; Chinese Muur//Great Wall ; Hadrianusmuur//Hadrian's Wall ; Klaagmuur//Western Wall
+rb 🏛️🦅 | Romeinse Rijk//Roman Empire ; Oude Griekenland//Ancient Greece ; Byzantium ; Napoleon
+rb 🚀🌕👣 | Maanlanding//Moon landing ; Spoetnik//Sputnik ; Space Shuttle ; Mars-missie//Mars mission
+ph Great_Wall_of_China | Wat is dit? // What is this? | Chinese Muur//Great Wall of China ; Hadrianusmuur//Hadrian's Wall ; Muur van Berlijn//Berlin Wall ; Muren van Constantinopel//Walls of Constantinople
+ph Terracotta_Army | Wat is dit? // What is this? | Terracottaleger//Terracotta Army ; Boeddha's van Bamiyan//Buddhas of Bamiyan ; Moai van Paaseiland//Easter Island Moai ; Grafbeelden van Egypte//Egyptian tomb statues
+ph Parthenon | Welk gebouw is dit? // Which building is this? | Parthenon ; Pantheon ; Tempel van Zeus//Temple of Zeus ; Erechtheion
+ph Petra | Welke historische plek is dit? // Which historic site is this? | Petra ; Machu Picchu ; Angkor Wat ; Luxor
+gs In welk jaar ontdekte Columbus Amerika? // In what year did Columbus reach America? | 1492 | jaar//year
+gs In welk jaar eindigde de Tweede Wereldoorlog? // In what year did World War II end? | 1945 | jaar//year
+gs In welk jaar werd België onafhankelijk? // In what year did Belgium become independent? | 1830 | jaar//year
+gs Hoeveel jaar regeerde koningin Elizabeth II? // How many years did Queen Elizabeth II reign? | 70 | jaar//years
+gs In welk jaar zette Neil Armstrong voet op de maan? // In what year did Neil Armstrong walk on the Moon? | 1969 | jaar//year
+gs Hoe oud werd Toetanchamon ongeveer? // About how old was Tutankhamun when he died? | 19 | jaar//years
+wb Ik ben een historisch figuur // I am a historical figure ;; Ik was een Franse keizer // I was a French emperor ;; Ik verloor mijn laatste slag in België, bij Waterloo // I lost my last battle in Belgium, at Waterloo | Napoleon ; Lodewijk XIV//Louis XIV ; Karel de Grote//Charlemagne ; Wellington
+wb Ik ben een historisch figuur // I am a historical figure ;; Ik was een Egyptische koningin // I was an Egyptian queen ;; Ik had een relatie met Julius Caesar en Marcus Antonius // I had relationships with Julius Caesar and Mark Antony | Cleopatra ; Nefertiti ; Hatsjepsoet//Hatshepsut ; Isis
+wb Ik ben een bouwwerk // I am a structure ;; Ik sta in Parijs // I stand in Paris ;; Ik werd gebouwd voor de Wereldtentoonstelling van 1889 // I was built for the 1889 World's Fair | Eiffeltoren//Eiffel Tower ; Arc de Triomphe ; Notre-Dame ; Louvre
+tf Napoleon was eigenlijk niet bijzonder klein voor zijn tijd. // Napoleon was not actually especially short for his time. | W
+tf De Vikingen droegen helmen met hoorns. // The Vikings wore horned helmets. | N
+tf Cleopatra leefde dichter bij de uitvinding van de iPhone dan bij de bouw van de piramide van Cheops. // Cleopatra lived closer to the invention of the iPhone than to the building of the Great Pyramid. | W
+tf De Honderdjarige Oorlog duurde precies honderd jaar. // The Hundred Years' War lasted exactly one hundred years. | N
+tf Brussel werd pas in 1830 de hoofdstad van België, bij de onafhankelijkheid. // Brussels became the capital of Belgium in 1830, at independence. | W
+
+@cat landen
+@choice -
+rb 🗼🥐 | Frankrijk//France ; Italië//Italy ; België//Belgium ; Zwitserland//Switzerland
+rb 🌷🚲🧀 | Nederland//Netherlands ; Denemarken//Denmark ; België//Belgium ; Zwitserland//Switzerland
+rb 🦘🏄 | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Hawaï//Hawaii
+rb 🍣🗻🌸 | Japan ; China ; Zuid-Korea//South Korea ; Vietnam
+rb 🐘🛺🍛 | India ; Thailand ; Sri Lanka ; Nepal
+rb 🍫🍺🍟 | België//Belgium ; Duitsland//Germany ; Nederland//Netherlands ; Zwitserland//Switzerland
+rb 🐪🔺 | Egypte//Egypt ; Marokko//Morocco ; Saudi-Arabië//Saudi Arabia ; Jordanië//Jordan
+rb 🗽🍔 | Verenigde Staten//United States ; Canada ; Mexico ; Engeland//England
+rb 🍁🏒 | Canada ; Zweden//Sweden ; Finland ; Rusland//Russia
+rb ⚽🌴🎉 | Brazilië//Brazil ; Argentinië//Argentina ; Spanje//Spain ; Portugal
+ph Eiffel_Tower | In welke stad staat dit? // In which city is this? | Parijs//Paris ; Lyon ; Brussel//Brussels ; Las Vegas
+ph Big_Ben | In welke stad staat dit? // In which city is this? | Londen//London ; Dublin ; Edinburgh ; Manchester
+ph Statue_of_Liberty | In welke stad staat dit beeld? // In which city is this statue? | New York ; Washington ; Parijs//Paris ; Boston
+ph Neuschwanstein_Castle | In welk land staat dit kasteel? // In which country is this castle? | Duitsland//Germany ; Oostenrijk//Austria ; Zwitserland//Switzerland ; Frankrijk//France
+ph Kinderdijk | In welk land is deze foto genomen? // In which country was this photo taken? | Nederland//Netherlands ; België//Belgium ; Denemarken//Denmark ; Duitsland//Germany
+ph Grand_Palace | In welke stad staat dit paleis? // In which city is this palace? | Bangkok ; Phnom Penh ; Hanoi ; Kuala Lumpur
+ph Burj_Khalifa | In welke stad staat dit gebouw? // In which city is this building? | Dubai ; Abu Dhabi ; Doha ; Riyad//Riyadh
+ph Grand_Canyon | In welk land ligt dit? // In which country is this? | Verenigde Staten//United States ; Mexico ; Australië//Australia ; Canada
+ph Matterhorn | Welke berg is dit? // Which mountain is this? | Matterhorn ; Mont Blanc ; Mount Everest ; Kilimanjaro
+gs Hoeveel inwoners telt België ongeveer (in miljoen)? // About how many people live in Belgium (in millions)? | 11.8 | miljoen//million
+gs Hoeveel landen zijn er lid van de Europese Unie (2026)? // How many countries are members of the European Union (2026)? | 27 | landen//countries
+gs Hoe lang is de Nijl ongeveer? // About how long is the Nile? | 6650 | km//km
+gs Hoeveel landen telt Afrika? // How many countries are there in Africa? | 54 | landen//countries
+gs Hoeveel tijdzones heeft Rusland? // How many time zones does Russia have? | 11 | tijdzones//time zones
+gs Hoe hoog is de Eiffeltoren (met antennes)? // How tall is the Eiffel Tower (with antennas)? | 330 | meter//metres
+gs Hoeveel provincies telt België? // How many provinces does Belgium have? | 10 | provincies//provinces
+gs Hoeveel sterren staan er op de vlag van de Europese Unie? // How many stars are on the flag of the European Union? | 12 | sterren//stars
+wb Ik ben een land // I am a country ;; Ik heb de vorm van een laars // I am shaped like a boot ;; Mijn hoofdstad is Rome // My capital is Rome | Italië//Italy ; Griekenland//Greece ; Spanje//Spain ; Portugal
+wb Ik ben een land // I am a country ;; Ik heb drie officiële talen // I have three official languages ;; Ik ben beroemd om chocolade, bier en frieten // I'm famous for chocolate, beer and fries | België//Belgium ; Zwitserland//Switzerland ; Luxemburg//Luxembourg ; Nederland//Netherlands
+wb Ik ben een stad // I am a city ;; Ik ben de hoofdstad van Thailand // I am the capital of Thailand ;; Mijn volledige naam is de langste plaatsnaam ter wereld // My full name is the world's longest place name | Bangkok ; Phuket ; Chiang Mai ; Pattaya
+tf Australië is breder dan de maan. // Australia is wider than the Moon. | W
+tf Canada heeft meer meren dan de rest van de wereld samen. // Canada has more lakes than the rest of the world combined. | W
+tf In België is stemmen verplicht. // Voting is compulsory in Belgium. | W
+tf Zwitserland heeft een eigen kust aan zee. // Switzerland has its own sea coast. | N
+tf Rusland grenst aan Noord-Korea. // Russia borders North Korea. | W
+tf Thailand is nooit gekoloniseerd door een Europees land. // Thailand was never colonised by a European country. | W
+tf IJsland heeft geen muggen. // Iceland has no mosquitoes. | W
+tf De hoofdstad van Australië is Sydney. // The capital of Australia is Sydney. | N
+
+@cat muziek
+@choice -
+rb 👑🎤 | Queen ; King Crimson ; Prince ; The Kinks
+rb 🐞🎸 | The Beatles ; Ladybug ; Scorpions ; The Byrds
+rb ❄️👸🎶 | Let It Go ; Frozen Heart ; Snowman ; Ice Ice Baby
+rb 💜☔ | Purple Rain ; Purple Haze ; Raindrops ; November Rain
+rb 🎹👨 | Piano Man ; Pianist//The Pianist ; Keyboard Cat ; Rocket Man
+rb 🏨🌵🦅 | Hotel California ; Desert Rose ; Eagle Eye ; Highway to Hell
+rb 🐯👁️ | Eye of the Tiger ; Tiger Feet ; Wildcat ; Cat's Eyes
+ph Saxophone | Welk instrument is dit? // Which instrument is this? | Saxofoon//Saxophone ; Klarinet//Clarinet ; Trompet//Trumpet ; Hobo//Oboe
+ph Harp | Welk instrument is dit? // Which instrument is this? | Harp ; Lier//Lyre ; Citer//Zither ; Luit//Lute
+ph Accordion | Welk instrument is dit? // Which instrument is this? | Accordeon//Accordion ; Bandoneon ; Harmonium ; Doedelzak//Bagpipes
+ph Didgeridoo | Welk instrument is dit? // Which instrument is this? | Didgeridoo ; Alpenhoorn//Alphorn ; Fagot//Bassoon ; Tuba
+ph Xylophone | Welk instrument is dit? // Which instrument is this? | Xylofoon//Xylophone ; Marimba ; Klokkenspel//Glockenspiel ; Vibrafoon//Vibraphone
+gs Hoeveel toetsen heeft een standaardpiano? // How many keys does a standard piano have? | 88 | toetsen//keys
+gs Hoeveel snaren heeft een gewone gitaar? // How many strings does a standard guitar have? | 6 | snaren//strings
+gs Hoeveel lijnen telt een notenbalk? // How many lines does a musical staff have? | 5 | lijnen//lines
+wb Ik ben een instrument // I am an instrument ;; Ik heb zwarte en witte toetsen // I have black and white keys ;; Ik sta vaak in een woonkamer of concertzaal // I often stand in a living room or concert hall | Piano ; Orgel//Organ ; Synthesizer ; Accordeon//Accordion
+wb Ik ben een band // I am a band ;; Ik kom uit Zweden // I come from Sweden ;; Ik won het Songfestival van 1974 met 'Waterloo' // I won Eurovision 1974 with Waterloo | ABBA ; Roxette ; Ace of Base ; Europe
+wb Ik ben een componist // I am a composer ;; Ik werd doof maar bleef componeren // I went deaf but kept composing ;; Ik schreef 'Für Elise' // I wrote Für Elise | Beethoven ; Mozart ; Bach ; Chopin
+tf Mozart componeerde al muziek toen hij vijf jaar was. // Mozart was already composing at the age of five. | W
+tf 'Happy Birthday' was tot 2016 auteursrechtelijk beschermd. // Happy Birthday was under copyright until 2016. | W
+tf Een cello is groter dan een contrabas. // A cello is bigger than a double bass. | N
+tf De saxofoon werd uitgevonden door een Belg, Adolphe Sax. // The saxophone was invented by a Belgian, Adolphe Sax. | W
+tf ABBA vertegenwoordigde Noorwegen op het Songfestival. // ABBA represented Norway at Eurovision. | N
+tf Freddie Mercury werd geboren op Zanzibar. // Freddie Mercury was born in Zanzibar. | W
+
+@cat ruimte
+@choice -
+rb ⭐🌊 | Sterrenzee//Sea of stars ; Zeester//Starfish ; Vallende ster//Shooting star ; Melkweg//Milky Way
+rb ☀️🕶️🌑 | Zonsverduistering//Solar eclipse ; Maansverduistering//Lunar eclipse ; Nieuwe maan//New moon ; Zonnevlek//Sunspot
+rb 🔴🪐 | Mars ; Jupiter ; Saturnus//Saturn ; Venus
+ph Jupiter | Welke planeet is dit? // Which planet is this? | Jupiter ; Saturnus//Saturn ; Mars ; Venus
+ph Mars | Welke planeet is dit? // Which planet is this? | Mars ; Venus ; Mercurius//Mercury ; Jupiter
+ph Andromeda_Galaxy | Wat is dit? // What is this? | Andromedanevel//Andromeda Galaxy ; Orionnevel//Orion Nebula ; Melkweg//Milky Way ; Krabnevel//Crab Nebula
+ph Space_Shuttle | Welk ruimtetuig is dit? // Which spacecraft is this? | Spaceshuttle//Space Shuttle ; Sojoez//Soyuz ; Apollo ; Falcon 9
+gs Hoeveel minuten doet het licht van de zon erover om de aarde te bereiken? // How many minutes does sunlight take to reach Earth? | 8 | minuten//minutes
+gs Hoeveel manen heeft Mars? // How many moons does Mars have? | 2 | manen//moons
+gs Hoeveel astronauten liepen er in totaal op de maan? // How many astronauts walked on the Moon in total? | 12 | astronauten//astronauts
+gs Hoe ver staat de maan gemiddeld van de aarde? // What is the average distance from the Earth to the Moon? | 384400 | km//km
+wb Ik ben een hemellichaam // I am a celestial body ;; Ik ben de grootste planeet // I am the largest planet ;; Ik heb een grote rode vlek // I have a great red spot | Jupiter ; Saturnus//Saturn ; Neptunus//Neptune ; De zon//The Sun
+wb Ik ben een astronaut // I am an astronaut ;; Ik was Belgisch // I was Belgian ;; Ik was in 1992 de eerste Belg in de ruimte // In 1992 I was the first Belgian in space | Dirk Frimout ; Frank De Winne ; André Kuipers ; Raffaele Moretti
+tf Op de maan hoor je geen geluid. // On the Moon you cannot hear sound. | W
+tf Op Venus duurt een dag langer dan een jaar. // On Venus a day lasts longer than a year. | W
+tf Er is een planeet waar het diamanten regent volgens wetenschappers: Neptunus. // Scientists believe it may rain diamonds on Neptune. | W
+
+@cat sport
+@choice -
+rb 🏓🏓 | Pingpong ; Tennis ; Badminton ; Padel
+rb ⛸️🏒 | IJshockey//Ice hockey ; Kunstschaatsen//Figure skating ; Curling ; Bandy
+rb 🚴🇫🇷💛 | Tour de France ; Giro d'Italia ; Vuelta ; Ronde van Vlaanderen//Tour of Flanders
+rb 🏎️🏁 | Formule 1//Formula 1 ; Rally ; Karting ; MotoGP
+rb 🥊💍 | Boksen//Boxing ; Worstelen//Wrestling ; Judo ; Karate
+ph Shuttlecock | Bij welke sport hoort dit? // Which sport uses this? | Badminton ; Tennis ; Squash ; Padel
+ph Curling | Welke sport is dit? // Which sport is this? | Curling ; Bowling ; IJshockey//Ice hockey ; Jeu de boules//Pétanque
+gs Hoe lang is een marathon in kilometer? // How long is a marathon in kilometres? | 42.195 | km//km
+gs Hoeveel spelers staan er per ploeg op het veld bij volleybal? // How many players per team are on court in volleyball? | 6 | spelers//players
+gs Hoeveel keer won Eddy Merckx de Tour de France? // How many times did Eddy Merckx win the Tour de France? | 5 | keer//times
+gs Hoeveel punten is de zwarte bal waard bij snooker? // How many points is the black ball worth in snooker? | 7 | punten//points
+gs Hoe hoog hangt een basketbalring (in cm)? // How high is a basketball hoop (in cm)? | 305 | cm//cm
+wb Ik ben een sporter // I am an athlete ;; Ik ben Belg // I am Belgian ;; Ik won vijf keer de Tour de France en heet 'De Kannibaal' // I won the Tour five times and am called 'The Cannibal' | Eddy Merckx ; Tom Boonen ; Remco Evenepoel ; Lucien Van Impe
+wb Ik ben een sport // I am a sport ;; Je speelt me met een racket // I'm played with a racket ;; Ik ben populair in België en speel je in een kooi met glazen wanden // I'm popular in Belgium and played in a glass-walled court | Padel ; Squash ; Badminton ; Tennis
+tf Golf werd ooit op de maan gespeeld. // Golf has been played on the Moon. | W
+tf Een voetbalmatch duurt officieel 80 minuten. // A football match officially lasts 80 minutes. | N
+tf Badminton is de snelste racketsport qua balsnelheid. // Badminton is the fastest racket sport in terms of shuttle speed. | W
+
+@cat voertuigen
+@choice -
+rb 🚂🌙 | Nachttrein//Night train ; Maantrein//Moon train ; Stoomtrein//Steam train ; Orient Express
+rb 🚁🏥 | Traumaheli//Air ambulance ; Ziekenwagen//Ambulance ; Helikopterplatform//Helipad ; Brandweer//Fire brigade
+rb 🚲🚲🚲 | Fietstocht//Bike ride ; Tandem ; Peloton ; Driewieler//Tricycle
+rb ✈️🛬 | Landing ; Opstijgen//Take-off ; Luchthaven//Airport ; Vlucht//Flight
+rb 🚤🌊 | Speedboot//Speedboat ; Zeilboot//Sailing boat ; Veerboot//Ferry ; Kano//Canoe
+ph Tuk-tuk | Hoe heet dit voertuig? // What is this vehicle called? | Tuktuk//Tuk-tuk ; Riksja//Rickshaw ; Scooter ; Golfkar//Golf cart
+ph Gondola | Hoe heet deze boot? // What is this boat called? | Gondel//Gondola ; Kano//Canoe ; Sampan ; Punter
+ph Citroën_2CV | Welke auto is dit? // Which car is this? | Citroën 2CV ; Renault 4 ; Volkswagen Kever//Volkswagen Beetle ; Fiat 500
+ph Vespa | Welk merk scooter is dit? // Which scooter brand is this? | Vespa ; Lambretta ; Honda ; Piaggio Ape
+gs Hoe snel reed de snelste trein ter wereld in een test (in km/u)? // What is the world speed record for a train (in km/h)? | 603 | km/u//km/h
+gs Hoeveel passagiers kan een Airbus A380 maximaal vervoeren? // What is the maximum passenger capacity of an Airbus A380? | 853 | passagiers//passengers
+gs In welk jaar werd de eerste Ford Model T gebouwd? // In what year was the first Ford Model T built? | 1908 | jaar//year
+gs Hoe lang is de Kanaaltunnel tussen Frankrijk en Engeland? // How long is the Channel Tunnel between France and England? | 50 | km//km
+wb Ik ben een voertuig // I am a vehicle ;; Ik heb geen wielen maar rupsbanden // I have no wheels but tracks ;; Ik word gebruikt door het leger // I am used by the army | Tank ; Bulldozer ; Sneeuwscooter//Snowmobile ; Graafmachine//Excavator
+wb Ik ben een schip // I am a ship ;; Ik was 'onzinkbaar' // I was 'unsinkable' ;; Ik zonk in 1912 na een botsing met een ijsberg // I sank in 1912 after hitting an iceberg | Titanic ; Lusitania ; Britannic ; Queen Mary
+wb Ik ben een voertuig // I am a vehicle ;; Ik rijd op rails in de stad // I run on rails in the city ;; In Antwerpen en Gent zie je mij overal // You see me everywhere in Antwerp and Ghent | Tram ; Metro ; Trein//Train ; Kabelbaan//Cable car
+tf De eerste auto's hadden een stuurwiel. // The very first cars had a steering wheel. | N
+tf Een Boeing 747 heeft ongeveer 6 miljoen onderdelen. // A Boeing 747 has about 6 million parts. | W
+tf De Vespa werd ontworpen door een vliegtuigbouwer. // The Vespa was designed by an aircraft engineer. | W
+tf Een fiets is efficiënter dan lopen qua energieverbruik per kilometer. // Cycling is more energy-efficient per kilometre than walking. | W
+
+@cat wetenschap
+@choice -
+rb 💡🧠 | Idee//Idea ; Brainstorm ; Genie//Genius ; Lamp
+rb 🔬🦠 | Microscoop//Microscope ; Bacterie//Bacterium ; Vaccin//Vaccine ; Laboratorium//Laboratory
+rb 🧲🧭 | Magnetisme//Magnetism ; Navigatie//Navigation ; Kompasnaald//Compass needle ; Noordpool//North Pole
+rb 🌋💥 | Vulkaanuitbarsting//Volcanic eruption ; Aardbeving//Earthquake ; Meteoriet//Meteorite ; Explosie//Explosion
+rb 🧬👯 | DNA-kloon//Clone ; Tweeling//Twins ; Genen//Genes ; Spiegelbeeld//Mirror image
+ph Tesla_coil | Wat is dit? // What is this? | Teslaspoel//Tesla coil ; Van de Graaff-generator//Van de Graaff generator ; Transformator//Transformer ; Bliksemafleider//Lightning rod
+gs Hoeveel botten heeft een volwassen mens? // How many bones does an adult human have? | 206 | botten//bones
+gs Bij hoeveel graden Celsius bevriest water? // At what temperature does water freeze? | 0 | °C//°C
+gs Hoeveel elementen telt het periodiek systeem (2026)? // How many elements are in the periodic table (2026)? | 118 | elementen//elements
+gs Hoeveel liter bloed heeft een volwassen mens ongeveer? // About how many litres of blood does an adult have? | 5 | liter//litres
+gs Hoeveel hartslagen per minuut heeft een volwassene in rust gemiddeld? // What is an average resting heart rate for adults (beats per minute)? | 70 | slagen//beats
+wb Ik ben een wetenschapper // I am a scientist ;; Ik won twee Nobelprijzen // I won two Nobel Prizes ;; Ik onderzocht radioactiviteit // I researched radioactivity | Marie Curie ; Albert Einstein ; Isaac Newton ; Rosalind Franklin
+wb Ik ben een element // I am an element ;; Ik ben een vloeibaar metaal bij kamertemperatuur // I am a liquid metal at room temperature ;; Vroeger zat ik in thermometers // I used to be in thermometers | Kwik//Mercury ; Lood//Lead ; Zilver//Silver ; Tin
+wb Ik ben een uitvinding // I am an invention ;; Ik werd in 1876 gepatenteerd door Graham Bell // I was patented by Graham Bell in 1876 ;; Je kunt mij gebruiken om met iemand ver weg te praten // You use me to talk to someone far away | Telefoon//Telephone ; Radio ; Telegraaf//Telegraph ; Televisie//Television
+tf Bliksem slaat nooit twee keer op dezelfde plek in. // Lightning never strikes the same place twice. | N
+tf Een mens deelt ongeveer 60% van zijn DNA met een banaan. // Humans share about 60% of their DNA with a banana. | W
+tf Glas is eigenlijk een heel trage vloeistof. // Glass is actually a very slow-moving liquid. | N
+tf Heet water bevriest soms sneller dan koud water. // Hot water can sometimes freeze faster than cold water. | W

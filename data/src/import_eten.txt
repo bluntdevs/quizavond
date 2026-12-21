@@ -1,0 +1,123 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat eten
+@choice -
+tf Escargots zijn gekookte kikkers. // Escargot is a dish of cooked frogs. | N
+tf Haggis is het nationale gerecht van Schotland. // Haggis is the national dish of Scotland. | W
+tf Cafeïnevrije koffie bevat helemaal geen cafeïne. // Decaffeinated coffee contains no caffeine. | N
+tf Paella is een typisch gerecht uit de regio Valencia. // Paella is an example of typical Valencian food. | W
+mc Hoe zeg je 'appel' in het Spaans? // How do you say 'apple' in Spanish? | manzana ; apio ; arroz ; uva
+mc Welk vlees gebruik je voor een chateaubriand? // What type of meat is used in Chateaubriand? | rundvlees//beef ; lamsvlees//lamb ; varkensvlees//pork ; hertenvlees//venison
+mc Hoe heet de vrucht van de koffieplant? // What is the fruit of the coffee plant called? | Koffiebes (kers)//Cherry ; Boon//Bean ; Kraal//Bead ; Kruidnagel//Clove
+mc Wat voor voedsel is pancetta? // What type of food is Pancetta? | spek//bacon ; worst//sausage ; melk//milk ; klein pepertje//small pepper
+mc In welk land ontstond het moderne restaurant? // Where did the modern-day restaurant come from? | Frankrijk//France ; Engeland//England ; Italië//Italy ; Duitsland//Germany
+tf Het oudste bewaarde recept voor een drank is een recept voor bier. // The oldest known recipe for a beverage still in existence is a recipe for beer. | W
+mc Wat voor kaas is gruyère? // What texture does Gruyère cheese have? | Harde kaas//Hard ; Halfharde kaas//Semi-hard ; Romige kaas//Creamy ; Zachte kaas//Soft
+mc In welk land werd de Caesarsalade bedacht? // In what country was the Caesar salad invented? | Mexico ; Griekenland//Greece ; Spanje//Spain ; Italië//Italy
+mc Uit welk land komt raclettekaas? // In what country did Raclette cheese originate? | Zwitserland//Switzerland ; Spanje//Spain ; Italië//Italy ; Frankrijk//France
+mc Welk voedingsmiddel bederft nooit? // Which is the only food that never spoils? | Honing//Honey ; Aardappelen//Potatoes ; Pasta ; Pindakaas//Peanut butter
+mc Wat betekent de naam 'mozzarella' oorspronkelijk? // What does the name mozzarella originally refer to? | Afsnijden//To cut ; Zuigen//To suck ; Kussen//To kiss ; Melken//To milk
+mc Uit welk land komt cheddarkaas? // In what country did the Cheddar cheese originate? | Engeland//England ; Zweden//Sweden ; Schotland//Scotland ; Frankrijk//France
+mc Uit welk land komt goulash? // What country did the Goulash soup originally come from? | Hongarije//Hungary ; Duitsland//Germany ; India ; Rusland//Russia
+mc Wat is surströmming, een beruchte Zweedse lekkernij? // What is surströmming, an infamous Swedish delicacy? | Vis//Fish ; Salade//Salad ; Soep//Soup ; Dessert
+mc Wat voor kaas is Parmigiano-Reggiano (parmezaan)? // What texture does Parmigiano-Reggiano have? | Harde kaas//Hard ; Romige kaas//Creamy ; Halfharde kaas//Semi-hard ; Zachte kaas//Soft
+mc Uit welk land komt de kersttaart 'stol'? // The Christmas fruit bread stollen comes from which country? | Duitsland//Germany ; Frankrijk//France ; Japan ; Portugal
+mc Wat is het hoofdingrediënt van de Zwitserse rösti? // What is the main ingredient of Swiss rösti? | Aardappelen//Potatoes ; Kaas//Cheese ; Kool//Cabbage ; Vis//Fish
+mc Wat is het hoofdingrediënt van de Spaanse paella? // What is the main ingredient of the traditional Spanish dish paella? | Rijst//Rice ; Linzen//Lentils ; Deeg//Dough ; Aardappelen//Potatoes
+mc Wat is 'Bombay duck', ondanks de naam, eigenlijk? // What is Bombay duck, despite its name, actually made from? | Vis//Fish ; Kip//Chicken ; Varkensvlees//Pork ; Rundvlees//Beef
+mc Hoe heet de wetenschap die alles rond wijn en wijnmaken bestudeert? // What science studies all aspects of wine and wine making? | oenologie//oenology ; oölogie//oology ; etiologie//aetiology ; oenofilie//oenophilia
+mc Van welk vlees wordt het Duitse gerecht Hasenpfeffer gemaakt? // What meat is the German dish Hasenpfeffer made from? | Haas of konijn//Hare or rabbit ; Everzwijn//Wild boar ; Gans//Goose ; Hert//Deer
+mc Welke lekkernij kunnen varkens heel goed ruiken? // Pigs are famous for sniffing out which food? | Truffels//Truffles ; Aardappelen//Potatoes ; Pinda's//Peanuts ; Wortelen//Carrots
+mc Welke frisdrank maakte reclame met de slogan 'It's the real thing'? // Which soft drink was advertised with the slogan 'It's the real thing'? | Coca-Cola ; Sprite ; AW Root Beer ; 7 Up
+mc Wat betekent de naam 'saffraan', die uit het Arabisch komt? // What does the name saffron, of Arabic origin, mean? | Geel//Yellow ; Gif//Poison ; Geur//Aroma ; Rood//Red
+mc Uit welk land komt stiltonkaas? // Stilton is a cheese which originated in which country? | Engeland//England ; Frankrijk//France ; Nederland//The Netherlands ; Zwitserland//Switzerland
+mc In welk land wordt retsina, de 'wijn van de goden', gemaakt? // Retsina, sometimes referred to as the wine of the Gods, is produced in which country? | Griekenland//Greece ; Duitsland//Germany ; Frankrijk//France ; Italië//Italy
+mc In welk land wordt per inwoner het meeste bier gedronken? // Which country drinks the most beer per person? | Tsjechië//The Czech Republic ; Ierland//Ireland ; Verenigd Koninkrijk//The UK ; Duitsland//Germany
+mc Welk vlees hoort bij een klassiek Iers ontbijt? // What meat does a proper Irish breakfast usually include? | Varkensvlees//Pork ; Er zit geen vlees in//It does not include meat ; Rundvlees//Beef ; Kip//Chicken
+mc Wat is ceviche, een traditioneel Peruaans gerecht? // What is ceviche, a traditional Peruvian dish? | Rauwe vis of zeevruchten in citrussap//Raw fish or seafood in citrus juice ; Een dessert//A dessert ; Een soep//A soup ; Geroosterd varkensvlees//Roasted pork
+mc Welke groente is het hoofdingrediënt van de Spaanse koude soep gazpacho? // What vegetable is the main ingredient of the traditional Spanish soup Gazpacho? | Tomaat//Tomato ; Kool//Cabbage ; Aardappel//Potato ; Rode paprika//Red pepper
+mc In welk land werd muesli rond 1900 uitgevonden? // The popular breakfast cereal dish muesli was invented in 1900 in which country? | Zwitserland//Switzerland ; Zweden//Sweden ; Ierland//Ireland ; Turkije//Turkey
+mc Zopf is een Zwitsers zondagsbrood. Wat betekent de naam? // Zopf is a Swiss Sunday bread. What does its name mean? | Vlecht//Braid ; Water ; Schoen//Shoe ; Zonsopgang//Sunrise
+mc Aan welke vitamine zijn rozenbottels heel rijk? // Rose hips are rich in which vitamine? | Vitamine C//Vitamin C ; Vitamine A//Vitamin A ; Vitamine D//Vitamin D ; Vitamine B5//Vitamin B5
+mc Wat voor soep is minestrone? // What kind of soup is minestrone? | Groentesoep//Vegetable soup ; Koude soep//Cold soup ; Vissoep//Fish soup ; Lamssoep//Lamb soup
+mc De Franse naam van de paardenbloem ('dent-de-lion') betekent letterlijk ...? // The French name of the dandelion (dent-de-lion) literally means what? | Leeuwentand//Lion's tooth ; Leeuwenkop//Lion's head ; Leeuwenmanen//Lion's mane ; Leeuwenhart//Lion's heart
+mc Hoe noem je een opgeleide wijnkenner die in een restaurant de wijn adviseert? // What do you call a trained wine professional in a restaurant? | sommelier ; cuvee ; salmanazar ; negociant
+mc Hoe heet de drank die bestaat uit half bier, half limonade? // What is the name of an alcoholic beverage consisting of equal parts of lager beer and lemonade? | radler ; mazout ; spavola ; russ
+mc Welke frisdrank werd oorspronkelijk verkocht als 'hersentonicum en intellectuele drank'? // Which soft drink was first sold as an 'esteemed brain tonic and intellectual beverage'? | Coca-Cola ; Tab ; Dr Pepper ; Sprite
+mc Welke sterke drank wordt gemaakt met onder meer het bittere kruid alsem? // What alcoholic beverage is produced from herbs including the bitter herb commonly known as wormwood? | Absint//Absinthe ; Whisky//Whiskey ; Rum ; Gin
+mc Wat voor kaas is gorgonzola? // What type of cheese is the Gorgonzola cheese? | Blauwschimmelkaas//Blue cheese ; Witte kaas//White cheese ; Gele kaas//Yellow cheese ; Roomkaas//Cream cheese
+mc Welke groente gebruik je voor de Arabische dip baba ghanoush? // What vegetable is used for the preparation of the traditional Arab dish called Baba ghanoush? | Aubergine ; Aardappel//Potato ; Wortel//Carrot ; Tomaat//Tomato
+mc In welk deel van een appel zitten giftige stoffen die blauwzuur kunnen vormen? // Which part of an apple contains compounds that can release cyanide? | De pitten//The seeds ; De bloesem//The blossom ; De schil//The skin ; De bladeren//The leaves
+mc Wat is bouillabaisse, een traditioneel Frans gerecht? // What is bouillabaisse, a traditional French dish? | Vissoep//Fish soup ; Een geroosterd varken//A whole roasted pig ; Hanenstoofpot//Rooster stew ; Een dessert//A dessert
+mc Hoe noemden de Azteken en Maya's de drank die ze van cacaobonen maakten? // What was the name that Aztecs and Mayas gave to the drink they produced from cocoa beans? | Xocoatl ; Gianduja ; Theobroma ; Carraque
+mc Welke kleur heeft de Oekraïense soep borsjt? // What colour is the Ukrainian soup borscht? | Dieprood//Deep red ; Felgeel//Bright yellow ; Donkergroen//Deep green ; Felblauw//Intense blue
+mc Van welk dier maak je de Duitse kersttraditie Weihnachtsgans? // Which animal is used for the German Christmas dish Weihnachtsgans? | Gans//Goose ; Speenvarken//Suckling pig ; Konijn//Rabbit ; Lam//Lamb
+mc Wat voor kaas is roquefort? // What type of cheese is the Roquefort, also called Rochefort? | Blauwschimmelkaas//Blue cheese ; Gele kaas//Yellow cheese ; Roze kaas//Pink cheese ; Roomkaas//Cream cheese
+mc Hoe lang moet je een ei koken voor een hardgekookt ei? // How long do you boil an egg to get it hard-boiled? | 10 à 11 minuten//10-11 minutes ; 5 à 6 minuten//5-6 minutes ; 30 minuten//30 minutes ; 1 uur//1 hour
+mc Waarmee laat je een Frans stokbrood rijzen? // What makes a French baguette rise? | Gist//Yeast ; Niets//Nothing ; Bakpoeder//Baking powder ; Zuiveringszout//Baking soda
+mc Wat betekent het woord 'hummus' in het Arabisch? // What does the word hummus mean in Arabic? | Kikkererwten//Chickpeas ; Aarde//Soil ; Boter//Butter ; Eten//Food
+mc Waarvan wordt de rode kleurstof karmijn (E120) gemaakt? // What is the red food colouring carmine (E120) made from? | Een soort insect//A kind of insect ; Kikkers//Frogs ; Rode biet//Beetroot ; Rode wijn//Red wine
+mc Welk kruid, een van de Franse 'fines herbes', heet in het Engels ook 'tarragon'? // Which herb, one of the French fines herbes, belongs to the wormwood family? | Dragon//Tarragon ; Rucola//Rocket ; Sumak//Sumac ; Mosterd//Mustard
+mc Welke Libanese salade maak je met peterselie, bulgur, munt, tomaat en lente-ui? // This salad, which originated in Lebanon, is made from parsley, bulgur, mint, tomatoes, spring onions? | Tabouleh//Tabbouleh ; Curtido ; Cobb salad ; Urnebes
+mc Welke knolgroente werd bij het Keltische Halloween uitgehold en voor het raam gezet om boze geesten af te weren? // What root vegetable was carved and placed in windows to ward off evil spirits in traditional Celtic Halloween festivals? | Raap//Turnip ; Aardappel//Potato ; Kool//Cabbage ; Meloen//Melon
+mc Hoe wordt het vlees voor de Zuid-Afrikaanse biltong bewerkt? // How is meat processed to make South African biltong? | Gezouten en gedroogd//Cured and dried ; Gefrituurd//Deep-fried ; Geroosterd//Roasted ; Gekookt//Boiled
+mc Met welke schaal meet je hoe heet een chilipeper is? // What is the measure for hotness of a chili pepper? | Scovilleschaal//Scoville scale ; Piquant-schaal//Piquant scale ; Hittefactor-index//Heat Factor Index ; Scottsdaleschaal//Scottsdale scale
+mc Wat betekent het Franse woord 'ganache' (een mengsel van room en chocolade) letterlijk? // What does the French word ganache literally mean? | Domoor//Fool ; Bloem//Flower ; Chocolade//Chocolate ; Room//Cream
+mc Welk Mexicaans gerecht is gekruid vlees in maïsdeeg, verpakt in maïsbladeren en gestoomd? // What Mexican dish is made with ground seasoned meat, packed in cornmeal dough, wrapped in corn husks and then steamed? | Tamale ; Quesadilla ; Enchilada ; Taco
+mc Wat betekent 'ropa vieja', de naam van een populair Cubaans gerecht? // What is the meaning of the phrase Ropa vieja, which denotes a traditional dish very popular in Cuba? | Oude kleren//Old clothes ; Oude vrouw//Old woman ; Drachtig schaap//Pregnant sheep ; Nieuwe sokken//New socks
+mc Met welke uitdrukking verwijst men naar bier, omwille van zijn voedingswaarde? // What common expression is used to refer to beer to point out its excellent nutritional properties? | Vloeibaar brood//Liquid bread ; Eten in een glas//Food in a mug ; Gouden elixir//Golden elixir ; Bruisende thee//Fizzy tea
+mc Hoe heet het proces waarbij het melkvet gelijkmatig door de melk wordt verdeeld? // Which term refers to the process of dispersing milk fat throughout the milk? | Homogeniseren//Homogenisation ; Pasteuriseren//Pasteurisation ; Verrijken//Fortification ; UHT-behandeling//Ultra-pasteurisation
+mc Wat zijn de hoofdingrediënten van het Engelse gerecht 'bubble and squeak'? // What are the main ingredients of the traditional English dish Bubble and Squeak? | Aardappel en kool//Potato and cabbage ; Vis en friet//Fish and chips ; Worst en kool//Sausage and cabbage ; Spek en eieren//Bacon and eggs
+mc Van welk bedrijf is de frisdrank Fanta? // Which company makes Fanta? | Coca-Cola ; Royal Crown (RC) ; Onafhankelijk//Independent ; Pepsi
+mc Wat is de populairste traditionele drank in Marokko? // What is the most popular traditional drink in Morocco? | Groene muntthee//Green mint tea ; Cacao met honing//Cocoa with honey ; Zwarte koffie met suiker//Black coffee with sugar ; Melk met muntblaadjes//Milk with mint leaves
+@choice aziatisch
+tf Rijst is het hoofdingrediënt van sushi. // Rice is the main ingredient of sushi. | W
+tf De hete pepers in de Thaise keuken komen oorspronkelijk uit Thailand. // The hot peppers used to spice Thai food are native to Thailand. | N
+tf Sushi wordt altijd gemaakt met rauwe vis. // The traditional Japanese dish, sushi, is always made with raw fish. | N
+mc Wat is de nationale vrucht van India? // What is the national fruit of India? | mango ; sinaasappel//orange ; jackfruit//jack fruit ; appel//apple
+mc Sushi wordt soms in nori gerold. Wat is nori? // Sometimes sushi is served rolled in nori. What is nori? | zeewier//seaweed ; vlees//meat ; paddenstoel//mushroom ; rijst//rice
+mc In welk Aziatisch land werd het zoete broodje melonpan uitgevonden? // In what Asian country was the Melonpan bread variety invented? | Japan ; India ; Vietnam ; China
+mc In welk Aziatisch land ontstond de salade gado-gado? // In what Asian country did the Gado-gado salad originate? | Indonesië//Indonesia ; India ; China ; Thailand
+mc In welk Aziatisch land ontstond misosoep? // In what Asian country did the recipe for the Miso soup originate? | Japan ; India ; China ; Thailand
+mc Waarnaar is de pikante Thaise saus sriracha genoemd? // What is the Thai hot sauce sriracha named after? | Een stad//A town ; Een godin//A goddess ; Een kruid//A herb ; Een dans//A dance
+mc Welk vlees gebruik je voor het Chinese gerecht char siu? // What type of meat is used for the preparation of the Chinese meal called Char siu? | Varkensvlees//Pork ; Eend//Duck ; Vis//Fish ; Kip//Chicken
+mc Welke onrijpe vrucht gebruik je voor de pikante Thaise salade som tam? // What unripened fruit is used for the preparation of the spicy Thai salad Som tam? | Papaja//Papaya ; Banaan//Banana ; Mango ; Lychee
+mc 'American fried rice' is eigenlijk niet Amerikaans. Waar werd het bedacht? // The dish called American fried rice is not in fact American. Where was it created? | Thailand ; China ; Italië//Italy ; Frankrijk//France
+mc Welk vlees zit traditioneel in de Vietnamese soep pho? // What kind of meat is traditionally used for the preparation of the Vietnamese soup called Pho? | Rundvlees//Beef ; Konijn//Rabbit ; Varkensvlees//Pork ; Slang//Snake
+mc Wat is balut, een bijzondere lekkernij uit Zuidoost-Azië? // What is balut, an unusual Southeast Asian delicacy? | Een bevrucht eendenei//A fertilised duck egg ; Rattenvlees//Rat meat ; Varkenshersenen//Pig's brain ; Viskoppen//Fish heads
+mc Hoe heet de Zuid-Indiase pannenkoek van rijst en linzen? // What is the name of the traditional South Indian crepe made from rice and black lentils and eaten for breakfast or dinner? | Dosa ; Dahi ; Moreshi ; Keifferi
+mc Onder welke Engelse naam ken je het Indiase gerecht murgh makhani? // What is the English name commonly used to refer to the popular Indian dish Murgh Makhani? | Butter chicken ; The fat duck ; The tired monk ; Sleepy fish
+mc Wat voor thee is Chinese 'gunpowder'-thee? // What type of tea is the Chinese Gunpowder tea produced in Zhejiang Province of China? | Groene thee//Green tea ; Zwarte thee//Black tea ; Eigenlijk cacao//It is actually cocoa ; Eigenlijk koffie//It is actually coffee
+mc Wat betekent 'sado' of 'chado', de Japanse theeceremonie, letterlijk? // What is the literal meaning of the phrase sado or chado, which refers to the traditional Japanese tea ceremony? | De weg van de thee//The way of tea ; Water en blaadjes//Water and leaves ; Het vloeibare medicijn//The liquid cure ; De hemel in een kopje//Heaven in a cup
+@choice zoet
+tf De sachertaart is een chocoladetaart die in Wenen werd uitgevonden. // Sachertorte is a chocolate cake invented in Vienna, Austria. | W
+tf Witte chocolade wordt gemaakt van cacaoboter, zonder cacaopoeder. // White chocolate is made from cocoa butter without cocoa solids. | W
+mc Wat is baklava? // What is baklava? | Een dessert//A dessert ; Gebakken lamsvlees//Baked lamb ; Een soep//A soup ; Een stoofpot//A stew
+mc Wat is een pavlova, heel populair in Australië en Nieuw-Zeeland? // What is a pavlova, very popular in Australia and New Zealand? | Een dessert//A dessert ; Een stoofpot//A stew ; Een soep//A soup ; Een salade//A salad
+mc In welk land werd de 'German chocolate cake' bedacht? // In which country was the German chocolate cake invented? | VS//USA ; Oostenrijk//Austria ; Duitsland//Germany ; Frankrijk//France
+mc Welk volk bracht de chocolade naar Europa? // Which people first brought chocolate to Europe? | De Spanjaarden//The Spanish ; De Duitsers//The Germans ; De Fransen//The French ; De Engelsen//The English
+mc Bloem en melk, wat is het derde basisingrediënt van pannenkoekenbeslag? // Besides flour and milk, what is the third basic ingredient of pancake batter? | Eieren//Eggs ; Citroen//Lemon ; Confituur//Jam ; Suiker//Sugar
+mc Welk fruit zit tussen de lagen en bovenop een Zwarte Woudtaart? // What fruits are added between the layers as well as on top of the Black Forest cake? | Kersen//Cherries ; Bananen//Bananas ; Vijgen//Figs ; Perziken//Peaches
+mc Wat is het hoofdingrediënt van boxty, een traditioneel Iers gerecht? // What is the main ingredient in Boxty cakes, a traditional Irish dish? | Aardappelen//Potatoes ; Groenten//Vegetables ; Rauw vlees//Raw meat ; Worstjes//Sausages
+mc Wat is het belangrijkste ingrediënt van brownies? // What is the most important ingredient for preparing brownies, a type of American dessert? | Chocolade//Chocolate ; Koffie//Coffee ; Bruine suiker//Brown sugar ; Melasse//Molasses
+mc In welk voedingsmiddel zit vooral lactose? // Lactose is a type of sugar consisting of two subunits (galactose and glucose), found primarily in what food? | Melk//Milk ; Fruit ; Groenten//Vegetables ; Honing//Honey
+mc Welke groente gebruik je voor een 'carrot cake' of passiecake? // Which vegetable is used in a passion cake (carrot cake)? | Wortel//Carrot ; Aardappel//Potato ; Tomaat//Tomato ; Komkommer//Cucumber
+mc Tot welke stofgroep behoort suiker in de scheikunde? // Sugar, a naturally occurring nutrient that makes food taste sweet, is classified in chemistry as what? | Koolhydraten//Carbohydrates ; Nucleïnezuren//Nucleic acids ; Eiwitten//Proteins ; Vetten//Lipids
+mc In welk sprookje woont een heks in een huisje van snoep en koek? // In what classic fairy tale does a cannibalistic witch live in a house of candy and cake? | Hans en Grietje//Hansel and Gretel ; Geen van deze//None of these ; Klein Duimpje//Tom Thumb ; Sneeuwwitje//Snow White
+mc Wie schreef het kinderboek 'Sjakie en de chocoladefabriek'? // Who wrote Charlie and the Chocolate Factory? | Roald Dahl ; A. A. Milne ; J. M. Barrie ; Lewis Carroll
+mc Welk soort chocolade bevat de meeste flavonoïden? // Which type of chocolate contains the most flavonoids? | Pure chocolade//Dark chocolate ; Chocolade met amandelen//Chocolate with almonds ; Melkchocolade//Milk chocolate ; Witte chocolade//White chocolate
+@choice belgisch
+mc Welke vorm heeft de cougnou, het Belgische kerstbrood, traditioneel? // What shape is the cougnou, the Belgian Christmas bread, traditionally? | Een baby (kindje Jezus)//A baby (baby Jesus) ; Een kruis//A cross ; Een ster//A star ; Een hart//A heart
+@choice cocktails
+mc Welke sterke drank zit er in de cocktail Sea Breeze? // Which spirit is in a Sea Breeze cocktail? | Wodka//Vodka ; Rum ; Wijn//Wine ; Whisky
+mc Welk kruid geeft een mojito zijn frisse smaak? // Which herb gives a mojito its fresh taste? | Munt//Mint ; Kamille//Camomile ; Basilicum//Basil ; Rozemarijn//Rosemary
+mc Welke drank zit er in de cocktail Bacardi? // Which spirit is used in a Bacardi cocktail? | Rum ; Wodka//Vodka ; Gin ; Bourbon
+mc Wat doe je vaak op de rand van het glas bij een margarita? // What is often put on the glass rim when serving a Margarita cocktail? | Zout//Salt ; Een schijfje avocado//An avocado slice ; Suiker//Sugar ; Een olijf//An olive
+mc Met welke vrucht wordt een Cuba Libre traditioneel versierd? // A wedge of what fruit is traditionally used as a garnish of the Cuba Libre cocktail? | Limoen//Lime ; Ananas//Pineapple ; Citroen//Lemon ; Appel//Apple
+mc Welke cocktail maak je gewoon met wodka en sinaasappelsap? // Which cocktail is simply vodka and orange juice? | Screwdriver ; Colombia ; Wilson ; Madras
+mc Het sap van welke vrucht zit in de cocktail Cosmopolitan? // The juice of what fruit is used for the preparation of the Cosmopolitan cocktail? | Cranberry ; Aardbei//Strawberry ; Perzik//Peach ; Framboos//Raspberry
+@choice italiaans
+mc In welk land werd tiramisu uitgevonden? // In what country did the recipe for the Tiramisu cake originate? | Italië//Italy ; Frankrijk//France ; Verenigde Staten//United States ; Spanje//Spain
+mc Hoe heet de pasta in de vorm van spiraaltjes? // What is spiral-shaped pasta called? | fusilli ; macaroni ; lasagne ; spaghetti
+mc Hoe heet het Italiaanse voorgerecht met salami, ansjovis, artisjok en olijven? // What is the Italian starter with salami, anchovies, artichokes and olives called? | antipasto ; prosciutto ; crostini ; bruschetta
+mc In welk dessert met laagjes zit traditioneel mascarpone? // Mascarpone is a  vegetarian Italian cheese, traditionally included in the recipe for  what layered dessert? | Tiramisu ; Semlor ; Pepparkakor ; Aebleflaesk
+mc Uit welk land komt risotto? // Risotto is made with special kinds of rice and is traditionally served with fish products or cheese. What country does this dish come from? | Italië//Italy ; Spanje//Spain ; Griekenland//Greece ; Portugal

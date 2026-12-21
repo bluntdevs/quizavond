@@ -1,0 +1,48 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat voertuigen
+@choice boten
+mc Wie was de directeur van de White Star Line toen de Titanic uitvoer? // Who was the managing director of the White Star Line at the time the Titanic sailed? | J. Bruce Ismay ; William Murdoch ; Edward J. Smith ; Thomas Andrews
+mc Hoeveel reddingssloepen had de Titanic in totaal aan boord? // How many lifeboats did the Titanic have in total? | 20 ; 10 ; 32 ; 14
+mc Hoeveel succesvolle overtochten maakte de Titanic? // How many successful voyages did the Titanic make? | 0 ; 2 ; 5 ; 1
+tf De Titanic had méér reddingssloepen aan boord dan de wet toen verplichtte. // The RMS Titanic carried more lifeboats than required by law at the time. | W
+mc Waar werd de Titanic gebouwd? // Where was the Titanic built? | Ierland (Belfast)//Ireland (Belfast) ; Frankrijk//France ; Verenigde Staten//United States ; Engeland//England
+mc Hoe heette het zusterschip van de Titanic? // What was the name of the Titanic's sister ship? | Olympic ; Amerika ; Frankfurt ; Mesaba
+mc Hoe laat raakte de Titanic de ijsberg? // What time did the Titanic hit the iceberg? | 23.40 uur//11:40 PM ; 17.30 uur//5:30 PM ; 8.01 uur//8:01 AM ; 19.20 uur//7:20 PM
+tf Het spookschip Mary Celeste werd in 1972 verlaten teruggevonden op de Atlantische Oceaan. // The ghost ship Mary Celeste was found abandoned in the Atlantic Ocean in 1972. | N
+mc Welke rederij was eigenaar van de Titanic? // Which shipping company owned the Titanic? | White Star Line ; Cunard ; Red Star Line ; Holland America Line
+mc Uit welke haven vertrok de Titanic op haar eerste reis? // From which port did the Titanic set sail on her maiden voyage? | Southampton ; New York ; Londen//London ; Belfast
+mc Wanneer werd de Titanic te water gelaten? // When was the Titanic launched? | mei 1911//May 1911 ; juni 1889//June 1889 ; augustus 1949//August 1949 ; mei 1918//May 1918
+mc Welke schoorsteen van de Titanic was nep? // Which funnel of the Titanic was a dummy? | de vierde//the fourth ; de tweede//the second ; de derde//the third ; de eerste//the first
+mc Hoe lang duurde het voor de Titanic gezonken was? // How long did it take the Titanic to sink? | 2 uur en 40 minuten//2 hours 40 minutes ; 2 uur en 45 minuten//2 hours 45 minutes ; 3 uur en 40 minuten//3 hours 40 minutes ; 3 uur//3 hours
+mc Welk schip redde de overlevenden van de Titanic uit zee? // Which ship rescued the Titanic survivors? | Carpathia ; Olympic ; Normandie ; Lusitania
+mc Op welke datum vertrok de Titanic uit Southampton? // On what date did the Titanic leave Southampton? | 10 april 1912//10 April 1912 ; 14 april 1911//14 April 1911 ; 12 april 1910//12 April 1910 ; 14 april 1912//14 April 1912
+mc Welk passagiersschip, genoemd naar de echtgenote van de Britse koning George V, voer van 1936 tot 1967 over de Atlantische Oceaan? // Which ship was named after the consort of George V of the United Kingdom and sailed the North Atlantic Ocean from 1936 to 1967? | Queen Mary ; Princess Alice ; Queen Elizabeth ; Victoria
+mc Waar zou het spookschip De Vliegende Hollander verdwenen zijn? // Where is the ghost ship The Flying Dutchman said to have disappeared? | Kaap de Goede Hoop//Cape of Good Hope ; Oost-Indië//The East Indies ; De Noordzee//The North Sea ; De Atlantische Oceaan//The Atlantic Ocean
+@choice autos
+tf De Ford Mustang werd voor het eerst voorgesteld in 1965. // The Ford Mustang first debuted in 1965. | N
+mc Hoe heet het luxemerk van Toyota? // What is Toyota's luxury car brand called? | Lexus ; Nissan ; Mercedes ; Volvo
+mc Welk Japans automerk is ook een Spaans woord? // Which Japanese car brand is also a word in Spanish? | Honda ; Toyota ; Nissan ; Mazda
+mc Hoe heet de eerste hybride wagen van Toyota die op grote schaal verkocht werd? // What was Toyota's first widely sold hybrid car? | Prius ; Celica ; Camry ; Insight
+mc Welk luxe automerk werd in 2002 door Mercedes-Benz nieuw leven ingeblazen? // What luxury car brand was resurrected in 2002 by Mercedes-Benz? | Maybach ; Rolls-Royce ; Maserati ; Lamborghini
+mc Welk Italiaans automerk werd op 11 juli 1899 in Turijn opgericht door Giovanni Agnelli? // What Italian car make was established on July 11, 1899 in Turin, Italy by Giovanni Agnelli? | Fiat ; Lancia ; Alfa Romeo ; Maserati
+mc SEAT noemt zijn modellen naar Spaanse steden of streken. Welke naam is GEEN SEAT-model? // SEAT names its cars after Spanish places. Which one is NOT a SEAT model? | Corsa ; Toledo ; Malaga ; Ibiza
+mc Welk Duits automerk, opgericht in 1931, is beroemd om zijn sportieve luxewagens? // What German car make, founded in 1931, is famous for its high performance luxury automobiles? | Porsche ; Volkswagen ; Mercedes-Benz ; BMW
+mc De Ferrari Testarossa kwam in 1984 op de markt. Wat betekent 'Testarossa'? // The Ferrari Testarossa went into production in 1984. What does Testarossa mean? | Roodkop//Red head ; Witte roos//White rose ; Zwart paard//Black horse ; Subtiele smaak//Subtle taste
+mc Welk Italiaans automerk werd opgericht in 1910 en hoort sinds 1986 bij de Fiat-groep? // Which Italian automobile manufacturer was set up in 1910 and has been part of the FIAT Group since 1986? | Alfa Romeo ; Maserati ; Ferrari ; Lancia
+mc Het bedrijf Opel werd opgericht in 1862 en maakte vanaf 1899 auto's. Wat was de voornaam van oprichter Opel? // The Opel company was founded in 1862 and began making cars in 1899. What was founder Opel's first name? | Adam ; Heinrich ; Friedrich ; Ludwig
+mc Wat was het eerste automodel waarvan er in één jaar een miljoen werden verkocht? // What was the first car model to sell one million units in a single year? | Chevrolet Impala ; Chevrolet Corvette ; Volkswagen Kever//Volkswagen Beetle ; Toyota Corolla
+mc Wie bouwde de eerste benzineauto ter wereld? // Who built the first petrol-powered car? | Karl Benz ; Gottlieb Daimler ; Wilhelm Maybach ; Rudolf Diesel
+mc Wat was de familienaam van de Italiaanse broers Carlo, Bindo, Alfieri, Ettore en Ernesto, die allemaal in de autowereld actief waren? // What was the last name of Italian brothers Carlo, Bindo, Alfieri, Ettore, and Ernesto who were all in the automobile business? | Maserati ; Romeo ; Peugeot ; Ferrari
+mc Wie werd in 1999 uitgeroepen tot 'Autoconstructeur van de Eeuw'? // Who was named Car Engineer of the Century in 1999? | Ferdinand Porsche ; Henry Ford ; Ettore Bugatti ; Karl Benz
+mc Wat maakte Opel voor het in 1899 met auto's begon? // What did Opel make before it began making cars in 1899? | naaimachines en fietsen//sewing machines and bicycles ; boten en stoommachines//boats and steam engines ; televisies en motorfietsen//televisions and motorcycles ; radio's en vliegtuigen//radios and aeroplanes
+mc Waardoor raakten Amerikanen in de jaren 70 geïnteresseerd in Japanse merken als Toyota, Honda en Datsun? // In the 1970s what caused U.S. customers to become interested in companies like Toyota, Honda and Datsun (Nissan)? | De oliecrisis van 1973//The 1973 oil crisis ; Het einde van de Vietnamoorlog//The end of the Vietnam War ; De Ford Pinto//The Ford Pinto ; Het wantrouwen tegenover Nixon//Distrust of Richard Nixon
+@choice -
+mc In welk jaar bouwde de Fransman Nicolas Cugnot het eerste stoomvoertuig dat zelf over de weg reed? // In what year did Nicolas Cugnot build the first self-propelled steam road vehicle? | 1769 ; 1842 ; 1645 ; 1816
+mc Wat doet de carburateur in een motor? // What does the carburettor do in an engine? | Lucht en brandstof mengen//Mixing air and fuel ; Koelen//Cooling ; Het mengsel ontsteken//Igniting the fuel mixture ; Reinigen//Cleaning
+mc Wat vond autocoureur Ray Harroun begin 20e eeuw uit? // What did racing driver Ray Harroun invent in the early 20th century? | De achteruitkijkspiegel//The rear-view mirror ; De verbrandingsmotor//The combustion engine ; De rem//The brake ; De bandenlichter//The tyre iron
+@choice vliegtuigen
+mc Wat was het eerste straaljachtvliegtuig ter wereld? // What was the world's first jet fighter? | Heinkel He 280 ; Messerschmitt M29 ; F-117A ; MiG-12
+mc Welke beweging van een vliegtuig stuur je met de rolroeren (ailerons) op de vleugels? // Ailerons on an aircraft's wings control which movement? | rollen//roll ; stampen//pitch ; roer//rudder ; gieren//yaw
+mc Welk bedrijf bouwde de Zero, het Japanse gevechtsvliegtuig dat werd ingezet bij de aanval op Pearl Harbor? // Which company built the A6M, aka Zero -- the fighter aircraft  that was used in the attack on Pearl Harbor? | Mitsubishi ; Toshiba ; Isuzu ; Mikayashi
+@choice treinen
+mc Wie bouwde de eerste stoomlocomotief? // Who built the first steam locomotive? | Richard Trevithick ; Ronald Von Heldenberger ; Robert Fulton ; Robert Watts

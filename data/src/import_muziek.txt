@@ -1,0 +1,121 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat muziek
+@choice -
+mc Welke beroemde band richtte in 1968 het platenlabel Apple Records op? // What famous band founded the Apple Records label in 1968? | The Beatles ; The Monkees ; The Rolling Stones ; The Police
+mc Welke Britse band zong 'Champagne Supernova'? // Which British band performed the song Champagne Supernova that was included in the album (Whats the Story) Morning Glory? | Oasis ; The Who ; Blur ; The Police
+mc Welke band bracht in 1997 'Bitter Sweet Symphony' uit? // What band released Bitter Sweet Symphony on 16 June, 1997 as the first single from their third album Urban Hymns? | The Verve ; Blink-182 ; Blur ; Foo Fighters
+mc 'Finlandia' is ook een bekende wodka. Welke Finse componist schreef het symfonische gedicht 'Finlandia'? // Also the name of a famous vodka, Finlandia was a symphonic poem first written in 1899 by what Finnish composer? | Jean Sibelius ; Frederic Chopin ; Edvard Grieg ; Magnus Lindberg
+mc Hoeveel symfonieën schreef Beethoven? // How many symphonies did Beethoven write? | 9 ; 14 ; 16 ; 8
+mc Hoe vaak trouwde Ludwig van Beethoven? // How many times was Ludwig van Beethoven married? | 0 keer//0 ; 1 keer//1 ; 3 keer//3 ; 2 keer//2
+tf De Beatles hadden een nummer dat eerst 'Scrambled Eggs' heette. // The Beatles had a song originally called Scrambled Eggs. | W
+mc In welk jaar overleed Freddie Mercury? // What year did Freddie Mercury die? | 1991 ; 1994 ; 1989 ; 1988
+mc Hoeveel accordeons telt een standaard symfonieorkest? // How many accordions are in the standard symphony orchestra? | 0 ; 2 ; 1 ; 4
+tf Beyoncé was een van de oorspronkelijke leden van Destiny's Child. // Beyonce is one of the original members of  Destinys Child. | W
+tf Elvis nam zijn eerste plaatje op als verrassingscadeau voor zijn moeder. // Elvis made his first record as a surprise gift for his mom. | W
+mc Hoe oud was Michael Jackson toen hij begon bij de Jackson Five? // How old was Michael Jackson when he started in the Jackson Five? | 11 ; 10 ; 8 ; 13
+mc Welke band bracht in 1991 het album 'Achtung Baby' uit? // What group recorded the 1991 album called Achtung Baby? | U2 ; REM ; AC/DC ; UB40
+tf Het Beatles-nummer 'Hey Jude' werd geschreven voor Julian, de zoon van John Lennon. // The Beatles Hey Jude was a song written for John Lennons son Julian. | W
+mc In welke stad werd Ludwig van Beethoven geboren? // In what city  was Ludwig van Beethoven born? | Bonn ; Hannover//Hanover ; Wenen//Vienna ; Berlijn//Berlin
+tf In 2000 klaagde Metallica de muziekdeelsite Napster aan. // In 2000 heavy metal band Metallica sued the Napster file-sharing network. | W
+mc Wat is de echte voornaam van zangeres Rihanna? // What is the real first name of musician Rihanna? | Robyn ; Rachel ; Rita ; Roxanne
+mc Welke rapper bracht in 2000 het nummer 'Stan' uit? // What famous rapper performed the 2000 song Stan? | Eminem ; 50 Cent ; 2Pac ; Dr. Dre
+mc In welke stad stierf Beethoven? // In what city did classical composer Beethoven die? | Wenen//Vienna ; Bonn ; Hannover//Hanover ; Berlijn//Berlin
+mc Wie zong de hit 'Barbie Girl' uit 1997? // Who sang the 1997 hit song Barbie Girl? | Aqua ; Robyn ; Amber ; The Spice Girls
+mc Welke kleur heeft de 'brick road' uit het nummer van Elton John uit 1973? // What is the color of the brick road from Elton Johns 1973 song? | Geel//Yellow ; Groen//Green ; Rood//Red ; Paars//Purple
+mc In welke Engelse stad werden The Beatles opgericht? // In what English city were The Beatles formed? | Liverpool ; Cardiff ; Londen//London ; Manchester
+mc In welke Engelse stad werd Pink Floyd opgericht? // In what English city were Pink Floyd formed? | Cambridge ; Sheffield ; Londen//London ; Liverpool
+mc Welke groep scoorde in 1977 met 'Ma Baker'? // What popular band performed the 1977 song Ma Baker? | Boney M. ; ABBA ; Eruption ; The Supremes
+mc In welke Engelse stad werd Black Sabbath opgericht? // Black Sabbath was formed in what city? | Birmingham ; Edinburgh ; Liverpool ; Southampton
+mc Aan wie droeg Beethoven zijn derde symfonie oorspronkelijk op? // To whom was the Beethovens Third Symphony originally dedicated? | Napoleon ; Wellington ; Bach ; Haydn
+mc Aan welke ziekte stierf Chopin? // Of what disease did Chopin die? | Tuberculose//Tuberculosis ; Alvleesklierkanker//Pancreatic cancer ; Syfilis//Syphilis ; Een beroerte//A stroke
+mc In welke taal werd de opera 'Carmen' geschreven? // The great opera about  Spain, Carmen, was written in which language? | Frans//French ; Engels//English ; Italiaans//Italian ; Spaans//Spanish
+mc In welk land speelt de videoclip van Michael Jacksons 'Remember the Time' zich af? // In what country is Michael Jacksons 1992 music video Remember the Time set? | Egypte//Egypt ; China ; India ; Australië//Australia
+mc Welke groep bracht in 1974 het nummer 'Waterloo' uit? // What popular band released the 1974 song Waterloo? | ABBA ; Eruption ; The Beatles ; Rolling Stones
+mc Welke band nam in 1979 'Highway to Hell' op? // What band recorded the 1979 song Highway to Hell? | AC/DC ; Deep Purple ; Metallica ; Black Sabbath
+mc Wie nam in 1971 het nummer 'Black Dog' op? // Who recorded the 1971 song Black Dog? | Led Zeppelin ; The Guess Who ; Jimi Hendrix ; The Who
+mc Hoe heette het debuutalbum van Madonna? // What was the name of Madonnas debut album? | Madonna ; Everybody ; Like a Prayer ; Like a Virgin
+mc Voor welke Britse band was 'Stairway to Heaven' een megahit? // Stairway to Heaven was a mega-hit for which British band? | Led Zeppelin ; The Who ; The Beatles ; Cream
+mc Wat is de echte naam van Bono, de zanger van U2? // What is the real name of Bono, U2s frontman? | Paul Hewson ; Davy Jones ; Guggi Smith ; Dave Evans
+mc Welke componist schreef de opera 'Don Giovanni'? // Don Giovanni is an opera in two acts by what popular composer? | Mozart ; Monteverde ; Beethoven ; Falstaff
+mc Wie bracht het nummer 'Paint It Black' uit? // Who performed the song Paint It Black? | The Rolling Stones ; ZZ Top ; Sugarloaf ; Eric Clapton
+mc Wat is de geboortenaam van David Bowie? // What is David Bowie’s birth name? | David Robert Jones ; Dave Jay ; Davie Jones ; David Bowie
+mc Welke groep nam in 1978 'Too Much Heaven' op? // What popular band recorded the song Too Much Heaven in 1978? | Bee Gees ; The Beatles ; ABBA ; The Supremes
+mc Wie schreef en zong 'Don't Let the Sun Go Down on Me'? // Who wrote and performed the popular song Dont Let the Sun Go Down on Me? | Elton John ; Queen ; Police ; The Kinks
+mc Hoe oud was Mozart toen hij zijn eerste compositie schreef? // How old was Mozart when he wrote his first composition? | Vijf en een half//Five and a half ; Vier en een half//Four and a half ; Zeven//Seven ; Vier//Four
+mc Welke band bracht in 1971 de evergreen 'Lady in Black' uit? // Who performed the 1971 evergreen Lady in Black? | Uriah Heep ; Chris de Burgh ; Elton John ; Scorpions
+mc In welk land werd Rihanna geboren? // In what country was Rihanna born? | Barbados ; Haïti//Haiti ; Dominicaanse Republiek//Dominican Republic ; Trinidad en Tobago//Trinidad and Tobago
+mc Wat is het beroep van Floria Tosca in de opera 'Tosca' van Puccini? // What is the occupation of Floria Tosca in Giacomo Puccinis world-famous opera Tosca? | zangeres//singer ; schrijfster//writer ; danseres//dancer ; schilderes//painter
+mc Op welk album van de Spice Girls staat 'Spice Up Your Life' (1997)? // From which album by the Spice Girls is the 1997 song Spice Up Your Life? | Spiceworld ; Forever ; Spice Girls ; Spice
+mc In welk land speelt de opera 'Aida' zich af? // In which country do the events of the opera Aida take place? | Egypte//Egypt ; Het Romeinse Rijk//The Roman Empire ; Middeleeuws Rome//Medieval Rome ; Parijs//Paris
+mc Welke band zong 'Dream On', 'Crazy' en 'Walk This Way'? // Who performed the songs Janies Got A Gun, Dream On, Crazy, Walk This Way? | Aerosmith ; Poison ; Led Zeppelin ; AC/ DC
+mc Met wie werkte Queen samen voor de single 'Under Pressure'? // Who worked with Queen on the single Under Pressure? | David Bowie ; Geen van deze//None of these ; Elton John ; Bryan Adams
+mc Wie bracht oorspronkelijk het nummer 'We Are the Champions' uit? // Who performed the original version of the song We Are the Champions? | Queen ; Crazy Frog ; Don McLean ; Dolly Parton
+mc Wie was het oudste lid van The Beatles? // Who was the oldest member of the Beatles? | Ringo Starr ; John Lennon ; George Harrison ; Paul McCartney
+mc Welk muziekicoon bracht 'Purple Haze' uit? // What music icon performed Purple Haze? | Jimi Hendrix ; Led Zeppelin ; The Beatles ; The Rolling Stones
+mc Welke zanger nam in 1966 'Green, Green Grass of Home' op? // What male musician recorded the song Green Green Grass of Home in 1966? | Tom Jones ; Kenny Rogers ; Elvis Presley//Elvis ; Johnny Cash
+mc Wie was het jongste lid van The Beatles? // Who was the youngest member of the Beatles? | George Harrison ; Paul McCartney ; Ringo Starr ; John Lennon
+mc Wie nam het album 'The Joshua Tree' op? // The album The Joshua Tree is #27 on Rolling Stones list of the top 500 albums. Who recorded it? | U2 ; UB40 ; The Smiths ; The Eagles
+mc 'Kill 'Em All', 'Master of Puppets' en 'Load' zijn albums van welke band? // Kill em All, Master of Puppets and Load are albums by what band? | Metallica ; Monster Magnet ; Ministry ; Mötley Crüe//Motley Crue
+mc Welke kortstondige band bracht 'Sunshine of Your Love' uit? // What short lived band released the song Sunshine of Your Love? | Cream ; The Beatles ; The Doors ; Jefferson Airplane
+mc Wat was de eerste single van Oasis? // What was the first single released by Oasis? | Supersonic ; Cigarettes & Alcohol ; Live Forever ; Shakermaker
+mc Welke Britse boyband coverde in 1996 'How Deep Is Your Love' van de Bee Gees? // What popular British boy band covered Bee Gees 1977 song How Deep Is Your Love in 1996? | Take That ; East 17 ; Boyzone ; Westlife
+mc Welke groep bracht het album 'Revolver' uit? // What group released Revolver, the album ranked #3 by Rolling Stone magazine? | The Beatles ; Pink Floyd ; The Doors ; The Who
+mc Welke Beatle trouwde met een voormalig Bondgirl? // Which Beatles member married a former Bond girl? | Ringo Starr ; Paul McCartney ; George Harrison ; John Lennon
+mc Welk Beatles-nummer uit 1968 is naar een vrouw genoemd? // What is the title of The Beatles 1968 song named after a woman? | Lady Madonna ; Lady Marilyn ; Lady Monroe ; Lady Mary
+mc Welke boyband scoorde in 1995 met 'Back for Good'? // What popular boy band released the hit single Back for Good in 1995? | Take That ; Boyzone ; Backstreet Boys ; Boyz II Men
+mc Welke boyband nam in 1997 'As Long as You Love Me' op? // What popular buy band recorded the song As Long as You Love Me in 1997? | The Backstreet Boys ; Take That ; Boyzone ; NSYNC
+mc Wie nam in 1971 het nummer 'Brown Sugar' op? // What musician recorded the 1971 song Brown Sugar? | The Rolling Stones ; Diana Ross ; Tina Turner ; Elvis Presley
+mc Welke rapper, geboren in 1975, scoorde met 'In Da Club' en 'Candy Shop'? // Which American rapper, born in 1975, topped the charts with the hits In Da Club and Candy Shop? | 50 Cent ; Eminem ; Snoop Dogg ; Dr. Dre
+mc Welke band nam 'Viva La Vida' op? // This group recorded a song called Viva La Vida that was featured in a iPod commercial? | Coldplay ; Danity Kane ; Paramore ; The Fray
+mc Welke zanger nam in 1961 'Can't Help Falling in Love' op? // What musician recorded the song Cant Help Falling in Love in 1961? | Elvis Presley ; Julio Iglesias ; Bob Marley ; Bob Dylan
+mc Welke Beatle heette eigenlijk James als voornaam? // James was the given name of which member of the Beatles? | Paul McCartney ; Ringo Starr ; George Harrison ; John Lennon
+mc Hoe heette de film die de Spice Girls in 1997 uitbrachten? // What is the name of the movie released by the Spice Girls in 1997? | Spice World ; Rainbow ; Spice Magic ; Spice Up Your Life
+mc Welk lid van Metallica kwam om bij een busongeluk in Zweden? // Which member of Metallica died in a bus accident in Sweden? | Cliff Burton ; James Hetfield ; Dave Mustaine ; Kirk Hammett
+mc Wie scoorde in 1996-97 een wereldhit met 'Wannabe'? // Who was responsible for giving us the song Wannabe, one of the biggest hits of 1997? | Spice Girls ; Monica ; Aqua ; Blackout All Stars
+mc In welke langlopende musical komt Christine Daaé voor? // In which long-running musical does Christine Daaé appear? | Phantom of the Opera ; Les Misérables//Les Miserables ; Sweet Charity ; Camelot
+mc Welk lid van de Spice Girls verliet de groep in 1998? // Which member of the Spice Girls left the group in 1998? | Geri Halliwell ; Melanie Chisholm ; Emma Bunton ; Melanie Brown
+mc Welke beroemde band werd 'The Fab Four' genoemd? // What famous band has been called the Fab Four? | The Beatles ; The Rolling Stones ; Red Hot Chili Peppers ; Metallica
+mc Welke wereldberoemde popster werd geboren in Barranquilla, Colombia? // What international pop star was born in Barranquilla, Colombia? | Shakira ; Sean Paul ; Kat DeLuna ; Ricky Martin
+mc Welk Australisch popduo scoorde in de jaren 90 een hit met 'To the Moon and Back'? // Which Australian pop duo had a 1990s hit with To the Moon and Back? | Savage Garden ; The Seekers ; Soundgarden ; INXS
+mc Op welk album van David Bowie verscheen in 1971 het nummer 'Life on Mars?'? // On which David Bowie album did Life on Mars? appear in 1971? | Hunky Dory ; Young Americans ; Space Oddity ; Earthling
+mc Welke grungeband scoorde in 1994 met 'Black Hole Sun'? // Which grunge band had a 1994 hit with Black Hole Sun? | Soundgarden ; Alice in Chains ; Nirvana ; Pearl Jam
+mc Wie werd in 1957 beroemd met de Jamaicaanse 'Banana Boat Song' (Day-O)? // Who became famous in 1957 with the Jamaican Banana Boat Song (Day-O)? | Harry Belafonte ; Charlie Parker ; Max Roach ; Miles Davis
+@choice instrumenten
+mc Wie zingt 'Slow Ride', een van de nummers in Guitar Hero III? // Who sings Slow Ride, one of the songs included in Guitar Hero 3? | Foghat ; Metallica ; ZZ Top ; Sonic Youth
+mc Wat was het belangrijkste instrument van Beethoven? // What was Ludwig van Beethovens major instrument? | Piano ; Klarinet//Clarinet ; Cello ; Viool//Violin
+tf In een symfonieorkest zijn er meer strijkinstrumenten dan welk ander type ook. // In a symphony orchestra, there are more stringed instruments than any other type. | W
+mc Hoe noem je een gitaarplectrum officieel? // What is the formal name for a guitar pick? | Plectrum ; Plectorian ; Pickery ; Phlanger
+tf Brian May van Queen speelt al bijna zijn hele carrière op dezelfde zelfgebouwde gitaar, de 'Red Special'. // Through most of his career Brian May of Queen has primarily used the same exact guitar called Red Special. | W
+mc Hoe noem je iemand die beroepsmatig snaarinstrumenten bouwt? // What do you call a person whose profession is to make string instruments? | Vioolbouwer (luthier)//Luthier ; Gambier ; Violist//Violinist ; Purflinger
+mc Wie was de drummer van Led Zeppelin? // Who was the drummer for the band Led Zeppelin? | John Bonham ; Jimmy Page ; Robert Plant ; John Paul Jones
+mc Met welk instrument werden Jascha Heifetz, Itzhak Perlman en Joshua Bell beroemd? // Which instrument made these men famous: Jascha Heifetz, Itzhak Perlman, Isaac Stern and Joshua Bell? | Viool//Violin ; Altviool//Viola ; Piano ; Fluit//Flute
+mc Welke gitaarlegende heeft de bijnaam 'Slowhand'? // Slowhand is the nickname of which guitar legend? | Eric Clapton ; Joe Walsh ; George Harrison ; George Benson
+mc In welke band speelde John McVie basgitaar? // John McVie was bass guitarist of which British-American rock band? | Fleetwood Mac ; The Who ; Led Zeppelin ; The Guess Who
+mc Wie was de oorspronkelijke drummer van The Beatles? // Who was the original drummer of the popular rock group The Beatles? | Pete Best ; Stu Sutcliffe ; Ringo Starr ; John Densmore
+@choice eurovisie
+mc In welk jaar won ABBA het Eurovisiesongfestival? // In what year did ABBA win the Eurovision contest? | 1974 ; 1975 ; 1973 ; Nooit//Never
+mc Wie won het allereerste Eurovisiesongfestival in 1956? // Who was the winner of the first Eurovision Song Contest? | Lys Assia ; Freddy Quin ; ABBA ; Bucks Fizz
+mc Wat was het enige socialistische land dat tijdens de Koude Oorlog meedeed aan het Eurovisiesongfestival? // What is the only socialist country to join the Eurovision Song Contest during the Cold War? | Joegoslavië//Yugoslavia ; Roemenië//Romania ; USSR ; Tsjechoslowakije//Czechoslovakia
+@choice jaren80
+mc Over welke kleur Corvette zong Prince in 1983? // What color Corvette did Prince sing about in 1983? | rode//red ; witte//white ; zwarte//black ; paarse//purple
+mc Welk album bracht Michael Jackson uit in 1987? // Which album did Michael Jackson release in 1987? | Bad ; Thriller ; HIStory ; Dangerous
+mc Welke band uit de jaren 80 scoorde met 'You Give Love a Bad Name'? // What 1980s hair band gave us You Give Love a Bad Name? | Bon Jovi ; Winger ; Tesla ; Warrant
+mc Wie zong de powerballad 'Purple Rain' uit 1984? // Who is the performer of the 1984 power ballad Purple Rain? | Prince ; Joe Cocker ; Queen ; Deep Purple
+mc Wie bracht in 1983 als eerste het nummer 'Blue Monday' uit? // Who originally released the song Blue Monday in 1983? | New Order ; Ricky Prostel ; Duran Duran ; Prince
+mc Met welk nummer had David Bowie in 1983 een nummer 1-hit in de VS? // David Bowie had a #1 hit (U.S) in 1983 with which song? | Lets Dance ; Fame ; Ziggy Stardust ; China Girl
+mc In welk griezelig wezen verandert Michael Jackson in de videoclip van 'Thriller'? // What kind of hideous creature does Michael Jackson turn into in his 1983 video Thriller? | Een zombie//Zombie ; Een spook//Ghost ; Een weerwolf//Werewolf ; Een vampier//Vampire
+mc Welke muzikant nam in 1989 'Another Day in Paradise' op? // What musician recorded the 1989 song Another Day in Paradise? | Phil Collins ; Sting ; Bryan Adams ; Eric Clapton
+mc Welke zangeres bracht in 1986 het nummer 'True Blue' uit? // What celebrated female artist released the song True Blue in 1986? | Madonna ; Barbra Streisand ; Cher ; Paula Abdul
+mc Voor welke film uit 1986 schreef Queen 'Who Wants to Live Forever'? // For what 1986 movie was Queens ballad Who Wants to Live Forever written? | Highlander ; The Godfather ; Flash Gordon ; Braveheart
+@choice rock
+mc In welk jaar bracht Led Zeppelin hun eerste album uit? // What year did British rock band, Led Zeppelin release their first, self-titled album? | 1969 ; 1967 ; 1968 ; 1966
+mc Welke band scoorde in de jaren 80 met 'Livin' on a Prayer'? // Which band performed the 1980s classic rock song Livin on a Prayer? | Bon Jovi ; Van Halen ; Def Leppard ; REM
+mc Wie bracht in 1972 het nummer 'Crocodile Rock' uit? // Who performed the song Crocodile Rock in 1972? | Elton John ; Queen ; The Beatles ; The Rolling Stones
+mc Welke band maakte de beroemde 'Voodoo Lounge'-tournee? // What band made the famous rock and roll tour Voodoo Lounge? | The Rolling Stones//Rolling Stones ; Led Zeppelin ; Queen ; The Beatles
+mc Welke band nam in de jaren 70 'Kashmir' op? // Which band recorded the 1970s classic rock song Kashmir? | Led Zeppelin ; Guns N' Roses ; Pink Floyd ; Deep Purple
+mc Wie was de manager van The Beatles? // Who was the manager of the popular rock group The Beatles? | Brian Epstein ; Berry Gordy ; Phil Spector ; Peter Grant
+mc Welke band nam in de jaren 90 'Smells Like Teen Spirit' op? // Which band recorded the 1990s rock song Smells Like Teen Spirit? | Nirvana ; Pearl Jam ; Foo Fighters ; Stone Temple Pilots
+mc Wie was de zanger van de Engelse rockband Queen? // Who was the lead singer of the English rock band Queen? | Freddie Mercury ; Freddie Fender ; Joe Perry ; Eddie Kendricks
+mc Welke band bracht in de jaren 70 'Iron Man' uit? // Which band performed the 1970s classic rock song Iron Man? | Black Sabbath ; Iron Maiden ; Blue Oyster Cult ; Led Zeppelin
+mc Welke Britse rockband nam 'Bohemian Rhapsody', 'We Will Rock You' en 'We Are the Champions' op? // Which British rock band, recorded the hits Bohemian Rhapsody, We Will Rock You and We Are The Champions? | Queen ; The Doors ; U2 ; Ozzy Osbourne
+mc Wie nam in de jaren 60 'House of the Rising Sun' op? // Who recorded the 1960s classic rock song House of the Rising Sun? | The Animals ; The Rolling Stones ; Van Morrison ; The Doors

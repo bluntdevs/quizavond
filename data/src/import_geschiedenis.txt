@@ -1,0 +1,111 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat geschiedenis
+@choice romeinen
+mc In welke stad staat het bronzen beeld van de Capitolijnse wolf? // In what European city is the popular bronze statue Capitoline Wolf located? | Rome ; Madrid ; Parijs//Paris ; Londen//London
+mc Welke Romeinse keizer liet ijs uit de bergen halen en mengen met fruit, een soort voorloper van het ijsje? // What Roman Emperor, who ruled from 54 to 68, ordered ice to be brought from the mountains and combined it with fruit toppings? | Nero ; Vespasian ; Caligula ; Augustus
+mc In welk jaar hield het West-Romeinse Rijk op te bestaan? // When did the West Roman Empire cease to exist? | 476 n.Chr.//476 AD ; 506 n.Chr.//506 AD ; 458 n.Chr.//458 AD ; 413 n.Chr.//413 AD
+mc Wie was de eerste Russische tsaar uit het huis Romanov? // Who was the first Russian tsar of the Romanov dynasty? | Michaël//Michael ; Nicolaas//Nicholas ; Alexander ; Sergej//Sergei
+mc Onder welke keizer werd het christendom officieel erkend in het Romeinse Rijk? // Under what ruler was Christianity officially acknowledged in the Roman Empire? | Constantijn I//Constantine I ; Nero ; Diocletianus//Diocletian ; Julianus//Julian
+mc Door welk dier werden Romulus en Remus, de stichters van Rome, volgens de legende grootgebracht? // According to legend, Ancient Rome was founded by the brothers Romulus and Remus who were raised by what animal? | Een wolvin//A wolf ; Een aap//A monkey ; Een beer//A bear ; Een tijger//A tiger
+mc Welke Gallische leider vocht in de 1e eeuw v.Chr. tegen Julius Caesar? // What Celtic chieftain fought Julius Caesar in Gaul, in the first century B.C.? | Vercingetorix ; Odoacer ; Hasdrubal ; Leonidas
+mc Over welk rijk regeerde Frederik Barbarossa? // Which entity was ruled by Frederic Barbarossa? | het Heilige Roomse Rijk//the Holy Roman Empire ; de Katholieke Kerk//the Catholic Church ; Frankrijk//France ; Engeland//England
+mc Naar welke Romeinse godin is de maand juni genoemd? // What Roman Goddess is the month of June named after? | Juno ; Venus ; Janus ; Vera
+mc Met welke Griekse god komt de Romeinse oorlogsgod Mars overeen? // The Roman god of war Mars corresponds to which god from the Greek mythology? | Ares ; Zeus ; Hades ; Hermes
+@choice -
+mc Wie was de Griekse god van de wijn? // Who was the Greek god of wine? | Dionysus ; Hermes ; Hephaestus ; Zeus
+mc De naam van welk legendarisch eiland komt van een woord dat 'appel' betekent? // The name of which legendary island comes from a word meaning apple? | Avalon ; Antillia ; Shangri-La ; Atlantis
+tf In Polen heeft de datum 13 oktober 1582 nooit bestaan (door de overgang naar de gregoriaanse kalender). // In Poland, 13 October 1582 never existed (due to the switch to the Gregorian calendar). | W
+tf Het beleg van Leningrad duurde maar één maand. // The siege of Leningrad lasted just 1 month. | N
+mc Hoeveel maanden van het jaar hebben 31 dagen? // How many months of the year have 31 days? | 7 ; 5 ; 6 ; 4
+tf De eerste heteluchtballon werd gemaakt in 1783. // The first hot air balloon was created in 1783. | W
+tf De Slag om Stalingrad eindigde in februari 1943. // The Battle of Stalingrad ended in February 1943. | W
+mc In welk jaar begon de Cubacrisis? // In what year did the Cuban Missile Crisis start? | 1962 ; 1964 ; 1958 ; 1960
+tf Japan viel Pearl Harbor aan op 7 december 1942. // On December 7, 1942 the Japanese attacked Pearl Harbor. | N
+tf ANZAC staat voor Australian and New Zealand Army Corps. // The acronym ANZAC means Australian New Zealand Army Corps. | W
+mc In welk jaar begon de Franse Revolutie? // In what year did the French Revolution begin? | 1789 ; 1693 ; 1724 ; 1637
+tf Het woord 'holocaust' komt uit het Grieks en betekende oorspronkelijk 'offer door vuur'. // Holocaust is a Greek word, originally meaning sacrifice by fire. | W
+tf Anna van Oostenrijk was de moeder van de Franse Zonnekoning Lodewijk XIV. // Anne of Austria was the mother of Louis XIV of France (the Sun King). | W
+mc In welk jaar werd de Nederlandse SDAP (voorloper van de PvdA) opgericht? // In what year was the Dutch Labour Party (SDAP) founded? | 1894 ; 1850 ; 1928 ; 1872
+tf Het lichaam van Napoleon ligt nog altijd op Sint-Helena, waar hij begraven werd. // Napoleon Bonapartes body still lies in Saint Helena, where he was buried. | N
+mc Tegen welk land werden de twee Golfoorlogen gevoerd? // Against which country were the two Gulf Wars fought? | Irak//Iraq ; Israël//Israel ; Iran ; Vietnam
+mc In welk jaar werd Napoleon Bonaparte tot keizer van Frankrijk gekroond? // In what year was Napoleon Bonaparte crowned emperor of France? | 1804 ; 1807 ; 1810 ; 1801
+mc Wie was keizerin van Rusland van 1741 tot 1762? // Who was Empress of Russia from 1741 to 1762? | Elisabeth//Elizabeth ; Alexandra ; Sofia//Sophia ; Anna//Anne
+tf Frans Jozef I was keizer van Oostenrijk én koning van Hongarije en Bohemen. // Franz Joseph I reigned as King of Hungary, King of Bohemia and Emperor of Austria. | W
+mc Hoe heette het lievelingspaard van keizer Caligula? // What was the name of Caligulas pet horse? | Incitatus ; Succubus ; Alemmani ; Equus
+tf Agamemnon, een held uit de Griekse mythologie, was koning van Mycene. // Agamemnon, one of the most notable heroes of Greek mythology, was a ruler of Mycenae. | W
+mc Hoe lang duurde de Honderdjarige Oorlog in werkelijkheid? // How long did the Hundred Years' War actually last? | 116 jaar//116 years ; 80 jaar//80 years ; 101 jaar//101 years ; 100 jaar//100 years
+mc Hoe heette het beroemde marktplein in het oude Athene? // What was the name of the famous market place in Athens? | Agora ; Akropolis//Acropolis ; Academia ; Lyceum
+tf Frederik V van Bohemen wordt de 'Winterkoning' genoemd omdat hij maar zo kort regeerde. // King Frederick V of Bohemia is often referred to as the Winter King because of his short reign. | W
+mc In welke maand van 1945 capituleerde Japan formeel? // In what month in 1945 did Japan surrender to the US? | September ; Oktober//October ; Januari//January ; December
+mc In welk land begon de industriële revolutie? // In what country did the Industrial Revolution start? | Groot-Brittannië//Great Britain ; Duitsland//Germany ; Italië//Italy ; Frankrijk//France
+mc Welke stad werd na de Duitse hereniging in 1990 de hoofdstad? // What city became the capital after the unification of Germany in 1990? | Berlijn//Berlin ; Bonn ; Bremen ; Dresden
+mc In welk jaar vond in Londen de Great Exhibition (Wereldtentoonstelling) plaats? // The Great Exhibition, a symbol of the Victorian Age, was held in London in what year? | 1851 ; 1900 ; 1862 ; 1850
+mc Welke Franse koning werd de 'Zonnekoning' genoemd? // What French monarch was known as the Sun King? | Lodewijk XIV//Louis XIV ; Lodewijk X//Louis X ; Karel VII//Charles VII ; Hendrik III//Henry III
+mc Wie was de vader van Alexander de Grote? // Who was the father of Alexander the Great? | Philippos II//Philip II ; Hercalesian III ; Triton ; Lysander
+mc In welke oorlog vond de Slag bij Marathon plaats? // During which war did the Battle of Marathon take place? | De Perzische Oorlogen//The Persian Wars ; De Peloponnesische Oorlog//The Peloponnesian War ; De Parthische Oorlog//The Parthian War ; De Punische Oorlogen//The Punic Wars
+mc Welk land droeg in 1997 Hongkong over aan China? // Which country transferred sovereignty of Hong Kong to China in 1997? | Groot-Brittannië//Great Britain ; Japan ; Frankrijk//France ; VS//USA
+tf Het beleg van Sarajevo duurde bijna vier jaar. // The siege of Sarajevo, one of  the longest sieges in the history of modern warfare lasted almost 4 years. | W
+tf In de Griekse mythologie trok Patroclus de wapenrusting van Achilles aan en werd hij door Hector gedood. // In Greek mythology, Patroclus donned Achilles armor to fight against the Trojans and was killed by Hector. | W
+mc Welke afkomst had Cleopatra? // What was Cleopatras ethnic background? | Macedonisch (Grieks)//Macedonian (Greek) ; Romeins//Roman ; Opper-Egyptisch//Upper Egyptian ; Neder-Egyptisch//Lower Egyptian
+mc Op hoeveel stranden landden de geallieerden op D-Day in Normandië? // How many landing beaches were there in the 1944 Normandy Invasion, known as Operation Overlord? | Vijf//Five ; Vier//Four ; Zes//Six ; Drie//Three
+mc Wat betekent het Duitse woord 'Blitzkrieg'? // What does the German word Blitzkrieg mean? | bliksemoorlog//lightning war ; heilige oorlog//holy war ; vaderlandse oorlog//patriotic war ; snelheidsoorlog//speed war
+mc Welk land werd in 1968 door het Sovjetleger binnengevallen? // Which country was invaded by the Soviet Army in 1968? | Tsjechoslowakije//Czechoslovakia ; Afghanistan ; Polen//Poland ; Hongarije//Hungary
+mc Welke Chinese generaal schreef 'De kunst van het oorlogvoeren'? // What Chinese warrior and strategist wrote The Art of War? | Sun Tzu ; Sun Bin ; Mao Zedong ; Dzjengis Khan//Genghis Khan
+mc Welk van deze landen hoorde in de Tweede Wereldoorlog NIET bij de geallieerden? // Which one of these countries was not one of the Allies during WW II? | Italië//Italy ; Frankrijk//France ; Polen//Poland ; Verenigd Koninkrijk//United Kingdom
+mc Welk land kwam in 1956 in opstand tegen de Sovjetpolitiek? // Which nation revolted against Soviet-imposed policies in 1956? | Hongarije//Hungary ; Oekraïne//Ukraine ; Polen//Poland ; Tsjechoslowakije//Czechoslovakia
+mc Welk decennium kreeg de bijnaam 'de Jazz Age'? // Which decade was nicknamed the Jazz Age? | jaren 1920//1920s ; jaren 1960//1960s ; jaren 1820//1820s ; jaren 1940//1940s
+mc Hoe heet het licht gebogen zwaard van de Japanse samoerai? // What is the name of the slightly curved single-edged sword used by Japanese samurai warriors? | Katana ; Yari ; Yumi ; Teppo
+mc Welke farao geloofde als eerste koning in één enkele god? // Who was the first king in history to foster a belief in one God? | Achnaton//Akhenaten ; Toetanchamon//Tutankhamun ; Ramses II ; Cheops//Khufu
+mc Waar werd Napoleon op 18 juni 1815 definitief verslagen? // Where was Napoleon finally defeated on June 18, 1815? | Waterloo ; Aspern-Essling ; De rivier de Njemen//Niemen River ; Moskou//Moscow
+mc Welk land was tijdens de Koude Oorlog verdeeld in Oost en West? // Which country was divided into East and West during the Cold War? | Duitsland//Germany ; Tsjechoslowakije//Czechoslovakia ; Oostenrijk//Austria ; Polen//Poland
+mc Welke stad was de hoofdstad van Rusland voordat Peter de Grote Sint-Petersburg stichtte? // What city was the Russian capital before Tsar Peter the Great founded St. Petersburg? | Moskou//Moscow ; Odessa ; Kiev ; Novgorod
+mc Welk internetbedrijf kocht in oktober 2006 YouTube? // On October 9, 2006, this Internet company announced its purchase of the popular YouTube site? | Google ; Amazon ; Ebay ; Yahoo
+mc Welke beroemde kunstenaar stierf op 23 januari 1989? // What popular artist passed away on January 23, 1989? | Salvador Dali ; Man Ray ; Max Ernst ; Pablo Picasso
+mc Wat was de codenaam van de amfibische aanval op Normandië op 6 juni 1944? // What was the codename for the amphibious assault on Normandy, France on 6 June 1944? | Neptune ; Husky ; Torch ; Avalanche
+mc Attila de Hun stierf in 453 in de huwelijksnacht met welke vrouw? // In 453, Attila the Hun died in his room on the night of his wedding to which woman? | Ildico ; Kriemhild ; Honoria ; Gudrun
+mc De Britse evacuatie uit welke Franse haven heette in 1940 'Operatie Dynamo'? // The British evacuation from which French port was codenamed Operation Dynamo, in 1940? | Duinkerke//Dunkirk ; Brest ; Cherbourg ; Toulon
+mc Welke Russische keizerin haalde Raspoetin naar het hof? // Which Russian Empress brought Rasputin into the center of the Imperial court? | Alexandra ; Maria ; Catharina//Catherine ; Elisabeth//Elizabeth
+mc Welke stadstaat was de grote rivaal van Athene in de Peloponnesische Oorlog? // What city-state was the primary rival of Athens during the Peloponnesian war of 431 BC? | Sparta ; Byzantium ; Sumer ; Babylon
+mc Wie veroverden Engeland na de Slag bij Hastings? // Who conquered England as a result of the Battle of Hastings? | De Normandiërs//The Normans ; De Romeinen//The Romans ; De Vikingen//The Vikings ; De Schotten//The Scots
+mc Naar de zomer van welk jaar verwijst de 'Summer of Love' van de hippies? // The term Summer of Love, associated with the hippie counterculture movement, refers to the summer of what year? | 1967 ; 1965 ; 1971 ; 1970
+mc Welke Angelsaksische koning sneuvelde in de Slag bij Hastings? // Which Anglo-Saxon King of England died at the Battle of Hastings? | Harold II ; Karel II//Charles II ; Karel I//Charles I ; Richard III
+mc In welk land ontstond de vakbond Solidarność? // In which country did the Solidarność (Solidarity) movement start? | Polen//Poland ; Oost-Duitsland//East Germany ; Tsjechoslowakije//Czechoslovakia ; Hongarije//Hungary
+mc Hoe heette de atoombom die op Nagasaki werd gegooid? // What was the name of the bomb dropped over Nagasaki during WW II? | Fat Man ; Geen van deze//None of these ; Small Head ; Little Boy
+mc Wat betekent de Arabische naam 'Al Qaida'? // What does the Arabic term Al Qaeda mean? | de basis//the base ; de wraak//the revenge ; de strijd//the struggle ; gerechtigheid//justice
+mc Welke Engelse koningin was de dochter van Hendrik VIII en Anna Boleyn? // What English Queen was daughter of Henry VIII and Anne Boleyn? | Elizabeth I ; Catharina II//Catherine II ; Louise Elizabeth ; Anna//Anne
+mc Wat vond Walter Morrison in 1948 uit? // What did Walter Morrison invent in 1948? | de frisbee//the Frisbee ; de microgolfoven//the microwave ; de dopplerradar//Doppler radar ; de zonnecel//the solar battery
+mc Wie zette de protestantse Reformatie in gang? // Who started the movement of Protestant Reformation in Europe? | Maarten Luther//Martin Luther ; Johannes Calvijn//John Calvin ; Erasmus ; Ulrich Zwingli
+mc De Ming-dynastie bouwde de Verboden Stad in Peking. Wat betekent 'ming' in het Chinees? // The Ming Dynasty established the Forbidden City in Beijing. Do you know what ming means in Chinese? | helder//bright ; wreed//cruel ; veroveraar//conqueror ; bouwer//builder
+mc Wie werd op 22 juli 1934 door FBI-agenten doodgeschoten? // Who was shot and killed by federal agents on July 22, 1934? | John Dillinger ; Al Capone ; Bonnie Parker ; Bugsy Malone
+mc Hoe heette de trouwe vrouw van Odysseus, die 20 jaar op hem wachtte? // Who was the faithful wife of Odysseus who waited 20 years for his return from the Trojan War? | Penelope ; Mentor ; Aspasia ; Telemachus
+mc Welke Griekse toneelschrijver wordt de 'vader van het drama' genoemd? // Which playwright of Ancient Greece is generally regarded as the father of drama? | Aeschylus ; Socrates ; Sophocles ; Aristophanes
+mc Op het grondgebied van welk huidig land lag het paleis van Attila de Hun? // Attila the Huns palace and headquarters in Europe were situated on the territory of which modern country? | Hongarije//Hungary ; Griekenland//Greece ; Spanje//Spain ; Bulgarije//Bulgaria
+mc Welke schrijver was ooggetuige van de uitbarsting van de Vesuvius in 79 n.Chr.? // Which writer witnessed the eruption of Mt. Vesuvius in 79 AD? | Plinius de Jongere//Pliny the Younger ; Pompeius de Grote//Pompey the Great ; Plautus ; Plutarchus//Plutarch
+mc Hoe heette het schip waarmee Jason en de Argonauten op zoek gingen naar het Gulden Vlies? // What is the name of the mythical ship on which Jason and the Argonauts sailed in quest for the Golden Fleece? | Argo ; Jase ; Erebus ; Artemis
+mc In 1980 probeerde de VS met helikopters Amerikaanse gijzelaars te bevrijden. In welk land werden zij vastgehouden? // In 1980, U.S. President Jimmy Carter tried to free American hostages via a helicopter attack. Where were these hostages held? | Iran ; Panama ; Grenada ; Somalië//Somalia
+mc In welk jaar werden de Verenigde Naties opgericht? // When was the United Nations founded? | 1945 ; 1947 ; 1948 ; 1946
+mc Wie was de leraar van Plato? // Who was the teacher of Plato? | Socrates ; Thales ; Aristoteles//Aristotle ; Archimedes
+mc Uit welk bot van Adam werd Eva volgens de Bijbel gemaakt? // According to the Bible, Eve was made out of which of Adams bones? | Een rib//A rib ; Het scheenbeen//The tibia ; Een ruit//A rhombus ; Het sleutelbeen//The collarbone
+mc Welke Griekse geschiedschrijver wordt de 'vader van de geschiedenis' genoemd? // Which ancient Greek historian is considered the Father of History? | Herodotos//Herodotus ; Socrates ; Plato ; Demetrios
+mc Welke figuur uit de Griekse mythologie vloog met wassen vleugels te dicht bij de zon? // What Greek mythological figure flew too close to the sun with his wings made of wax? | Icarus ; Pasiphaë//Pasiphae ; Ariadne ; Daedalus
+@choice middeleeuwen
+tf De Vikingen bekeerden zich rond het jaar 1000 tot het christendom. // The Vikings adopted Christianity around 1000 AD. | W
+tf Rusland dankt zijn naam aan de Vikingen (de Roes). // Russia was named after the Vikings (the Rus). | W
+tf Thor, de god van de donder, was de vader van alle Noorse goden. // The father of all Norse or Viking gods was Thor the God of Thunder. | N
+mc Wat was de gemeenschappelijke taal (lingua franca) in de middeleeuwen? // Which language was the medieval lingua franca? | Latijn//Latin ; Duits//German ; Frans//French ; Engels//English
+mc Welke Nederlandse handelsstad werd herhaaldelijk door de Vikingen geplunderd? // What Dutch city was repeatedly plundered by the Vikings? | Dorestad ; Roodeschool ; Elburg ; Goes
+@choice wereldoorlogen
+tf De titel van Hitlers boek 'Mein Kampf' betekent 'Mijn verhaal'. // The title of Hitlers book Mein Kampf means My Story. | N
+tf Japan was tijdens de Tweede Wereldoorlog een van de asmogendheden. // During World War II, Japan was one of the Axis powers. | W
+mc In welk jaar gingen de Verenigde Staten de Tweede Wereldoorlog in? // When did the United States enter World War II? | 1941 ; 1942 ; 1940 ; 1943
+tf De Fransen waren de eersten die in de Eerste Wereldoorlog chemische wapens (traangas) inzetten. // The French were the first to use chemical weapons (tear gas) in World War I. | W
+mc Waar vond de landing van D-Day plaats? // Where did the D-Day invasion occur? | Normandië//Normandy ; Cherbourg ; Minsk ; Warschau//Warsaw
+mc Op welke dag in 1944 vond D-Day plaats? // What day in 1944 is referred to as D-Day? | 6 juni//June 6 ; 2 augustus//August 2 ; 10 juni//June 10 ; 9 mei//May 9
+mc Hoe lang bestond het Derde Rijk van Hitler? // How long did Hitler's Third Reich last? | 12 jaar//12 years ; 14 jaar//14 years ; 6 jaar//6 years ; 4 jaar//4 years
+mc Wat was het eerste straalaangedreven gevechtsvliegtuig dat in de Tweede Wereldoorlog werd ingezet? // What was the name of the first jet-powered fighter used in World War II? | Messerschmitt Me 262//Me-262 ; P-51 ; Hurricane ; MIG-3
+mc Welke bijnaam kreeg Erwin Rommel in de Tweede Wereldoorlog? // What nickname did Erwin Rommel get during World War II? | De Woestijnvos//The Desert Fox ; Stealth ; De Mol//The Mole ; De Afrikaanse Bevrijder//The African Liberator
+mc Wie ontwikkelde tijdens de Tweede Wereldoorlog de V2-raket? // Who developed the V-2 rocket during World War II? | Wernher von Braun ; John Voelker ; Albert Einstein ; Heinrich Gerstrond
+@choice egypte
+tf In het oude Egypte trouwden koninklijke broers en zussen vaak met elkaar. // Incestuous royal marriages were common in Ancient Egypt. | W
+mc Welke farao verenigde Opper- en Neder-Egypte? // Who unified Upper and Lower Egypt? | Menes ; Thutmose III ; Chefren//Khafre ; Imhotep
+mc Tot welke dynastie behoorde Cleopatra, de laatste farao van Egypte? // To what dynasty did Cleopatra, the last Pharaoh of Ancient Egypt, belong? | De Ptolemaeën//Ptolemaic ; De Julisch-Claudische//Julio-Claudian ; Vespasianus//Vespasian ; De Flavische//Flavian

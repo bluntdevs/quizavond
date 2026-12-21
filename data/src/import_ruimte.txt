@@ -1,0 +1,115 @@
+# Geïmporteerd uit OpenTriviaQA (CC BY-SA 4.0), vertaald en nagekeken
+@cat ruimte
+@choice planeten
+tf Jupiter heeft ringen. // Jupiter has rings. | W
+tf De berg Olympus Mons ligt op Mars. // Olympus Mons lies on Mars. | W
+tf De planeet Venus werd al vaak voor een ufo aangezien. // Venus was mistaken for a UFO. | W
+tf Venus wordt de 'zusterplaneet' van de Aarde genoemd. // Venus is known as Earth's sister planet. | W
+tf De planeet Neptunus is met het blote oog te zien. // The planet Neptune can be seen with the naked eye. | N
+mc Eén dag op Venus duurt ongeveer hoeveel aardse dagen? // A day on Venus is equal to how many Earth days? | 243 ; 23 ; 119 ; 306
+tf Behalve op de Aarde is er nergens in ons zonnestelsel water gevonden. // There is no water found on any other planet besides Earth. | N
+mc In hoeveel dagen draait Venus één keer rond de zon? // In how many days does Venus orbit the Sun once? | 225 ; 325 ; 200 ; 125
+tf Jupiter wordt weleens de 'stofzuiger van het zonnestelsel' genoemd. // Jupiter has been called the vacuum cleaner of the Solar System. | W
+tf Jupiter heeft de grootste atmosfeer van alle planeten in ons zonnestelsel. // Jupiter has the largest planetary atmosphere in the Solar System. | W
+tf In 2006 werd bevestigd dat ons zonnestelsel 9 planeten telt. // In 2006, it was confirmed that there are 9 planets in the Solar System. | N
+mc Hoeveel jaar doet Uranus over één rondje rond de zon? // How many years does it take for the planet Uranus to orbit the Sun once? | 84 ; 104 ; 64 ; 44
+mc Hoeveel aardse dagen doet Mars over één rondje rond de zon? // Mars takes about how many Earth days to travel once around the Sun? | 687 ; 243 ; 466 ; 890
+mc Wat is de heetste planeet van ons zonnestelsel? // Which is the hottest planet of the Solar System? | Venus ; Mars ; Mercurius//Mercury ; Uranus
+mc Wat is de grootste planeet van ons zonnestelsel? // What is the largest planet in the solar system? | Jupiter ; Neptunus//Neptune ; Mars ; Venus
+mc Waaruit bestaan Mercurius, Venus, Aarde en Mars vooral? // What are Mercury, Venus, Earth and Mars mostly made of? | gesteente//rock ; gas ; geen van deze//none of these ; ijs//ice
+mc Welke planeet wordt ook de 'avondster' genoemd? // Which planet is also known as the Evening Star? | Venus ; Mars ; Aarde//Earth ; Uranus
+mc Uit welk element bestaat de atmosfeer van Jupiter vooral? // What element is the atmosphere of Jupiter mostly comprised of? | Waterstof//Hydrogen ; Neon ; Helium ; Argon
+mc Welke planeet wordt 'de rode planeet' genoemd? // Which planet of the Solar System has been nicknamed The Red Planet? | Mars ; Mercurius//Mercury ; Neptunus//Neptune ; Venus
+mc Uit welk element bestaat de atmosfeer van Uranus vooral? // What element comprises the bulk of Uranus atmosphere? | Waterstof//Hydrogen ; Ozon//Ozone ; Koolstofdioxide//Carbon Dioxide ; Helium
+mc Wat is de grootste rotsplaneet van ons zonnestelsel? // Which is the largest rocky planet in the Solar System? | Aarde//Earth ; Mars ; Venus ; Jupiter
+mc Hoe lang doet Neptunus over één rondje rond de zon? // How long does it take Neptune to orbit the Sun once? | 165 jaar//165 years ; 211 jaar//211 years ; 89 jaar//89 years ; 128 jaar//128 years
+mc Hoe lang doet Mercurius over één rondje rond de zon? // How long does it take Mercury to orbit the Sun once? | 88 dagen//88 days ; 2 jaar//2 years ; 44 dagen//44 days ; 365 dagen//365 days
+mc Hoe lang doet de aarde over één rondje rond de zon? // How long does it take for the planet Earth to orbit the Sun once? | 365 dagen//365 days ; 2 jaar//2 years ; 8 maanden//8 months ; 24 uur//24 hours
+mc Uit welk gas bestaat de atmosfeer van Mars vooral? // The atmosphere of Mars is mostly made of which gas? | Koolstofdioxide//Carbon dioxide ; Methaan//Methane ; Zuurstof//Oxygen ; Waterstof//Hydrogen
+mc Wat was de eerste ruimtesonde die Venus bestudeerde? // What was the name of the first interplanetary probe to study Venus? | Mariner 2 ; Mariner 1 ; Verona 1 ; Verona 2
+mc In welk jaar werd Pluto ontdekt? // In what year was Pluto discovered? | 1930 ; 1878 ; 1910 ; 1754
+mc Jupiter is genoemd naar de oppergod van de Romeinen. Hoe heet zijn Griekse tegenhanger? // The planet Jupiter was named after the chief God in Roman Mythology. What is the name of his Greek counterpart? | Zeus ; Apollo ; Ares ; Hera
+mc Hoe lang duurt één dag op Jupiter? // How long is one day on the planet Jupiter? | Net geen 10 uur//Just under 10 hours ; Net iets meer dan 12 uur//Just over 12 hours ; 24 uur//24 hours ; 55 uur//55 hours
+mc Hoe heette het zeswielige robotwagentje van de Pathfinder-missie op Mars? // What is the name of the six-wheeled robotic vehicle of the Pathfinder Mission on Mars? | Sojourner ; Viking ; Mariner ; Pathfinder
+mc Hoe lang duurt één dag op Mars? // How long is a day on the planet Mars? | 24,6 uur//24.6 Earth hours ; 48 uur//48 Earth hours ; 26 uur//26 Earth hours ; 12,6 uur//12.6 Earth hours
+mc Hoeveel aardse jaren doet Jupiter over één rondje rond de zon? // How many Earth years does it take for Jupiter to complete one orbit around the Sun? | 11,8 jaar//11.8 years ; 10,5 jaar//10.5 years ; 22,4 jaar//22.4 years ; 5,5 jaar//5.5 years
+mc Welk weerfenomeen kan het oppervlak van Mars volledig aan het zicht onttrekken? // What type of weather pattern on Mars can obscure the surface from view? | Stofstormen//Dust storms ; Onweer//Thunderstorms ; Orkanen//Hurricanes ; Sneeuwstormen//Snowstorms
+mc Welke planeet werd in 2006 'gedegradeerd' tot dwergplaneet? // Which planet was demoted to a dwarf planet in 2006? | Pluto ; Neptunus//Neptune ; Uranus ; Mercurius//Mercury
+mc Uit welk gas bestaat de dichte atmosfeer van Venus vooral? // Which gas makes up most of Venus' thick atmosphere? | Koolstofdioxide//Carbon dioxide ; Zuurstof//Oxygen ; Neon ; Helium
+mc Naar welke planeet gaat de ruimtemissie in Stanley Kubricks film '2001: A Space Odyssey'? // The plot of the 1968 Stanley Kubrick movie 2001: A Space Odyssey involves a space mission to which planet of the Solar system? | Jupiter ; Pluto ; Uranus ; Mercurius//Mercury
+mc Welke sterrenkundige zag als eerste 'kanalen' op het oppervlak van Mars? // Which astronomer first saw 'canali' on the surface of Mars? | Giovanni Schiaparelli ; Sir Isaac Newton ; Galileo ; Percival Lowell
+mc Hoe lang duurt één dag op Neptunus? // How long is one day on the planet Neptune? | Iets meer dan 16 uur//Just over 16 hours ; Iets meer dan 23 uur//Just over 23 hours ; Net geen 17 uur//Just under 17 hours ; Net geen 10 uur//Just under 10 hours
+mc Uit welke twee gassen bestaat de atmosfeer van Neptunus vooral? // Which two elements comprise the bulk of the atmosphere of Neptune? | Waterstof en helium//Hydrogen and helium ; Waterstof en methaan//Hydrogen and methane ; Helium en koolstofdioxide//Helium and carbon dioxide ; Helium en methaan//Helium and methane
+mc Hoe heet de enorme, permanente storm op Jupiter die je met een telescoop vanaf de aarde kunt zien? // The constant anticyclonic storm on Jupiter which can be seen through telescopes from Earth is called by what name? | De Grote Rode Vlek//The Great Red Spot ; De Groene Gordel//The Green Belt ; Het Rode Oog//The Red Eye ; Het Witte Oog//The Bright White Eye
+mc Met welke komeet zag men in 1994 voor het eerst rechtstreeks een botsing met Jupiter? // Which comet was seen colliding with Jupiter in the first directly observed collision in the Solar System? | Shoemaker-Levy 9 ; Hale-Bopp ; Schwassmann-Wachmann ; Tuttle-Giacobini-Kresak
+mc Naar wie is de planeet Uranus genoemd? // Who is the planet Uranus named after? | De Griekse god van de hemel//The Greek god of the sky ; De Egyptische god van de hemel//The Egyptian god of the sky ; De Romeinse god van de hemel//The Roman god of the sky ; De Babylonische god van de hemel//The Babylonian god of the sky
+mc Wat is het opvallendste kenmerk van de zesde planeet vanaf de zon? // What is the distinctive feature of the sixth planet from the Sun? | Haar ringen//Its rings ; Haar gigantische kraters//Its gigantic craters ; Haar actieve vulkanen//Its active volcanoes ; Haar zilveren kleur//Its silver colour
+mc Venus is de heetste planeet. Wat is de gemiddelde temperatuur aan het oppervlak? // Venus is the hottest planet. What is its average surface temperature? | 460 °C//460 Degrees C. ; 1200 °C//1,200 Degrees C. ; 135 °C//135 Degrees C. ; 800 °C//800 Degrees C.
+mc Als je op aarde 45 kilo weegt, hoeveel weeg je dan ongeveer op Mars? // If you weigh 45 kg on Earth, about how much would you weigh on Mars? | 17 kg//37.7 Pounds(17.1 Kilograms) ; 41 kg//90.7 Pounds(41.2 Kilograms) ; 22 kg//48.6 Pounds(22.1 Kilograms) ; 40 kg//88.9 Pounds(40.4 Kilograms)
+@choice maan
+tf Uranus heeft maar 10 manen. // Uranus has only 10 moons. | N
+tf De Chinese Muur is vanop de maan met het blote oog te zien. // The Great Wall of China can be seen from the Moon. | N
+tf Luna 1 was het eerste ruimtetuig dat op de maan landde. // Luna 1 was the first spacecraft to land on the Moon. | N
+mc Wat is de grootste maan van Uranus? // Which is the largest of Uranus' moons? | Titania ; Miranda ; Ariel ; Oberon
+mc Hoeveel manen van Jupiter ontdekte Galileo Galilei in de 17e eeuw? // How many moons, revolving around Jupiter, did Galileo Galilei discover in the 17th century? | 4 ; 9 ; 1 ; 2
+tf Deimos is de maan die het dichtst bij zijn planeet draait van alle manen in ons zonnestelsel. // Mars' moon Deimos orbits closest to its planet of any moon in the Solar System. | N
+tf Net als onze maan vertoont Mercurius, gezien vanaf de aarde, verschillende schijngestalten. // From our point of view on Earth, Mercury goes through different phases, just like our Moon. | W
+mc Welke van deze namen is GEEN maan van Jupiter die Galileo ontdekte? // Which of these is NOT one of Jupiter's Galilean moons? | Athena ; Io ; Europa ; Callisto
+mc De bemanning van welke Apollo-missie bleef het langst op de maan? // The crew of which Apollo mission spent the longest time on the Moon? | Apollo 17 ; Apollo 9 ; Apollo 7 ; Apollo 12
+mc Hoe noem je de volle maan die het dichtst bij de herfstnachtevening valt? // What term refers to the full moon closest to the autumnal equinox? | Oogstmaan//Harvest Moon ; Blauwe maan//Blue Moon ; Heldere maan//Bright Moon ; Maaimaan//Reap Moon
+mc Hoe lang wandelden de astronauten van Apollo 11 rond op de maan? // How long did the Apollo 11 astronauts spend walking on the Moon? | 2,5 uur//2½ hours ; Ongeveer 60 minuten//About 60 minutes ; 5 uur//5 hours ; 35 minuten//35 minutes
+mc Welke maan van Jupiter is het meest vulkanisch actieve hemellichaam van ons zonnestelsel? // Which of the four Galilean moons of Jupiter is noted as the most volcanically active body in the solar system? | Io ; Europa ; Callisto ; Ganymede
+mc Venus is het derde helderste object aan de hemel, na de zon en ...? // Venus is the third brightest object in the sky after the Sun and what? | De maan//The Moon ; Proxima Centauri ; Aldebaran ; Sirius
+mc Welk dier stond op het embleem van Apollo 11, de eerste maanlanding? // What was the animal featured in the insignia of the Apollo 11 mission, the first mission to land a human being on the Moon? | Een adelaar//An eagle ; Een havik//A hawk ; Een beer//A bear ; Een leeuw//A lion
+mc Hoe ver staat de maan ongeveer van de aarde? // What is the approximate distance between the Moon and the Earth? | 384.000 kilometer//384,000 kilometres ; 384.000 mijl//384,000 miles ; 150 miljoen kilometer//150 million kilometres ; 384.000 meter//384,000 metres
+mc Wie was president van de VS toen Apollo 11 op de maan landde? // Who was the President of the United States at the time when Apollo 11 landed on the Moon? | Richard Nixon ; John F. Kennedy ; Lyndon B. Johnson ; Gerald Ford
+mc Welke twee planeten van ons zonnestelsel hebben helemaal geen manen? // Which two planets of the Solar System, characterized by a low magnetic field, have no moons at all? | Mercurius en Venus//Mercury and Venus ; Mercurius en Mars//Mercury and Mars ; Venus en Jupiter//Venus and Jupiter ; Venus en Mars//Venus and Mars
+mc Wanneer is de maan ontstaan? // When was the Moon formed? | Ongeveer 4,5 miljard jaar geleden//About 4.5 billion years ago ; Ongeveer 5,7 miljard jaar geleden//About 5.7 billion years ago ; Ongeveer 300.000 jaar geleden//About 300,000 years ago ; Ongeveer 1 miljard jaar geleden//About 1 billion years ago
+mc Hoe verandert de positie van de maan ten opzichte van de aarde? // How is the Moon's position relative to Earth changing? | Ze verwijdert zich langzaam//It is moving away ; Ze komt dichterbij//It is getting closer ; Ze schuift langs de as van de aarde//It moves along Earth's axis ; Ze draait steeds sneller//It is spinning faster
+mc Waarom werkt een kompas niet op de maan? // Why can't a compass be used on the Moon? | De maan heeft geen magnetisch veld//The Moon has no magnetic field ; De zwaartekracht van de aarde//Earth's gravity ; Inslagen van meteorieten//Meteorite impacts ; Er is geen zwaartekracht op de maan//There is no gravity on the Moon
+@choice sterren
+tf Sterren verdwijnen overdag uit de hemel. // Stars vanish during the day. | N
+tf Angst voor sterren en de ruimte heet astrofobie. // The fear of stars and celestial space is known as astrophobia. | W
+mc Welke ster staat het dichtst bij onze zon? // What is the nearest star to the Sun? | Proxima Centauri ; Deneb ; Vega ; Poolster//Polaris
+mc Hoe noemden de Romeinen de ster in het centrum van ons zonnestelsel? // What was the star at the center of the Solar System called by the Romans? | Sol ; Helios ; Aredid ; Zon//Sun
+mc Hoe noem je een enorm stelsel van sterren dat door de zwaartekracht bij elkaar wordt gehouden? // What do you call a massive system of stars held together by gravity? | Een sterrenstelsel//A galaxy ; Een nevel//A nebula ; Geen van deze//None of these ; De ruimte//Space
+mc Welke sterrenhoop staat ook bekend als 'de Zeven Zusters'? // Which star cluster is also known as the Seven Sisters? | Plejaden//Pleiades ; Bennekryse ; Arcturus ; Altair
+mc In welk sterrenbeeld staat de Poolster? // In which constellation is the North Star (Polaris)? | Kleine Beer//Ursa Minor ; Grote Beer//Ursa Major ; Wolf//Lupus ; Kleine Hond//Canis Minor
+mc Hoe noem je een snel draaiende neutronenster die pulsen van radiogolven uitzendt? // What is a fast-spinning neutron star that emits pulses of radio waves called? | Pulsar ; Millisecondar ; Witte dwerg//White Dwarf ; Magnetar
+mc Hoe heten de twee tweelingsterren in het sterrenbeeld Tweelingen? // What are the twin stars in the constellation Gemini called? | Castor en Pollux//Castor and Pollux ; Spica en Arcturus//Spica and Arcturus ; Voltron en Yularis//Voltron and Yularis ; Merak en Dubhe//Merak and Dubhe
+mc Hoe heet het sterrenstelsel waar ons zonnestelsel deel van uitmaakt? // What is the name of the Galaxy that our Solar System is a part of? | Melkweg//Milky Way ; Grote Magelhaense Wolk//Large Magellanic Cloud ; Andromeda ; Hollywood
+mc Welke hemelverschijnselen worden de 'kraamkamers' van sterren genoemd? // Which celestial formations are considered the birthplaces of stars? | Nevels//Nebulae ; Galactische halo's//Galactic halos ; Spiraalstelsels//Spiral galaxies ; Clusterwolken//Galaxy cluster clouds
+tf Er bestaan officieel 12 sterrenbeelden aan de hemel. // There are officially 12 constellations in the sky. | N
+tf De zon staat in het centrum van ons sterrenstelsel, de Melkweg. // The Sun is located at the center of our galaxy. | N
+mc Hoeveel officiële sterrenbeelden zijn er? // How many official constellations are there? | 88 ; 244 ; 106 ; 33
+mc Wat voor sterrenstelsel is de Melkweg? // What kind of Galaxy is the Milky Way? | Balkspiraalstelsel//Barred spiral ; Elliptisch stelsel//Elliptical ; Gewoon spiraalstelsel//Spiral ; Onregelmatig stelsel//Irregular
+@choice ruimtevaart
+tf NASA stuurde in de jaren 60 een chimpansee de ruimte in. // NASA sent a chimp into space in the 1960s. | W
+mc Hoe heette het eerste ruimtestation? // What was the name of the first space station? | Salyut ; MIR ; Soyuz ; Skylab 1
+tf Op 11 oktober 1968 lanceerde NASA Apollo 7, de eerste bemande Apollo-missie. // On October 11, 1968, NASA launched Apollo 7, the first manned Apollo mission. | W
+tf Neil Armstrong, Buzz Aldrin en Bill Anders waren de drie astronauten van Apollo 11. // Neil Armstrong, Edwin Aldrin and Bill Anders were the three astronauts on Apollo 11. | N
+mc Hoe heette het eerste ruimtetuig dat Mars van dichtbij bestudeerde? // What was the name of the first spacecraft to study Mars? | Mariner 4 ; Viking 1 ; Mars 2 ; Viking 2
+mc Welke Amerikaanse president richtte in 1958 NASA op? // Which US president signed the law creating NASA in 1958? | Eisenhower ; Truman ; Kennedy ; Nixon
+mc Wat was het eerste ruimtetuig dat langs Jupiter vloog? // What was the first spacecraft to fly by Jupiter? | Pioneer 10 ; Voyager 1 ; Pioneer 11 ; Voyager 2
+mc Wat was het eerste ruimtetuig dat de planeet Mercurius bestudeerde? // What was the first spacecraft to study the planet Mercury? | Mariner 10 ; Voyager 2 ; Mariner 11 ; Mariner 9
+mc Wat was het eerste ruimtetuig dat Neptunus bezocht? // What was the name of the first spacecraft that visited Neptune? | Voyager 2 ; Voyager 1 ; Pioneer 10 ; Pioneer 11
+mc Wat was het eerste ruimtetuig dat de planeet Uranus bestudeerde? // What is the name of the first spacecraft to study the planet Uranus? | Voyager 2 ; Pioneer 11 ; Pioneer 10 ; Voyager 1
+mc Welke nationaliteit had Vladimír Remek, de eerste kosmonaut die niet uit de Sovjet-Unie of de VS kwam? // What was nationality of Vladimir Remek - the first cosmonaut from a country other than the Soviet Union or the United States? | Tsjechoslowaaks//Czechoslovak ; Hongaars//Hungarian ; Bulgaars//Bulgarian ; Pools//Polish
+mc Wie was naast Neil Armstrong en Michael Collins het derde bemanningslid van Apollo 11? // Along with Neil  Armstrong and Michael Collins, who was the third member of the Apollo 11 crew? | Buzz Aldrin ; James A. Lovell, Jr ; William Anders ; Fred Haise
+mc Welke ruimtevaartorganisatie doet NIET mee aan het Internationaal Ruimtestation ISS? // Which space agency is NOT part of the International Space Station? | China//China National Space Administration ; Rusland//Russian space agency ; Canada//Canadian Space Agency ; Japan//Japan Aerospace Exploration Agency
+@choice -
+tf Een chimpansee genaamd Laika was het eerste zoogdier dat rond de aarde draaide. // A chimp named Laika was the first living mammal to orbit the earth. | N
+mc In welk jaar was de komeet van Halley voor het eerst te zien in de 20e eeuw? // In what year did Halley's Comet first appear in the 20th century? | 1910 ; 1905 ; 1909 ; 1920
+mc In welk jaar bracht de spaceshuttle de Hubble-ruimtetelescoop in een baan om de aarde? // When was the Hubble Space Telescope put into orbit by the Space Shuttle? | 1990 ; 1991 ; 1992 ; 1993
+mc Hoe heette de hond die als eerste aardbewoner in een baan rond de aarde kwam? // What was the name of the dog that became the first living creature to orbit the Earth? | Laika ; Lisichka ; Rover ; Belka
+mc Wie maakte op 18 maart 1965 de allereerste ruimtewandeling? // Who performed the first ever spacewalk on 18 March 1965? | Leonov ; Glenn ; Aldrin ; Shepherd
+mc Wat was het eerste ruimtetuig dat volledig met privégeld de ruimte in ging? // What was the first privately financed craft to reach space? | SpaceShipOne ; The SpaceX Dragon ; MIR ; SpaceHab
+mc Om de hoeveel jaar is de komeet van Halley te zien? // How often does Halley's Comet appear? | Om de 76 jaar//Every 76 years ; Om de 100 jaar//Every 100 years ; Om de 30 jaar//Every 30 years ; Om de 25 jaar//Every 25 years
+mc Wie was de eerste mens in een baan rond de aarde? // Who was the first person to orbit the Earth? | Joeri Gagarin//Yuri Gagarin ; Georgi Dobrovolski ; Neil Armstrong ; Kerim Kerimov
+mc Hoe heet het punt in de baan van de aarde dat het dichtst bij de zon ligt? // What is the closest point to the sun in the Earths orbit called? | Perihelium//Perihelion ; Aphelium//Aphelion ; Zomerzonnewende//Summer solstice ; Herfstnachtevening//Autumn equinox
+mc Hoeveel procent van alle massa in ons zonnestelsel zit in de zon? // What percentage of the Solar System's mass is in the Sun? | 99,8%//99.8% ; ongeveer de helft//around one half ; 86,2%//86.2% ; ongeveer 10%//around 10%
+mc Hoe lang geleden zijn de aarde en ons zonnestelsel ontstaan volgens wetenschappers? // Scientists estimate that the Earth and the Solar System were formed how long ago? | 4,5 miljard jaar//4.5 billion years ; 100 miljoen jaar//100 million years ; 10 miljard jaar//10 billion years ; 3,5 miljard jaar//3.5 billion years
+mc Wanneer kwam Joeri Gagarin, de eerste mens in de ruimte, om bij een vliegtuigcrash? // When did Yuri Gagarin, the first man in space, die in a plane crash? | maart 1968//March 1968 ; januari 1977//January 1977 ; juni 1961//June 1961 ; december 1986//December 1986
+mc Hoeveel keer groter is de diameter van de zon ongeveer dan die van de aarde? // The Sun has how many times the diameter of the Earth? | 110 ; 150 ; 100 ; 135
+mc Hoe ver staat de aarde gemiddeld van de zon? // What is the average distance between the Earth and the Sun? | 150 miljoen km//150 million km (93 million miles) ; 68 miljoen km//68 million km ; 143 miljoen km//143 million km ; 163 miljoen km//163 million km
+mc Hoe heet de rode superreus die de schouder van het sterrenbeeld Orion vormt? // What is the name of the red supergiant that marks Orions right shoulder? | Betelgeuse ; Taneriss ; Bellatrix ; Regulus
