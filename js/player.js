@@ -4,7 +4,7 @@
 const P = {
   code: null, pid: null, name: '', lang: null,
   peer: null, conn: null,
-  categories: null, available: null, cats: null, lastHost: 0, mode: 'all', jokerOn: true,
+  categories: null, available: null, cats: null, lastHost: 0, mode: 'all', jokerOn: true, randomTopics: false,
   topics: null, joker: null,     // bevestigd door host
   draft: null, draftJoker: null, step: 1, jokerCat: null,
   editing: false,
@@ -120,6 +120,7 @@ function onHostMsg(m) {
     P.cats = m.cats || null;
     P.mode = m.mode || 'all';
     P.jokerOn = m.jokerOn !== false;
+    P.randomTopics = !!m.randomTopics;
     P.topics = m.topics || null;
     P.joker = m.joker || null;
     P.name = m.name;
@@ -129,8 +130,19 @@ function onHostMsg(m) {
   }
   if (m.t === 'view') {
     P.view = m.v; m.v._recv = Date.now();
+    if (m.v.phase === 'lobby') {
+      const rnd = !!m.v.randomTopics;
+      const changed = rnd !== P.randomTopics || (rnd && JSON.stringify(m.v.topics) !== JSON.stringify(P.topics));
+      if (changed) { P.editing = false; P.draft = null; P.draftJoker = null; P.step = 1; }
+      P.randomTopics = rnd;
+    }
     if (m.v.topics !== undefined) { P.topics = m.v.topics; P.joker = m.v.joker || null; }
-    if (m.v.mode) { P.mode = m.v.mode; P.jokerOn = m.v.jokerOn !== false; }
+    if (m.v.mode) {
+      if (m.v.mode !== P.mode || (m.v.jokerOn !== false) !== P.jokerOn) { P.editing = false; P.draft = null; P.draftJoker = null; P.step = 1; }
+      P.mode = m.v.mode; P.jokerOn = m.v.jokerOn !== false;
+    }
+    if (m.v.cats) P.cats = m.v.cats;
+    if (m.v.available) P.available = m.v.available;
     renderView();
   }
 }
@@ -153,18 +165,20 @@ function renderView() {
   const v = P.view;
   if (!v) return;
   if (v.phase === 'lobby') {
-    const needTopics = P.mode === 'all' && !(P.topics && P.topics.length);
+    const ownTopics = P.mode === 'all' && !P.randomTopics;
+    const needTopics = ownTopics && !(P.topics && P.topics.length);
     const needJoker = P.jokerOn && !P.joker;
     if (P.editing || needTopics || needJoker) {
-      if (!P.editing) { P.editing = true; P.draft = null; P.step = needTopics || P.mode === 'year' ? (P.mode === 'year' ? 2 : 1) : 2; }
+      if (!P.editing) { P.editing = true; P.draft = null; P.step = needTopics ? 1 : 2; }
       return renderTopics();
     }
-    const canEdit = P.mode === 'all' || P.jokerOn;
+    const canEdit = ownTopics || P.jokerOn;
     return screen(el('div', { class: 'big-emoji' }, '⏳'), el('p', { class: 'lead' }, PT('waitHost')),
-      P.mode === 'all' ? el('div', { class: 'mytopics' }, el('h3', null, PT('yourTopics')), P.topics.map((id) => topicLine(id))) : el('p', { class: 'muted' }, PT('yearNoTopics')),
+      P.mode === 'all' ? el('div', { class: 'mytopics' }, el('h3', null, P.randomTopics ? '🎲 ' + PT('randomTopics') : PT('yourTopics')), (P.topics || []).map((id) => topicLine(id)),
+        P.randomTopics ? el('p', { class: 'muted small' }, PT('randomTopicsInfo')) : null) : el('p', { class: 'muted' }, PT('yearNoTopics')),
       P.jokerOn && P.joker ? el('div', { class: 'mytopics' }, el('h3', null, '🃏 ' + PT('yourJoker')), jokerLine()) : null,
-      canEdit ? el('button', { class: 'btn ghost', onclick: () => { P.editing = true; P.draft = null; P.step = P.mode === 'all' ? 1 : 2; renderTopics(); } },
-        P.mode === 'all' ? PT('editTopics') : PT('editJoker')) : null);
+      canEdit ? el('button', { class: 'btn ghost', onclick: () => { P.editing = true; P.draft = null; P.step = ownTopics ? 1 : 2; renderTopics(); } },
+        ownTopics ? PT('editTopics') : PT('editJoker')) : null);
   }
   if (v.phase === 'rules') {
     return screen(el('div', { class: 'big-emoji' }, '📜'), el('p', { class: 'lead' }, PT('readRules')), readyButton(v, PT('imReady')));
@@ -270,7 +284,7 @@ function renderJokerTopic() {
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' },
     el('h2', null, '🃏 ' + PT('chooseJokerTopic')), el('p', { class: 'muted' }, PT('chooseJokerTopicExplain')),
     el('div', { class: 'tgrid' }, cards),
-    P.mode === 'all' ? el('div', { class: 'row', style: 'margin-top:14px' },
+    P.mode === 'all' && !P.randomTopics ? el('div', { class: 'row', style: 'margin-top:14px' },
       el('button', { class: 'btn ghost', onclick: () => { P.step = 1; renderTopics(); } }, '← ' + PT('back'))) : null,
     P.draftJoker ? el('button', { class: 'btn primary big sticky', onclick: finishTopics }, PT('done') + ' ✓') : null));
 }
