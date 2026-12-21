@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.3.0';
+const APP_VERSION = '0.3.1';
 
 const I18N = {
   nl: {
@@ -143,6 +143,13 @@ const I18N = {
     soundOn: 'Geluid aan',
     soundOff: 'Geluid uit',
     notInMode: 'geen vragen in deze modus',
+    jokerSetting: 'Jokervraag',
+    on: 'Aan',
+    off: 'Uit',
+    choosingJoker: 'kiest joker…',
+    yourJoker: 'Jouw jokervraag',
+    editJoker: 'Joker aanpassen',
+    yearNoTopics: 'In deze modus komen alle onderwerpen van het jaar aan bod.',
   },
   en: {
     title: 'Quiz Night',
@@ -282,6 +289,13 @@ const I18N = {
     soundOn: 'Sound on',
     soundOff: 'Sound off',
     notInMode: 'no questions in this mode',
+    jokerSetting: 'Joker question',
+    on: 'On',
+    off: 'Off',
+    choosingJoker: 'choosing joker…',
+    yourJoker: 'Your joker question',
+    editJoker: 'Change joker',
+    yearNoTopics: 'In this mode all topics of the year are covered.',
   },
 };
 

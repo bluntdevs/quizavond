@@ -4,7 +4,7 @@
 const P = {
   code: null, pid: null, name: '', lang: null,
   peer: null, conn: null,
-  categories: null, available: null, cats: null, lastHost: 0,
+  categories: null, available: null, cats: null, lastHost: 0, mode: 'all', jokerOn: true,
   topics: null, joker: null,     // bevestigd door host
   draft: null, draftJoker: null, step: 1, jokerCat: null,
   editing: false,
@@ -118,16 +118,19 @@ function onHostMsg(m) {
     P.categories = m.categories;
     P.available = m.available || {};
     P.cats = m.cats || null;
+    P.mode = m.mode || 'all';
+    P.jokerOn = m.jokerOn !== false;
     P.topics = m.topics || null;
     P.joker = m.joker || null;
     P.name = m.name;
     storeSet('nyq_player_' + P.code, { pid: P.pid, name: P.name });
-    if (!P.topics) { P.editing = true; P.draft = null; P.step = 1; }
+    P.editing = false; P.draft = null; P.step = 1;
     return;
   }
   if (m.t === 'view') {
     P.view = m.v; m.v._recv = Date.now();
     if (m.v.topics !== undefined) { P.topics = m.v.topics; P.joker = m.v.joker || null; }
+    if (m.v.mode) { P.mode = m.v.mode; P.jokerOn = m.v.jokerOn !== false; }
     renderView();
   }
 }
@@ -150,10 +153,18 @@ function renderView() {
   const v = P.view;
   if (!v) return;
   if (v.phase === 'lobby') {
-    if (!P.topics || P.editing) return renderTopics();
+    const needTopics = P.mode === 'all' && !(P.topics && P.topics.length);
+    const needJoker = P.jokerOn && !P.joker;
+    if (P.editing || needTopics || needJoker) {
+      if (!P.editing) { P.editing = true; P.draft = null; P.step = needTopics || P.mode === 'year' ? (P.mode === 'year' ? 2 : 1) : 2; }
+      return renderTopics();
+    }
+    const canEdit = P.mode === 'all' || P.jokerOn;
     return screen(el('div', { class: 'big-emoji' }, '⏳'), el('p', { class: 'lead' }, PT('waitHost')),
-      el('div', { class: 'mytopics' }, el('h3', null, PT('yourTopics')), P.topics.map((id) => topicLine(id))),
-      el('button', { class: 'btn ghost', onclick: () => { P.editing = true; P.draft = null; P.step = 1; renderTopics(); } }, PT('editTopics')));
+      P.mode === 'all' ? el('div', { class: 'mytopics' }, el('h3', null, PT('yourTopics')), P.topics.map((id) => topicLine(id))) : el('p', { class: 'muted' }, PT('yearNoTopics')),
+      P.jokerOn && P.joker ? el('div', { class: 'mytopics' }, el('h3', null, '🃏 ' + PT('yourJoker')), jokerLine()) : null,
+      canEdit ? el('button', { class: 'btn ghost', onclick: () => { P.editing = true; P.draft = null; P.step = P.mode === 'all' ? 1 : 2; renderTopics(); } },
+        P.mode === 'all' ? PT('editTopics') : PT('editJoker')) : null);
   }
   if (v.phase === 'rules') {
     return screen(el('div', { class: 'big-emoji' }, '📜'), el('p', { class: 'lead' }, PT('readRules')), readyButton(v, PT('imReady')));
@@ -193,19 +204,20 @@ function catOf(id) { return P.categories.find((c) => c.id === id); }
 function topicLine(id) {
   const cat = catOf(id);
   if (!cat) return null;
-  let s = cat.icon + ' ' + PL(cat);
-  if (P.joker && P.joker.cat === id) {
-    const ch = cat.choices && cat.choices.find((c) => c.id === P.joker.choice);
-    if (ch) s += '  🃏 ' + PL(ch);
-  }
-  return el('div', { class: 'tline' }, s);
+  return el('div', { class: 'tline' }, cat.icon + ' ' + PL(cat));
+}
+
+function jokerLine() {
+  const cat = catOf(P.joker.cat);
+  const ch = cat && cat.choices && cat.choices.find((c) => c.id === P.joker.choice);
+  return el('div', { class: 'tline' }, (cat ? cat.icon + ' ' + PL(cat) : '') + (ch ? ' · ' + PL(ch) : ''));
 }
 
 /* ---------- stap 1: 5 onderwerpen, stap 2: jokeronderwerp, stap 3: jokerkeuze ---------- */
 function renderTopics() {
   if (!P.categories) return;
   if (!P.draft) {
-    P.draft = P.topics ? P.topics.slice() : [];
+    P.draft = P.mode === 'all' && P.topics ? P.topics.slice() : [];
     P.draftJoker = P.joker ? Object.assign({}, P.joker) : null;
     P.jokerCat = null;
   }
@@ -227,8 +239,8 @@ function renderTopics() {
   }));
   const next = el('button', { class: 'btn primary big sticky', disabled: P.draft.length !== TOPIC_COUNT, onclick: () => {
     if (P.draftJoker && !P.draft.includes(P.draftJoker.cat)) P.draftJoker = null;
-    P.step = 2; renderTopics();
-  } }, PT('nextStep') + ' (' + PT('chosen', { n: P.draft.length }) + ')');
+    if (P.jokerOn) { P.step = 2; renderTopics(); } else finishTopics();
+  } }, (P.jokerOn ? PT('nextStep') : PT('done')) + ' (' + PT('chosen', { n: P.draft.length }) + ')');
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' }, el('h2', null, PT('chooseTopics')),
     el('p', { class: 'muted' }, PT('chosen', { n: P.draft.length })), grid, next));
 }
@@ -240,13 +252,14 @@ function jokerChoicesFor(catId) {
 }
 
 function finishTopics() {
-  sendHost({ t: 'topics', topics: P.draft, joker: P.draftJoker });
+  sendHost({ t: 'topics', topics: P.mode === 'all' ? P.draft : [], joker: P.jokerOn ? P.draftJoker : null });
   P.topics = P.draft; P.joker = P.draftJoker; P.editing = false; P.draft = null; P.step = 1;
   renderView();
 }
 
 function renderJokerTopic() {
-  const cards = P.draft.map((id) => {
+  const cand = P.mode === 'all' ? P.draft : (P.cats || P.categories.map((c) => c.id));
+  const cards = cand.map((id) => {
     const cat = catOf(id);
     const has = jokerChoicesFor(id).length > 0;
     const sel = P.draftJoker && P.draftJoker.cat === id;
@@ -257,9 +270,8 @@ function renderJokerTopic() {
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' },
     el('h2', null, '🃏 ' + PT('chooseJokerTopic')), el('p', { class: 'muted' }, PT('chooseJokerTopicExplain')),
     el('div', { class: 'tgrid' }, cards),
-    el('div', { class: 'row', style: 'margin-top:14px' },
-      el('button', { class: 'btn ghost', onclick: () => { P.step = 1; renderTopics(); } }, '← ' + PT('back')),
-      el('button', { class: 'btn ghost', onclick: () => { P.draftJoker = null; finishTopics(); } }, PT('noJoker'))),
+    P.mode === 'all' ? el('div', { class: 'row', style: 'margin-top:14px' },
+      el('button', { class: 'btn ghost', onclick: () => { P.step = 1; renderTopics(); } }, '← ' + PT('back'))) : null,
     P.draftJoker ? el('button', { class: 'btn primary big sticky', onclick: finishTopics }, PT('done') + ' ✓') : null));
 }
 

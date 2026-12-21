@@ -5,6 +5,7 @@ const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
   secs: storeGet('nyq_secs', 20),
   mode: storeGet('nyq_mode', 'all'), // 'all' | 'year'
+  jokerOn: storeGet('nyq_joker', true),
   year: quizYear(),
   perRoundK: 1,
   bank: null,
@@ -199,7 +200,7 @@ function onMessage(conn, m) {
     }
     p.lastSeen = Date.now();
     send(p, { t: 'welcome', pid, name: p.name, code: H.code, categories: H.bank.categories,
-      available: availableChoices(), cats: availableCats(), topics: p.topics, joker: p.joker });
+      available: availableChoices(), cats: availableCats(), topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn });
     sendView(p);
     if (H.paused && H.paused.drops.has(pid)) {
       H.paused.drops.delete(pid);
@@ -236,18 +237,28 @@ function availableChoices() {
 }
 
 function validateTopics(list, joker) {
-  if (!Array.isArray(list) || list.length !== TOPIC_COUNT) return null;
-  const seen = new Set();
-  for (const id of list) {
-    if (!H.catById[id] || seen.has(id)) return null;
-    seen.add(id);
+  let topics = [];
+  if (H.mode === 'all') {
+    if (!Array.isArray(list) || list.length !== TOPIC_COUNT) return null;
+    const seen = new Set();
+    for (const id of list) {
+      if (!H.catById[id] || seen.has(id)) return null;
+      seen.add(id);
+    }
+    topics = [...list];
   }
   let j = null;
-  if (joker && seen.has(joker.cat)) {
-    const cat = H.catById[joker.cat];
-    if (cat.choices && cat.choices.some((c) => c.id === joker.choice)) j = { cat: joker.cat, choice: joker.choice };
+  const allowed = H.mode === 'all' ? topics : availableCats();
+  if (joker && allowed.includes(joker.cat)) {
+    const ok = availableChoices()[joker.cat] || [];
+    if (ok.includes(joker.choice)) j = { cat: joker.cat, choice: joker.choice };
   }
-  return { topics: [...list], joker: j };
+  return { topics, joker: j };
+}
+
+function playerReady(p) {
+  if (H.mode === 'year') return !H.jokerOn || !!p.joker;
+  return !!(p.topics && p.topics.length === TOPIC_COUNT) && (!H.jokerOn || !!p.joker);
 }
 
 /* ---------- views naar de gsm's ---------- */
@@ -261,7 +272,7 @@ function viewFor(p) {
   const hide = H.phase === 'question' || H.phase === 'countdown' || H.phase === 'review';
   const base = { phase: H.phase, score: hide ? p.roundStart : p.score, name: p.name };
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
-  if (H.phase === 'lobby') return Object.assign(base, { topics: p.topics, joker: p.joker });
+  if (H.phase === 'lobby') return Object.assign(base, { topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn });
   if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid) });
   if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang) });
   if (H.phase === 'question' && H.cur) {
@@ -289,6 +300,9 @@ function renderLobby() {
   const perHint = el('span', { class: 'muted small' });
   const secSel = el('select', { class: 'sel', onchange: (e) => { H.secs = Number(e.target.value); storeSet('nyq_secs', H.secs); } },
     [10, 15, 20, 25, 30, 45, 60].map((s) => el('option', { value: s, selected: s === H.secs }, s + ' s')));
+  const jokSel = el('select', { class: 'sel', onchange: (e) => {
+    H.jokerOn = e.target.value === '1'; storeSet('nyq_joker', H.jokerOn); broadcastViews(); refreshLive();
+  } }, el('option', { value: '1', selected: H.jokerOn }, '🃏 ' + T('on')), el('option', { value: '0', selected: !H.jokerOn }, T('off')));
   const startBtn = el('button', { class: 'btn primary big', onclick: startGame }, T('start'));
   const reason = el('p', { class: 'muted' });
   const modeLabel = H.mode === 'year' ? '📅 ' + T('modeYear', { y: H.year }) : '🌍 ' + T('modeAll');
@@ -303,7 +317,8 @@ function renderLobby() {
       el('h2', null, T('players'), ' ', el('span', { class: 'pcount' })), list,
       el('div', { class: 'settings' },
         el('label', null, T('perRound'), perSel, perHint),
-        el('label', null, T('secsPerQ'), secSel)),
+        el('label', null, T('secsPerQ'), secSel),
+        el('label', null, T('jokerSetting'), jokSel)),
       startBtn, reason)));
   lobbyEls = { list, perSel, perHint, startBtn, reason, count: app.querySelector('.pcount') };
   refreshLive();
@@ -316,7 +331,8 @@ function refreshLive() {
     lobbyEls.count.textContent = `(${ps.length})`;
     lobbyEls.list.replaceChildren(...(ps.length ? ps.map((p) => el('div', { class: 'pitem' + (p.connected ? '' : ' off') },
       el('span', { class: 'pname' }, p.name), el('span', { class: 'flag' }, p.lang === 'en' ? '🇬🇧' : '🇧🇪'),
-      el('span', { class: 'pstat ' + (p.topics ? 'ok' : '') }, !p.connected ? T('offline') : p.topics ? '✅ ' + T('ready') : '⏳ ' + T('choosingTopics')),
+      el('span', { class: 'pstat ' + (playerReady(p) ? 'ok' : '') }, !p.connected ? T('offline') : playerReady(p) ? '✅ ' + T('ready')
+        : (H.mode === 'all' && !(p.topics && p.topics.length)) ? '⏳ ' + T('choosingTopics') : '🃏 ' + T('choosingJoker')),
       el('button', { class: 'x', title: T('kick'), onclick: () => kick(p) }, '✕'))) : [el('p', { class: 'muted' }, T('noPlayers'))]));
     const n = ps.length;
     const prev = H.perRoundK;
@@ -330,7 +346,7 @@ function refreshLive() {
         el('option', { value: k, selected: k === prev }, String(k * n))));
       lobbyEls.perHint.textContent = T('totalQ', { n: prev * n * ROUNDS.length });
     }
-    const ready = ps.length >= MIN_PLAYERS && ps.every((p) => p.topics);
+    const ready = ps.length >= MIN_PLAYERS && ps.every(playerReady);
     lobbyEls.startBtn.disabled = !ready;
     lobbyEls.reason.textContent = ps.length < MIN_PLAYERS ? T('needPlayers', { n: MIN_PLAYERS }) : !ready ? T('waitTopics') : '';
   } else if (H.phase === 'question') {
@@ -398,9 +414,10 @@ function fillSlot(slot) {
     if (!q) q = pickFrom(qs.filter((x) => mine(x) && x.type !== 'ph'));
     if (!q) q = pickFrom(qs.filter(mine));
   }
-  if (!q) for (const t of types) { q = pickFrom(qs.filter((x) => qInCat(x, slot.cat) && x.type === t && !ex.has(x.id))); if (q) break; }
+  const inC = slot.cat ? (x) => qInCat(x, slot.cat) : () => true;
+  if (!q) for (const t of types) { q = pickFrom(qs.filter((x) => inC(x) && x.type === t && !ex.has(x.id))); if (q) break; }
   if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type) && !ex.has(x.id)));
-  if (!q) q = pickFrom(qs.filter((x) => qInCat(x, slot.cat) && x.type !== 'ph' && !ex.has(x.id)));
+  if (!q) q = pickFrom(qs.filter((x) => inC(x) && x.type !== 'ph' && !ex.has(x.id)));
   if (!q) q = pickFrom(qs.filter((x) => x.type !== 'ph' && !ex.has(x.id)));
   if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type)));
   slot.q = q;
@@ -409,16 +426,20 @@ function fillSlot(slot) {
 }
 
 function buildPlan() {
-  const players = [...H.players.values()].filter((p) => p.topics);
-  const perms = assignRounds(players);
+  const players = [...H.players.values()].filter(playerReady);
   H.usedThisGame = new Set();
-  return ROUNDS.map((def) => {
+  const R = ROUNDS.length;
+  // All Time: elk onderwerp van elke speler 1 ronde. This Year: alles gemengd, geen eigen onderwerpen.
+  const perms = H.mode === 'all' ? assignRounds(players) : null;
+  const jokerRound = new Map(players.map((p) => [p.pid, Math.floor(Math.random() * R)]));
+  return ROUNDS.map((def, r) => {
     const slots = [];
     players.forEach((p, i) => {
-      const cat = p.topics[perms[i][ROUNDS.indexOf(def)]];
+      const cat = H.mode === 'all' ? p.topics[perms[i][r]] : null;
+      const jok = H.jokerOn && p.joker && (H.mode === 'all' ? p.joker.cat === cat : jokerRound.get(p.pid) === r);
       for (let k = 0; k < H.perRoundK; k++) {
-        const isJoker = k === 0 && p.joker && p.joker.cat === cat;
-        slots.push({ pid: p.pid, owner: p.name, cat, joker: isJoker ? p.joker.choice : null, types: def.types });
+        const isJoker = k === 0 && jok;
+        slots.push({ pid: p.pid, owner: p.name, cat: isJoker ? p.joker.cat : cat, joker: isJoker ? p.joker.choice : null, types: def.types });
       }
     });
     shuffle(slots);
@@ -463,7 +484,7 @@ function makeInstance(slot) {
 /* ---------- spelverloop ---------- */
 function startGame() {
   const ps = [...H.players.values()];
-  if (ps.length < MIN_PLAYERS || !ps.every((p) => p.topics)) return;
+  if (ps.length < MIN_PLAYERS || !ps.every(playerReady)) return;
   keepAwake();
   for (const p of ps) { p.score = 0; p.roundStart = 0; p.skipped = false; }
   H.plan = buildPlan();
@@ -629,6 +650,7 @@ function topicTag(slot, withName) {
     return el('span', { class: 'topic jokertag' }, '🃏 ' + T('jokerQ') + ' · ' + catChoiceLabel(slot.cat, slot.joker),
       withName ? el('small', null, ' — ' + T('jokerOf', { name: slot.owner })) : null);
   }
+  if (!slot.cat) return el('span', { class: 'topic' }, catChoiceLabel(slot.q.cat, null));
   return el('span', { class: 'topic' }, catChoiceLabel(slot.cat, null),
     el('small', null, ' — ' + T('topicOf', { name: slot.owner })));
 }
