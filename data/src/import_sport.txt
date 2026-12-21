@@ -34,6 +34,7 @@ mc Wat werpen atleten weg bij het kogelslingeren? // What is thrown in the Olymp
 mc Leden van welke olympische ploeg werden in 1972 in München gegijzeld door Zwarte September? // Members of which Olympic team were taken hostage by the terrorist group Black September during the 1972 Munich games? | Israël//Israel ; Ethiopië//Ethiopia ; Verenigde Staten//United States ; West-Duitsland//West Germany
 mc Wie behaalde als eerste turnster in de olympische geschiedenis een perfecte 10? // Who was the first gymnast in Olympic history to score a perfect 10? | Nadia Comăneci (Roemenië)//Nadia Comaneci (Romania) ; Olga Korbut (USSR) ; Svetlana Boginskaja//Svetlana Boguinskaya ; Mary Lou Retton (VS)//Mary Lou Retton (USA)
 mc Wie liep in 2008 op de Olympische Spelen een wereldrecord van 9,69 seconden op de 100 meter? // Who set a 9.69s world record in the 100m at the 2008 Olympics? | Usain Bolt (Jamaica) ; Asafa Powell (Jamaica) ; Richard Thompson (Trinidad) ; Tyson Gay (VS)//Tyson Gay (USA)
+mc Wie was de eerste die 8 gouden medailles won op één Olympische Spelen? // Who was the first man to win 8 gold medals at a single Olympics? | Michael Phelps (zwemmen)//Michael Phelps (swimming) ; Carl Lewis (atletiek)//Carl Lewis (athletics) ; Mark Spitz (zwemmen)//Mark Spitz (swimming) ; Usain Bolt (atletiek)//Usain Bolt (athletics)
 @choice voetbal
 mc Welke van deze voetballers, allemaal geboren in 1984, komt NIET uit Europa? // Which of these footballers, all born in 1984, is NOT from Europe? | Carlos Tevez ; Arjen Robben ; Darren Bent ; Cristiano Ronaldo
 tf De WK-beker heette vroeger de Jules Rimet-trofee. // The World Cup trophy was once known as the Jules Rimet Cup. | W
@@ -117,6 +118,7 @@ mc Ik werd geboren op 25 april 1947, speelde vanaf mijn tiende bij de jeugd van 
 mc Welke alpineskiër kreeg de bijnaam 'de Herminator'? // Which alpine skier is known as Herminator? | Hermann Maier (Oostenrijk)//Hermann Maier (Austria) ; Bode Miller (VS)//Bode Miller (USA) ; Alberto Tomba (Italië)//Alberto Tomba (Italy) ; Pirmin Zurbriggen (Zwitserland)//Pirmin Zurbriggen (Switzerland)
 mc Van wie verloor Aleksandr Aljechin in 1935 zijn wereldtitel schaken? (Tip: een Nederlander) // Who did Alexander Alekhine lose the world chess title to in 1935? | Max Euwe ; Salo Flohr ; José Raúl Capablanca ; Emanuel Lasker
 mc Welke schans wordt 'het Mekka van het schansspringen' genoemd? // Which hill is called the Mecca of ski jumping? | Holmenkollen in Oslo, Noorwegen//Holmenkollen in Oslo, Norway ; Letalnica in Planica, Slovenië//Letalnica in Planica, Slovenia ; Bergisel in Innsbruck, Oostenrijk//Bergisel in Innsbruck, Austria ; Okurayama in Sapporo, Japan
+mc Wat is een 'hurley' bij de Ierse sport hurling? // Hurling is an exciting game of Gaelic origin. What is a hurley? | De stick waarmee je de bal slaat//The stick used to hit the ball ; Het doelnet//The net ; De bal//The ball ; De scheidsrechter//The referee
 @choice tennis
 tf Tennis is een olympische sport. // Tennis is an Olympic Sport. | W
 mc Hoeveel grandslamtoernooien zijn er in het tennis? // How many Grand Slam tournaments are there in tennis? | 4 ; 8 ; 5 ; 3

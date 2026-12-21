@@ -1,0 +1,92 @@
+# Zelf geschreven fotovragen (extra) — foto's via Wikipedia
+@cat dieren
+@choice -
+ph Sloth | Welk dier is dit? // Which animal is this? | Luiaard//Sloth ; Koala ; Lemuur//Lemur ; Miereneter//Anteater
+ph Platypus | Welk dier is dit? // Which animal is this? | Vogelbekdier//Platypus ; Bever//Beaver ; Otter ; Mierenegel//Echidna
+ph Flamingo | Welke vogel is dit? // Which bird is this? | Flamingo ; Lepelaar//Spoonbill ; Ooievaar//Stork ; Reiger//Heron
+ph Komodo_dragon | Welk dier is dit? // Which animal is this? | Komodovaraan//Komodo dragon ; Leguaan//Iguana ; Krokodil//Crocodile ; Gilamonster//Gila monster
+ph Snow_leopard | Welk dier is dit? // Which animal is this? | Sneeuwluipaard//Snow leopard ; Jachtluipaard//Cheetah ; Lynx ; Jaguar
+ph Seahorse | Welk dier is dit? // Which animal is this? | Zeepaardje//Seahorse ; Zeenaald//Pipefish ; Zeedraak//Sea dragon ; Garnaal//Shrimp
+@cat eten
+@choice -
+ph Croque_monsieur | Welk gerecht is dit? // Which dish is this? | Croque monsieur ; Tosti//Toastie ; Panini ; Quiche
+ph Brussels_sprout | Welke groente is dit? // Which vegetable is this? | Spruitjes//Brussels sprouts ; Bloemkool//Cauliflower ; Broccoli ; Kool//Cabbage
+ph Durian | Welke vrucht is dit? // Which fruit is this? | Durian ; Jackfruit ; Ananas//Pineapple ; Lychee
+ph Lychee | Welke vrucht is dit? // Which fruit is this? | Lychee ; Rambutan ; Longan ; Kiwi
+ph Artichoke | Welke groente is dit? // Which vegetable is this? | Artisjok//Artichoke ; Asperge//Asparagus ; Venkel//Fennel ; Distel//Thistle
+ph Churro | Wat is dit? // What is this? | Churros ; Donut ; Wafel//Waffle ; Pretzel
+ph Gyro_(food) | Welk gerecht is dit? // Which dish is this? | Gyros (pita) ; Kebab ; Taco ; Burrito
+ph Baklava | Welk dessert is dit? // Which dessert is this? | Baklava ; Tiramisu ; Strudel ; Millefeuille
+ph Fondue | Welk gerecht is dit? // Which dish is this? | Kaasfondue//Cheese fondue ; Raclette ; Gourmet ; Kaassoufflé//Cheese soufflé
+@cat films
+@choice -
+ph Cinderella_Castle | Welk kasteel is dit? // Which castle is this? | Assepoesterkasteel (Disney)//Cinderella Castle ; Neuschwanstein ; Windsor ; Hogwarts
+ph DeLorean_DMC-12 | Uit welke film ken je deze auto? // Which film do you know this car from? | Back to the Future ; Knight Rider ; Fast & Furious ; Ghostbusters
+@cat games
+@choice -
+ph Pinball | Welk spel is dit? // Which game is this? | Flipperkast//Pinball ; Arcadekast//Arcade cabinet ; Jukebox ; Tafelvoetbal//Table football
+ph Table_football | Welk spel is dit? // Which game is this? | Tafelvoetbal (kicker)//Table football ; Airhockey//Air hockey ; Biljart//Billiards ; Flipperkast//Pinball
+ph Mahjong | Welk spel is dit? // Which game is this? | Mahjong ; Domino ; Rummikub ; Go
+ph Go_(game) | Welk bordspel is dit? // Which board game is this? | Go ; Dammen//Draughts ; Othello ; Vier op een rij//Connect Four
+@cat geschiedenis
+@choice -
+ph Rosetta_Stone | Wat is dit beroemde voorwerp? // What is this famous object? | De Steen van Rosetta//The Rosetta Stone ; De Codex van Hammurabi//Code of Hammurabi ; Een grafsteen//A gravestone ; De Dode Zeerollen//Dead Sea Scrolls
+ph Mask_of_Tutankhamun | Van wie is dit dodenmasker? // Whose death mask is this? | Toetanchamon//Tutankhamun ; Cleopatra ; Ramses II ; Nefertiti
+ph Berlin_Wall | Wat is dit? // What is this? | De Berlijnse Muur//The Berlin Wall ; De Chinese Muur//The Great Wall ; De Muur van Hadrianus//Hadrian's Wall ; De Klaagmuur//The Western Wall
+ph Moai | Waar staan deze beelden? // Where are these statues? | Paaseiland//Easter Island ; Hawaï//Hawaii ; Tahiti ; Galápagos
+ph Pompeii | Welke verwoeste Romeinse stad is dit? // Which destroyed Roman city is this? | Pompeii ; Troje//Troy ; Carthago//Carthage ; Atlantis
+ph Chichen_Itza | Welke beschaving bouwde deze piramide? // Which civilisation built this pyramid? | Maya ; Azteken//Aztecs ; Inca ; Egyptenaren//Egyptians
+@cat landen
+@choice -
+ph Angkor_Wat | Welk tempelcomplex is dit? // Which temple complex is this? | Angkor Wat ; Borobudur ; Wat Arun ; Bagan
+ph Brandenburg_Gate | Welk monument is dit? // Which monument is this? | Brandenburger Tor ; Arc de Triomphe ; Triomfboog van Titus//Arch of Titus ; Wellington Arch
+ph Tower_Bridge | Welke brug is dit? // Which bridge is this? | Tower Bridge ; London Bridge ; Golden Gate ; Karelsbrug//Charles Bridge
+ph Arc_de_Triomphe | Welk monument is dit? // Which monument is this? | Arc de Triomphe ; Brandenburger Tor ; Cinquantenaire ; Marble Arch
+ph Niagara_Falls | Welke watervallen zijn dit? // Which waterfalls are these? | Niagarawatervallen//Niagara Falls ; Victoriawatervallen//Victoria Falls ; Iguazú ; Angelwaterval//Angel Falls
+ph Table_Mountain | Welke berg is dit? // Which mountain is this? | Tafelberg (Kaapstad)//Table Mountain ; Suikerbrood//Sugarloaf ; Kilimanjaro ; Uluru
+ph Sugarloaf_Mountain | Welke berg is dit? // Which mountain is this? | Suikerbroodberg (Rio)//Sugarloaf Mountain ; Tafelberg//Table Mountain ; Corcovado ; Pão de Mel
+ph Grand_Place | Welk plein is dit? // Which square is this? | Grote Markt Brussel//Grand-Place Brussels ; Markt Brugge//Bruges Market Square ; Dam//Dam Square ; Place Stanislas
+ph Belfry_of_Bruges | Welk gebouw is dit? // Which building is this? | Belfort van Brugge//Belfry of Bruges ; Sint-Romboutstoren//St. Rumbold's Tower ; Lakenhalle Ieper//Cloth Hall Ypres ; Belfort van Gent//Belfry of Ghent
+ph Red_Square | Welk plein is dit? // Which square is this? | Rode Plein (Moskou)//Red Square ; Tiananmenplein//Tiananmen Square ; Sint-Pietersplein//St. Peter's Square ; Times Square
+ph Times_Square | Welk plein is dit? // Which square is this? | Times Square ; Piccadilly Circus ; Shibuya Crossing ; Rode Plein//Red Square
+ph Halong_Bay | Waar is deze foto genomen? // Where was this photo taken? | Halongbaai (Vietnam)//Ha Long Bay ; Phi Phi (Thailand) ; Palawan (Filipijnen)//Palawan ; Bali
+@cat muziek
+@choice -
+ph Ukulele | Welk instrument is dit? // Which instrument is this? | Ukelele//Ukulele ; Gitaar//Guitar ; Mandoline//Mandolin ; Banjo
+ph Sitar | Welk instrument is dit? // Which instrument is this? | Sitar ; Luit//Lute ; Banjo ; Harp
+ph Steelpan | Welk instrument is dit? // Which instrument is this? | Steeldrum//Steelpan ; Gong ; Pauk//Timpani ; Bekken//Cymbal
+ph Cello | Welk instrument is dit? // Which instrument is this? | Cello ; Viool//Violin ; Contrabas//Double bass ; Altviool//Viola
+@cat ruimte
+@choice -
+ph Saturn_V | Welke raket is dit? // Which rocket is this? | Saturn V ; Ariane 5 ; Falcon 9 ; Sojoez//Soyuz
+ph Crab_Nebula | Wat is dit? // What is this? | Krabnevel//Crab Nebula ; Andromedastelsel//Andromeda Galaxy ; Komeet//Comet ; Zwart gat//Black hole
+ph Halley's_Comet | Wat is dit? // What is this? | Komeet van Halley//Halley's Comet ; Maan//Moon ; Meteoor//Meteor ; Pluto
+ph Neptune | Welke planeet is dit? // Which planet is this? | Neptunus//Neptune ; Uranus ; Aarde//Earth ; Venus
+ph Mercury_(planet) | Welke planeet is dit? // Which planet is this? | Mercurius//Mercury ; Maan//Moon ; Mars ; Pluto
+ph Aurora | Wat is dit natuurverschijnsel? // What is this natural phenomenon? | Noorderlicht//Aurora ; Melkweg//Milky Way ; Regenboog//Rainbow ; Zonsverduistering//Eclipse
+@cat sport
+@choice -
+ph Sumo | Welke sport is dit? // Which sport is this? | Sumo ; Judo ; Worstelen//Wrestling ; Karate
+ph Fencing | Welke sport is dit? // Which sport is this? | Schermen//Fencing ; Kendo ; Boksen//Boxing ; Polo
+ph Water_polo | Welke sport is dit? // Which sport is this? | Waterpolo//Water polo ; Zwemmen//Swimming ; Handbal//Handball ; Kanopolo//Canoe polo
+ph Fly_fishing | Welke vorm van vissen is dit? // Which kind of fishing is this? | Vliegvissen//Fly fishing ; Karpervissen//Carp fishing ; Zeevissen//Sea fishing ; IJsvissen//Ice fishing
+ph Ice_fishing | Welke vorm van vissen is dit? // Which kind of fishing is this? | IJsvissen//Ice fishing ; Vliegvissen//Fly fishing ; Kantvissen//Bank fishing ; Spinvissen//Spin fishing
+ph Pole_vault | Welke atletiekdiscipline is dit? // Which athletics event is this? | Polsstokspringen//Pole vault ; Hoogspringen//High jump ; Verspringen//Long jump ; Hordelopen//Hurdles
+@cat voertuigen
+@choice -
+ph Hovercraft | Welk voertuig is dit? // Which vehicle is this? | Hovercraft ; Draagvleugelboot//Hydrofoil ; Veerboot//Ferry ; Speedboot//Speedboat
+ph Segway | Welk voertuig is dit? // Which vehicle is this? | Segway ; Elektrische step//E-scooter ; Hoverboard ; Monowiel//Unicycle
+ph Penny-farthing | Welk voertuig is dit? // Which vehicle is this? | Vélocipède (hoge bi)//Penny-farthing ; Tandem ; Driewieler//Tricycle ; Loopfiets//Balance bike
+ph Zeppelin | Welk luchtvaartuig is dit? // Which aircraft is this? | Zeppelin ; Luchtballon//Hot-air balloon ; Zweefvliegtuig//Glider ; Watervliegtuig//Seaplane
+ph Tractor | Welk voertuig is dit? // Which vehicle is this? | Tractor ; Bulldozer ; Graafmachine//Excavator ; Heftruck//Forklift
+ph Excavator | Welk voertuig is dit? // Which vehicle is this? | Graafmachine//Excavator ; Bulldozer ; Kraan//Crane ; Tractor
+ph Cable_car_(railway) | Welk voertuig is dit (San Francisco)? // Which vehicle is this (San Francisco)? | Cable car ; Tram ; Monorail ; Kabelbaan//Gondola lift
+ph Harley-Davidson | Welk motormerk is dit? // Which motorcycle brand is this? | Harley-Davidson ; Ducati ; Honda ; BMW
+@cat wetenschap
+@choice -
+ph Telescope | Wat is dit? // What is this? | Telescoop//Telescope ; Microscoop//Microscope ; Periscoop//Periscope ; Verrekijker//Binoculars
+ph Bunsen_burner | Wat is dit labo-instrument? // What is this lab instrument? | Bunsenbrander//Bunsen burner ; Pipet//Pipette ; Reageerbuis//Test tube ; Erlenmeyer
+ph Incandescent_light_bulb | Wat is dit? // What is this? | Gloeilamp//Light bulb ; Ledlamp//LED ; Zekering//Fuse ; Batterij//Battery
+ph Compass | Wat is dit? // What is this? | Kompas//Compass ; Klok//Clock ; Barometer ; Thermometer
+ph Periodic_table | Wat is dit? // What is this? | Periodiek systeem//Periodic table ; Tafel van vermenigvuldiging//Times table ; Sterrenkaart//Star chart ; Morsecode
+ph Hourglass | Wat is dit? // What is this? | Zandloper//Hourglass ; Metronoom//Metronome ; Zonnewijzer//Sundial ; Slinger//Pendulum

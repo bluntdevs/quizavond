@@ -69,6 +69,8 @@ mc Hoe heet het proces waarbij het melkvet gelijkmatig door de melk wordt verdee
 mc Wat zijn de hoofdingrediënten van het Engelse gerecht 'bubble and squeak'? // What are the main ingredients of the traditional English dish Bubble and Squeak? | Aardappel en kool//Potato and cabbage ; Vis en friet//Fish and chips ; Worst en kool//Sausage and cabbage ; Spek en eieren//Bacon and eggs
 mc Van welk bedrijf is de frisdrank Fanta? // Which company makes Fanta? | Coca-Cola ; Royal Crown (RC) ; Onafhankelijk//Independent ; Pepsi
 mc Wat is de populairste traditionele drank in Marokko? // What is the most popular traditional drink in Morocco? | Groene muntthee//Green mint tea ; Cacao met honing//Cocoa with honey ; Zwarte koffie met suiker//Black coffee with sugar ; Melk met muntblaadjes//Milk with mint leaves
+mc Welke voedingsmiddelen mag je volgens de joodse spijswetten niet samen eten? // What types of food should not be mixed, consumed or stored together according to Jewish dietary laws? | Vlees en zuivel//Meat and dairy ; Dairy products and vegetables ; Meat and fish ; Eggs and rice
+mc Wat betekent de Engelse uitdrukking 'to have a sweet tooth'? // What is the meaning of the idiomatic phrase to have a sweet tooth? | Een zoetekauw zijn//To love sweet things ; Overdreven sentimenteel zijn//To be overly sentimental ; Een gaatje in je tand hebben//To have a cavity ; Snel tevreden zijn//To be easily pleased
 @choice aziatisch
 tf Rijst is het hoofdingrediënt van sushi. // Rice is the main ingredient of sushi. | W
 tf De hete pepers in de Thaise keuken komen oorspronkelijk uit Thailand. // The hot peppers used to spice Thai food are native to Thailand. | N
@@ -105,6 +107,7 @@ mc Tot welke stofgroep behoort suiker in de scheikunde? // Sugar, a naturally oc
 mc In welk sprookje woont een heks in een huisje van snoep en koek? // In what classic fairy tale does a cannibalistic witch live in a house of candy and cake? | Hans en Grietje//Hansel and Gretel ; Geen van deze//None of these ; Klein Duimpje//Tom Thumb ; Sneeuwwitje//Snow White
 mc Wie schreef het kinderboek 'Sjakie en de chocoladefabriek'? // Who wrote Charlie and the Chocolate Factory? | Roald Dahl ; A. A. Milne ; J. M. Barrie ; Lewis Carroll
 mc Welk soort chocolade bevat de meeste flavonoïden? // Which type of chocolate contains the most flavonoids? | Pure chocolade//Dark chocolate ; Chocolade met amandelen//Chocolate with almonds ; Melkchocolade//Milk chocolate ; Witte chocolade//White chocolate
+mc Welke ingrediënten zitten altijd in een drankje met 'mocha' in de naam? // If a beverage has mocha in the name, what ingredients can you be sure that it contains? | Chocolade, koffie en melk//Chocolate, coffee and milk ; Milk, sugar and coffee ; Sugar and coffee ; Milk and chocolate
 @choice belgisch
 mc Welke vorm heeft de cougnou, het Belgische kerstbrood, traditioneel? // What shape is the cougnou, the Belgian Christmas bread, traditionally? | Een baby (kindje Jezus)//A baby (baby Jesus) ; Een kruis//A cross ; Een ster//A star ; Een hart//A heart
 @choice cocktails

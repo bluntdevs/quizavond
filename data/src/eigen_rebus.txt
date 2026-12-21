@@ -1,0 +1,105 @@
+# Zelf geschreven emoji-rebussen (extra)
+@cat dieren
+@choice -
+rb 🐠🤡 | Clownvis//Clownfish ; Goudvis//Goldfish ; Kogelvis//Pufferfish ; Zwaardvis//Swordfish
+rb ⭐🐟 | Zeester//Starfish ; Zeepaardje//Seahorse ; Kwal//Jellyfish ; Sterrenvis//Starry fish
+rb 🐴🌊 | Zeepaardje//Seahorse ; Zeeleeuw//Sea lion ; Nijlpaard//Hippo ; Zeekoe//Manatee
+rb 🐶🌭 | Teckel (worsthond)//Dachshund (sausage dog) ; Bulldog ; Poedel//Poodle ; Mopshond//Pug
+rb 🦁🌊 | Zeeleeuw//Sea lion ; Zeehond//Seal ; Walrus ; Zeeolifant//Elephant seal
+rb 🐦🔥 | Feniks//Phoenix ; Vuurvogel//Firebird ; Draak//Dragon ; Roodborstje//Robin
+rb 🦋🐛 | Metamorfose (rups wordt vlinder)//Metamorphosis ; Bloem//Flower ; Spin//Spider ; Mot//Moth
+
+@cat eten
+@choice -
+rb 🍓🍰 | Aardbeientaart//Strawberry cake ; Kersentaart//Cherry pie ; Appeltaart//Apple pie ; Cupcake
+rb 🍞🧈 | Boterham met boter//Bread and butter ; Croissant ; Toast ; Pannenkoek//Pancake
+rb 🥔🍟 | Frieten//Fries ; Puree//Mash ; Chips ; Kroketten//Croquettes
+rb 🧀🍝 | Macaroni met kaas//Mac and cheese ; Lasagne//Lasagna ; Pizza ; Fondue
+rb 🍫🥛 | Chocomelk//Chocolate milk ; Koffie//Coffee ; Milkshake ; Thee//Tea
+rb 🌶️🌭 | Hotdog met pikante saus//Spicy hot dog ; Curryworst//Currywurst ; Chili con carne ; Taco
+rb 🍌🥞 | Bananenpannenkoek//Banana pancake ; Wafel//Waffle ; Smoothie ; Bananensplit//Banana split
+rb 🧅💍 | Uienringen//Onion rings ; Bagel ; Donut ; Ringworst//Ring sausage
+rb 🥚🍳 | Spiegelei//Fried egg ; Omelet//Omelette ; Roerei//Scrambled eggs ; Hardgekookt ei//Boiled egg
+rb 🍉🍹 | Watermeloensap//Watermelon juice ; Fruitsalade//Fruit salad ; Mojito ; Limonade//Lemonade
+
+@cat films
+@choice -
+rb 🧊❄️👸 | Frozen ; Assepoester//Cinderella ; Sneeuwwitje//Snow White ; De Sneeuwkoningin//The Snow Queen
+rb 🕷️🧑 | Spider-Man ; Ant-Man ; Batman ; Iron Man
+rb 🦇🧑 | Batman ; Dracula ; Spider-Man ; Superman
+rb 🐟🔍 | Finding Nemo ; Jaws ; Shark Tale ; De Kleine Zeemeermin//The Little Mermaid
+rb 🧸🚀 | Toy Story ; Teddy ; Paddington ; Wall-E
+rb 🏴‍☠️🌊 | Pirates of the Caribbean ; Peter Pan ; Moana ; Waterworld
+rb 🐼🥋 | Kung Fu Panda ; Karate Kid ; Mulan ; Big Hero 6
+rb 👻👻📞 | Ghostbusters ; Casper ; The Sixth Sense ; Scream
+rb 🍫🏭 | Charlie and the Chocolate Factory ; Chocolat ; Hans en Grietje//Hansel and Gretel ; Ratatouille
+rb 💍🌋 | The Lord of the Rings ; Harry Potter ; The Hobbit ; Dante's Peak
+rb 🤖❤️🌱 | Wall-E ; Big Hero 6 ; Terminator ; I, Robot
+
+@cat games
+@choice -
+rb 🍄⭐ | Super Mario ; Zelda ; Pac-Man ; Sonic
+rb 🐦😠 | Angry Birds ; Flappy Bird ; Twitter ; Pokémon
+rb 🐦⬆️⬇️ | Flappy Bird ; Angry Birds ; Duck Hunt ; Frogger
+rb 🍬💥 | Candy Crush ; Bejeweled ; Tetris ; Pac-Man
+rb 🧟🌻 | Plants vs. Zombies ; Minecraft ; Resident Evil ; The Walking Dead
+rb ⚽🚗 | Rocket League ; FIFA ; Mario Kart ; Need for Speed
+rb 🐸🚗 | Frogger ; Crossy Road ; Frog Racing ; Mario Kart
+rb 🎲🐍🪜 | Slangen en ladders//Snakes and ladders ; Mens-erger-je-niet//Ludo ; Monopoly ; Ganzenbord//Game of the Goose
+rb 🏠🏨💰 | Monopoly ; The Sims ; Cluedo ; Risk
+
+@cat geschiedenis
+@choice -
+rb 🧱🇨🇳 | Chinese Muur//Great Wall of China ; Verboden Stad//Forbidden City ; Terracottaleger//Terracotta Army ; Berlijnse Muur//Berlin Wall
+rb ⚔️🏰👑 | Middeleeuwse ridder//Medieval knight ; Romeinen//Romans ; Vikingen//Vikings ; Musketier//Musketeer
+rb ⚓🚢🧊 | Ondergang van de Titanic//Sinking of the Titanic ; Ontdekking van Amerika//Discovery of America ; Noordpoolexpeditie//North Pole expedition ; Pearl Harbor
+rb 🦕☄️ | Uitsterven van de dinosaurussen//Extinction of the dinosaurs ; IJstijd//Ice Age ; Jurassic Park ; Big Bang
+rb 🛡️🪓⛵ | Vikingen//Vikings ; Piraten//Pirates ; Romeinen//Romans ; Kruisvaarders//Crusaders
+
+@cat landen
+@choice -
+rb 🍕🍝🛵 | Italië//Italy ; Spanje//Spain ; Griekenland//Greece ; Portugal
+rb 🐨🦘 | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Indonesië//Indonesia
+rb 🐉🥢🧧 | China ; Japan ; Korea ; Vietnam
+rb 🌮🌵🪅 | Mexico ; Spanje//Spain ; Argentinië//Argentina ; Peru
+rb 🗽🍔🦅 | Verenigde Staten//United States ; Canada ; Mexico ; Groot-Brittannië//Great Britain
+rb ☕🎡🇬🇧 | Londen//London ; Parijs//Paris ; Dublin ; Edinburgh
+rb 🥐🗼 | Parijs//Paris ; Rome ; Brussel//Brussels ; Lyon
+rb 🐪🏜️🕌 | Marokko//Morocco ; Spanje//Spain ; Griekenland//Greece ; Brazilië//Brazil
+rb 🌴🐘🛕 | Thailand ; Mexico ; Kenia//Kenya ; Brazilië//Brazil
+
+@cat muziek
+@choice -
+rb 🐝🎶🎶 | Bee Gees ; ABBA ; The Beatles ; Queen
+rb 🪨🎸 | Rockmuziek//Rock music ; Jazz ; Reggae ; Klassiek//Classical
+rb ☂️🎤 | Umbrella (Rihanna) ; Singin' in the Rain ; Purple Rain ; Rain on Me
+rb 🔥🎆 | Firework (Katy Perry) ; Light My Fire ; Girl on Fire ; Burn
+rb 🌈🌍 | What a Wonderful World ; Over the Rainbow ; Rainbow ; We Are the World
+
+@cat ruimte
+@choice -
+rb 🚀👩‍🚀 | Astronaut ; Raket//Rocket ; Ruimtestation//Space station ; Satelliet//Satellite
+rb ☄️🦕 | Inslag van een meteoriet (einde dinosaurussen)//Meteor impact ; Vallende ster//Shooting star ; Komeet//Comet ; Zonnestorm//Solar storm
+rb 🌌🥛 | Melkweg//Milky Way ; Andromeda ; Sterrenstelsel//Galaxy ; Nevel//Nebula
+
+@cat sport
+@choice -
+rb 🏐🏖️ | Beachvolleybal//Beach volleyball ; Strandvoetbal//Beach soccer ; Surfen//Surfing ; Waterpolo//Water polo
+rb 🎣🛶 | Vissen vanuit een boot//Fishing from a boat ; Kajakken//Kayaking ; Roeien//Rowing ; Zeilen//Sailing
+rb ⛳🏌️ | Golf ; Minigolf ; Hockey ; Cricket
+rb 🏓🍺 | Beerpong ; Pingpong ; Darts ; Biljart//Billiards
+rb 🐎🏆 | Paardenrace//Horse racing ; Polo ; Rodeo ; Dressuur//Dressage
+rb ❄️🏂 | Snowboarden//Snowboarding ; Skiën//Skiing ; Schaatsen//Skating ; Bobsleeën//Bobsleigh
+
+@cat voertuigen
+@choice -
+rb 🚌🏫 | Schoolbus//School bus ; Lijnbus//City bus ; Touringcar//Coach ; Dubbeldekker//Double-decker
+rb 🚒🔥 | Brandweerwagen//Fire engine ; Ambulance ; Politiewagen//Police car ; Takelwagen//Tow truck
+rb 🚲⚡ | Elektrische fiets//E-bike ; Bliksemfiets//Lightning bike ; Motorfiets//Motorbike ; Step//Scooter
+rb ✈️🛳️ | Vliegdekschip//Aircraft carrier ; Watervliegtuig//Seaplane ; Cruiseschip//Cruise ship ; Veerboot//Ferry
+rb 🚗💨🏁 | Autorace//Car race ; File//Traffic jam ; Rijschool//Driving school ; Carwash
+
+@cat wetenschap
+@choice -
+rb ⚡🔋 | Batterij opladen//Charging a battery ; Bliksem//Lightning ; Zonnepaneel//Solar panel ; Stroomstoring//Power cut
+rb 🌍🌡️ | Klimaatopwarming//Global warming ; Aardbeving//Earthquake ; IJstijd//Ice Age ; Weerbericht//Weather forecast

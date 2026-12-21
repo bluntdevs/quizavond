@@ -22,7 +22,6 @@ mc Welk klein insect doodt elk jaar de meeste mensen? // Which tiny insect cause
 mc Welk insect wordt weleens 'witte mier' genoemd, hoewel het geen mier is? // What type of insect is often referred to as a white ant, although it is not related to the ant species? | Termiet//Termite ; Een kleine spin//A small spider ; Hoofdluis//Head louse ; Zilvervisje//Silverfish
 @choice zeedieren
 mc Hoeveel armen heeft een octopus? // How many arms do octopuses have? | 8 ; 5 ; 0 ; 2
-mc Hoeveel harten heeft een octopus? // How many hearts does an octopus have? | 3 ; 2 ; 1 ; 0
 tf Inktvissen en octopussen zijn weekdieren. // Squid and octopus are mollusks. | W
 tf Dolfijnen leven alleen in de zee. // Dolphins are only found in the ocean. | N
 tf De octopus geldt als het slimste ongewervelde dier. // The octopus is considered the smartest invertebrate. | W
@@ -125,6 +124,7 @@ mc Waar leven luiaards in het wild? // Where is the natural habitat of sloths? |
 mc Waar dankt de zwarte mamba zijn naam aan? // How did the Black Mamba snake get its name? | Aan zijn zwarte bek//Its black mouth ; Aan zijn kleur//Its colour ; Aan zijn zwarte eieren//Its black eggs ; Aan zijn zwart gif//Its black venom
 mc Wat is de grootste nog levende krokodil ter wereld? // Which one of these Australian reptiles is the largest living crocodile in the world? | De zoutwaterkrokodil//The saltwater crocodile ; De moloch//The thorny devil ; De gewone zeedraak//The weedy sea dragon ; De nijlkrokodil//The Nile crocodile
 mc Wat is alektorofobie? // What is alektorophobia? | Angst voor kippen//Fear of chickens ; Angst voor roofvogels//Fear of birds of prey ; Angst voor kakkerlakken//Fear of cockroaches ; Angst voor eieren//Fear of eggs
+mc Wat betekent 'graminivoor'? // What is the meaning of the term graminivore? | Een dier dat gras eet//An animal that eats grass ; Een dier dat fruit eet//An animal that eats fruit ; Een dier dat zeewier eet//An animal that eats seaweed ; Een dier dat zaden eet//An animal that eats seeds
 @choice safari
 tf Bij leeuwen jagen vooral de vrouwtjes, in groep. // Among lions, mainly the females hunt, in groups. | W
 tf Jachtluipaarden komen alleen in Afrika voor. // Cheetahs are only found in Africa. | N
@@ -151,6 +151,7 @@ mc Wat hebben mannetjesleeuwen dat vrouwtjes niet hebben? // What do male lions 
 mc Wat betekent 'kameleon' in het Grieks? // Chameleons are lizards that can change their colour. What does Chameleon mean in Greek? | Aardleeuw//Earth lion ; Groene meloen//Green melon ; Karmaleeuw//Karma lion ; Kleurrijk//Colourful
 mc Ongeveer hoe lang geleden stierven de (niet-vogel)dinosaurussen uit? // According to history/science/geology, dinosaurs became extinct approximately how many years ago? | 66 miljoen jaar//66 million years ; 10 miljoen jaar//10 million years ; 25 miljoen jaar//25 million years ; 80 miljoen jaar//80 million years
 mc Wat is de grootste olifant ter wereld? // Which elephant subspecies is the largest on the planet? | Afrikaanse savanneolifant//Savanna elephant ; Sri Lankaanse olifant//Sri Lankan elephant ; Indische olifant//Indian elephant ; Bosolifant//Forest elephant
+mc Wat zijn de slagtanden van een olifant eigenlijk? // What is true about elephant tusks? | Sterk uitgegroeide snijtanden//Highly developed incisors ; Sterk uitgegroeide hoektanden//Highly developed canine teeth ; They are not teeth. ; They are not really made of ivory.
 @choice huisdieren
 tf Binnenkatten leven gemiddeld langer dan buitenkatten. // Indoor cats tend to live longer than outdoor cats. | W
 tf Katten spinnen alleen als ze blij zijn. // Cats only purr when they are happy. | N
@@ -168,6 +169,7 @@ mc Uit welk Latijns-Amerikaans land komt de chihuahua? // In what Latin American
 mc Welk hondenras werd in Canada gefokt als jachthond? // This dog breed was developed as a gun dog in Canada? | Labrador retriever//Labrador Retriever ; Mountain Cur ; Pharaoh Hound ; Lakeland Terrier
 mc Welk hondenras heeft een lang lijf, heel korte poten en een lange snuit? // What dog breed has an elongated body, very short legs, short shiny coat and a long snout? | Teckel//Dachshund ; Dogo Guatemalteco ; Engelse foxhound//English Foxhound ; Elo
 mc Waarom wrijft een kat tegen je been? // Why does a cat rub against your leg? | Om je met haar geur te markeren//To mark you with its scent ; Omdat ze je echt graag ziet//Because she really likes you ; Omdat het goed voelt//Because it feels good ; Om te tonen dat ze honger heeft//To show she's hungry
+mc Katten spinnen als ze blij zijn, maar wanneer nog? // Cats generally purr when they are happy, but they can also be heard purring in what other situation? | Ook als ze pijn hebben of gestrest zijn//Also when they're hurt or stressed ; When they are hunting or playing ; When they are hungry or thirsty ; When they are lonely or angry
 mc Voor welke dieren zijn knoflook en ui giftig? // Garlic and onions are considered toxic for which animals? | Katten en honden//Cats and dogs ; Konijnen en hazen//Rabbits and hares ; Schapen en geiten//Sheep and goats ; Paarden en ezels//Horses and donkeys
 @choice vogels
 tf Vogels stammen af van dinosaurussen. // All birds are descendants of dinosaurs. | W

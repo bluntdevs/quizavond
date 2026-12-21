@@ -5,7 +5,6 @@ mc Welke beroemde band richtte in 1968 het platenlabel Apple Records op? // What
 mc Welke Britse band zong 'Champagne Supernova'? // Which British band performed the song Champagne Supernova that was included in the album (Whats the Story) Morning Glory? | Oasis ; The Who ; Blur ; The Police
 mc Welke band bracht in 1997 'Bitter Sweet Symphony' uit? // What band released Bitter Sweet Symphony on 16 June, 1997 as the first single from their third album Urban Hymns? | The Verve ; Blink-182 ; Blur ; Foo Fighters
 mc 'Finlandia' is ook een bekende wodka. Welke Finse componist schreef het symfonische gedicht 'Finlandia'? // Also the name of a famous vodka, Finlandia was a symphonic poem first written in 1899 by what Finnish composer? | Jean Sibelius ; Frederic Chopin ; Edvard Grieg ; Magnus Lindberg
-mc Hoeveel symfonieën schreef Beethoven? // How many symphonies did Beethoven write? | 9 ; 14 ; 16 ; 8
 mc Hoe vaak trouwde Ludwig van Beethoven? // How many times was Ludwig van Beethoven married? | 0 keer//0 ; 1 keer//1 ; 3 keer//3 ; 2 keer//2
 tf De Beatles hadden een nummer dat eerst 'Scrambled Eggs' heette. // The Beatles had a song originally called Scrambled Eggs. | W
 mc In welk jaar overleed Freddie Mercury? // What year did Freddie Mercury die? | 1991 ; 1994 ; 1989 ; 1988
@@ -112,6 +111,40 @@ mc Welke Canadese band zong 'Takin' Care of Business'? // What is the name of th
 mc Welke Beatle was verteller van de kinderreeks 'Thomas de Stoomlocomotief'? // Which member of the Beatles narrated the childrens television series, Thomas the Tank Engine and Friends? | Ringo Starr ; John Lennon ; Paul McCartney ; George Harrison
 mc Wie nam het album 'Sgt. Pepper's Lonely Hearts Club Band' op? // Who recorded the album Sgt Peppers Lonely Hearts Club Band, which was ranked the greatest album of all time by Rolling Stone magazine? | The Beatles ; The Eagles ; The Who ; The Doors
 mc Wie nam het album 'Songs in the Key of Life' op? // Who recorded Songs in the Key of Life, the #57album on Rolling Stones list of the greatest album of all time? | Stevie Wonder ; Chuck Berry ; Elvis Presley ; John Coltrain
+mc Hoe heet de bekende hit van Sonny & Cher uit 1965? // What is the title of the popular song released by Sonny  Cher in 1965? | I Got You Babe ; Babe ; You Got Me Babe ; You Are My Babe
+mc Wat was het eerste album van Pink Floyd? // What was Pink Floyds first album? | The Piper at the Gates of Dawn ; A Saucerful of Secrets ; Meddle ; Ummagumma
+mc Welke band schreef en nam 'Paint It, Black' (1966) op? // What band wrote and recorded the 1966 song Paint It, Black? | The Rolling Stones ; The Beatles ; Black Sabbath ; Led Zeppelin
+mc Welke muzikant nam in januari 1956 'Heartbreak Hotel' op? // What musician recorded the song, Heartbreak Hotel in January, 1956? | Elvis Presley ; Jerry Lee Lewis ; Hank Williams ; Ray Price
+mc Welk lid van de Backstreet Boys verliet de groep in juni 2006? // Which member of the Backstreet Boys left the group in June 2006? | Kevin Richardson ; Nick Carter ; Howie Dorough ; A. J. McLean
+mc Wie nam in 1955 als eerste 'Blue Suede Shoes' op? // Who was the first to record the popular song Blue Suede Shoes in 1955? | Carl Perkins ; Johnny Cash ; Geen van deze//None of these ; Elvis Presley
+mc Hoe heette de vrouw van Mozart? // What was the name of Mozarts wife? | Constanze Weber ; Constanze Handel ; Constanze Beethoven ; Constanze Vivaldi
+mc Wie nam het album 'Appetite for Destruction' op? // Who recorded the album Appetite for Destruction, which was ranked #61by Rolling Stone magazine? | Guns N' Roses ; Iron Maiden ; Dokken ; Bon Jovi
+mc Welke zangeres nam in 1996 'Because You Loved Me' op? // What female musician recorded the 1996 song Because You Loved Me? | Celine Dion ; Mariah Carey ; Christina Aguilera ; Toni Braxton
+mc Welke zangeres scoorde in 1990-1991 een grote hit met 'Justify My Love'? // Which one of the following singers had a huge hit song in 1991 with Justify My Love? | Madonna ; Janet Jackson ; Mariah Carey ; Cyndi Lauper
+mc Welke Beatle schreef 'All You Need Is Love'? // Which member of The Beatles wrote the popular song All You Need Is Love? | John Lennon ; George Harrison ; Paul McCartney ; Ringo Starr
+mc Van welke band is 'Paranoid' de titelsong van het album? // Paranoid is the title track of what bands album? | Black Sabbath ; The Police ; Crosby, Stills, Nash, and Young ; The Kinks
+mc Wat was de familieband tussen de leden van de Bee Gees? // What kind of blood relationship did the members of the Bee Gees have? | Broers//Brothers ; Halfbroers//Half-brothers ; Neven//Cousins ; Twee broers en een neef//Two brothers and a cousin
+mc Wie nam het album 'Thriller' op? // Who recorded Thriller, the #20 album on Rolling Stones list of top albums? | Michael Jackson ; Robert Johnson ; John Lennon ; Marvin Gaye
+mc Wie scoorde in 1997 een grote hit met 'Quit Playin' Games (With My Heart)'? // Who recorded Quit Playin Games (With My Heart), one of the biggest songs of 1997? | Backstreet Boys ; N Sync ; Savage Garden ; Counting Crows
+mc Wie componeerde de opera 'Madama Butterfly'? // Who wrote the first opera entitled Madame Butterfly? | Giacomo Puccini ; Sir Frederick  Ashton ; David Belasco ; Andre Messager
+mc Wie zong de klassieker 'Brown Eyed Girl'? // Which one of the following singers gave us the classic hit song Brown Eyed Girl? | Van Morrison ; Elton John ; Ronald C. Bruno ; Jim Morrison
+mc Met wie trouwde Bob Marley in 1966? // In 1966 Bob Marley got married. What is the name of his beloved one? | Rita Anderson ; Camila Henriques ; Jeena Smith ; Melanie Moodley
+mc Welke Beatle maakte op 10 april 1970 de split van de band publiek bekend? // On April 10th 1970, which member of The Beatles publicly announced the breakup of the band? | Paul McCartney ; John Lennon ; Ringo Starr ; Yoko Ono
+mc Hoe heette de eerste film van The Beatles? // What was the name of the first Beatles movie? | A Hard Days Night ; Yesterday ; Sgt. Peppers Lonely Hearts Club Band ; Help!
+mc Wie nam het album 'Pet Sounds' op? // Who recorded Pet Sounds, the #2 album of all time according to Rolling Stone magazine? | The Beach Boys ; Rolling Stones ; Pink Floyd ; The Kinks
+mc Uit welke musical van Andrew Lloyd Webber komt 'The Music of the Night'? // The tune The Music of the Night a major theme in which Weber musical? | Phantom of the Opera ; Big River ; A Chorus Line ; Mack and Mabel
+mc Welke Beatle zong 'Yellow Submarine'? // Which member of The Beatles sang the lead vocals on their song Yellow Submarine? | Ringo Starr ; John Lennon ; Paul McCartney ; George Harrison
+mc Wie nam het jazzalbum 'Kind of Blue' op? // Which artist recorded Kind of Blue, the #12 album on Rolling Stones list of greatest albums? | Miles Davis ; Marvin Gaye ; Elton John ; Stevie Wonder
+mc Voor welk duo was 'The Sound of Silence' een grote hit? // The Sounds of Silence was a major hit for which duo? | Simon and Garfunkel ; Marvin Gaye and Tammi Terrell ; Ike and Tina Turner ; Jan and Dean
+mc Op de soundtrack van welke film stond 'My Heart Will Go On' van Céline Dion? // Celine Dions single My Heart Will Go On was on the soundtrack of which movie? | Titanic ; The Lion King ; Harry Potter and the Prisoner of Azkaban ; Spiderman 2
+mc Welk album uit 1973 geldt als het succesvolste van Pink Floyd? // What 1973 album is considered Pink Floyds most successful release? | The Dark Side of the Moon ; A Momentary Lapse of Reason ; The Division Bell ; The Wall
+mc Wat betekent de titel van Madonna's nummer 'La Isla Bonita'? // What does the title of Madonnas song La Isla Bonita mean in English? | Het mooie eiland//The beautiful island ; Het eiland van Bonita//The island of Bonita ; Het goede eiland//The good island ; Het kleine eiland//The little island
+mc Welk bekend werk van Mozart bleef onvoltooid? // Which famous work  by Mozart was left unfinished ? | Het Requiem//The Requiem in D minor, K.626 ; Der Messiah, K.626 ; De Vier Jaargetijden//The Four Seasons ; De Toverfluit//The Magic Flute
+mc Welk 'fruitig' nummer brachten The Beatles in 1967 uit? // What fruity song did The Beatles release in 1967? | Strawberry Fields Forever ; Raspberry Fields Forever ; Apple Fields Forever ; Orange Fields Forever
+mc Hoe heette de band die John Lennon in 1957 oprichtte, nog vóór The Beatles? // What was the first name for the band that John Lennon formed in mid-1957 before his Beatles days? | The Quarrymen ; The Silver Beats ; The Silver Beetles ; Johnny and the Moondogs
+mc Hoe heet het nummer uit 1973 waarin Tina Turner over haar geboortedorp zingt? // What is the title of the 1973 song written and performed by Tina Turner about her hometown? | Nutbush City Limits ; Nutmeg City Limits ; Nutsville City Limits ; Nutcracker City Limits
+mc Wat is de echte naam van Elton John? // Elton John was born March 25, 1947. What was the name given to him by his parents? | Reginald Kenneth Dwight ; Elton Moberly John ; Reginald Johnathon Dwight ; Jonathon Elton Dwight
+mc Wat was het lievelingsbroodje van Elvis Presley? // What was Elvis Presleys favorite sandwich? | Pindakaas met banaan//Peanut butter and banana sandwich ; Pindakaas met confituur//Peanut butter and jelly sandwich ; Cheeseburger ; Ham en kaas//Ham and cheese
 mc Welke wereldberoemde popster werd geboren in Barranquilla, Colombia? // What international pop star was born in Barranquilla, Colombia? | Shakira ; Sean Paul ; Kat DeLuna ; Ricky Martin
 mc Welk Australisch popduo scoorde in de jaren 90 een hit met 'To the Moon and Back'? // Which Australian pop duo had a 1990s hit with To the Moon and Back? | Savage Garden ; The Seekers ; Soundgarden ; INXS
 mc Op welk album van David Bowie verscheen in 1971 het nummer 'Life on Mars?'? // On which David Bowie album did Life on Mars? appear in 1971? | Hunky Dory ; Young Americans ; Space Oddity ; Earthling
@@ -133,11 +166,15 @@ mc Op welk nummer over onbeantwoorde liefde speelde Duane Allman mee met Eric Cl
 mc Wie schreef het ragtimestuk voor piano 'Maple Leaf Rag'? // Who wrote the early ragtime composition for piano Maple Leaf Rag? | Scott Joplin ; Robert Lee Johnson ; Eubie Blake ; James Roger Phillips
 mc Van welke wereldberoemde Britse rockband was Charlie Watts de drummer? // Charlie Watts, born on 2 June 1941, is known as the drummer of which world-famous British rock band? | The Rolling Stones ; The Who ; Hermans Hermits ; The Doors
 mc Welke band richtte Nirvana-drummer Dave Grohl op na de dood van Kurt Cobain? // After the death of Kurt Cobain, Nirvanas drummer, Dave Grohl, went on to form what late 90s rock group? | Foo Fighters ; Helmet ; Sebadoh ; Queens of the Stone Age
+mc Op welke noten zijn de vier snaren van een viool gestemd? // In the standard tuning, the four open strings on a modern violin correspond to what notes? | G, D, A, E ; A, D, E, G ; B, C, D, G ; A, B, C, E
+mc Welke gitaarheld speelde de solo op 'Beat It' van Michael Jackson? // Which guitar god played the solo on Michael Jacksons hit song Beat It? | Eddie Van Halen ; Steve Lukather ; Brian May ; Stevie Ray Vaughn
+mc Op welk Beatles-nummer speelde Eric Clapton de gitaarsolo? // Eric Clapton played the guitar solo on which Beatles song? | While My Guitar Gently Weeps ; Sgt. Peppers Lonely Hearts Club Band ; Eleanor Rigby ; Help!
 @choice eurovisie
 mc In welk jaar won ABBA het Eurovisiesongfestival? // In what year did ABBA win the Eurovision contest? | 1974 ; 1975 ; 1973 ; Nooit//Never
 mc Wie won het allereerste Eurovisiesongfestival in 1956? // Who was the winner of the first Eurovision Song Contest? | Lys Assia ; Freddy Quin ; ABBA ; Bucks Fizz
 mc Wat was het enige socialistische land dat tijdens de Koude Oorlog meedeed aan het Eurovisiesongfestival? // What is the only socialist country to join the Eurovision Song Contest during the Cold War? | Joegoslavië//Yugoslavia ; Roemenië//Romania ; USSR ; Tsjechoslowakije//Czechoslovakia
 mc Wanneer en waar werd het eerste Eurovisiesongfestival gehouden? // In what year and in what country was the first Eurovision Song Contest held? | 1956, Zwitserland//1956, Switzerland ; 1947, Duitsland//1947, Germany ; 1981, Verenigd Koninkrijk//1981, United Kingdom ; 1967, Nederland//1967, Netherlands
+mc Welke Eurovisiewinnaar won het songfestival drie keer (twee keer als zanger, één keer als schrijver)? // Which one of these Eurovision winners won the contest three times? | Johnny Logan ; Charlotte Perrelli ; Helena Paparizou ; ABBA
 @choice jaren80
 mc Over welke kleur Corvette zong Prince in 1983? // What color Corvette did Prince sing about in 1983? | rode//red ; witte//white ; zwarte//black ; paarse//purple
 mc Welk album bracht Michael Jackson uit in 1987? // Which album did Michael Jackson release in 1987? | Bad ; Thriller ; HIStory ; Dangerous
@@ -151,6 +188,7 @@ mc Welke zangeres bracht in 1986 het nummer 'True Blue' uit? // What celebrated 
 mc Voor welke film uit 1986 schreef Queen 'Who Wants to Live Forever'? // For what 1986 movie was Queens ballad Who Wants to Live Forever written? | Highlander ; The Godfather ; Flash Gordon ; Braveheart
 mc Wie zong de jaren 80-hit 'Time After Time'? // What singer is responsible for giving us the unforgettable song Time After Time which was a big hit song in the 80s? | Cyndi Lauper ; Madonna ; Allison Moyet ; Allison Krauss
 mc Welke muzikant uit Guyana scoorde in 1983 een hit met 'Electric Avenue'? // This Guyana-born musician released the song Electric Avenue which, in 1983, became both U.S. and UK number 2? | Eddy Grant ; Bob Marley ; Ziggy Marley ; Robbie Shakespeare
+mc Voor welke film won Cher in 1988 de Oscar voor Beste Actrice? // For her performance in what movie did Cher receive the 1987 Academy Award for Best Actress? | Moonstruck ; Mask ; Mermaids ; The Witches of Eastwick
 @choice rock
 mc In welk jaar bracht Led Zeppelin hun eerste album uit? // What year did British rock band, Led Zeppelin release their first, self-titled album? | 1969 ; 1967 ; 1968 ; 1966
 mc Welke band scoorde in de jaren 80 met 'Livin' on a Prayer'? // Which band performed the 1980s classic rock song Livin on a Prayer? | Bon Jovi ; Van Halen ; Def Leppard ; REM
@@ -165,3 +203,7 @@ mc Welke Britse rockband nam 'Bohemian Rhapsody', 'We Will Rock You' en 'We Are 
 mc Wie nam in de jaren 60 'House of the Rising Sun' op? // Who recorded the 1960s classic rock song House of the Rising Sun? | The Animals ; The Rolling Stones ; Van Morrison ; The Doors
 mc Welke rockband zong 'Light My Fire'? // Which classic rock band sang the hit song, Light My Fire? | The Doors ; Creedence Clearwater Revival ; The Rolling Stones ; Grateful Dead
 mc Welk nummer van Van Halen stond in 1984 op nummer 1? // Which Van Halen song reached #1 in 1984 and was listed among the top 500 most influential songs in the Rock and Roll Hall of Fame? | Jump ; Ill Wait ; Panama ; Hot for Teacher
+mc Wie was de bassist en toetsenist van Led Zeppelin? // Who was the bassist and keyboardist for the popular rock band Led Zeppelin? | John Paul Jones ; Robert Plant ; Jimmy Page ; John Bonham
+mc Welke band nam de rockklassieker 'Whole Lotta Love' op? // Which band or artist recorded the 1960s classic rock song Whole Lotta Love? | Led Zeppelin ; The Who ; The Rolling Stones ; John Lennon
+mc Welk 'dierennummer' bracht Elton John uit in 1972? // What animal song was written and recorded by Elton John in in June 1972? | Crocodile Rock ; Donkey Rock ; Monkey Rock ; Alligator Rock
+mc Van welke Engelse rockband is Roger Daltrey de zanger en medeoprichter? // Roger Daltrey is best known as the founder and lead singer of what English rock band? | The Who ; The Clash ; Pink Floyd ; The Rolling Stones

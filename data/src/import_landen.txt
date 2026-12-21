@@ -8,6 +8,7 @@ mc Ibiza hoort bij de Balearen. Van welk land? // Ibiza belongs to the Balearic 
 mc Wat is de langste rivier van het Iberisch Schiereiland? // What river that flows through Spain and Portugal is the longest river on the Iberian Peninsula? | Taag//Tagus ; Guadiana ; Duero ; Guadalquivir
 mc Op welke dag viert Spanje jaarlijks zijn nationale feestdag (Día de la Hispanidad)? // When is the national holiday called Hispanic Day celebrated annually in Spain? | 12 oktober//October 12 ; 15 augustus//August 15 ; 6 december//December 6 ; 8 december//December 8
 mc Welke vulkaan op Tenerife is de hoogste berg van Spanje? // What volcano located on the island of Tenerife represents the highest mountain on Spanish territories? | De Teide//Teide ; Stromboli ; Santorini ; Etna
+mc Welk EU-land ligt gedeeltelijk in Afrika (met Ceuta en Melilla)? // Which country is the only member of the European Union that is partly located in Africa? | Spanje//Spain ; Frankrijk//France ; Italië//Italy ; Malta
 @choice -
 mc Hoeveel EU-landen hebben geen kust (zijn volledig door land omringd)? // How many EU countries are landlocked? | 5 ; 4 ; 2 ; 3
 mc Welk eiland hoort NIET bij Griekenland? // Which island is NOT a part of Greece? | Gozo (Malta)//Gozo ; Kea ; Hydra ; Kos
@@ -202,6 +203,19 @@ mc Welke toren van het Palace of Westminster noemt men meestal 'Big Ben'? // Whi
 mc Op welk schiereiland ligt het vasteland van Portugal? // What is the name of the European peninsula on which Portugals mainland is located? | Het Iberisch schiereiland//Iberian Peninsula ; Het Apennijns schiereiland//Italian Peninsula ; De Balkan//Balkan Peninsula ; Het Scandinavisch schiereiland//Scandinavian Peninsula
 mc Welke tweelingtorens in Kuala Lumpur waren van 1998 tot 2004 de hoogste gebouwen ter wereld? // Which twin towers, located in Kuala Lumpur, Malaysia, were worlds highest buildings from 1998 to 2004? | De Petronas Towers//Petronas Towers ; De Twin Towers//Twin Towers ; Taipei 101 ; De Burj Khalifa//Burj Khalifa
 mc Hoe staat de Zwarte Zee in verbinding met andere zeeën? // The Black Sea is almost a lake. How is it connected to other sea waters? | Via de Bosporus//Via the Bosphorus ; Via het Suezkanaal//Via the Suez Canal ; Via de Straat van Gibraltar//Via the Strait of Gibraltar ; Via de Donau//Via the Danube
+mc Van welk product is Madagaskar de grootste producent ter wereld? // Madagascar is the worlds largest producer and exporter of what product? | Vanille//Vanilla ; Suikerriet//Sugarcane ; Tapioca ; Rijst//Rice
+mc Wat is het grootste land ter wereld zonder zeekust? // What is the largest landlocked country in the world in terms of area? | Kazachstan//Kazakhstan ; Mongolië//Mongolia ; Bolivia ; Tsjaad//Chad
+mc In welk land werd in 1960 de zwaarste aardbeving ooit gemeten (kracht 9,5)? // On May 22, 1960, an earthquake with magnitude of 9.5 was recorded in which country? | Chili//Chile ; Taiwan ; Japan ; China
+mc Wat is de grootste stad van Brazilië? // What is the largest and richest city in Brazil? | São Paulo//Sao Paulo ; Salvador ; Rio de Janeiro ; Brasilia
+mc Op welk eiland stierf Napoleon? // On which island did Napoleon die? | Sint-Helena//Saint Helena ; Sint-Thomas//Saint Thomas ; Saint Lucia ; Sint-Maarten//Saint Martin
+mc Veel Centraal-Aziatische landen eindigen op '-stan'. Wat betekent dat? // Many Central Asian countries’ names end with STAN. What does the suffix mean? | Land ; Rijk//Empire ; Berg//Mountain ; Koninkrijk//Kingdom
+mc Wat is het grootste land van Amerika (Noord en Zuid samen) qua oppervlakte? // What is the largest country in the Americas in terms of territory? | Canada ; Verenigde Staten//United States ; Brazilië//Brazil ; Mexico
+mc Welke munt had Griekenland vóór de euro? // What was the monetary unit in Greece before it was replaced by the euro in the year 2001? | Drachme//Drachma ; Rial ; Peso ; Lira
+mc Welke munt gebruikt men in India? // What currency is used in India? | Roepie//Indian rupee ; Dollar//Indian dollar ; Tenge//Indian tenge ; Yuan//Indian yuan
+mc Op de vlag van welk land staat een gebouw (een tempel)? // What is the only country in the world whose flag features a building? | Cambodja//Cambodia ; Guatemala ; Egypte//Egypt ; Dominica
+mc Welke ramp trof het Thaise eiland Phuket in 2004? // What disaster occurred on Phuket Island in 2004? | Een tsunami//A tsunami ; Geen van deze//None of these ; Een grote brand//A big fire ; Een vulkaanuitbarsting//A volcanic eruption
+mc Wat is de grootste godsdienst op het Indonesische eiland Bali? // What is the largest religious group on the island of Bali? | Hindoeïsme//Hindus ; Boeddhisme//Buddhists ; Katholicisme//Roman Catholics ; Islam//Muslims
+mc In welk land vindt het ijs- en sneeuwsculpturenfestival van Harbin plaats? // In what country is the annual Harbin International Ice and Snow Sculpture Festival held? | China ; Japan ; Canada ; Noorwegen//Norway
 tf Op de vlag van Panama staan twee sterren. // There are two stars on the Panama flag. | W
 mc Hoeveel sterren staan er op de vlag van Nieuw-Zeeland? // How many stars are on the flag of New Zealand? | 4 ; 22 ; 6 ; 0
 tf Op de vlag van de Verenigde Staten staan 52 sterren. // There are 52 stars on the United States flag. | N
@@ -300,6 +314,16 @@ mc Naar welke Italiaanse ontdekkingsreiziger en cartograaf is Amerika genoemd? /
 mc De vlaggen van welke twee landen lijken bijna hetzelfde (op het wapen na)? // The flags of what two countries look almost the same? | Italië en Mexico//Italy and Mexico ; Mexico en Dominica//Mexico and Dominica ; Italië en Portugal//Italy and Portugal ; Frankrijk en Mexico//France and Mexico
 mc Welk beroemd plein ligt in Vaticaanstad? // What famous square is located in Vatican City, the papal enclave within Rome? | Het Sint-Pietersplein//St. Peter's Square ; Campo de' Fiori ; Het Sint-Paulusplein//St. Paul's Square ; Piazza Navona
 mc Op welk Europees schiereiland ligt Italië? // What is the name of the European peninsula on which Italy is located? | Het Apennijns schiereiland//Italian (Apennine) Peninsula ; Het Scandinavisch schiereiland//Scandinavian Peninsula ; Het Iberisch schiereiland//Iberian Peninsula ; De Balkan//Balkan Peninsula
+mc Wat is de hoofdstad en grootste stad van Argentinië? // What is the capital and largest city of Argentina? | Buenos Aires ; Bogotá//Bogota ; Montevideo ; São Paulo//Sao Paulo
+mc Van welk land was Krakau vroeger de hoofdstad? // Which European country used to have Cracow (Kraków) as its capital? | Polen//Poland ; Denemarken//Denmark ; Litouwen//Lithuania ; Duitsland//Germany
+mc In welk land ligt de havenstad Triëst aan de Adriatische Zee? // In what country will you find the Adriatic town of Trieste (Trst, Triest)? | Italië//Italy ; Kroatië//Croatia ; Slovenië//Slovenia ; Servië//Serbia
+mc Wat is de hoofdstad van Vietnam? // What is the capital city of the Socialist Republic of Vietnam? | Hanoi ; Bien Hoa ; Ho Chi Minhstad//Ho Chi Minh City ; Da Nang
+mc Door welke hoofdstad stroomt de Theems? // The Thames river is a major geographical feature of what capital city? | Londen//London ; Sofia ; Brussel//Brussels ; Kopenhagen//Copenhagen
+mc Wat is de hoofdstad van de Australische deelstaat Tasmanië? // What is the name of the state capital of the Australian state of Tasmania? | Hobart ; Brisbane ; Perth ; Adelaide
+mc Welk Zuid-Amerikaans land heeft twee hoofdsteden, La Paz en Sucre? // Which South American country has two capitals, named La Paz and Sucre? | Bolivia ; Peru ; Venezuela ; Ecuador
+mc Wat is de hoofdstad van China? // What is the name of the capital city of the Peoples Republic of China? | Peking//Beijing ; Hongkong//Hong Kong ; Shanghai ; Taipei
+mc Wat is de hoofdstad van Taiwan? // What is the name of the capital and largest city of Taiwan? | Taipei ; Ulaanbaatar//Ulan Bator ; Santo Domingo ; Jakarta
+mc Wat is de hoofdstad en grootste stad van Jamaica? // What city is the capital and the largest city of Jamaica? | Kingston ; Port Antonio ; Montego Bay ; Ocho Rios
 mc In welke Italiaanse stad staat de San Marcobasiliek? // St Marks Basilica, a prominent example of Byzantine architecture, is located in which Italian city? | Venetië//Venice ; Milaan//Milan ; Rome ; Florence
 @choice australie
 mc In welk jaar werd de Harbour Bridge van Sydney geopend? // What year was the Sydney Harbor Bridge opened? | 1932 ; 1962 ; 2000 ; 1900
@@ -311,6 +335,7 @@ mc Welke grote paardenrace wordt elk jaar in de eerste week van november in Aust
 mc In welke stad staat het hoofdkwartier van de NAVO? // Where is the headquarters of NATO? | Brussel//Brussels ; Den Haag//The Hague ; Stockholm ; Bern
 mc Welke Europese hoofdstad herbergt de belangrijkste EU-instellingen? // Which European capital is home to major EU institutions? | Brussel//Brussels ; Parijs//Paris ; Kopenhagen//Copenhagen ; Londen//London
 mc Aan welke twee landen grenst Nederland? // What two countries border the Netherlands? | België en Duitsland//Belgium and Germany ; Duitsland en Litouwen//Germany and Lithuania ; Duitsland en Frankrijk//Germany and France ; Frankrijk en België//France and Belgium
+mc De hoofdstad van welk land wordt beschouwd als de 'hoofdstad van Europa'? // Which countrys capital city is considered de facto capital of the European Union? | België//Belgium's ; Groot-Brittannië//UK's ; Nederland//The Netherlands' ; Frankrijk//France's
 @choice frankrijk
 mc Welke vogel is het nationale symbool van Frankrijk? // What bird is the national symbol of France? | De haan//Rooster ; De zwaluw//Swallow ; De zwaan//Swan ; De adelaar//Eagle
 mc Wat is de officiële taal van het vorstendom Monaco? // What is the official language in the Principality of Monaco? | Frans//French ; Monegaskisch//Monegasque ; Italiaans//Italian ; Engels//English
@@ -323,10 +348,13 @@ mc Wat betekent 'La Ville Lumière', de bijnaam van Parijs? // The most popular 
 mc Langs de grens van welke twee landen loopt de Pyreneeën? // The Pyrenees-Mediterranean region is located along the border of which two countries? | Frankrijk en Spanje//France and Spain ; Frankrijk en Italië//France and Italy ; Spanje en Portugal//Spain and Portugal ; Frankrijk en Zwitserland//France and Switzerland
 mc Hoe heet het Franse volkslied? // What is the title of the national anthem of the French Republic? | La Marseillaise ; Mijn moeder, mijn heldin//My Mother, My Heroine ; Vive la France//Viva France ; Le Chant du Départ
 mc Welk reuzenbeeld kregen de Verenigde Staten in 1886 cadeau van Frankrijk? // Which colossal statue was given to the United States by France in 1886? | Het Vrijheidsbeeld//The Statue of Liberty ; Black Hawk//Black Hawk Statue ; Mount Rushmore ; Het Lincoln Memorial//The Lincoln Memorial
+mc Op welk Frans eiland werd Napoleon Bonaparte geboren? // Which French Mediterranean island is the birthplace of Napoléon Bonaparte? | Corsica ; Cyprus ; Gozo ; Elba
+mc Als het 's zomers 15 uur is in Parijs, hoe laat is het dan in Los Angeles? // During the summer, what time is it in Los Angeles, CA, when it is 3 PM local time in Paris, France? | 6 uur 's ochtends//6 AM ; 17 uur//5 PM ; 14 uur//2 PM ; Middernacht//Midnight
 @choice thailand
 mc Van welk land was Thailand vroeger een kolonie? // Thailand is a former colony of what country? | Van geen enkel land//None of these ; Spanje//Spain ; Frankrijk//France ; China
 mc Welke Aziatische hoofdstad werd het 'Venetië van het Oosten' genoemd? // What Asian capital was known as the “Venice of the East?” | Bangkok ; Singapore ; Kabul ; Delhi
 mc Hoe heette de oude hoofdstad van Thailand, gesticht in 1350? // What was the name of the old capital of Thailand, founded in 1350? | Ayutthaya ; Nakhon Ratchasima ; Korat ; Phuket
+mc Door het leger van welk land werd de oude Thaise hoofdstad Ayutthaya in 1767 verwoest? // In 1767, the ancient capital of Thailand was destroyed by an army from what country? | Birma//Burma ; Laos ; Vietnam ; Cambodja//Cambodia
 @choice nederland
 mc In welke stad staat het Van Gogh Museum? // The Van Gogh Museum is found in what city? | Amsterdam ; Den Haag//The Hague ; Brussel//Brussels ; Rotterdam
 mc Wat is de officiële taal van Nederland? // What is the official language of the Netherlands? | Nederlands//Dutch ; Engels//English ; Duits//German ; Nederlands en Duits//Dutch and German
