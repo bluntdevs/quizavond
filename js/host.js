@@ -7,6 +7,7 @@ const H = {
   mode: storeGet('nyq_mode', 'all'), // 'all' | 'year'
   jokerOn: storeGet('nyq_joker', true),
   randomTopics: storeGet('nyq_random', false),
+  phoneQ: storeGet('nyq_phoneq', false),
   year: quizYear(),
   perRoundK: 0, // 0 = nog niet gekozen
   bank: null,
@@ -45,7 +46,7 @@ async function loadBank(fresh) {
 }
 
 function computePool() {
-  H.pool = H.mode === 'year' ? H.bank.questions.filter((q) => q.year === H.year) : H.bank.questions;
+  H.pool = (H.mode === 'year' ? H.bank.questions.filter((q) => q.year === H.year) : H.bank.questions).filter((q) => q.type !== 'mo');
 }
 
 async function hostInit() {
@@ -94,6 +95,7 @@ function renderSetup(msg) {
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
       toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
+      toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSetup(); }, T('on'), T('off'), T('phoneQDesc')),
       H.mode === 'all' ? toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc')) : null),
     el('button', { class: 'btn primary big', disabled: H.mode === 'year' && yearN === 0, onclick: goLobby }, T('toPlayers') + ' →'),
     el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
@@ -336,7 +338,7 @@ function viewFor(p) {
       key: c.key, kind: c.kind, opts: c.optsFor(lang), unit: c.unitFor(lang),
       elapsed: Date.now() - H.qStart, dur: H.qDur,
       answered: a ? a.val : null, qn: H.qi + 1, qTotal: H.plan[H.r].slots.length,
-    });
+    }, phoneQuestion(c, lang));
   }
   if (H.phase === 'review') return base;
   if (H.phase === 'standings' || H.phase === 'final') {
@@ -398,7 +400,7 @@ function refreshLive() {
       lobbyEls.perSel.disabled = false;
       lobbyEls.perSel.replaceChildren(el('option', { value: 0, selected: !prev, disabled: true }, T('choose')),
         ...[1, 2, 3, 4, 5, 6, 7, 8].map((k) => el('option', { value: k, selected: k === prev }, String(k * n))));
-      lobbyEls.perHint.textContent = prev ? T('totalQ', { n: prev * n * ROUNDS.length }) : '';
+      lobbyEls.perHint.textContent = prev ? T('totalQ', { n: prev * n * roundsFor(H.mode).length }) : '';
     }
     const ready = ps.length >= MIN_PLAYERS && ps.every(playerReady) && H.perRoundK > 0;
     lobbyEls.startBtn.style.display = ready ? '' : 'none';
@@ -485,7 +487,7 @@ function fillSlot(slot) {
 function buildPlan() {
   const players = [...H.players.values()].filter(playerReady);
   H.usedThisGame = new Set();
-  const R = ROUNDS.length;
+  const R = roundsFor(H.mode).length;
   // All Time: elk onderwerp van elke speler 1 ronde. This Year: alles gemengd, geen eigen onderwerpen.
   const perms = H.mode === 'all' ? assignRounds(players) : null;
   const jokerRound = new Map(players.map((p) => [p.pid, Math.floor(Math.random() * R)]));
@@ -675,6 +677,17 @@ async function preloadImages(slots) {
       if (alt.q) s.q = alt.q;
     }
   }));
+}
+
+// Vraag (en foto) ook naar de gsm: foto's altijd, de rest als de host dat aanzet
+function phoneQuestion(c, lang) {
+  const q = c.q;
+  if (!(H.phoneQ || q.type === 'ph')) return {};
+  const out = { qtext: c.textFor(lang), qsub: c.subFor ? c.subFor(lang) : null };
+  if (q.type === 'ph' && c.slot.img) out.img = c.slot.img;
+  if (q.type === 'rb') out.emoji = q.emoji;
+  if (c.hintAt && c.hintsFor(lang)) { out.hints = c.hintsFor(lang); out.hintAt = c.hintAt; }
+  return out;
 }
 
 let qEls = null;
@@ -949,7 +962,7 @@ function startReview() {
 function showReviewItem() {
   clearTimers();
   const slots = H.plan[H.r].slots.filter((s) => s.done);
-  if (H.ri >= slots.length) { renderStandings(H.r + 1 >= ROUNDS.length); return; }
+  if (H.ri >= slots.length) { renderStandings(H.r + 1 >= roundsFor(H.mode).length); return; }
   const s = slots[H.ri];
   const c = s.done.inst;
   const body = qVisual(c, true);

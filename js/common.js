@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.4.0';
+const APP_VERSION = '0.4.1';
 
 const I18N = {
   nl: {
@@ -152,10 +152,11 @@ const I18N = {
     yearNoTopics: 'In deze modus komen alle onderwerpen van het jaar aan bod.',
     monthQ: 'In welke maand van {y}?',
     randomSetting: 'Willekeurige onderwerpen', yes: 'Ja', no: 'Nee',
+    phoneQ: 'Vraag ook op de gsm tonen', phoneQDesc: 'Foto’s staan altijd ook op de gsm, zodat niemand voordeel heeft van dicht bij het scherm te zitten.',
     toPlayers: 'Naar de deelnemers', playersJoined: '{n} speler(s) binnen', settingsTitle: 'Instellingen', choose: 'Kies…', timerTitle: 'Tijd per vraag', chooseCount: 'Kies eerst het aantal vragen per ronde.',
     randomDesc: 'Iedere speler krijgt 5 willekeurige onderwerpen die niet te wijzigen zijn.',
     randomTopics: 'Je willekeurige onderwerpen', randomTopicsInfo: 'De host heeft willekeurige onderwerpen gekozen. Die liggen vast.',
-    rules1year: 'De quiz heeft 5 rondes: algemene kennis, fun facts, raadsels, een maandronde en een gokronde.',
+    rules1year: 'De quiz heeft 4 rondes: algemene kennis, fun facts, raadsels en een gokronde.',
   },
   en: {
     title: 'Quiz Night',
@@ -304,10 +305,11 @@ const I18N = {
     yearNoTopics: 'In this mode all topics of the year are covered.',
     monthQ: 'In which month of {y}?',
     randomSetting: 'Random topics', yes: 'Yes', no: 'No',
+    phoneQ: 'Also show the question on phones', phoneQDesc: 'Photos are always shown on phones too, so nobody benefits from sitting close to the screen.',
     toPlayers: 'To the players', playersJoined: '{n} player(s) joined', settingsTitle: 'Settings', choose: 'Choose…', timerTitle: 'Time per question', chooseCount: 'First choose the number of questions per round.',
     randomDesc: 'Every player gets 5 random topics that cannot be changed.',
     randomTopics: 'Your random topics', randomTopicsInfo: 'The host chose random topics. They are fixed.',
-    rules1year: 'The quiz has 5 rounds: general knowledge, fun facts, riddles, a month round and a guessing round.',
+    rules1year: 'The quiz has 4 rounds: general knowledge, fun facts, riddles and a guessing round.',
   },
 };
 
@@ -334,7 +336,8 @@ const MONTH_ROUND = { id: 'maand', types: ['mo'], nl: 'Maandronde', en: 'Month r
   rules: { nl: 'In welke maand gebeurde dit? Kies de juiste maand.', en: 'In which month did this happen? Pick the right month.' } };
 const DEFAULT_ROUND_SECS = { kennis: 10, fun: 10, raadsel: 15, foto: 15, maand: 15, gok: 20 };
 const SECS_OPTIONS = [5, 10, 15, 20, 25, 30];
-function roundsFor(mode) { return mode === 'year' ? ROUNDS.map((r) => (r.id === 'foto' ? MONTH_ROUND : r)) : ROUNDS; }
+// This Year: voorlopig 4 rondes (geen foto-/maandronde); MONTH_ROUND blijft klaar voor later
+function roundsFor(mode) { return mode === 'year' ? ROUNDS.filter((r) => r.id !== 'foto') : ROUNDS; }
 
 // Kleuren en vormen voor de 4 antwoorden (zelfde op laptop en gsm)
 const OPT_STYLE = [

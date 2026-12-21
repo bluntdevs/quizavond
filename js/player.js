@@ -314,7 +314,20 @@ function renderPQuestion(v) {
   const startLocal = (v._recv || Date.now()) - v.elapsed;
   const tbar = el('div', { class: 'tbar small' }, el('div', { class: 'tfill' }));
   const wrap = el('div', { class: 'pq' });
-  wrap.append(el('div', { class: 'pqhead muted' }, `${PT('question')} ${v.qn}/${v.qTotal} · 👀 ${PT('lookScreen')}`), tbar);
+  wrap.append(el('div', { class: 'pqhead muted' }, `${PT('question')} ${v.qn}/${v.qTotal}` + (v.qtext ? '' : ` · 👀 ${PT('lookScreen')}`)), tbar);
+  let hintEls = [];
+  if (v.qtext) {
+    const box = el('div', { class: 'pqbox' });
+    if (v.img) box.append(el('img', { class: 'pqimg', src: v.img, alt: '' }));
+    if (v.emoji) box.append(el('div', { class: 'pqemoji' }, v.emoji));
+    if (v.qsub) box.append(el('div', { class: 'muted small' }, v.qsub));
+    box.append(el('div', { class: 'pqtext' }, v.qtext));
+    if (v.hints) {
+      hintEls = v.hints.map((h, i) => el('div', { class: 'pqhint' }, `${i + 1}. ${h}`));
+      box.append(el('div', { class: 'pqhints' }, hintEls));
+    }
+    wrap.append(box);
+  }
   if (answered) {
     let txt = '';
     if (v.kind === 'number') txt = formatNum(v.answered, P.lang) + (v.unit ? ' ' + v.unit : '');
@@ -339,6 +352,7 @@ function renderPQuestion(v) {
   const step = () => {
     const left = Math.max(0, v.dur - (Date.now() - startLocal));
     tbar.firstChild.style.width = (100 * left / v.dur) + '%';
+    if (hintEls.length) hintEls.forEach((h, i) => { h.style.display = (v.dur - left) / v.dur >= v.hintAt[i] - 0.001 ? '' : 'none'; });
     if (left <= 0) {
       if (!answered) papp.querySelectorAll('.pbtn, .numrow input, .pq .btn.primary').forEach((b) => { b.disabled = true; });
       return;
