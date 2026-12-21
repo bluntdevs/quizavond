@@ -1,0 +1,276 @@
+/* Gedeelde code voor host (laptop) en speler (gsm) */
+'use strict';
+
+const APP_VERSION = '0.1.0';
+
+const I18N = {
+  nl: {
+    title: 'Quizavond',
+    newGame: 'Nieuw spel starten',
+    screenLang: 'Taal van het grote scherm',
+    questionsInBank: '{n} vragen in de vragenbank',
+    connecting: 'Verbinden…',
+    scanToJoin: 'Scan om mee te doen',
+    orGoTo: 'of surf naar',
+    gameCode: 'Spelcode',
+    players: 'Spelers',
+    noPlayers: 'Nog niemand… scan de QR-code!',
+    choosingTopics: 'kiest onderwerpen…',
+    ready: 'klaar',
+    offline: 'offline',
+    perRound: 'Vragen per ronde',
+    perPlayer: '{k} per speler',
+    secsPerQ: 'Seconden per vraag',
+    start: 'Start de quiz',
+    needPlayers: 'Minstens 2 spelers nodig',
+    waitTopics: 'Wachten tot iedereen onderwerpen gekozen heeft',
+    maxPlayers: 'Maximum 16 spelers',
+    round: 'Ronde',
+    of: 'van',
+    question: 'Vraag',
+    startRound: 'Start ronde',
+    answered: '{a}/{b} geantwoord',
+    otherQ: 'Andere vraag',
+    stopTime: 'Stop de tijd',
+    nextQ: 'Volgende vraag',
+    toStandings: 'Naar de tussenstand',
+    toFinal: 'Naar de eindstand',
+    report: 'Vraag melden',
+    reported: 'Gemeld ✓',
+    standings: 'Tussenstand na ronde {n}',
+    finalStandings: 'Eindstand',
+    nextRound: 'Volgende ronde',
+    points: 'punten',
+    pt: 'pt',
+    fastest: 'snelste',
+    topicOf: 'onderwerp van {name}',
+    noAnswer: 'geen antwoord',
+    correctAnswer: 'Juiste antwoord',
+    closest: 'dichtst bij',
+    playAgain: 'Opnieuw spelen met dezelfde spelers',
+    newPlayers: 'Nieuw spel (nieuwe spelers)',
+    reportedCount: '{n} gemelde vragen',
+    downloadReported: 'Download gemelde vragen',
+    loadingImages: 'Foto’s laden…',
+    rebusQ: 'Welk woord of begrip zoeken we?',
+    whoAmI: 'Wie of wat ben ik?',
+    guessHint: 'Vul een getal in op je gsm',
+    trueTxt: 'Waar',
+    falseTxt: 'Niet waar',
+    kick: 'Verwijder',
+    confirmKick: '{name} uit het spel verwijderen?',
+    // speler
+    yourName: 'Je naam',
+    language: 'Taal',
+    join: 'Doe mee',
+    joining: 'Verbinden met het spel…',
+    chooseTopics: 'Kies 5 onderwerpen',
+    chosen: '{n}/5 gekozen',
+    pick13: 'Kies 1 tot 3:',
+    searchPh: 'Typ om te zoeken…',
+    noQuestionsFor: 'Geen vragen over “{x}”',
+    done: 'Klaar',
+    editTopics: 'Onderwerpen aanpassen',
+    waitHost: 'Wachten tot de quiz start…',
+    yourTopics: 'Jouw onderwerpen',
+    lookScreen: 'Kijk naar het grote scherm!',
+    sent: 'Antwoord verstuurd ✓',
+    send: 'Verstuur',
+    tooLate: 'Te laat…',
+    correct: 'Juist!',
+    wrong: 'Fout',
+    youScore: 'Je hebt {n} punten',
+    place: 'Plaats {r} van {n}',
+    disconnected: 'Verbinding verbroken — opnieuw verbinden…',
+    gameBusy: 'Dit spel is al bezig.',
+    gameFull: 'Dit spel zit vol (16 spelers).',
+    kicked: 'Je werd uit het spel verwijderd.',
+    hostGone: 'Spel niet gevonden. Scan de QR-code opnieuw.',
+    nameTaken: 'Die naam is al gekozen.',
+    yourAnswer: 'Jouw antwoord',
+    thanks: 'Bedankt om mee te spelen! 🥂',
+  },
+  en: {
+    title: 'Quiz Night',
+    newGame: 'Start new game',
+    screenLang: 'Big screen language',
+    questionsInBank: '{n} questions in the question bank',
+    connecting: 'Connecting…',
+    scanToJoin: 'Scan to join',
+    orGoTo: 'or go to',
+    gameCode: 'Game code',
+    players: 'Players',
+    noPlayers: 'Nobody yet… scan the QR code!',
+    choosingTopics: 'choosing topics…',
+    ready: 'ready',
+    offline: 'offline',
+    perRound: 'Questions per round',
+    perPlayer: '{k} per player',
+    secsPerQ: 'Seconds per question',
+    start: 'Start the quiz',
+    needPlayers: 'At least 2 players needed',
+    waitTopics: 'Waiting for everyone to choose topics',
+    maxPlayers: 'Maximum 16 players',
+    round: 'Round',
+    of: 'of',
+    question: 'Question',
+    startRound: 'Start round',
+    answered: '{a}/{b} answered',
+    otherQ: 'Other question',
+    stopTime: 'Stop the clock',
+    nextQ: 'Next question',
+    toStandings: 'Show standings',
+    toFinal: 'Show final standings',
+    report: 'Report question',
+    reported: 'Reported ✓',
+    standings: 'Standings after round {n}',
+    finalStandings: 'Final standings',
+    nextRound: 'Next round',
+    points: 'points',
+    pt: 'pt',
+    fastest: 'fastest',
+    topicOf: '{name}’s topic',
+    noAnswer: 'no answer',
+    correctAnswer: 'Correct answer',
+    closest: 'closest',
+    playAgain: 'Play again with the same players',
+    newPlayers: 'New game (new players)',
+    reportedCount: '{n} reported questions',
+    downloadReported: 'Download reported questions',
+    loadingImages: 'Loading photos…',
+    rebusQ: 'Which word or thing are we looking for?',
+    whoAmI: 'Who or what am I?',
+    guessHint: 'Enter a number on your phone',
+    trueTxt: 'True',
+    falseTxt: 'False',
+    kick: 'Remove',
+    confirmKick: 'Remove {name} from the game?',
+    yourName: 'Your name',
+    language: 'Language',
+    join: 'Join',
+    joining: 'Connecting to the game…',
+    chooseTopics: 'Choose 5 topics',
+    chosen: '{n}/5 chosen',
+    pick13: 'Pick 1 to 3:',
+    searchPh: 'Type to search…',
+    noQuestionsFor: 'No questions about “{x}”',
+    done: 'Done',
+    editTopics: 'Change topics',
+    waitHost: 'Waiting for the quiz to start…',
+    yourTopics: 'Your topics',
+    lookScreen: 'Look at the big screen!',
+    sent: 'Answer sent ✓',
+    send: 'Send',
+    tooLate: 'Too late…',
+    correct: 'Correct!',
+    wrong: 'Wrong',
+    youScore: 'You have {n} points',
+    place: 'Place {r} of {n}',
+    disconnected: 'Connection lost — reconnecting…',
+    gameBusy: 'This game has already started.',
+    gameFull: 'This game is full (16 players).',
+    kicked: 'You were removed from the game.',
+    hostGone: 'Game not found. Scan the QR code again.',
+    nameTaken: 'That name is already taken.',
+    yourAnswer: 'Your answer',
+    thanks: 'Thanks for playing! 🥂',
+  },
+};
+
+const ROUNDS = [
+  { id: 'kennis', types: ['mc'], nl: 'Algemene kennis', en: 'General knowledge', icon: '🧠',
+    rules: { nl: 'Meerkeuze: 4 antwoorden, 1 juist.', en: 'Multiple choice: 4 answers, 1 correct.' } },
+  { id: 'fun', types: ['tf'], nl: 'Fun facts', en: 'Fun facts', icon: '🤓',
+    rules: { nl: 'Waar of niet waar?', en: 'True or false?' } },
+  { id: 'raadsel', types: ['rb'], nl: 'Raadselronde', en: 'Riddle round', icon: '🧩',
+    rules: { nl: 'Welk woord of begrip zit verstopt in de emoji’s?', en: 'Which word or thing is hidden in the emojis?' } },
+  { id: 'foto', types: ['ph'], nl: 'Fotoronde', en: 'Photo round', icon: '📸',
+    rules: { nl: 'Kijk goed naar de foto op het grote scherm.', en: 'Look closely at the photo on the big screen.' } },
+  { id: 'gok', types: ['gs', 'wb'], nl: 'Gokronde', en: 'Guessing round', icon: '🎯',
+    rules: { nl: 'Schatten: wie het dichtst zit, wint. Wie/wat ben ik: hints worden steeds makkelijker.',
+             en: 'Estimate: closest wins. Who/what am I: the hints get easier and easier.' } },
+];
+
+// Kleuren en vormen voor de 4 antwoorden (zelfde op laptop en gsm)
+const OPT_STYLE = [
+  { cls: 'o0', shape: '▲' }, { cls: 'o1', shape: '◆' }, { cls: 'o2', shape: '●' }, { cls: 'o3', shape: '■' },
+];
+
+const MAX_PLAYERS = 16;
+const TOPIC_COUNT = 5;
+const MAX_CHOICES = 3;
+const ID_PREFIX = 'nyquiz-';
+
+function tr(lang, key, vars) {
+  let s = (I18N[lang] && I18N[lang][key]) || I18N.nl[key] || key;
+  if (vars) for (const k in vars) s = s.split('{' + k + '}').join(String(vars[k]));
+  return s;
+}
+
+/** DOM-bouwer: el('div', {class:'x', onclick:fn}, 'tekst', kind) — tekst altijd als textContent */
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  if (attrs) {
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v === false || v == null) continue;
+      if (k === 'class') n.className = v;
+      else if (k === 'style') n.style.cssText = v;
+      else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+      else if (k === 'value') n.value = v;
+      else n.setAttribute(k, v === true ? '' : v);
+    }
+  }
+  for (const c of kids.flat()) {
+    if (c == null || c === false) continue;
+    n.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return n;
+}
+
+function peerOptions() {
+  // ?peer=host:port gebruikt een eigen PeerJS-server (om te testen); anders de gratis publieke server
+  const p = new URLSearchParams(location.search).get('peer');
+  const base = { debug: 1, config: { iceServers: [{ urls: 'stun:stun.l.google.com:19302' }, { urls: 'stun:global.stun.twilio.com:3478' }] } };
+  if (!p) return base;
+  const [host, port] = p.split(':');
+  return Object.assign(base, { host, port: Number(port || 9000), path: '/', secure: location.protocol === 'https:' && host !== 'localhost' && host !== '127.0.0.1' });
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+
+function norm(s) {
+  return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+}
+
+function storeGet(k, def) {
+  try { const v = localStorage.getItem(k); return v == null ? def : JSON.parse(v); } catch (e) { return def; }
+}
+function storeSet(k, v) {
+  try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* privé-modus */ }
+}
+
+let wakeLock = null;
+async function keepAwake() {
+  try {
+    if ('wakeLock' in navigator && !wakeLock) {
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock = null; });
+    }
+  } catch (e) { /* niet ondersteund */ }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') keepAwake(); });
+
+function formatNum(n, lang) {
+  return Number(n).toLocaleString(lang === 'nl' ? 'nl-BE' : 'en-GB', { maximumFractionDigits: 3 });
+}
+
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
