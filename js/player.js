@@ -336,7 +336,7 @@ function renderPQuestion(v) {
   } else if (v.kind === 'number') {
     const inp = el('input', { class: 'inp numinp', type: 'text', inputmode: 'decimal', placeholder: v.unit || '0' });
     const go = el('button', { class: 'btn primary big', onclick: () => {
-      const n = Number(inp.value.replace(/\s/g, '').replace(',', '.'));
+      let raw = inp.value.replace(/\s/g, ''); if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(raw)) raw = raw.replace(/\./g, ''); const n = Number(raw.replace(',', '.'));
       if (!inp.value.trim() || !Number.isFinite(n)) { inp.focus(); return; }
       answer(v, n);
     } }, PT('send'));
