@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.2.0';
+const APP_VERSION = '0.3.0';
 
 const I18N = {
   nl: {
@@ -115,6 +115,34 @@ const I18N = {
     noJoker: 'Geen joker',
     back: 'Terug',
     nextStep: 'Volgende',
+    pause: 'Pauze',
+    paused: 'Gepauzeerd',
+    resume: 'Verder spelen',
+    pausedPhone: 'Het spel is even gepauzeerd.',
+    dropTitle: 'Verbinding verloren',
+    dropText: '{names} is weggevallen.',
+    waitFor: 'Wachten',
+    waiting: 'Wachten tot de speler terug is…',
+    continueWithout: 'Verder zonder {name}',
+    rejoinHint: 'Terug in het spel: de pagina op de gsm herladen of de QR-code opnieuw scannen. De punten blijven behouden.',
+    modeTitle: 'Spelmodus',
+    modeAll: 'All Time Quiz',
+    modeAllDesc: 'Vragen over van alles en nog wat.',
+    modeYear: 'This Year Quiz {y}',
+    modeYearDesc: 'Enkel vragen over het jaar {y}.',
+    yearCount: '{n} vragen over {y}',
+    noYearQ: 'Er zijn nog geen vragen over {y}. Vraag Claude om ze te maken.',
+    fewYearQ: 'Nog maar weinig vragen over {y}: sommige onderwerpen kunnen leeg zijn.',
+    checkUpdates: 'Controleer op nieuwe vragen',
+    updated: 'Vragenbank bijgewerkt ✓',
+    jokerQ: 'Jokervraag',
+    chooseJokerTopic: 'Kies je jokeronderwerp',
+    chooseJokerTopicExplain: 'Bij welk onderwerp wil je zelf kiezen waarover je een vraag krijgt?',
+    chooseJokerChoice: 'Kies je jokervraag',
+    jokerChoiceExplain: 'Je krijgt gegarandeerd 1 vraag hierover.',
+    soundOn: 'Geluid aan',
+    soundOff: 'Geluid uit',
+    notInMode: 'geen vragen in deze modus',
   },
   en: {
     title: 'Quiz Night',
@@ -226,6 +254,34 @@ const I18N = {
     noJoker: 'No joker',
     back: 'Back',
     nextStep: 'Next',
+    pause: 'Pause',
+    paused: 'Paused',
+    resume: 'Resume',
+    pausedPhone: 'The game is paused.',
+    dropTitle: 'Connection lost',
+    dropText: '{names} dropped out.',
+    waitFor: 'Wait',
+    waiting: 'Waiting for the player to return…',
+    continueWithout: 'Continue without {name}',
+    rejoinHint: 'To rejoin: reload the page on the phone or scan the QR code again. Points are kept.',
+    modeTitle: 'Game mode',
+    modeAll: 'All Time Quiz',
+    modeAllDesc: 'Questions about anything and everything.',
+    modeYear: 'This Year Quiz {y}',
+    modeYearDesc: 'Only questions about the year {y}.',
+    yearCount: '{n} questions about {y}',
+    noYearQ: 'There are no questions about {y} yet. Ask Claude to make them.',
+    fewYearQ: 'Only a few questions about {y}: some topics may be empty.',
+    checkUpdates: 'Check for new questions',
+    updated: 'Question bank updated ✓',
+    jokerQ: 'Joker question',
+    chooseJokerTopic: 'Choose your joker topic',
+    chooseJokerTopicExplain: 'For which topic do you want to pick what your question is about?',
+    chooseJokerChoice: 'Choose your joker question',
+    jokerChoiceExplain: 'You are guaranteed 1 question about this.',
+    soundOn: 'Sound on',
+    soundOff: 'Sound off',
+    notInMode: 'no questions in this mode',
   },
 };
 
@@ -252,6 +308,47 @@ const MAX_PLAYERS = 16;
 const MIN_PLAYERS = 1; // TODO: terug naar 2 na het testen
 const COUNTDOWN_MS = 5000;
 const REVIEW_MS = 8000;
+const HEARTBEAT_MS = 3000;
+const DROP_AFTER_MS = 12000;
+
+/* Jaar voor de This Year Quiz: tot half januari telt het vorige jaar nog (oudejaarsavond loopt over middernacht) */
+function quizYear(d) {
+  d = d || new Date();
+  return d.getMonth() === 0 && d.getDate() <= 15 ? d.getFullYear() - 1 : d.getFullYear();
+}
+
+/* Vragen kunnen bij meerdere onderwerpen horen (@also) */
+function qTags(q) { return [[q.cat, q.choice || null]].concat(q.also || []); }
+function qInCat(q, cat) { return qTags(q).some((t) => t[0] === cat); }
+function qInChoice(q, cat, ch) { return qTags(q).some((t) => t[0] === cat && t[1] === ch); }
+
+/* Geluidseffecten met Web Audio (geen bestanden nodig) */
+const Sound = {
+  on: storeGet('nyq_sound', true),
+  ctx: null,
+  _c() {
+    if (!this.ctx) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; this.ctx = new C(); }
+    if (this.ctx.state === 'suspended') this.ctx.resume();
+    return this.ctx;
+  },
+  tone(f, d, type, vol, when) {
+    if (!this.on) return;
+    const c = this._c(); if (!c) return;
+    const t = c.currentTime + (when || 0);
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = type || 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol || 0.2, t + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+    o.connect(g); g.connect(c.destination);
+    o.start(t); o.stop(t + d + 0.05);
+  },
+  tick() { this.tone(880, 0.09, 'square', 0.12); },
+  go() { this.tone(523, 0.16, 'triangle', 0.3); this.tone(659, 0.16, 'triangle', 0.3, 0.13); this.tone(784, 0.35, 'triangle', 0.3, 0.26); },
+  urgent() { this.tone(700, 0.06, 'square', 0.07); },
+  end() { this.tone(392, 0.22, 'sawtooth', 0.12); this.tone(262, 0.4, 'sawtooth', 0.12, 0.18); },
+  toggle() { this.on = !this.on; storeSet('nyq_sound', this.on); if (this.on) this.tick(); },
+};
 const TOPIC_COUNT = 5;
 const MAX_CHOICES = 3;
 const ID_PREFIX = 'nyquiz-';

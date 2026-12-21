@@ -4,20 +4,25 @@
 const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
   secs: storeGet('nyq_secs', 20),
+  mode: storeGet('nyq_mode', 'all'), // 'all' | 'year'
+  year: quizYear(),
   perRoundK: 1,
   bank: null,
+  pool: [],
   peer: null,
   code: null,
-  players: new Map(), // pid -> {pid,name,lang,conn,topics,joker,score,roundStart,connected}
+  players: new Map(), // pid -> {pid,name,lang,conn,topics,joker,score,roundStart,connected,skipped,lastSeen}
   phase: 'setup',
-  plan: null, // [{def, slots:[...]}]
+  plan: null,
   r: 0, qi: 0, ri: 0,
   cur: null,
   answers: new Map(),
   qStart: 0, qDur: 0, timerRaf: 0, qTimeout: 0,
   ready: new Set(),
-  cd: null, // {until, label, sub}
-  cdTimer: 0, reviewTimer: 0, reviewStart: 0,
+  cd: null, cdOpts: null, cdTimer: 0, cdLastSec: null,
+  reviewTimer: 0, reviewStart: 0, reviewBar: null,
+  paused: null, // {at, manual, drops:Set, waiting:bool}
+  lastUrgent: null,
   usedThisGame: new Set(),
   usedEver: new Set(storeGet('nyq_used', [])),
   reported: storeGet('nyq_reported', []),
@@ -26,29 +31,63 @@ const H = {
 const app = document.getElementById('app');
 const T = (k, v) => tr(H.lang, k, v);
 const L = (obj) => obj[H.lang] || obj.nl;
+const IN_GAME = ['rules', 'countdown', 'question', 'review', 'standings'];
 
 /* ---------- opstart ---------- */
-async function hostInit() {
-  document.body.classList.add('host');
-  const res = await fetch('data/bank.json', { cache: 'no-cache' });
+async function loadBank(fresh) {
+  const res = await fetch('data/bank.json' + (fresh ? '?t=' + Date.now() : ''), { cache: 'no-store' });
   H.bank = await res.json();
   const rep = new Set(H.reported.map((r) => r.id));
   H.bank.questions = H.bank.questions.filter((q) => !rep.has(q.id));
   H.catById = Object.fromEntries(H.bank.categories.map((c) => [c.id, c]));
+}
+
+function computePool() {
+  H.pool = H.mode === 'year' ? H.bank.questions.filter((q) => q.year === H.year) : H.bank.questions;
+}
+
+async function hostInit() {
+  document.body.classList.add('host');
+  await loadBank(false);
+  addSoundButton();
   renderSetup();
 }
 
-function renderSetup() {
+function addSoundButton() {
+  const b = el('button', { class: 'sndbtn', title: '' });
+  const upd = () => { b.textContent = Sound.on ? '🔊' : '🔇'; b.title = Sound.on ? T('soundOn') : T('soundOff'); };
+  b.addEventListener('click', () => { Sound.toggle(); upd(); });
+  upd();
+  document.body.append(b);
+}
+
+function renderSetup(msg) {
   H.phase = 'setup';
   const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
     onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
+  const yearN = H.bank.questions.filter((q) => q.year === H.year).length;
+  const allN = H.bank.questions.length;
+  const modeCard = (m, title, desc, extra) => el('button', { class: 'modecard' + (H.mode === m ? ' on' : ''),
+    onclick: () => { H.mode = m; storeSet('nyq_mode', m); renderSetup(); } },
+  el('div', { class: 'mtitle' }, title), el('div', { class: 'mdesc' }, desc), extra ? el('div', { class: 'mextra' }, extra) : null);
+  let warn = null;
+  if (H.mode === 'year' && yearN === 0) warn = T('noYearQ', { y: H.year });
+  else if (H.mode === 'year' && yearN < 40) warn = T('fewYearQ', { y: H.year });
   const repN = H.reported.length;
   app.replaceChildren(el('div', { class: 'setup center' },
     el('div', { class: 'logo' }, '🎉'),
     el('h1', null, T('title')),
-    el('p', { class: 'muted' }, T('questionsInBank', { n: H.bank.questions.length })),
     el('div', { class: 'row' }, el('span', null, T('screenLang') + ':'), langBtn('nl', '🇧🇪 Nederlands'), langBtn('en', '🇬🇧 English')),
-    el('button', { class: 'btn primary big', onclick: startPeer }, T('newGame')),
+    el('h3', { class: 'muted' }, T('modeTitle')),
+    el('div', { class: 'modes' },
+      modeCard('all', '🌍 ' + T('modeAll'), T('modeAllDesc'), T('questionsInBank', { n: allN })),
+      modeCard('year', '📅 ' + T('modeYear', { y: H.year }), T('modeYearDesc', { y: H.year }), T('yearCount', { n: yearN, y: H.year }))),
+    warn ? el('p', { class: 'warn' }, '⚠️ ' + warn) : null,
+    el('button', { class: 'btn primary big', disabled: H.mode === 'year' && yearN === 0, onclick: startPeer }, T('newGame')),
+    el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
+      e.target.disabled = true; await loadBank(true); renderSetup(T('updated'));
+    } }, '🔄 ' + T('checkUpdates')),
+    msg ? el('p', { class: 'muted small' }, msg) : null,
     repN ? el('p', { class: 'muted small' }, T('reportedCount', { n: repN }), ' · ',
       el('a', { href: '#', onclick: (e) => { e.preventDefault(); downloadReported(); } }, T('downloadReported'))) : null,
     el('p', { class: 'muted small' }, 'v' + APP_VERSION),
@@ -70,6 +109,8 @@ function newCode() {
 
 function startPeer() {
   keepAwake();
+  Sound._c();
+  computePool();
   app.replaceChildren(el('div', { class: 'center' }, el('h2', null, T('connecting'))));
   H.code = newCode();
   const peer = new Peer(ID_PREFIX + H.code, peerOptions());
@@ -85,6 +126,7 @@ function startPeer() {
         el('p', null, String(err.message || err)), el('button', { class: 'btn', onclick: () => location.reload() }, 'OK')));
     }
   });
+  setInterval(heartbeat, HEARTBEAT_MS);
 }
 
 function joinUrl() {
@@ -97,19 +139,44 @@ function joinUrl() {
   return u.toString();
 }
 
+function qrBox(size) {
+  const qr = qrcode(0, 'M');
+  qr.addData(joinUrl());
+  qr.make();
+  const box = el('div', { class: 'qr' + (size ? ' ' + size : '') });
+  box.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); // zelf gegenereerde SVG
+  return box;
+}
+
 /* ---------- netwerk ---------- */
 function onConnection(conn) {
   conn.on('data', (msg) => { try { onMessage(conn, msg); } catch (e) { console.error(e); } });
   conn.on('close', () => {
-    for (const p of H.players.values()) {
-      if (p.conn === conn) { p.connected = false; refreshLive(); checkAllReady(); }
-    }
+    for (const p of H.players.values()) if (p.conn === conn) markDisconnected(p);
   });
   conn.on('error', (e) => console.warn('conn error', e));
 }
 
 function send(p, msg) {
   if (p.conn && p.conn.open) { try { p.conn.send(msg); } catch (e) { console.warn(e); } }
+}
+
+function heartbeat() {
+  const now = Date.now();
+  for (const p of H.players.values()) {
+    if (!p.connected) continue;
+    if (now - (p.lastSeen || now) > DROP_AFTER_MS) {
+      try { p.conn && p.conn.close(); } catch (e) { /* */ }
+      markDisconnected(p);
+    } else send(p, { t: 'ping' });
+  }
+}
+
+function markDisconnected(p) {
+  if (!p.connected) return;
+  p.connected = false;
+  if (IN_GAME.includes(H.phase) && !p.skipped) pauseGame('drop', p.pid);
+  refreshLive();
 }
 
 function onMessage(conn, m) {
@@ -124,20 +191,27 @@ function onMessage(conn, m) {
       if (H.players.size >= MAX_PLAYERS) { conn.send({ t: 'reject', reason: 'gameFull' }); return; }
       if (!name) return;
       if ([...H.players.values()].some((x) => norm(x.name) === norm(name))) { conn.send({ t: 'reject', reason: 'nameTaken' }); return; }
-      p = { pid, name, lang, conn, topics: null, joker: null, score: 0, roundStart: 0, connected: true };
+      p = { pid, name, lang, conn, topics: null, joker: null, score: 0, roundStart: 0, connected: true, skipped: false };
       H.players.set(pid, p);
     } else {
       if (p.conn && p.conn !== conn) { try { p.conn.close(); } catch (e) { /* */ } }
-      p.conn = conn; p.connected = true; p.lang = lang;
+      p.conn = conn; p.connected = true; p.skipped = false; p.lang = lang;
     }
-    send(p, { t: 'welcome', pid, name: p.name, code: H.code,
-      categories: H.bank.categories, available: availableChoices(), topics: p.topics, joker: p.joker });
+    p.lastSeen = Date.now();
+    send(p, { t: 'welcome', pid, name: p.name, code: H.code, categories: H.bank.categories,
+      available: availableChoices(), cats: availableCats(), topics: p.topics, joker: p.joker });
     sendView(p);
+    if (H.paused && H.paused.drops.has(pid)) {
+      H.paused.drops.delete(pid);
+      if (!H.paused.drops.size && !H.paused.manual) resumeGame(); else renderPauseOverlay();
+    }
     refreshLive();
     return;
   }
   const p = [...H.players.values()].find((x) => x.conn === conn);
   if (!p) return;
+  p.lastSeen = Date.now();
+  if (m.t === 'pong') return;
   if (m.t === 'lang') { p.lang = m.lang === 'en' ? 'en' : 'nl'; sendView(p); }
   else if (m.t === 'topics' && H.phase === 'lobby') {
     const v = validateTopics(m.topics, m.joker);
@@ -148,11 +222,15 @@ function onMessage(conn, m) {
   }
 }
 
+function availableCats() {
+  return H.bank.categories.filter((c) => H.pool.some((q) => qInCat(q, c.id))).map((c) => c.id);
+}
+
 function availableChoices() {
   const out = {};
   for (const c of H.bank.categories) {
     if (!c.choices) continue;
-    out[c.id] = c.choices.filter((ch) => H.bank.questions.some((q) => q.cat === c.id && q.choice === ch.id)).map((ch) => ch.id);
+    out[c.id] = c.choices.filter((ch) => H.pool.some((q) => qInChoice(q, c.id, ch.id))).map((ch) => ch.id);
   }
   return out;
 }
@@ -176,18 +254,16 @@ function validateTopics(list, joker) {
 function sendView(p) { send(p, { t: 'view', v: viewFor(p) }); }
 function broadcastViews() { for (const p of H.players.values()) sendView(p); }
 
-function rankOf(p) {
-  return 1 + [...H.players.values()].filter((x) => x.score > p.score).length;
-}
+function rankOf(p) { return 1 + [...H.players.values()].filter((x) => x.score > p.score).length; }
 
 function viewFor(p) {
   const lang = p.lang;
-  // tijdens een ronde toont de gsm de score van bij de start van de ronde (anders verraadt die of je juist was)
   const hide = H.phase === 'question' || H.phase === 'countdown' || H.phase === 'review';
   const base = { phase: H.phase, score: hide ? p.roundStart : p.score, name: p.name };
+  if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
   if (H.phase === 'lobby') return Object.assign(base, { topics: p.topics, joker: p.joker });
   if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid) });
-  if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cd.labelFor(lang) });
+  if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang) });
   if (H.phase === 'question' && H.cur) {
     const c = H.cur;
     const a = H.answers.get(p.pid);
@@ -208,12 +284,6 @@ function viewFor(p) {
 let lobbyEls = null;
 function renderLobby() {
   H.phase = 'lobby';
-  const url = joinUrl();
-  const qr = qrcode(0, 'M');
-  qr.addData(url);
-  qr.make();
-  const qrBox = el('div', { class: 'qr' });
-  qrBox.innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); // gegenereerde SVG
   const list = el('div', { class: 'plist' });
   const perSel = el('select', { class: 'sel', onchange: (e) => { H.perRoundK = Number(e.target.value); refreshLive(); } });
   const perHint = el('span', { class: 'muted small' });
@@ -221,11 +291,13 @@ function renderLobby() {
     [10, 15, 20, 25, 30, 45, 60].map((s) => el('option', { value: s, selected: s === H.secs }, s + ' s')));
   const startBtn = el('button', { class: 'btn primary big', onclick: startGame }, T('start'));
   const reason = el('p', { class: 'muted' });
+  const modeLabel = H.mode === 'year' ? '📅 ' + T('modeYear', { y: H.year }) : '🌍 ' + T('modeAll');
   app.replaceChildren(el('div', { class: 'lobby' },
     el('div', { class: 'lobby-left' },
       el('h1', null, '🎉 ' + T('title')),
-      el('h2', null, T('scanToJoin')), qrBox,
-      el('p', { class: 'muted small' }, T('orGoTo'), ' ', el('span', { class: 'mono' }, url)),
+      el('p', { class: 'modetag' }, modeLabel),
+      el('h2', null, T('scanToJoin')), qrBox(),
+      el('p', { class: 'muted small' }, T('orGoTo'), ' ', el('span', { class: 'mono' }, joinUrl())),
       el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code))),
     el('div', { class: 'lobby-right' },
       el('h2', null, T('players'), ' ', el('span', { class: 'pcount' })), list,
@@ -266,6 +338,7 @@ function refreshLive() {
   } else if (H.phase === 'rules' || H.phase === 'standings') {
     renderReadyList();
   }
+  if (H.paused) renderPauseOverlay();
 }
 
 function kick(p) {
@@ -278,8 +351,6 @@ function kick(p) {
 
 /* ---------- planning ---------- */
 function assignRounds(players) {
-  // elke speler: permutatie van zijn 5 onderwerpen over 5 rondes,
-  // zodat dezelfde categorie zo weinig mogelijk in dezelfde ronde valt.
   const R = ROUNDS.length;
   const cost = (perms) => {
     let c = 0;
@@ -317,18 +388,20 @@ function pickFrom(list) {
 }
 
 function fillSlot(slot) {
-  const qs = H.bank.questions;
+  const qs = H.pool;
   const ex = H.usedThisGame;
-  let types = slot.types.length > 1 ? shuffle(slot.types.slice()) : slot.types;
+  const types = slot.types.length > 1 ? shuffle(slot.types.slice()) : slot.types;
   let q = null;
   if (slot.joker) {
-    const mine = (q2) => q2.cat === slot.cat && q2.choice === slot.joker && !ex.has(q2.id);
+    const mine = (x) => qInChoice(x, slot.cat, slot.joker) && !ex.has(x.id);
     for (const t of types) { q = pickFrom(qs.filter((x) => mine(x) && x.type === t)); if (q) break; }
     if (!q) q = pickFrom(qs.filter((x) => mine(x) && x.type !== 'ph'));
     if (!q) q = pickFrom(qs.filter(mine));
   }
-  if (!q) for (const t of types) { q = pickFrom(qs.filter((x) => x.cat === slot.cat && x.type === t && !ex.has(x.id))); if (q) break; }
+  if (!q) for (const t of types) { q = pickFrom(qs.filter((x) => qInCat(x, slot.cat) && x.type === t && !ex.has(x.id))); if (q) break; }
   if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type) && !ex.has(x.id)));
+  if (!q) q = pickFrom(qs.filter((x) => qInCat(x, slot.cat) && x.type !== 'ph' && !ex.has(x.id)));
+  if (!q) q = pickFrom(qs.filter((x) => x.type !== 'ph' && !ex.has(x.id)));
   if (!q) q = pickFrom(qs.filter((x) => slot.types.includes(x.type)));
   slot.q = q;
   slot.img = null;
@@ -339,10 +412,10 @@ function buildPlan() {
   const players = [...H.players.values()].filter((p) => p.topics);
   const perms = assignRounds(players);
   H.usedThisGame = new Set();
-  return ROUNDS.map((def, r) => {
+  return ROUNDS.map((def) => {
     const slots = [];
     players.forEach((p, i) => {
-      const cat = p.topics[perms[i][r]];
+      const cat = p.topics[perms[i][ROUNDS.indexOf(def)]];
       for (let k = 0; k < H.perRoundK; k++) {
         const isJoker = k === 0 && p.joker && p.joker.cat === cat;
         slots.push({ pid: p.pid, owner: p.name, cat, joker: isJoker ? p.joker.choice : null, types: def.types });
@@ -355,7 +428,6 @@ function buildPlan() {
         if (j > 0) [slots[i], slots[j]] = [slots[j], slots[i]];
       }
     }
-    // jokervragen eerst invullen zodat ze zeker hun eigen vraag krijgen
     slots.filter((s) => s.joker).forEach(fillSlot);
     slots.filter((s) => !s.joker).forEach(fillSlot);
     return { def, slots };
@@ -393,13 +465,12 @@ function startGame() {
   const ps = [...H.players.values()];
   if (ps.length < MIN_PLAYERS || !ps.every((p) => p.topics)) return;
   keepAwake();
-  for (const p of ps) { p.score = 0; p.roundStart = 0; }
+  for (const p of ps) { p.score = 0; p.roundStart = 0; p.skipped = false; }
   H.plan = buildPlan();
   H.r = 0;
   renderRules();
 }
 
-/* spelregels + iedereen bevestigt */
 let readyBox = null;
 function renderRules() {
   H.phase = 'rules';
@@ -417,17 +488,17 @@ function renderRules() {
 function renderReadyList() {
   if (!readyBox) return;
   const ps = [...H.players.values()];
-  const con = ps.filter((p) => p.connected);
+  const con = connectedPlayers();
   const n = con.filter((p) => H.ready.has(p.pid)).length;
   readyBox.replaceChildren(
     el('div', { class: 'readycount' }, T('readyCount', { a: n, b: con.length })),
-    el('div', { class: 'readychips' }, ps.map((p) => el('span', { class: 'rchip' + (H.ready.has(p.pid) ? ' on' : '') + (p.connected ? '' : ' off') },
+    el('div', { class: 'readychips' }, ps.map((p) => el('span', { class: 'rchip' + (H.ready.has(p.pid) ? ' on' : '') + (p.connected && !p.skipped ? '' : ' off') },
       (H.ready.has(p.pid) ? '✅ ' : '⏳ ') + p.name))),
     el('button', { class: 'btn ghost small-btn', onclick: () => afterAllReady() }, T('goAnyway')));
 }
 
 function checkAllReady() {
-  if (H.phase !== 'rules' && H.phase !== 'standings') return;
+  if ((H.phase !== 'rules' && H.phase !== 'standings') || H.paused) return;
   const con = connectedPlayers();
   if (con.length && con.every((p) => H.ready.has(p.pid))) afterAllReady();
 }
@@ -452,25 +523,41 @@ function startRound() {
   });
 }
 
-/* aftellen 5 → 0 */
+/* aftellen 5 → 0, met geluid en pauzeknop */
 function countdown(opts) {
   clearTimers();
   H.phase = 'countdown';
-  H.cd = { until: Date.now() + COUNTDOWN_MS, labelFor: opts.labelFor };
+  H.cdOpts = opts;
+  H.cd = { until: Date.now() + COUNTDOWN_MS };
+  H.cdLastSec = null;
   const num = el('div', { class: 'cdnum' });
+  H.cdOpts.num = num;
+  const pauseBtn = el('button', { class: 'btn ghost pausebtn', onclick: () => pauseGame('manual') }, '⏸ ' + T('pause'));
   app.replaceChildren(el('div', { class: 'center countdown' + (opts.big ? ' big' : '') },
     el('h1', null, opts.labelFor(H.lang)),
     opts.sub ? el('p', { class: 'lead' }, opts.sub()) : null,
     el('div', { class: 'muted' }, opts.big ? T('roundStartsIn') : T('nextQIn')),
-    num));
+    num, pauseBtn));
+  setPrimary(null);
   broadcastViews();
-  const tickCd = () => {
+  runCountdown();
+}
+
+function runCountdown() {
+  clearTimeout(H.cdTimer);
+  const stepCd = () => {
+    if (H.paused || H.phase !== 'countdown') return;
     const left = H.cd.until - Date.now();
-    num.textContent = Math.max(0, Math.ceil(left / 1000));
-    if (left <= 0) { H.cd = null; opts.then(); return; }
-    H.cdTimer = setTimeout(tickCd, 100);
+    const sec = Math.max(0, Math.ceil(left / 1000));
+    H.cdOpts.num.textContent = sec;
+    if (sec !== H.cdLastSec) {
+      H.cdLastSec = sec;
+      if (sec > 0) Sound.tick();
+    }
+    if (left <= 0) { Sound.go(); H.cd = null; H.cdOpts.then(); return; }
+    H.cdTimer = setTimeout(stepCd, 100);
   };
-  tickCd();
+  stepCd();
 }
 
 /* foto's via de Wikipedia-API (gratis, geen sleutel) */
@@ -495,12 +582,9 @@ async function preloadImages(slots) {
       const src = await withTimeout(wikiImage(s.q.wiki), 8000);
       if (src) { s.img = src; return; }
       H.usedThisGame.add(s.q.id);
-      const keepJoker = s.joker;
       fillSlot(s);
-      s.joker = keepJoker;
     }
     if (s.q && s.q.type === 'ph' && !s.img) {
-      // geen foto beschikbaar → gewone meerkeuzevraag over hetzelfde onderwerp
       const alt = Object.assign({}, s, { types: ['mc'] });
       fillSlot(alt);
       if (alt.q) s.q = alt.q;
@@ -517,6 +601,7 @@ function showQuestion() {
   H.cur = makeInstance(slot);
   H.answers = new Map();
   H.phase = 'question';
+  H.lastUrgent = null;
   const base = H.secs;
   H.qDur = (slot.q.type === 'gs' || slot.q.type === 'wb' ? Math.round(base * 1.5) : base) * 1000;
   H.qStart = Date.now();
@@ -528,22 +613,24 @@ function showQuestion() {
   H.qTimeout = setTimeout(endQuestion, H.qDur + 400);
 }
 
-function topicLabel(slot, q) {
-  const cat = H.catById[q.cat];
-  let s = cat.icon + ' ' + L(cat);
-  if (q.choice && slot.joker && cat.choices) {
-    const ch = cat.choices.find((c) => c.id === q.choice);
+function catChoiceLabel(cat, choice) {
+  const c = H.catById[cat];
+  let s = c.icon + ' ' + L(c);
+  if (choice && c.choices) {
+    const ch = c.choices.find((x) => x.id === choice);
     if (ch) s += ' · ' + L(ch);
   }
   return s;
 }
 
-function qHeader(c, extra) {
-  const def = H.plan[H.r].def, slot = c.slot;
-  return el('div', { class: 'qhead' },
-    el('span', null, `${def.icon} ${L(def)} · ${T('question')} ${(extra != null ? extra : H.qi) + 1}/${H.plan[H.r].slots.length}`),
-    el('span', { class: 'topic' + (slot.joker ? ' jokertag' : '') }, (slot.joker ? '🃏 ' : '') + topicLabel(slot, c.q),
-      el('small', null, ' — ' + (slot.joker ? T('jokerOf', { name: slot.owner }) : T('topicOf', { name: slot.owner })))));
+/* tijdens de vraag: jokervraag zonder naam; bij het overlopen: met naam */
+function topicTag(slot, withName) {
+  if (slot.joker) {
+    return el('span', { class: 'topic jokertag' }, '🃏 ' + T('jokerQ') + ' · ' + catChoiceLabel(slot.cat, slot.joker),
+      withName ? el('small', null, ' — ' + T('jokerOf', { name: slot.owner })) : null);
+  }
+  return el('span', { class: 'topic' }, catChoiceLabel(slot.cat, null),
+    el('small', null, ' — ' + T('topicOf', { name: slot.owner })));
 }
 
 function qVisual(c, showAllHints) {
@@ -571,18 +658,21 @@ function optsBox(c, rev, answers) {
 }
 
 function renderQuestion() {
-  const c = H.cur;
+  const c = H.cur, def = H.plan[H.r].def;
   const body = qVisual(c, false);
   if (c.kind === 'number') body.append(el('div', { class: 'qtext smaller muted' }, '✍️ ' + T('guessHint') + (c.unitFor(H.lang) ? ` (${c.unitFor(H.lang)})` : '')));
   const timerBar = el('div', { class: 'tbar' }, el('div', { class: 'tfill' }));
   const timerNum = el('div', { class: 'tnum' });
   const ansCount = el('div', { class: 'acount' });
+  const head = el('div', { class: 'qhead' },
+    el('span', null, `${def.icon} ${L(def)} · ${T('question')} ${H.qi + 1}/${H.plan[H.r].slots.length}`), topicTag(c.slot, false));
   const footer = el('div', { class: 'qfoot' },
     el('div', { class: 'tline' }, timerNum, timerBar),
     el('div', { class: 'row' }, ansCount,
+      el('button', { class: 'btn ghost', onclick: () => pauseGame('manual') }, '⏸ ' + T('pause')),
       el('button', { class: 'btn ghost', onclick: otherQuestion }, '🔄 ' + T('otherQ')),
       el('button', { class: 'btn ghost', onclick: endQuestion }, '⏹ ' + T('stopTime'))));
-  app.replaceChildren(el('div', { class: 'qscreen' }, qHeader(c), body, optsBox(c, false), footer));
+  app.replaceChildren(el('div', { class: 'qscreen' }, head, body, optsBox(c, false), footer));
   qEls = { timerBar, timerNum, ansCount };
   updateAnsweredCount();
 }
@@ -590,26 +680,33 @@ function renderQuestion() {
 function tick() {
   cancelAnimationFrame(H.timerRaf);
   const step = () => {
-    if (H.phase !== 'question' || !qEls) return;
+    if (H.phase !== 'question' || !qEls || H.paused) return;
     const el2 = Date.now() - H.qStart;
     const left = Math.max(0, H.qDur - el2);
     qEls.timerBar.firstChild.style.width = (100 * left / H.qDur) + '%';
-    qEls.timerNum.textContent = Math.ceil(left / 1000);
+    const sec = Math.ceil(left / 1000);
+    qEls.timerNum.textContent = sec;
     qEls.timerBar.classList.toggle('urgent', left < 5000);
+    if (left < 5000 && left > 0 && sec !== H.lastUrgent) { H.lastUrgent = sec; Sound.urgent(); }
     if (H.cur.hintAt) document.querySelectorAll('.hint').forEach((h, i) => h.classList.toggle('shown', el2 / H.qDur >= H.cur.hintAt[i] - 0.001));
     H.timerRaf = requestAnimationFrame(step);
   };
   step();
 }
 
-function connectedPlayers() { return [...H.players.values()].filter((p) => p.connected); }
+function connectedPlayers() { return [...H.players.values()].filter((p) => p.connected && !p.skipped); }
 
 function updateAnsweredCount() {
   if (qEls && qEls.ansCount) qEls.ansCount.textContent = T('answered', { a: H.answers.size, b: connectedPlayers().length });
 }
 
+function allAnswered() {
+  const con = connectedPlayers();
+  return con.length && con.every((x) => H.answers.has(x.pid));
+}
+
 function onAnswer(p, m) {
-  if (H.phase !== 'question' || !H.cur || m.key !== H.cur.key || H.answers.has(p.pid)) return;
+  if (H.phase !== 'question' || H.paused || !H.cur || m.key !== H.cur.key || H.answers.has(p.pid)) return;
   const t = Date.now() - H.qStart;
   if (t > H.qDur + 1500) return;
   let val;
@@ -624,8 +721,7 @@ function onAnswer(p, m) {
   H.answers.set(p.pid, { val, t });
   sendView(p);
   updateAnsweredCount();
-  const con = connectedPlayers();
-  if (con.length && con.every((x) => H.answers.has(x.pid))) setTimeout(endQuestion, 500);
+  if (allAnswered()) setTimeout(endQuestion, 500);
 }
 
 function clearTimers() {
@@ -635,10 +731,10 @@ function clearTimers() {
   cancelAnimationFrame(H.timerRaf);
 }
 
-/* punten berekenen, maar nog niets tonen */
 function endQuestion() {
-  if (H.phase !== 'question') return;
+  if (H.phase !== 'question' || H.paused) return;
   clearTimers();
+  Sound.end();
   const c = H.cur;
   const res = new Map();
   for (const p of H.players.values()) res.set(p.pid, { pts: 0, correct: false, fastest: false });
@@ -687,6 +783,73 @@ function otherQuestion() {
   } else showQuestion();
 }
 
+/* ---------- pauze (handmatig of bij uitval) ---------- */
+function pauseGame(reason, pid) {
+  if (!IN_GAME.includes(H.phase)) return;
+  if (!H.paused) {
+    H.paused = { at: Date.now(), manual: false, drops: new Set(), waiting: false };
+    clearTimers();
+  }
+  if (reason === 'manual') H.paused.manual = true;
+  if (pid) H.paused.drops.add(pid);
+  renderPauseOverlay();
+  broadcastViews();
+}
+
+function resumeGame() {
+  if (!H.paused) return;
+  const dt = Date.now() - H.paused.at;
+  H.paused = null;
+  const ov = document.querySelector('.pauseov');
+  if (ov) ov.remove();
+  if (H.phase === 'question') {
+    H.qStart += dt;
+    const rem = H.qDur - (Date.now() - H.qStart);
+    tick();
+    H.qTimeout = setTimeout(endQuestion, Math.max(0, rem) + 400);
+    if (allAnswered()) setTimeout(endQuestion, 500);
+  } else if (H.phase === 'countdown' && H.cd) {
+    H.cd.until += dt;
+    runCountdown();
+  } else if (H.phase === 'review') {
+    H.reviewStart += dt;
+    scheduleReview();
+  }
+  broadcastViews();
+  refreshLive();
+  checkAllReady();
+}
+
+function renderPauseOverlay() {
+  if (!H.paused) return;
+  let ov = document.querySelector('.pauseov');
+  if (!ov) { ov = el('div', { class: 'pauseov' }); document.body.append(ov); }
+  const drops = [...H.paused.drops].map((id) => H.players.get(id)).filter(Boolean);
+  const box = el('div', { class: 'pausebox' });
+  if (drops.length) {
+    box.append(el('div', { class: 'big-emoji' }, '📵'), el('h1', null, T('dropTitle')),
+      el('p', { class: 'lead' }, T('dropText', { names: drops.map((p) => p.name).join(', ') })));
+    if (H.paused.waiting) box.append(el('p', { class: 'muted' }, '⏳ ' + T('waiting')));
+    box.append(el('div', { class: 'row' },
+      !H.paused.waiting ? el('button', { class: 'btn primary', onclick: () => { H.paused.waiting = true; renderPauseOverlay(); } }, '⏳ ' + T('waitFor')) : null,
+      drops.map((p) => el('button', { class: 'btn ghost', onclick: () => {
+        p.skipped = true;
+        H.paused.drops.delete(p.pid);
+        if (!H.paused.drops.size && !H.paused.manual) resumeGame(); else renderPauseOverlay();
+      } }, '➡ ' + T('continueWithout', { name: p.name })))),
+    el('div', { class: 'rejoin' }, qrBox('small'), el('p', { class: 'muted small' }, T('rejoinHint'))));
+  } else {
+    box.append(el('div', { class: 'big-emoji' }, '⏸'), el('h1', null, T('paused')));
+  }
+  if (H.paused.manual) {
+    const res = el('button', { class: 'btn primary big', onclick: () => {
+      if (H.paused.drops.size) { H.paused.manual = false; renderPauseOverlay(); } else resumeGame();
+    } }, '▶ ' + T('resume'));
+    box.append(res);
+  }
+  ov.replaceChildren(box);
+}
+
 /* ---------- na de ronde: antwoorden overlopen ---------- */
 function startReview() {
   clearTimers();
@@ -717,28 +880,35 @@ function showReviewItem() {
   const isRep = H.reported.some((x) => x.id === c.q.id);
   const rep = el('button', { class: 'btn ghost', disabled: isRep, onclick: (e) => { reportQ(c.q); e.target.textContent = T('reported'); e.target.disabled = true; } },
     isRep ? T('reported') : '🚩 ' + T('report'));
+  const pauseB = el('button', { class: 'btn ghost', onclick: () => pauseGame('manual') }, '⏸');
   const skip = el('button', { class: 'btn ghost', onclick: () => { H.ri++; showReviewItem(); } }, '⏭');
   const head = el('div', { class: 'qhead' },
-    el('span', null, '🔎 ' + T('review', { n: H.r + 1 }) + ` · ${H.ri + 1}/${slots.length}`),
-    el('span', { class: 'topic' + (s.joker ? ' jokertag' : '') }, (s.joker ? '🃏 ' : '') + topicLabel(s, c.q),
-      el('small', null, ' — ' + (s.joker ? T('jokerOf', { name: s.owner }) : T('topicOf', { name: s.owner })))));
+    el('span', null, '🔎 ' + T('review', { n: H.r + 1 }) + ` · ${H.ri + 1}/${slots.length}`), topicTag(s, true));
   app.replaceChildren(el('div', { class: 'qscreen reveal' }, head, body, optsBox(c, true, s.done.answers),
-    el('div', { class: 'qfoot' }, results, el('div', { class: 'row end' }, bar, rep, skip))));
+    el('div', { class: 'qfoot' }, results, el('div', { class: 'row end' }, bar, rep, pauseB, skip))));
   setPrimary(skip);
+  H.reviewBar = bar;
   H.reviewStart = Date.now();
+  scheduleReview();
+}
+
+function scheduleReview() {
+  clearTimeout(H.reviewTimer);
+  cancelAnimationFrame(H.timerRaf);
   const anim = () => {
-    if (H.phase !== 'review') return;
+    if (H.phase !== 'review' || H.paused) return;
     const f = Math.min(1, (Date.now() - H.reviewStart) / REVIEW_MS);
-    bar.firstChild.style.width = (100 * (1 - f)) + '%';
+    if (H.reviewBar) H.reviewBar.firstChild.style.width = (100 * (1 - f)) + '%';
     if (f < 1) H.timerRaf = requestAnimationFrame(anim);
   };
   anim();
-  H.reviewTimer = setTimeout(() => { H.ri++; showReviewItem(); }, REVIEW_MS);
+  const rem = Math.max(0, REVIEW_MS - (Date.now() - H.reviewStart));
+  H.reviewTimer = setTimeout(() => { if (!H.paused) { H.ri++; showReviewItem(); } }, rem);
 }
 
 function reportQ(q) {
   if (H.reported.some((r) => r.id === q.id)) return;
-  H.reported.push({ id: q.id, type: q.type, cat: q.cat, choice: q.choice, nl: q.nl, en: q.en, wiki: q.wiki, emoji: q.emoji, at: new Date().toISOString() });
+  H.reported.push({ id: q.id, type: q.type, cat: q.cat, choice: q.choice, year: q.year, nl: q.nl, en: q.en, wiki: q.wiki, emoji: q.emoji, at: new Date().toISOString() });
   storeSet('nyq_reported', H.reported);
 }
 
@@ -763,6 +933,7 @@ function renderStandings(final) {
       el('div', { class: 'row center-row' },
         el('button', { class: 'btn primary', onclick: playAgain }, T('playAgain')),
         el('button', { class: 'btn ghost', onclick: () => location.reload() }, T('newPlayers')))];
+    Sound.go();
   } else {
     readyBox = el('div', { class: 'readybox' });
     content = [el('h1', null, '📊 ' + T('standings', { n: H.r + 1 })), standingsTable(ps, rank, false), readyBox];
@@ -781,19 +952,30 @@ function standingsTable(ps, rank, final) {
 }
 
 function playAgain() {
-  for (const p of H.players.values()) p.score = 0;
+  for (const p of H.players.values()) { p.score = 0; p.roundStart = 0; p.skipped = false; }
   H.plan = null;
   renderLobby();
 }
 
-/* Enter / spatie = hoofdknop */
+/* Toetsen: Enter/spatie = hoofdknop, P = pauze */
 let primaryBtn = null;
 function setPrimary(b) { primaryBtn = b; }
 document.addEventListener('keydown', (e) => {
-  if ((e.key === 'Enter' || e.key === ' ') && primaryBtn && document.body.contains(primaryBtn) && !primaryBtn.disabled
-      && !['INPUT', 'SELECT', 'TEXTAREA', 'BUTTON'].includes(document.activeElement.tagName)) {
-    e.preventDefault();
-    primaryBtn.click();
+  if (['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+  if (e.key === 'p' || e.key === 'P') {
+    if (H.paused && H.paused.manual && !H.paused.drops.size) resumeGame();
+    else if (!H.paused) pauseGame('manual');
+    return;
+  }
+  if (e.key === 'Enter' || e.key === ' ') {
+    if (H.paused) {
+      if (H.paused.manual && !H.paused.drops.size) { e.preventDefault(); resumeGame(); }
+      return;
+    }
+    if (primaryBtn && document.body.contains(primaryBtn) && !primaryBtn.disabled && document.activeElement.tagName !== 'BUTTON') {
+      e.preventDefault();
+      primaryBtn.click();
+    }
   }
 });
 window.addEventListener('beforeunload', (e) => { if (H.phase !== 'setup' && H.players.size) { e.preventDefault(); e.returnValue = ''; } });

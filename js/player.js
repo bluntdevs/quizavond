@@ -4,7 +4,7 @@
 const P = {
   code: null, pid: null, name: '', lang: null,
   peer: null, conn: null,
-  categories: null, available: null,
+  categories: null, available: null, cats: null, lastHost: 0,
   topics: null, joker: null,     // bevestigd door host
   draft: null, draftJoker: null, step: 1, jokerCat: null,
   editing: false,
@@ -83,10 +83,29 @@ function openConn() {
   });
 }
 
+// waakhond: geen bericht van de laptop meer? dan opnieuw verbinden
+setInterval(() => {
+  if (!P.conn || P.rejected || !P.lastHost) return;
+  if (Date.now() - P.lastHost > DROP_AFTER_MS) {
+    P.lastHost = Date.now();
+    try { P.conn.close(); } catch (e) { /* */ }
+    status(PT('disconnected'));
+    openConn();
+  }
+}, 4000);
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && P.peer && !P.rejected && P.pid && (!P.conn || !P.conn.open)) {
+    if (P.peer.disconnected && !P.peer.destroyed) P.peer.reconnect();
+    openConn();
+  }
+});
+
 function sendHost(m) { if (P.conn && P.conn.open) P.conn.send(m); }
 
 function onHostMsg(m) {
   if (!m || typeof m !== 'object') return;
+  P.lastHost = Date.now();
+  if (m.t === 'ping') { sendHost({ t: 'pong' }); return; }
   if (m.t === 'reject') {
     const reason = String(m.reason);
     if (reason === 'nameTaken') { P.pid = null; renderJoin(PT('nameTaken')); try { P.conn.close(); } catch (e) { /* */ } P.conn = null; return; }
@@ -98,6 +117,7 @@ function onHostMsg(m) {
   if (m.t === 'welcome') {
     P.categories = m.categories;
     P.available = m.available || {};
+    P.cats = m.cats || null;
     P.topics = m.topics || null;
     P.joker = m.joker || null;
     P.name = m.name;
@@ -145,6 +165,7 @@ function renderView() {
     const step = () => { const left = end - Date.now(); num.textContent = Math.max(0, Math.ceil(left / 1000)); if (left > 0) pTimer = setTimeout(step, 100); };
     return step();
   }
+  if (v.phase === 'paused') return screen(el('div', { class: 'big-emoji' }, '⏸'), el('p', { class: 'lead' }, PT('pausedPhone')));
   if (v.phase === 'question') return renderPQuestion(v);
   if (v.phase === 'review') return screen(el('div', { class: 'big-emoji' }, '🔎'), el('p', { class: 'lead' }, PT('reviewing')), el('p', { class: 'muted' }, PT('lookScreen')));
   if (v.phase === 'standings') {
@@ -180,65 +201,85 @@ function topicLine(id) {
   return el('div', { class: 'tline' }, s);
 }
 
-/* ---------- stap 1: 5 onderwerpen, stap 2: joker ---------- */
+/* ---------- stap 1: 5 onderwerpen, stap 2: jokeronderwerp, stap 3: jokerkeuze ---------- */
 function renderTopics() {
   if (!P.categories) return;
   if (!P.draft) {
     P.draft = P.topics ? P.topics.slice() : [];
     P.draftJoker = P.joker ? Object.assign({}, P.joker) : null;
-    P.jokerCat = P.draftJoker ? P.draftJoker.cat : null;
+    P.jokerCat = null;
   }
-  if (P.step === 2) return renderJoker();
+  if (P.step === 2) return renderJokerTopic();
+  if (P.step === 3) return renderJokerChoice();
   const d = P.draft;
+  const ok = (id) => !P.cats || P.cats.includes(id);
+  P.draft = d.filter(ok);
   const grid = el('div', { class: 'tgrid' }, P.categories.map((cat) => {
-    const on = d.includes(cat.id);
-    return el('div', { class: 'tcard' + (on ? ' on' : '') + (!on && d.length >= TOPIC_COUNT ? ' disabled' : '') },
-      el('button', { class: 'thead', onclick: () => {
-        if (on) P.draft = d.filter((x) => x !== cat.id);
-        else if (d.length < TOPIC_COUNT) d.push(cat.id);
+    const on = P.draft.includes(cat.id);
+    const avail = ok(cat.id);
+    return el('div', { class: 'tcard' + (on ? ' on' : '') + ((!on && P.draft.length >= TOPIC_COUNT) || !avail ? ' disabled' : '') },
+      el('button', { class: 'thead', disabled: !avail, onclick: () => {
+        if (on) P.draft = P.draft.filter((x) => x !== cat.id);
+        else if (P.draft.length < TOPIC_COUNT) P.draft.push(cat.id);
         renderTopics();
-      } }, el('span', { class: 'ticon' }, cat.icon), el('span', null, PL(cat)), el('span', { class: 'tcheck' }, on ? '✓' : '')));
+      } }, el('span', { class: 'ticon' }, cat.icon), el('span', null, PL(cat), !avail ? el('small', { class: 'muted' }, ' (' + PT('notInMode') + ')') : null),
+      el('span', { class: 'tcheck' }, on ? '✓' : '')));
   }));
-  const next = el('button', { class: 'btn primary big sticky', disabled: d.length !== TOPIC_COUNT, onclick: () => {
-    if (P.draftJoker && !P.draft.includes(P.draftJoker.cat)) { P.draftJoker = null; P.jokerCat = null; }
+  const next = el('button', { class: 'btn primary big sticky', disabled: P.draft.length !== TOPIC_COUNT, onclick: () => {
+    if (P.draftJoker && !P.draft.includes(P.draftJoker.cat)) P.draftJoker = null;
     P.step = 2; renderTopics();
-  } }, PT('nextStep') + ' (' + PT('chosen', { n: d.length }) + ')');
+  } }, PT('nextStep') + ' (' + PT('chosen', { n: P.draft.length }) + ')');
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' }, el('h2', null, PT('chooseTopics')),
-    el('p', { class: 'muted' }, PT('chosen', { n: d.length })), grid, next));
+    el('p', { class: 'muted' }, PT('chosen', { n: P.draft.length })), grid, next));
 }
 
-function renderJoker() {
-  const avail = P.available || {};
+function jokerChoicesFor(catId) {
+  const cat = catOf(catId);
+  const ok = new Set((P.available || {})[catId] || []);
+  return cat && cat.choices ? cat.choices.filter((c) => ok.has(c.id)) : [];
+}
+
+function finishTopics() {
+  sendHost({ t: 'topics', topics: P.draft, joker: P.draftJoker });
+  P.topics = P.draft; P.joker = P.draftJoker; P.editing = false; P.draft = null; P.step = 1;
+  renderView();
+}
+
+function renderJokerTopic() {
   const cards = P.draft.map((id) => {
     const cat = catOf(id);
-    const open = P.jokerCat === id;
-    const card = el('div', { class: 'tcard' + (P.draftJoker && P.draftJoker.cat === id ? ' on' : '') });
-    card.append(el('button', { class: 'thead', onclick: () => { P.jokerCat = open ? null : id; renderTopics(); } },
-      el('span', { class: 'ticon' }, cat.icon), el('span', null, PL(cat)),
-      el('span', { class: 'tcheck' }, P.draftJoker && P.draftJoker.cat === id ? '🃏' : (open ? '▾' : '▸'))));
-    if (open && cat.choices) {
-      const ok = new Set(avail[id] || []);
-      card.append(el('div', { class: 'chbox' }, el('div', { class: 'chips' }, cat.choices.filter((c) => ok.has(c.id)).map((c) => {
-        const sel = P.draftJoker && P.draftJoker.cat === id && P.draftJoker.choice === c.id;
-        return el('button', { class: 'chip' + (sel ? ' on' : ''), onclick: () => {
-          P.draftJoker = sel ? null : { cat: id, choice: c.id }; renderTopics();
-        } }, PL(c));
-      }))));
-    }
-    return card;
+    const has = jokerChoicesFor(id).length > 0;
+    const sel = P.draftJoker && P.draftJoker.cat === id;
+    return el('div', { class: 'tcard' + (sel ? ' on' : '') + (has ? '' : ' disabled') },
+      el('button', { class: 'thead', disabled: !has, onclick: () => { P.jokerCat = id; P.step = 3; renderTopics(); } },
+        el('span', { class: 'ticon' }, cat.icon), el('span', null, PL(cat)), el('span', { class: 'tcheck' }, sel ? '🃏' : '›')));
   });
-  const done = () => {
-    sendHost({ t: 'topics', topics: P.draft, joker: P.draftJoker });
-    P.topics = P.draft; P.joker = P.draftJoker; P.editing = false; P.draft = null; P.step = 1;
-    renderView();
-  };
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' },
-    el('h2', null, '🃏 ' + PT('chooseJoker')), el('p', { class: 'muted' }, PT('jokerExplain')),
+    el('h2', null, '🃏 ' + PT('chooseJokerTopic')), el('p', { class: 'muted' }, PT('chooseJokerTopicExplain')),
     el('div', { class: 'tgrid' }, cards),
     el('div', { class: 'row', style: 'margin-top:14px' },
       el('button', { class: 'btn ghost', onclick: () => { P.step = 1; renderTopics(); } }, '← ' + PT('back')),
-      el('button', { class: 'btn ghost', onclick: () => { P.draftJoker = null; done(); } }, PT('noJoker'))),
-    el('button', { class: 'btn primary big sticky', disabled: !P.draftJoker, onclick: done }, PT('done') + ' ✓')));
+      el('button', { class: 'btn ghost', onclick: () => { P.draftJoker = null; finishTopics(); } }, PT('noJoker'))),
+    P.draftJoker ? el('button', { class: 'btn primary big sticky', onclick: finishTopics }, PT('done') + ' ✓') : null));
+}
+
+function renderJokerChoice() {
+  const id = P.jokerCat;
+  const cat = catOf(id);
+  const list = jokerChoicesFor(id);
+  const btns = list.map((c) => {
+    const sel = P.draftJoker && P.draftJoker.cat === id && P.draftJoker.choice === c.id;
+    return el('button', { class: 'choicebtn' + (sel ? ' on' : ''), onclick: () => {
+      P.draftJoker = { cat: id, choice: c.id }; renderTopics();
+    } }, (sel ? '🃏 ' : '') + PL(c));
+  });
+  const valid = P.draftJoker && P.draftJoker.cat === id;
+  papp.replaceChildren(topBar(), el('div', { class: 'ptopics' },
+    el('h2', null, cat.icon + ' ' + PT('chooseJokerChoice')), el('p', { class: 'muted' }, PL(cat) + ' — ' + PT('jokerChoiceExplain')),
+    el('div', { class: 'choicegrid' }, btns),
+    el('div', { class: 'row', style: 'margin-top:14px' },
+      el('button', { class: 'btn ghost', onclick: () => { P.step = 2; renderTopics(); } }, '← ' + PT('back'))),
+    el('button', { class: 'btn primary big sticky', disabled: !valid, onclick: finishTopics }, PT('done') + ' ✓')));
 }
 
 /* ---------- antwoorden ---------- */
