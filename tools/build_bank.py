@@ -21,28 +21,28 @@ CATEGORIES = [
 CHOICES = {
     "sport": [("voetbal", "Voetbal", "Football", ["soccer"]), ("tennis", "Tennis", "Tennis", []),
               ("wielrennen", "Wielrennen", "Cycling", ["koers", "fietsen"]), ("basketbal", "Basketbal", "Basketball", ["basket"]),
-              ("formule1", "Formule 1", "Formula 1", ["f1", "autosport"])],
+              ("formule1", "Formule 1", "Formula 1", ["f1", "autosport"]), ("hengelsport", "Hengelsport", "Angling", ["vissen"]), ("olympisch", "Olympische Spelen", "Olympic Games", [])],
     "landen": [("belgie", "België", "Belgium", ["belgique"]), ("thailand", "Thailand", "Thailand", []),
                ("italie", "Italië", "Italy", ["italia"]), ("frankrijk", "Frankrijk", "France", []),
-               ("australie", "Australië", "Australia", [])],
+               ("australie", "Australië", "Australia", []), ("spanje", "Spanje", "Spain", []), ("vs", "Verenigde Staten", "United States", ["usa", "amerika"]), ("japan", "Japan", "Japan", []), ("nederland", "Nederland", "Netherlands", [])],
     "films": [("harrypotter", "Harry Potter", "Harry Potter", []), ("starwars", "Star Wars", "Star Wars", []),
-              ("disney", "Disney", "Disney", []), ("marvel", "Marvel", "Marvel", [])],
+              ("disney", "Disney", "Disney", []), ("marvel", "Marvel", "Marvel", []), ("jamesbond", "James Bond", "James Bond", []), ("pixar", "Pixar", "Pixar", []), ("series", "Tv-series", "TV series", [])],
     "muziek": [("belgisch", "Belgische muziek", "Belgian music", []), ("instrumenten", "Instrumenten", "Instruments", []),
-               ("jaren80", "Jaren '80", "The '80s", [])],
+               ("jaren80", "Jaren '80", "The '80s", []), ("rock", "Rock", "Rock", []), ("eurovisie", "Songfestival", "Eurovision", [])],
     "dieren": [("huisdieren", "Huisdieren", "Pets", []), ("zeedieren", "Zeedieren", "Sea animals", []),
-               ("vissen", "Vissen & hengelen", "Fish & fishing", []), ("tuin", "Planten & tuin", "Plants & garden", [])],
+               ("vissen", "Vissen & hengelen", "Fish & fishing", []), ("tuin", "Planten & tuin", "Plants & garden", []), ("vogels", "Vogels", "Birds", []), ("insecten", "Insecten", "Insects", []), ("safari", "Safaridieren", "Safari animals", [])],
     "eten": [("koken", "Koken", "Cooking", []), ("cocktails", "Cocktails", "Cocktails", []),
-             ("belgisch", "Belgische keuken", "Belgian food", [])],
+             ("belgisch", "Belgische keuken", "Belgian food", []), ("italiaans", "Italiaanse keuken", "Italian food", []), ("aziatisch", "Aziatische keuken", "Asian food", []), ("zoet", "Snoep & desserts", "Sweets & desserts", [])],
     "geschiedenis": [("romeinen", "Romeinen", "Romans", []), ("egypte", "Oude Egypte", "Ancient Egypt", []),
-                     ("wereldoorlogen", "Wereldoorlogen", "World wars", [])],
+                     ("wereldoorlogen", "Wereldoorlogen", "World wars", []), ("middeleeuwen", "Middeleeuwen", "Middle Ages", []), ("ontdekkers", "Ontdekkingsreizigers", "Explorers", []), ("belgie", "Belgische geschiedenis", "Belgian history", [])],
     "wetenschap": [("lichaam", "Menselijk lichaam", "Human body", []), ("uitvindingen", "Uitvindingen", "Inventions", []),
-                   ("scheikunde", "Scheikunde", "Chemistry", [])],
+                   ("scheikunde", "Scheikunde", "Chemistry", []), ("computers", "Computers & internet", "Computers & internet", []), ("natuurkunde", "Natuurkunde", "Physics", [])],
     "ruimte": [("planeten", "Planeten", "Planets", []), ("maan", "De maan", "The Moon", []),
-               ("sterren", "Sterren", "Stars", [])],
+               ("sterren", "Sterren", "Stars", []), ("ruimtevaart", "Ruimtevaart", "Spaceflight", [])],
     "games": [("nintendo", "Nintendo", "Nintendo", []), ("pokemon", "Pokémon", "Pokémon", []),
-              ("minecraft", "Minecraft", "Minecraft", []), ("bordspellen", "Bord- & puzzelspellen", "Board & puzzle games", [])],
+              ("minecraft", "Minecraft", "Minecraft", []), ("bordspellen", "Bord- & puzzelspellen", "Board & puzzle games", []), ("retro", "Retrogames", "Retro games", []), ("playstation", "PlayStation", "PlayStation", [])],
     "voertuigen": [("autos", "Auto's", "Cars", []), ("vliegtuigen", "Vliegtuigen", "Aircraft", []),
-                   ("treinen", "Treinen", "Trains", []), ("boten", "Boten", "Boats", [])],
+                   ("treinen", "Treinen", "Trains", []), ("boten", "Boten", "Boats", []), ("motoren", "Motoren", "Motorcycles", [])],
 }
 WITH_CHOICES = set(CHOICES)
 TYPES = {"mc", "tf", "rb", "ph", "gs", "wb"}
@@ -68,17 +68,28 @@ def opts(s):
 def parse(path, errors):
     out = []
     cat = choice = None
+    year = None
+    also = []
     for n, raw in enumerate(open(path, encoding="utf-8"), 1):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
         where = f"{os.path.basename(path)}:{n}"
         if line.startswith("@cat "):
-            cat, choice = line[5:].strip(), None
+            cat, choice, also = line[5:].strip(), None, []
             continue
         if line.startswith("@choice "):
             c = line[8:].strip()
             choice = None if c == "-" else c
+            also = []
+            continue
+        if line.startswith("@year "):
+            y = line[6:].strip()
+            year = None if y == "-" else int(y)
+            continue
+        if line.startswith("@also "):
+            a = line[6:].strip().split("/")
+            also.append([a[0], a[1] if len(a) > 1 and a[1] else None])
             continue
         t, rest = line.split(" ", 1)
         if t not in TYPES:
@@ -124,7 +135,11 @@ def parse(path, errors):
                     errors.append(f"{where}: {len(o)} opties i.p.v. 4")
                 if len(set(x.lower() for x in o)) != len(o):
                     errors.append(f"{where}: dubbele opties ({L})")
-        key = f"{t}|{cat}|{choice}|{q['nl'].get('q')}|{q.get('emoji')}|{q.get('wiki')}|{(q['nl'].get('h') or [''])[0]}"
+        if year:
+            q["year"] = year
+        if also:
+            q["also"] = [list(x) for x in also]
+        key = f"{year}|{t}|{cat}|{choice}|{q['nl'].get('q')}|{q.get('emoji')}|{q.get('wiki')}|{(q['nl'].get('h') or [''])[0]}"
         q["id"] = hashlib.md5(key.encode()).hexdigest()[:10]
         q["_where"] = where
         out.append(q)
@@ -143,6 +158,9 @@ def main():
             errors.append(f"{q['_where']}: onbekend onderwerp {q['cat']}")
         if q["choice"] and q["choice"] not in {c[0] for c in CHOICES.get(q["cat"], [])}:
             errors.append(f"{q['_where']}: onbekende keuze {q['choice']}")
+        for ac, ach in q.get("also", []):
+            if ac not in catids or (ach and ach not in {c[0] for c in CHOICES.get(ac, [])}):
+                errors.append(f"{q['_where']}: onbekende @also {ac}/{ach}")
         if q["id"] in seen:
             errors.append(f"{q['_where']}: dubbel met {seen[q['id']]}")
         seen[q["id"]] = q["_where"]
@@ -164,7 +182,12 @@ def main():
         json.dump(bank, fh, ensure_ascii=False, separators=(",", ":"))
     # overzicht
     from collections import Counter
-    cnt = Counter((q["cat"], q["choice"] or "-", q["type"]) for q in qs)
+    cnt = Counter()
+    for q in qs:
+        for c, ch in [[q["cat"], q["choice"]]] + q.get("also", []):
+            cnt[(c, ch or "-", q["type"])] += 1
+    yrs = Counter(q.get("year") for q in qs if q.get("year"))
+    print("jaarvragen:", dict(yrs))
     print(f"{len(qs)} vragen")
     for c, *_ in CATEGORIES:
         for ch in ["-"] + [x[0] for x in CHOICES.get(c, [])]:
