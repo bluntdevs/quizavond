@@ -256,7 +256,7 @@ function refreshHostLive() {
       el('button', { class: 'x', title: T('kick'), onclick: () => kick(p) }, '✕'))) : [el('p', { class: 'muted' }, T('noPlayers'))]));
     const n = ps.length;
     const prev = H.perRoundK;
-    if (n < 2) {
+    if (n < MIN_PLAYERS) {
       lobbyEls.perSel.disabled = true;
       lobbyEls.perSel.replaceChildren(el('option', null, '—'));
       lobbyEls.perHint.textContent = '';
@@ -266,9 +266,9 @@ function refreshHostLive() {
         el('option', { value: k, selected: k === prev }, String(k * n))));
       lobbyEls.perHint.textContent = T('perPlayer', { k: prev }) + ' · ' + T('totalQ', { n: prev * n * ROUNDS.length });
     }
-    const ready = ps.length >= 2 && ps.every((p) => p.topics);
+    const ready = ps.length >= MIN_PLAYERS && ps.every((p) => p.topics);
     lobbyEls.startBtn.disabled = !ready;
-    lobbyEls.reason.textContent = ps.length < 2 ? T('needPlayers') : !ready ? T('waitTopics') : '';
+    lobbyEls.reason.textContent = ps.length < MIN_PLAYERS ? T('needPlayers', { n: MIN_PLAYERS }) : !ready ? T('waitTopics') : '';
   } else if (H.phase === 'question') {
     updateAnsweredCount();
   }
@@ -409,7 +409,7 @@ function makeInstance(slot) {
 /* ---------- spelverloop ---------- */
 function startGame() {
   const ps = [...H.players.values()];
-  if (ps.length < 2 || !ps.every((p) => p.topics)) return;
+  if (ps.length < MIN_PLAYERS || !ps.every((p) => p.topics)) return;
   keepAwake();
   for (const p of ps) { p.score = 0; p.roundStart = 0; }
   H.plan = buildPlan();

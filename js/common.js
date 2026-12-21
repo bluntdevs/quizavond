@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.1.1';
+const APP_VERSION = '0.1.2';
 
 const I18N = {
   nl: {
@@ -23,7 +23,7 @@ const I18N = {
     totalQ: '{n} vragen in totaal',
     secsPerQ: 'Seconden per vraag',
     start: 'Start de quiz',
-    needPlayers: 'Minstens 2 spelers nodig',
+    needPlayers: 'Minstens {n} speler(s) nodig',
     waitTopics: 'Wachten tot iedereen onderwerpen gekozen heeft',
     maxPlayers: 'Maximum 16 spelers',
     round: 'Ronde',
@@ -110,7 +110,7 @@ const I18N = {
     totalQ: '{n} questions in total',
     secsPerQ: 'Seconds per question',
     start: 'Start the quiz',
-    needPlayers: 'At least 2 players needed',
+    needPlayers: 'At least {n} player(s) needed',
     waitTopics: 'Waiting for everyone to choose topics',
     maxPlayers: 'Maximum 16 players',
     round: 'Round',
@@ -199,6 +199,7 @@ const OPT_STYLE = [
 ];
 
 const MAX_PLAYERS = 16;
+const MIN_PLAYERS = 1; // TODO: terug naar 2 na het testen
 const TOPIC_COUNT = 5;
 const MAX_CHOICES = 3;
 const ID_PREFIX = 'nyquiz-';
