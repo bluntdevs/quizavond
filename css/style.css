@@ -199,3 +199,25 @@ body.player { font-size: 17px; }
 .jokertag { background: #ffc93c22; border: 1px solid var(--gold); border-radius: 999px; padding: 2px 12px; }
 .center-txt { text-align: center; }
 .pq .pqhead { text-align: center; }
+
+/* ---------- v0.3: modi, pauze, geluid, jokerkeuze ---------- */
+.modes { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin: 6px 0 10px; }
+.modecard { background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 16px 22px; color: var(--text); cursor: pointer; min-width: 280px; text-align: left; }
+.modecard.on { border-color: var(--gold); box-shadow: 0 0 0 3px #ffc93c33; }
+.modecard .mtitle { font-size: 1.25em; font-weight: 800; }
+.modecard .mdesc { color: var(--muted); margin-top: 4px; }
+.modecard .mextra { color: var(--gold); margin-top: 6px; font-size: .9em; }
+.warn { color: var(--gold); }
+.modetag { color: var(--gold); font-weight: 700; margin: 0; }
+.sndbtn { position: fixed; top: 12px; right: 14px; z-index: 50; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 999px; width: 44px; height: 44px; font-size: 1.2rem; cursor: pointer; }
+.pausebtn { margin-top: 18px; }
+.pauseov { position: fixed; inset: 0; z-index: 40; background: #070920e8; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+.pausebox { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; max-width: 900px; padding: 30px; }
+.pausebox h1 { font-size: 2.6em; }
+.rejoin { display: flex; align-items: center; gap: 18px; margin-top: 10px; text-align: left; max-width: 640px; }
+.qr.small { width: 150px; margin: 0; padding: 6px; border-radius: 10px; flex: none; }
+.choicegrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.choicebtn { background: var(--card); color: var(--text); border: 2px solid var(--line); border-radius: 14px; padding: 16px 12px; font-size: 1.05em; font-weight: 700; min-height: 60px; }
+.choicebtn.on { border-color: var(--gold); background: #ffc93c22; }
+.thead:disabled { cursor: not-allowed; }
+.host .qhead { padding-right: 58px; }
