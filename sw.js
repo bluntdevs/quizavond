@@ -1,5 +1,5 @@
 // Network-first: altijd de nieuwste versie, cache alleen als reserve.
-const CACHE = 'nyquiz-v1';
+const CACHE = 'nyquiz-v2';
 const SHELL = ['./', 'index.html', 'css/style.css', 'js/common.js', 'js/host.js', 'js/player.js',
   'lib/peerjs.min.js', 'lib/qrcode.js', 'data/bank.json', 'manifest.webmanifest'];
 
@@ -13,7 +13,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  e.respondWith(fetch(e.request).then((r) => {
+  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then((r) => {
     const copy = r.clone();
     caches.open(CACHE).then((c) => c.put(e.request, copy));
     return r;
