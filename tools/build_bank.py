@@ -145,6 +145,8 @@ def parse(path, errors):
         if also:
             q["also"] = [list(x) for x in also]
         key = f"{year}|{t}|{cat}|{choice}|{q['nl'].get('q')}|{q.get('emoji')}|{q.get('wiki')}|{(q['nl'].get('h') or [''])[0]}"
+        if t == "wb":
+            key += "|" + "|".join(q["nl"].get("h") or []) + "|" + (q["nl"].get("o") or [""])[0]
         q["id"] = hashlib.md5(key.encode()).hexdigest()[:10]
         q["_where"] = where
         out.append(q)
