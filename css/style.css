@@ -221,3 +221,22 @@ body.player { font-size: 17px; }
 .choicebtn.on { border-color: var(--gold); background: #ffc93c22; }
 .thead:disabled { cursor: not-allowed; }
 .host .qhead { padding-right: 58px; }
+
+/* v0.4: instellingen op startscherm + timers per ronde */
+.setopts{display:flex;flex-direction:column;gap:10px;width:min(620px,92vw);margin:0 auto 14px}
+.setrow{display:flex;justify-content:space-between;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 14px;text-align:left}
+.setlabel{font-weight:700}
+.timers{margin-top:6px}
+.tgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:6px}
+.tsel{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95em}
+
+.setup-wrap{display:flex;gap:34px;justify-content:center;align-items:flex-start;padding:20px;flex-wrap:wrap}
+.setup-wrap .setup{flex:1 1 560px;max-width:700px}
+.setup-qr{flex:0 0 300px;text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px;position:sticky;top:20px}
+.setup-qr .qr{width:240px;margin:0 auto}
+.setrow .row{flex-wrap:nowrap;flex:none}
+.lobby-right .settings{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.lobby-right .settings > label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lobby-right .timers{width:100%}
+.lobby-right .tsel{display:flex;flex-direction:row;justify-content:space-between;align-items:center;background:rgba(255,255,255,.05);border-radius:10px;padding:6px 10px}
+.lobby-right .tsel .sel{margin:0}
