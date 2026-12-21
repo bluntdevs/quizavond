@@ -1,0 +1,93 @@
+# Zelf geschreven gok- en wie-ben-ik-vragen (deel 1)
+@cat dieren
+@choice -
+gs Hoeveel harten heeft een octopus? // How many hearts does an octopus have? | 3 | harten//hearts
+gs Hoe lang is de nek van een volwassen giraf ongeveer (in meter)? // About how long is an adult giraffe's neck (in metres)? | 2 | meter//metres
+gs Hoeveel dagen duurt de draagtijd van een olifant ongeveer? // About how many days is an elephant's pregnancy? | 650 | dagen//days
+gs Hoeveel kilometer per uur haalt een slechtvalk in duikvlucht ongeveer? // About how fast does a peregrine falcon dive, in km/h? | 320 | km/u//km/h
+gs Hoeveel kilo weegt een volwassen ijsbeermannetje ongeveer? // About how many kilos does an adult male polar bear weigh? | 500 | kilo//kg
+gs Hoeveel jaar wordt een kat gemiddeld? // How many years does a cat live on average? | 15 | jaar//years
+gs Hoeveel liter water kan een kameel in één keer drinken? // How many litres of water can a camel drink in one go? | 100 | liter//litres
+gs Hoeveel kilo bamboe eet een reuzenpanda ongeveer per dag? // About how many kilos of bamboo does a giant panda eat per day? | 15 | kilo//kg
+gs Hoeveel uur per dag slaapt een koala ongeveer? // About how many hours a day does a koala sleep? | 20 | uur//hours
+gs Hoeveel meter hoog kan een kangoeroe ongeveer springen? // About how high can a kangaroo jump, in metres? | 3 | meter//metres
+gs Hoeveel tanden heeft een volwassen kat? // How many teeth does an adult cat have? | 30 | tanden//teeth
+gs Hoeveel eieren legt een kip ongeveer per jaar? // About how many eggs does a hen lay per year? | 300 | eieren//eggs
+wb Ik ben een zoogdier // I am a mammal ;; Ik leef in de zee // I live in the sea ;; Ik ben het grootste dier dat ooit geleefd heeft // I am the largest animal that has ever lived | Blauwe vinvis//Blue whale ; Potvis//Sperm whale ; Orka//Orca ; Walrus
+wb Ik ben een vogel // I am a bird ;; Ik kan achteruit vliegen // I can fly backwards ;; Ik ben heel klein en mijn vleugels zoemen // I am very small and my wings hum | Kolibrie//Hummingbird ; Zwaluw//Swallow ; Mus//Sparrow ; Winterkoning//Wren
+wb Ik ben een reptiel // I am a reptile ;; Ik kan van kleur veranderen // I can change colour ;; Mijn ogen kunnen elk afzonderlijk draaien // My eyes can move independently | Kameleon//Chameleon ; Gekko//Gecko ; Leguaan//Iguana ; Hagedis//Lizard
+wb Ik ben een zoogdier // I am a mammal ;; Ik heb een snavel en leg eieren // I have a bill and lay eggs ;; Ik woon in Australië en zwem graag // I live in Australia and like to swim | Vogelbekdier//Platypus ; Mierenegel//Echidna ; Otter ; Bever//Beaver
+wb Ik ben een insect // I am an insect ;; Ik maak iets zoets // I make something sweet ;; Ik woon met duizenden zussen samen bij een koningin // I live with thousands of sisters and a queen | Honingbij//Honeybee ; Wesp//Wasp ; Mier//Ant ; Hommel//Bumblebee
+wb Ik ben een zoogdier // I am a mammal ;; Ik heb zwart-witte strepen // I have black and white stripes ;; Ik leef op de Afrikaanse savanne // I live on the African savannah | Zebra ; Okapi ; Tapir ; Das//Badger
+wb Ik ben een vogel // I am a bird ;; Ik leef op Antarctica // I live in Antarctica ;; Het mannetje broedt het ei uit op zijn poten // The male keeps the egg warm on his feet | Keizerspinguïn//Emperor penguin ; Albatros//Albatross ; Stormvogel//Petrel ; Zeemeeuw//Seagull
+wb Ik ben een zoogdier // I am a mammal ;; Ik bouw dammen in rivieren // I build dams in rivers ;; Ik heb een platte staart en sterke tanden // I have a flat tail and strong teeth | Bever//Beaver ; Otter ; Muskusrat//Muskrat ; Capibara//Capybara
+wb Ik ben een vis // I am a fish ;; Ik zwem in koraalriffen // I swim in coral reefs ;; Ik ben oranje-wit en een bekende filmster // I am orange and white and a famous film star | Clownvis//Clownfish ; Goudvis//Goldfish ; Doktersvis//Surgeonfish ; Kogelvis//Pufferfish
+wb Ik ben een zoogdier // I am a mammal ;; Ik heb een hele lange slurf // I have a very long trunk ;; Ik heb de grootste oren van alle dieren // I have the biggest ears of all animals | Afrikaanse olifant//African elephant ; Indische olifant//Asian elephant ; Mammoet//Mammoth ; Tapir
+
+@cat eten
+@choice -
+gs Hoeveel soorten Belgisch bier zijn er ongeveer (afgerond)? // About how many Belgian beers are there (rounded)? | 1500 | soorten//kinds
+gs Hoeveel graden is de ideale temperatuur om frietjes te bakken (tweede keer)? // What is the ideal temperature for frying fries (second time), in degrees? | 175 | °C//°C
+gs Hoeveel eetlepels suiker zitten er ongeveer in een blikje cola van 330 ml? // About how many tablespoons of sugar are in a 330 ml can of cola? | 3 | eetlepels//tablespoons
+gs Hoeveel procent van een watermeloen is water? // What percentage of a watermelon is water? | 92 | procent//percent
+gs Hoeveel kilo weegt de grootste pompoen ooit ongeveer? // About how many kilos did the heaviest pumpkin ever weigh? | 1250 | kilo//kg
+gs Hoeveel minuten moet je een ei koken voor een hardgekookt ei? // How many minutes do you boil an egg for a hard-boiled egg? | 10 | minuten//minutes
+gs Hoeveel liter bier drinkt een Belg gemiddeld per jaar? // How many litres of beer does a Belgian drink per year on average? | 65 | liter//litres
+gs Hoeveel pitjes zitten er ongeveer op de buitenkant van een aardbei? // About how many seeds are on the outside of a strawberry? | 200 | pitjes//seeds
+gs Uit hoeveel procent cacao bestaat pure chocolade minstens (meestal)? // Dark chocolate usually contains at least what percentage of cocoa? | 50 | procent//percent
+gs Hoeveel calorieën zitten er ongeveer in een gewone portie friet (150 g)? // About how many calories are in a regular portion of fries (150 g)? | 450 | kcal//kcal
+wb Ik ben een gerecht // I am a dish ;; Ik kom uit Japan // I come from Japan ;; Ik ben rijst met rauwe vis, vaak in zeewier gerold // I am rice with raw fish, often rolled in seaweed | Sushi ; Ramen ; Tempura ; Dumplings
+wb Ik ben een Belgische lekkernij // I am a Belgian treat ;; Ik heb vakjes // I have squares ;; Je eet mij met suiker, slagroom of aardbeien // You eat me with sugar, whipped cream or strawberries | Wafel//Waffle ; Pannenkoek//Pancake ; Speculoos ; Praline
+wb Ik ben een fruit // I am a fruit ;; Ik ben geel en krom // I am yellow and curved ;; Apen zijn dol op mij // Monkeys love me | Banaan//Banana ; Mango ; Citroen//Lemon ; Ananas//Pineapple
+wb Ik ben een saus // I am a sauce ;; Ik ben groen // I am green ;; Ik word gemaakt van basilicum, pijnboompitten en kaas // I am made of basil, pine nuts and cheese | Pesto ; Guacamole ; Chimichurri ; Tzatziki
+wb Ik ben een drank // I am a drink ;; Ik kom uit Mexico // I come from Mexico ;; Ik word gemaakt van agave // I am made from agave | Tequila ; Rum ; Mojito ; Sangria
+wb Ik ben een gerecht // I am a dish ;; Ik kom uit Spanje // I come from Spain ;; Ik ben rijst met saffraan, zeevruchten of kip in een grote pan // I am rice with saffron, seafood or chicken in a big pan | Paella ; Risotto ; Tapas ; Gazpacho
+wb Ik ben een groente // I am a vegetable ;; Je moet huilen als je me snijdt // You cry when you cut me ;; Ik heb veel laagjes // I have many layers | Ui//Onion ; Prei//Leek ; Knoflook//Garlic ; Sjalot//Shallot
+wb Ik ben een Belgisch gerecht // I am a Belgian dish ;; Ik ben een stoofpot // I am a stew ;; Ik word gemaakt met rundvlees en bier // I am made with beef and beer | Stoofvlees (stoverij)//Flemish beef stew ; Waterzooi ; Stoemp ; Vol-au-vent
+
+@cat films
+@choice -
+gs Hoeveel Harry Potter-films zijn er (met de hoofdpersoon Harry)? // How many Harry Potter films are there (starring Harry)? | 8 | films//films
+gs In welk jaar kwam 'Titanic' van James Cameron uit? // In what year was James Cameron's Titanic released? | 1997 | jaar//year
+gs Hoeveel Oscars won 'Titanic'? // How many Oscars did Titanic win? | 11 | Oscars//Oscars
+gs In welk jaar kwam de eerste 'Star Wars'-film uit? // In what year was the first Star Wars film released? | 1977 | jaar//year
+gs Hoeveel dalmatiërs zitten er in de titel van de bekende Disneyfilm? // How many Dalmatians are in the title of the famous Disney film? | 101 | honden//dogs
+gs Hoeveel seizoenen telt de sitcom 'Friends'? // How many seasons does the sitcom Friends have? | 10 | seizoenen//seasons
+gs In welk jaar kwam 'De Leeuwenkoning' (tekenfilm) uit? // In what year was The Lion King (animated) released? | 1994 | jaar//year
+gs Hoeveel James Bond-films maakte Daniel Craig? // How many James Bond films did Daniel Craig make? | 5 | films//films
+gs In welk jaar kwam 'Jurassic Park' uit? // In what year was Jurassic Park released? | 1993 | jaar//year
+gs Hoeveel Lord of the Rings-films (originele trilogie) won samen ongeveer Oscars? // How many Oscars did the original Lord of the Rings trilogy win in total? | 17 | Oscars//Oscars
+gs In welk jaar kwam de allereerste lange Disneyfilm 'Sneeuwwitje' uit? // In what year was Disney's first feature film Snow White released? | 1937 | jaar//year
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een tovenaar // I am a wizard ;; Ik heb een litteken in de vorm van een bliksemschicht // I have a lightning-shaped scar | Harry Potter ; Gandalf ; Merlijn//Merlin ; Doctor Strange
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een cowboy // I am a cowboy ;; Ik ben speelgoed en mijn beste vriend is een ruimteman // I am a toy and my best friend is a space ranger | Woody ; Buzz Lightyear ; Jessie ; Lucky Luke
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een leeuw // I am a lion ;; Mijn vader Mufasa wordt gedood door mijn oom // My father Mufasa is killed by my uncle | Simba ; Scar ; Nala ; Alex
+wb Ik ben een filmfiguur // I am a film character ;; Ik draag een zwart pak en een helm // I wear a black suit and a helmet ;; Ik ben de vader van Luke // I am Luke's father | Darth Vader ; Obi-Wan Kenobi ; Darth Maul ; Boba Fett
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een prinses // I am a princess ;; Ik heb ijskrachten en zing 'Let It Go' // I have ice powers and sing 'Let It Go' | Elsa ; Anna ; Assepoester//Cinderella ; Rapunzel
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een geheim agent // I am a secret agent ;; Ik drink mijn martini 'shaken, not stirred' // I drink my martini 'shaken, not stirred' | James Bond ; Ethan Hunt ; Jason Bourne ; Austin Powers
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een vis // I am a fish ;; Ik ben blauw en vergeet alles meteen // I am blue and forget everything right away | Dory ; Nemo ; Marlin ; Bruce
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een buitenaards wezen // I am an alien ;; Ik wil naar huis bellen // I want to phone home | E.T. ; Yoda ; Stitch ; Alf
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een piraat // I am a pirate ;; Mijn schip heet de Black Pearl // My ship is called the Black Pearl | Jack Sparrow ; Kapitein Haak//Captain Hook ; Barbossa ; Davy Jones
+
+@cat games
+@choice -
+gs In welk jaar kwam 'Super Mario Bros.' uit op de NES? // In what year was Super Mario Bros. released on the NES? | 1985 | jaar//year
+gs Hoeveel speelkaarten zitten er in een UNO-spel (klassiek)? // How many cards are in a classic UNO deck? | 108 | kaarten//cards
+gs Hoeveel blokjes breed is het speelveld van Tetris? // How many blocks wide is the Tetris playing field? | 10 | blokjes//blocks
+gs Hoeveel exemplaren werden er (ongeveer, in miljoen) verkocht van Minecraft? // About how many copies of Minecraft have been sold (in millions)? | 300 | miljoen//million
+gs In welk jaar kwam de Nintendo Switch uit? // In what year was the Nintendo Switch released? | 2017 | jaar//year
+gs Hoeveel velden heeft een Monopoly-bord (Europa en VS)? // How many spaces does a Monopoly board have? | 40 | velden//spaces
+gs Hoeveel stenen heeft elke speler bij het begin van een damspel (internationaal dammen)? // How many pieces does each player start with in international draughts? | 20 | stenen//pieces
+gs Hoeveel ogen zijn er in totaal op een gewone dobbelsteen? // How many pips are there in total on a regular die? | 21 | ogen//pips
+gs In welk jaar kwam 'Pac-Man' uit? // In what year was Pac-Man released? | 1980 | jaar//year
+gs Hoeveel letterblokjes zitten er in een Scrabble-spel (Nederlandse/Engelse versie)? // How many letter tiles are in a Scrabble set (English version)? | 100 | blokjes//tiles
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een loodgieter // I am a plumber ;; Ik draag een rode pet en red een prinses // I wear a red cap and rescue a princess | Mario ; Luigi ; Wario ; Toad
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben blauw en heel snel // I am blue and very fast ;; Ik verzamel gouden ringen // I collect golden rings | Sonic ; Megaman ; Crash Bandicoot ; Spyro
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben geel en rond // I am yellow and round ;; Ik eet bolletjes en vlucht voor spookjes // I eat dots and flee from ghosts | Pac-Man ; Pikachu ; Kirby ; Bomberman
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een elektrische muis // I am an electric mouse ;; Mijn trainer heet Ash // My trainer is called Ash | Pikachu ; Raichu ; Pichu ; Jigglypuff
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een groene held in een tuniek // I am a green-clad hero in a tunic ;; Ik red prinses Zelda // I rescue Princess Zelda | Link ; Zelda ; Ganondorf ; Kirby
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben roze en rond // I am pink and round ;; Ik kan vijanden opzuigen en hun krachten overnemen // I can suck up enemies and copy their powers | Kirby ; Jigglypuff ; Yoshi ; Peach
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een groene dinosaurus // I am a green dinosaur ;; Mario rijdt op mijn rug // Mario rides on my back | Yoshi ; Bowser ; Rex ; Spyro
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een archeologe en avonturierster // I am an archaeologist and adventurer ;; Ik draag twee pistolen en verken graftombes // I carry two pistols and explore tombs | Lara Croft ; Indiana Jones ; Nathan Drake ; Samus Aran
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben groen en explodeer // I am green and explode ;; Ik sluip naar je toe in Minecraft // I sneak up on you in Minecraft | Creeper ; Zombie ; Enderman ; Steve
+wb Ik ben een bordspel // I am a board game ;; Je koopt straten en bouwt huizen en hotels // You buy streets and build houses and hotels ;; Als je pech hebt, ga je naar de gevangenis // If you're unlucky, you go to jail | Monopoly ; Cluedo ; Risk ; Kolonisten van Catan//Catan
+wb Ik ben een bordspel // I am a board game ;; Er is een moord gepleegd // A murder has been committed ;; Je zoekt de dader, het wapen en de kamer // You find the culprit, the weapon and the room | Cluedo ; Monopoly ; Stratego ; Mens-erger-je-niet//Ludo

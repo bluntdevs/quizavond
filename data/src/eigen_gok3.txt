@@ -1,0 +1,138 @@
+# Zelf geschreven gok-, wie-ben-ik- en waar/fout-vragen (deel 3)
+@cat sport
+@choice -
+gs Hoeveel spelers staan er per team op het veld bij basketbal? // How many players per team are on the court in basketball? | 5 | spelers//players
+gs Hoe lang is een voetbalwedstrijd (zonder verlengingen) in minuten? // How long is a football match (without extra time) in minutes? | 90 | minuten//minutes
+gs In welk jaar waren de Olympische Spelen in Antwerpen? // In what year were the Olympic Games held in Antwerp? | 1920 | jaar//year
+gs Hoeveel Grand Slam-titels won Kim Clijsters in het enkelspel? // How many Grand Slam singles titles did Kim Clijsters win? | 4 | titels//titles
+gs Hoeveel seconden is het wereldrecord 100 meter van Usain Bolt? // What is Usain Bolt's 100 m world record, in seconds? | 9.58 | seconden//seconds
+gs Hoeveel punten is een touchdown waard in American football? // How many points is a touchdown worth in American football? | 6 | punten//points
+gs Hoeveel holes telt een volledige golfronde? // How many holes are there in a full round of golf? | 18 | holes//holes
+gs Hoeveel meter hoog hangt een basketbalring? // How high is a basketball hoop, in metres? | 3.05 | meter//metres
+gs Hoe zwaar is een hengelloodje van 1 ounce in gram (afgerond)? // How heavy is a 1-ounce fishing weight, in grams (rounded)? | 28 | gram//grams
+gs Hoeveel kilo woog de zwaarste karper ooit gevangen ongeveer? // About how many kilos did the heaviest carp ever caught weigh? | 50 | kilo//kg
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische wielrenner // I am a Belgian cyclist ;; Mijn bijnaam is 'de Kannibaal' // My nickname is 'the Cannibal' | Eddy Merckx ; Tom Boonen ; Wout van Aert ; Remco Evenepoel
+wb Ik ben een sport // I am a sport ;; Je speelt mij met een racket // You play me with a racket ;; Bekende toernooien zijn Wimbledon en Roland Garros // Famous tournaments are Wimbledon and Roland Garros | Tennis ; Badminton ; Squash ; Padel
+wb Ik ben een sporter // I am an athlete ;; Ik kom uit Jamaica // I come from Jamaica ;; Ik ben de snelste mens ooit op de 100 meter // I am the fastest person ever over 100 metres | Usain Bolt ; Carl Lewis ; Yohan Blake ; Asafa Powell
+wb Ik ben een sport // I am a sport ;; Ik word gespeeld op ijs // I am played on ice ;; Je gebruikt een stick en een puck // You use a stick and a puck | IJshockey//Ice hockey ; Curling ; Bandy ; Schaatsen//Skating
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Argentijnse voetballer // I am an Argentine footballer ;; Ik won het WK in 2022 en veel Gouden Ballen // I won the 2022 World Cup and many Ballon d'Or awards | Lionel Messi ; Diego Maradona ; Sergio Agüero ; Ángel Di María
+wb Ik ben een vissoort // I am a fish species ;; Karpervissers zijn dol op mij // Carp anglers love me ;; Ik heb grote schubben en kan meer dan 20 kilo wegen // I have big scales and can weigh more than 20 kilos | Spiegelkarper//Mirror carp ; Snoek//Pike ; Brasem//Bream ; Zeelt//Tench
+wb Ik ben een sport // I am a sport ;; Ik kom uit Japan // I come from Japan ;; Twee zware worstelaars proberen elkaar uit de ring te duwen // Two heavy wrestlers try to push each other out of the ring | Sumo ; Judo ; Karate ; Aikido
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische tennisster // I am a Belgian tennis player ;; Ik won 7 Grand Slams en werd nummer 1 van de wereld // I won 7 Grand Slams and became world number 1 | Justine Henin ; Kim Clijsters ; Elise Mertens ; Yanina Wickmayer
+
+@cat voertuigen
+@choice -
+gs In welk jaar reed de eerste auto van Karl Benz? // In what year did Karl Benz's first car drive? | 1886 | jaar//year
+gs Hoeveel km/u is de topsnelheid van een Bugatti Chiron (begrensd) ongeveer? // About what is the (limited) top speed of a Bugatti Chiron, in km/h? | 420 | km/u//km/h
+gs Hoeveel km/u haalt een Japanse Shinkansen (in normale dienst) maximaal ongeveer? // About what is the top operating speed of a Japanese Shinkansen, in km/h? | 320 | km/u//km/h
+gs Hoeveel exemplaren van de Volkswagen Kever werden er ongeveer gebouwd (in miljoen)? // About how many VW Beetles were built (in millions)? | 21 | miljoen//million
+gs Hoeveel meter lang was de Titanic ongeveer? // About how long was the Titanic, in metres? | 269 | meter//metres
+gs Hoeveel km/u is de maximumsnelheid op de autosnelweg in België? // What is the speed limit on Belgian motorways, in km/h? | 120 | km/u//km/h
+gs Hoeveel uur duurt een vlucht van Brussel naar Bangkok (non-stop) ongeveer? // About how long is a non-stop flight from Brussels to Bangkok, in hours? | 11 | uur//hours
+gs In welk jaar werd de Kanaaltunnel geopend? // In what year did the Channel Tunnel open? | 1994 | jaar//year
+gs Hoeveel paardenkracht had de Ford Model T ongeveer? // About how much horsepower did the Ford Model T have? | 20 | pk//hp
+wb Ik ben een voertuig // I am a vehicle ;; Ik vlieg zonder vleugels // I fly without wings ;; Ik heb grote draaiende rotorbladen // I have big spinning rotor blades | Helikopter//Helicopter ; Drone ; Luchtballon//Hot-air balloon ; Zeppelin
+wb Ik ben een voertuig // I am a vehicle ;; Ik ben geel // I am yellow ;; In Amerika breng ik kinderen naar school // In America I take children to school | Schoolbus//School bus ; Taxi ; Tram ; Vuilniswagen//Garbage truck
+wb Ik ben een automerk // I am a car brand ;; Ik kom uit Italië // I come from Italy ;; Mijn logo is een steigerend paard // My logo is a prancing horse | Ferrari ; Lamborghini ; Maserati ; Alfa Romeo
+wb Ik ben een automerk // I am a car brand ;; Ik kom uit Italië // I come from Italy ;; Mijn logo is een stier // My logo is a bull | Lamborghini ; Ferrari ; Fiat ; Pagani
+wb Ik ben een voertuig // I am a vehicle ;; Ik vaar onder water // I travel under water ;; Ik word vaak gebruikt door de marine // I am often used by the navy | Onderzeeër//Submarine ; Duikerklok//Diving bell ; Hovercraft ; Vliegdekschip//Aircraft carrier
+wb Ik ben een automerk // I am a car brand ;; Ik kom uit Duitsland // I come from Germany ;; Mijn logo bestaat uit vier ringen // My logo is four rings | Audi ; BMW ; Mercedes-Benz ; Opel
+wb Ik ben een automerk // I am a car brand ;; Ik ben Amerikaans // I am American ;; Ik maak elektrische auto's en mijn baas was Elon Musk // I make electric cars and Elon Musk was my boss | Tesla ; Ford ; Rivian ; Chevrolet
+wb Ik ben een voertuig // I am a vehicle ;; Ik heb twee wielen // I have two wheels ;; Ik heb geen motor en je trapt mij vooruit // I have no engine and you pedal me forward | Fiets//Bicycle ; Step//Scooter ; Brommer//Moped ; Monowiel//Unicycle
+wb Ik ben een voertuig // I am a vehicle ;; Ik zweef op een luchtkussen // I float on a cushion of air ;; Ik kan over water én land rijden // I can travel over water and land | Hovercraft ; Amfibievoertuig//Amphibious vehicle ; Waterscooter//Jet ski ; Draagvleugelboot//Hydrofoil
+
+@cat wetenschap
+@choice -
+gs Hoeveel kilometer per seconde gaat het licht ongeveer? // About how fast is light, in km per second? | 300000 | km/s//km/s
+gs Hoeveel tanden heeft een volwassen mens (met verstandskiezen)? // How many teeth does an adult have (with wisdom teeth)? | 32 | tanden//teeth
+gs Hoeveel procent van het menselijk lichaam bestaat uit water ongeveer? // About what percentage of the human body is water? | 60 | procent//percent
+gs Hoeveel chromosomen heeft een mens? // How many chromosomes does a human have? | 46 | chromosomen//chromosomes
+gs Hoeveel keer per minuut klopt een rustig volwassen hart ongeveer? // About how many times a minute does a resting adult heart beat? | 70 | slagen//beats
+gs In welk jaar ontdekte Alexander Fleming penicilline? // In what year did Alexander Fleming discover penicillin? | 1928 | jaar//year
+gs Hoeveel graden is een rechte hoek? // How many degrees is a right angle? | 90 | graden//degrees
+gs Hoeveel kilometer is de aarde rond (omtrek evenaar) ongeveer? // About how many kilometres is Earth's circumference at the equator? | 40075 | km//km
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was een natuurkundige met wild haar // I was a physicist with wild hair ;; Ik bedacht E = mc² // I came up with E = mc² | Albert Einstein ; Isaac Newton ; Stephen Hawking ; Niels Bohr
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was Engels // I was English ;; Er viel een appel en ik ontdekte de zwaartekracht // An apple fell and I discovered gravity | Isaac Newton ; Charles Darwin ; Galileo Galilei ; Michael Faraday
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was een vrouw uit Polen // I was a woman from Poland ;; Ik won twee Nobelprijzen en onderzocht radioactiviteit // I won two Nobel Prizes and studied radioactivity | Marie Curie ; Rosalind Franklin ; Lise Meitner ; Ada Lovelace
+wb Ik ben een orgaan // I am an organ ;; Ik ben het grootste orgaan van je lichaam // I am the largest organ of your body ;; Ik bedek je helemaal // I cover you completely | Huid//Skin ; Lever//Liver ; Longen//Lungs ; Darmen//Intestines
+wb Ik ben een element // I am an element ;; Ik ben een metaal // I am a metal ;; Ik ben vloeibaar bij kamertemperatuur en zat vroeger in thermometers // I am liquid at room temperature and used to be in thermometers | Kwik//Mercury ; Lood//Lead ; Tin ; Zilver//Silver
+wb Ik ben een uitvinding // I am an invention ;; Ik geef licht // I give light ;; Thomas Edison maakte mij bekend // Thomas Edison made me famous | Gloeilamp//Light bulb ; Kaars//Candle ; Zaklamp//Torch ; Neonbuis//Neon tube
+wb Ik ben een wetenschapper // I am a scientist ;; Ik reisde met het schip de Beagle // I travelled on the ship the Beagle ;; Ik bedacht de evolutietheorie // I came up with the theory of evolution | Charles Darwin ; Gregor Mendel ; Isaac Newton ; Louis Pasteur
+wb Ik ben een gas // I am a gas ;; Ik maak ballonnen lichter dan lucht // I make balloons lighter than air ;; Als je mij inademt, krijg je een grappige stem // If you breathe me in, you get a funny voice | Helium ; Waterstof//Hydrogen ; Zuurstof//Oxygen ; Neon
+
+@cat muziek
+@choice -
+tf Mozart was al volwassen toen hij zijn eerste muziekstuk schreef. // Mozart was already an adult when he wrote his first piece of music. | N
+tf The Beatles kwamen uit Liverpool. // The Beatles came from Liverpool. | W
+tf Een gewone viool heeft zes snaren. // A standard violin has six strings. | N
+tf Tomorrowland vindt plaats in Boom. // Tomorrowland takes place in Boom. | W
+tf ABBA won het Eurovisiesongfestival met 'Dancing Queen'. // ABBA won Eurovision with Dancing Queen. | N
+tf Elvis Presley heeft nooit buiten Noord-Amerika een concert gegeven. // Elvis Presley never gave a concert outside North America. | W
+tf Een piano is een snaarinstrument én een slaginstrument. // The piano is both a string and a percussion instrument. | W
+tf Stromae is een Franse zanger uit Parijs. // Stromae is a French singer from Paris. | N
+tf Michael Jackson was de jongste van de Jackson 5. // Michael Jackson was the youngest of the Jackson 5. | W
+tf Het Eurovisiesongfestival werd voor het eerst in 1956 gehouden. // The Eurovision Song Contest was first held in 1956. | W
+tf Adele komt uit de Verenigde Staten. // Adele is from the United States. | N
+
+@cat games
+@choice -
+tf Pac-Man werd ontworpen in de Verenigde Staten. // Pac-Man was designed in the United States. | N
+tf Nintendo begon ooit als maker van speelkaarten. // Nintendo started out as a maker of playing cards. | W
+tf In schaken kan de toren schuin bewegen. // In chess the rook can move diagonally. | N
+tf Monopoly werd oorspronkelijk bedacht om de gevaren van grootgrondbezit te tonen. // Monopoly was originally created to show the dangers of land monopolies. | W
+tf Pikachu is een Pokémon van het type Vuur. // Pikachu is a Fire-type Pokémon. | N
+tf De PlayStation werd gemaakt door Sony. // The PlayStation was made by Sony. | W
+tf Een gewone dobbelsteen heeft tegenover de 6 altijd de 1. // On a standard die, the 6 is always opposite the 1. | W
+tf Fortnite is een spel van het bedrijf Epic Games. // Fortnite is a game by Epic Games. | W
+tf Luigi is de oudere broer van Mario. // Luigi is Mario's older brother. | N
+
+@cat voertuigen
+@choice -
+tf De eerste auto met benzinemotor werd gebouwd door Karl Benz. // The first petrol-powered car was built by Karl Benz. | W
+tf Een Boeing 747 heeft twee motoren. // A Boeing 747 has two engines. | N
+tf De Volkswagen Kever werd in de jaren 30 ontworpen. // The Volkswagen Beetle was designed in the 1930s. | W
+tf De Titanic zonk op haar eerste reis. // The Titanic sank on her maiden voyage. | W
+tf In Groot-Brittannië rijdt men links. // In Great Britain people drive on the left. | W
+tf Een helikopter kan niet achteruit vliegen. // A helicopter cannot fly backwards. | N
+tf Ferrari komt uit Duitsland. // Ferrari comes from Germany. | N
+tf De Eurostar rijdt door de Kanaaltunnel van Brussel naar Londen. // The Eurostar runs through the Channel Tunnel from Brussels to London. | W
+tf Een tram rijdt op benzine. // A tram runs on petrol. | N
+tf Het merk Volvo komt uit Zweden. // The Volvo brand comes from Sweden. | W
+tf De eerste fiets had pedalen. // The first bicycle had pedals. | N
+tf Een zeppelin wordt omhoog gehouden door een gas dat lichter is dan lucht. // A zeppelin is kept aloft by a gas lighter than air. | W
+
+@cat films
+@choice -
+tf Walt Disney sprak zelf de stem van Mickey Mouse in. // Walt Disney himself voiced Mickey Mouse. | W
+tf 'Titanic' won 11 Oscars. // Titanic won 11 Oscars. | W
+tf De Hulk is in de strips oorspronkelijk grijs. // The Hulk was originally grey in the comics. | W
+tf Shrek is gebaseerd op een prentenboek. // Shrek is based on a picture book. | W
+tf In 'De Leeuwenkoning' is Scar de vader van Simba. // In The Lion King, Scar is Simba's father. | N
+tf Harrison Ford speelde zowel Han Solo als Indiana Jones. // Harrison Ford played both Han Solo and Indiana Jones. | W
+tf De Smurfen werden bedacht door de Belg Peyo. // The Smurfs were created by the Belgian Peyo. | W
+tf Kuifje heeft een hond die Bobbie heet. // Tintin has a dog called Snowy (Bobbie in Dutch). | W
+tf James Bond werkt voor de CIA. // James Bond works for the CIA. | N
+tf Sean Connery was de eerste James Bond in een film. // Sean Connery was the first James Bond in a film. | W
+
+@cat landen
+@choice -
+tf België heeft drie officiële talen. // Belgium has three official languages. | W
+tf Canberra is de hoofdstad van Australië. // Canberra is the capital of Australia. | W
+tf De Nijl stroomt door Marokko. // The Nile flows through Morocco. | N
+tf Luxemburg is een groothertogdom. // Luxembourg is a grand duchy. | W
+tf In Japan rijdt men rechts. // In Japan people drive on the right. | N
+tf Istanbul is de hoofdstad van Turkije. // Istanbul is the capital of Turkey. | N
+tf Vaticaanstad is het kleinste land ter wereld. // Vatican City is the smallest country in the world. | W
+tf Brazilië grenst aan alle landen van Zuid-Amerika. // Brazil borders every country in South America. | N
+tf Er wonen meer schapen dan mensen in Nieuw-Zeeland. // There are more sheep than people in New Zealand. | W
+
+@cat eten
+@choice -
+tf Frietjes komen oorspronkelijk uit Frankrijk. // Fries originally come from France. | N
+tf Witlof (chicon) werd in België ontdekt. // Chicory (Belgian endive) was discovered in Belgium. | W
+tf Honing kan bijna nooit bederven. // Honey almost never spoils. | W
+tf Sushi betekent letterlijk 'rauwe vis'. // Sushi literally means 'raw fish'. | N
+tf Wasabi in de supermarkt is vaak gekleurde mierikswortel. // Supermarket wasabi is often coloured horseradish. | W
+tf Pasta werd volgens de legende door Marco Polo uit China meegebracht, maar dat klopt niet. // Legend says Marco Polo brought pasta from China, but that's not true. | W
+tf Pad thai is een gerecht uit Vietnam. // Pad thai is a dish from Vietnam. | N
+tf Een banaan is een bes. // A banana is a berry. | W
