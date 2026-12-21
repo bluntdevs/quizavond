@@ -68,3 +68,36 @@ rb 🌕🚀👩‍🚀👨‍🚀 | Artemis II ; Apollo 11 ; Ruimtestation//Spac
 @cat games
 mc Op welke datum stond de release van GTA VI gepland in 2026? // On which date was GTA VI scheduled for release in 2026? | 19 november//19 November ; 26 mei//26 May ; 1 oktober//1 October ; 24 december//24 December
 tf GTA VI verscheen bij de start ook al op pc. // GTA VI also launched on PC from day one. | N
+
+# Maandronde (vervangt de fotoronde in de This Year Quiz): in welke maand gebeurde dit?
+@cat sport
+@choice -
+mo De Seattle Seahawks winnen de Super Bowl // The Seattle Seahawks win the Super Bowl | 2
+mo De Olympische Winterspelen in Milaan en Cortina gaan van start // The Winter Olympics in Milan and Cortina begin | 2
+@choice wielrennen
+mo Tadej Pogačar wint voor de derde keer de Ronde van Vlaanderen // Tadej Pogačar wins the Tour of Flanders for the third time | 4
+mo Wout van Aert wint Parijs-Roubaix // Wout van Aert wins Paris-Roubaix | 4
+mo De Tour de France vertrekt in Barcelona // The Tour de France starts in Barcelona | 7
+mo Tadej Pogačar wint zijn vijfde Tour de France // Tadej Pogačar wins his fifth Tour de France | 7
+@choice voetbal
+mo Club Brugge wordt voor de 20e keer landskampioen // Club Brugge become Belgian champions for the 20th time | 5
+mo Paris Saint-Germain wint de Champions League na strafschoppen // Paris Saint-Germain win the Champions League on penalties | 5
+mo Het WK voetbal in de VS, Canada en Mexico begint // The World Cup in the USA, Canada and Mexico kicks off | 6
+mo De Rode Duivels worden in de kwartfinale van het WK uitgeschakeld door Spanje // Belgium are knocked out of the World Cup quarter-finals by Spain | 7
+mo Spanje wordt wereldkampioen voetbal // Spain become football world champions | 7
+@choice tennis
+mo Mirra Andreeva wint Roland Garros // Mirra Andreeva wins Roland Garros | 6
+mo Alexander Zverev wint zijn eerste grandslam op Roland Garros // Alexander Zverev wins his first Grand Slam at Roland Garros | 6
+mo Jannik Sinner wint voor de tweede keer op rij Wimbledon // Jannik Sinner wins Wimbledon for the second year in a row | 7
+
+@cat films
+mo 'One Battle After Another' wint de Oscar voor beste film // 'One Battle After Another' wins the Oscar for Best Picture | 3
+
+@cat muziek
+@choice eurovisie
+mo Bulgarije wint het Eurovisiesongfestival in Wenen // Bulgaria wins the Eurovision Song Contest in Vienna | 5
+
+@cat ruimte
+@choice maan
+mo De Artemis II-raket vertrekt met vier astronauten richting de maan // The Artemis II rocket launches four astronauts towards the Moon | 4
+
