@@ -80,7 +80,6 @@ mc Met welk nummer won Duncan Laurence in 2019 voor Nederland? // With which son
 
 @cat dieren
 @choice vissen
-@also sport/hengelsport
 mc Welke vis is de grootste roofvis van de Belgische zoete wateren? // Which fish is the largest predator in Belgian fresh waters? | Meerval//Wels catfish ; Snoek//Pike ; Baars//Perch ; Forel//Trout
 tf Een zander is een familielid van de baars. // A zander is related to the perch. | W
 
@@ -232,3 +231,20 @@ mc Welk merk bouwt de 'Dreamliner'? // Which manufacturer builds the 'Dreamliner
 mc Hoe heet de tunnel onder het Kanaal tussen Frankrijk en Engeland? // What is the tunnel under the Channel between France and England called? | Kanaaltunnel//Channel Tunnel ; Gotthardtunnel ; Mont Blanctunnel ; Kennedytunnel
 @choice boten
 mc Hoe noem je de voorkant van een schip? // What do you call the front of a ship? | Boeg//Bow ; Achtersteven//Stern ; Kiel//Keel ; Mast
+
+# Hengelsport: deze vragen tellen bij Dieren & natuur (vissen) én bij Sport (hengelsport)
+@cat dieren
+@choice vissen
+@also sport/hengelsport
+mc Welke vis wordt vaak gevangen met boilies? // Which fish is often caught with boilies? | Karper//Carp ; Snoek//Pike ; Forel//Trout ; Zalm//Salmon
+mc Wat betekent 'catch and release'? // What does 'catch and release' mean? | Vangen en terugzetten//Catch and put back ; Vangen en meenemen//Catch and keep ; Vissen zonder haak//Fishing without a hook ; Vissen vanop een boot//Fishing from a boat
+rb 🌙🎣⛺ | Nachtvissen//Night fishing ; IJsvissen//Ice fishing ; Vliegvissen//Fly fishing ; Zeevissen//Sea fishing
+
+@cat sport
+@choice hengelsport
+mc Hoe heet het drijvertje dat aangeeft dat een vis bijt? // What is the little float that shows a fish is biting called? | Dobber//Float ; Lood//Sinker ; Haak//Hook ; Molen//Reel
+mc Hoe heet het toestel op de hengel waarmee je de lijn oprolt? // What is the device on the rod used to wind the line called? | Molen//Reel ; Dobber//Float ; Wartel//Swivel ; Leader
+mc Wat gebruik je als aas bij vliegvissen? // What do you use as bait in fly fishing? | Een kunstvlieg//An artificial fly ; Maden//Maggots ; Brood//Bread ; Boilies
+tf In Vlaanderen heb je een visverlof nodig om in openbare wateren te vissen. // In Flanders you need a fishing licence to fish in public waters. | W
+mc Welk kunstaas draait rond wanneer je het door het water binnenhaalt? // Which lure spins when you reel it through the water? | Spinner ; Dobber//Float ; Boilie ; Made//Maggot
+rb 🎣🐟🏆 | Viswedstrijd//Fishing competition ; Visvijver//Fishing pond ; Visverlof//Fishing licence ; Vismarkt//Fish market

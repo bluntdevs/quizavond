@@ -226,12 +226,8 @@ ph Axolotl | Welk dier is dit? // Which animal is this? | Axolotl ; Salamander ;
 wb Ik ben een dier // I am an animal ;; Ik heb een heel lange nek // I have a very long neck ;; Ik ben het hoogste dier ter wereld // I am the tallest animal in the world | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
 
 @choice vissen
-@also sport/hengelsport
-mc Welke vis wordt vaak gevangen met boilies? // Which fish is often caught with boilies? | Karper//Carp ; Snoek//Pike ; Forel//Trout ; Zalm//Salmon
-mc Wat betekent 'catch and release'? // What does 'catch and release' mean? | Vangen en terugzetten//Catch and put back ; Vangen en meenemen//Catch and keep ; Vissen zonder haak//Fishing without a hook ; Vissen vanop een boot//Fishing from a boat
 tf Een snoek is een roofvis. // A pike is a predatory fish. | W
 tf Zalm leeft zijn hele leven in zoet water. // Salmon spend their whole life in fresh water. | N
-rb 🌙🎣⛺ | Nachtvissen//Night fishing ; IJsvissen//Ice fishing ; Vliegvissen//Fly fishing ; Zeevissen//Sea fishing
 ph Northern_pike | Welke vis is dit? // Which fish is this? | Snoek//Pike ; Karper//Carp ; Baars//Perch ; Zander
 ph Common_carp | Welke vis is dit? // Which fish is this? | Karper//Carp ; Brasem//Bream ; Voorn//Roach ; Meerval//Catfish
 wb Ik ben een zoetwatervis // I am a freshwater fish ;; Ik heb donkere strepen en een stekelige rugvin // I have dark stripes and a spiny dorsal fin ;; Ik ben een roofvis die vaak in scholen zwemt // I am a predator that often swims in schools | Baars//Perch ; Snoek//Pike ; Zander ; Karper//Carp
