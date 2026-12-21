@@ -45,7 +45,7 @@ CHOICES = {
                    ("treinen", "Treinen", "Trains", []), ("boten", "Boten", "Boats", []), ("motoren", "Motoren", "Motorcycles", [])],
 }
 WITH_CHOICES = set(CHOICES)
-TYPES = {"mc", "tf", "rb", "ph", "gs", "wb"}
+TYPES = {"mc", "tf", "rb", "ph", "gs", "wb", "mo"}
 
 
 def split_lang(s):
@@ -117,6 +117,11 @@ def parse(path, errors):
                 q["nl"]["q"], q["en"]["q"] = split_lang(f[0])
                 q["num"] = float(f[1].replace(",", "."))
                 q["nl"]["u"], q["en"]["u"] = split_lang(f[2])
+            elif t == "mo":
+                q["nl"]["q"], q["en"]["q"] = split_lang(f[0])
+                q["month"] = int(f[1])
+                if not 1 <= q["month"] <= 12:
+                    raise ValueError("maand 1-12 verwacht")
             elif t == "wb":
                 hs, o = f[0], f[1]
                 hints = [split_lang(h) for h in hs.split(";;")]
@@ -191,7 +196,7 @@ def main():
     print(f"{len(qs)} vragen")
     for c, *_ in CATEGORIES:
         for ch in ["-"] + [x[0] for x in CHOICES.get(c, [])]:
-            row = {t: cnt.get((c, ch, t), 0) for t in ["mc", "tf", "rb", "ph", "gs", "wb"]}
+            row = {t: cnt.get((c, ch, t), 0) for t in ["mc", "tf", "rb", "ph", "gs", "wb", "mo"]}
             print(f"{c:13} {ch:11} " + " ".join(f"{t}:{v}" for t, v in row.items()))
 
 
