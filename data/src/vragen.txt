@@ -9,6 +9,7 @@
 # wb  hint1 NL // EN ;; hint2 ;; hint3 | juist ; fout ; fout ; fout
 # Tekst zonder " // " is in beide talen gelijk. Opties: "NL//EN" of gelijk.
 
+
 @cat sport
 mc Hoeveel spelers per ploeg staan er bij voetbal op het veld? // How many players per team are on the field in football? | 11 ; 10 ; 12 ; 9
 mc In welke stad vonden de Olympische Zomerspelen van 2024 plaats? // Which city hosted the 2024 Summer Olympics? | Parijs//Paris ; Londen//London ; Tokio//Tokyo ; Los Angeles
@@ -151,15 +152,78 @@ ph Sydney_Opera_House | Welk gebouw is dit? // Which building is this? | Sydney 
 gs Hoeveel miljoen inwoners heeft Australië ongeveer? // About how many million people live in Australia? | 27 | miljoen//million
 wb Ik ben een Australisch dier // I am an Australian animal ;; Ik slaap tot 20 uur per dag // I sleep up to 20 hours a day ;; Ik eet eucalyptusbladeren // I eat eucalyptus leaves | Koala ; Wombat ; Kangoeroe//Kangaroo ; Vogelbekdier//Platypus
 
-@cat hobbys
-mc Hoeveel vakjes heeft een schaakbord? // How many squares does a chessboard have? | 64 ; 81 ; 100 ; 49
-mc Hoe heet de Japanse kunst van papier vouwen? // What is the Japanese art of paper folding called? | Origami ; Ikebana ; Bonsai ; Kirigami
-tf Om te breien gebruik je een haaknaald. // You use a crochet hook to knit. | N
-tf Een standaard sudoku heeft 81 vakjes. // A standard sudoku has 81 cells. | W
-rb ♟️👑❌ | Schaakmat//Checkmate ; Rokade//Castling ; Pat//Stalemate ; Remise//Draw
-ph Rubik's_Cube | Hoe heet deze puzzel? // What is this puzzle called? | Rubiks kubus//Rubik's Cube ; Tangram ; Pyraminx ; Sudoku
-gs Met hoeveel stukken begint elke speler bij schaken? // How many pieces does each player start with in chess? | 16 | stukken//pieces
-wb Ik ben een hobby // I am a hobby ;; Je hebt naald en draad nodig // You need needle and thread ;; Kruissteek is een bekende techniek // Cross-stitch is a well-known technique | Borduren//Embroidery ; Breien//Knitting ; Haken//Crochet ; Quilten//Quilting
+@cat films
+mc Wie regisseerde Titanic (1997)? // Who directed Titanic (1997)? | James Cameron ; Steven Spielberg ; Christopher Nolan ; Ridley Scott
+mc In welke serie werken de personages bij Dunder Mifflin? // In which series do the characters work at Dunder Mifflin? | The Office ; Parks and Recreation ; Friends ; Brooklyn Nine-Nine
+tf Friends speelt zich af in Los Angeles. // Friends is set in Los Angeles. | N
+tf Shrek is een oger. // Shrek is an ogre. | W
+rb 🚢🧊💔 | Titanic ; Pirates of the Caribbean ; Jaws ; Poseidon
+rb 🧙💍🌋 | The Lord of the Rings ; Harry Potter ; The Hobbit ; Narnia
+ph Hollywood_Sign | Waar staat dit beroemde teken? // Where is this famous sign? | Los Angeles ; New York ; Las Vegas ; Miami
+ph Hobbiton_Movie_Set | Uit welke filmreeks komt deze filmset? // Which film series is this set from? | The Lord of the Rings ; Harry Potter ; Narnia ; Game of Thrones
+gs In welk jaar kwam de eerste Harry Potter-film uit? // In which year was the first Harry Potter film released? | 2001 | jaar//year
+gs Hoeveel seizoenen telt Friends? // How many seasons does Friends have? | 10 | seizoenen//seasons
+wb Ik ben een tekenfilmfiguur // I am a cartoon character ;; Ik woon in een ananas onder de zee // I live in a pineapple under the sea ;; Mijn beste vriend is Patrick // My best friend is Patrick | SpongeBob ; Nemo ; Octo//Squidward ; Bart Simpson
+wb Ik ben een filmheld // I am a film hero ;; Ik ben archeoloog // I am an archaeologist ;; Ik draag een hoed en een zweep // I wear a hat and carry a whip | Indiana Jones ; James Bond ; Lara Croft ; Han Solo
+
+@choice harrypotter
+mc Hoe heet de tovenaarsschool in Harry Potter? // What is the wizarding school in Harry Potter called? | Zweinstein//Hogwarts ; Beauxbatons ; Durmstrang ; Klammfels//Ilvermorny
+mc Hoe heet de sneeuwuil van Harry Potter? // What is the name of Harry Potter's snowy owl? | Hedwig ; Errol ; Hermes ; Fawkes
+tf Harry Potter groeit op bij zijn oom en tante. // Harry Potter grows up with his uncle and aunt. | W
+gs Hoeveel boeken telt de Harry Potter-hoofdreeks? // How many books are in the main Harry Potter series? | 7 | boeken//books
+
+@choice starwars
+tf De eerste Star Wars-film kwam uit in 1977. // The first Star Wars film was released in 1977. | W
+mc Wie blijkt de vader van Luke Skywalker te zijn? // Who turns out to be Luke Skywalker's father? | Darth Vader ; Obi-Wan Kenobi ; Yoda ; Han Solo
+rb ⚔️💡 | Lichtzwaard//Lightsaber ; Toverstaf//Magic wand ; Zaklamp//Torch ; Laserpistool//Blaster
+
+@choice disney
+rb 🦁👑 | De Leeuwenkoning//The Lion King ; Madagascar ; Jungle Book ; Tarzan
+mc Hoe heet de sneeuwpop in Frozen? // What is the snowman in Frozen called? | Olaf ; Sven ; Kristoff ; Hans
+tf Mickey Mouse verscheen voor het eerst in 1928. // Mickey Mouse first appeared in 1928. | W
+
+@choice marvel
+mc Hoe heet de hamer van Thor? // What is Thor's hammer called? | Mjolnir ; Stormbreaker ; Gungnir ; Excalibur
+mc Wat is de echte naam van Iron Man? // What is Iron Man's real name? | Tony Stark ; Bruce Wayne ; Steve Rogers ; Peter Parker
+tf Spider-Man heet in het echte leven Peter Parker. // Spider-Man's real name is Peter Parker. | W
+
+@cat muziek
+mc Uit welk land komt ABBA? // Which country is ABBA from? | Zweden//Sweden ; Noorwegen//Norway ; Denemarken//Denmark ; Finland
+mc Wie wordt de 'King of Pop' genoemd? // Who is called the 'King of Pop'? | Michael Jackson ; Elvis Presley ; Prince ; Justin Timberlake
+tf Beethoven werd op latere leeftijd doof. // Beethoven became deaf later in life. | W
+tf The Beatles kwamen uit Manchester. // The Beatles came from Manchester. | N
+rb 👑🎤🕺 | King of Pop ; Queen ; Prince ; Rock 'n' Roll
+gs In welk jaar overleed Elvis Presley? // In which year did Elvis Presley die? | 1977 | jaar//year
+wb Ik ben een band // I am a band ;; Mijn vier leden kwamen uit Liverpool // My four members came from Liverpool ;; Ik zong over een gele duikboot // I sang about a yellow submarine | The Beatles ; The Rolling Stones ; Queen ; The Who
+
+@choice instrumenten
+mc Hoeveel snaren heeft een standaardgitaar? // How many strings does a standard guitar have? | 6 ; 4 ; 5 ; 7
+ph Theremin | Welk instrument is dit? // Which instrument is this? | Theremin ; Synthesizer ; Harp ; Xylofoon//Xylophone
+tf Bij een piano slaan hamertjes op snaren. // In a piano, little hammers strike strings. | W
+mc Hoeveel toetsen heeft een standaardpiano? // How many keys does a standard piano have? | 88 ; 76 ; 92 ; 64
+
+@choice belgisch
+tf Stromae is een Belgische artiest. // Stromae is a Belgian artist. | W
+ph Tomorrowland_(festival) | Welk Belgisch festival is dit? // Which Belgian festival is this? | Tomorrowland ; Rock Werchter ; Pukkelpop ; Graspop
+mc Welke Belgische artiest zong 'Alors on danse'? // Which Belgian artist sang 'Alors on danse'? | Stromae ; Angèle ; Milow ; Ozark Henry
+mc Uit welke stad komt de rockband dEUS? // Which city is the rock band dEUS from? | Antwerpen//Antwerp ; Gent//Ghent ; Brussel//Brussels ; Leuven
+
+@choice jaren80
+rb 🌧️💜 | Purple Rain ; November Rain ; Purple Haze ; Singing in the Rain
+mc Wie zong 'Like a Virgin' (1984)? // Who sang 'Like a Virgin' (1984)? | Madonna ; Cyndi Lauper ; Whitney Houston ; Kylie Minogue
+mc Welke band scoorde in 1985 een wereldhit met 'Take On Me'? // Which band had a worldwide hit with 'Take On Me' in 1985? | a-ha ; Europe ; Duran Duran ; Roxette
+gs In welk jaar verscheen het album 'Thriller' van Michael Jackson? // In which year was Michael Jackson's album 'Thriller' released? | 1982 | jaar//year
+
+@cat dieren
+mc Hoeveel poten heeft een spin? // How many legs does a spider have? | 8 ; 6 ; 10 ; 12
+mc Wat is het snelste landdier? // What is the fastest land animal? | Jachtluipaard//Cheetah ; Leeuw//Lion ; Antilope//Antelope ; Paard//Horse
+tf Pinguïns leven in het wild op de Noordpool. // Penguins live in the wild at the North Pole. | N
+tf Een koe heeft één maag met vier compartimenten. // A cow has one stomach with four compartments. | W
+rb 🐻‍❄️🧊 | IJsbeer//Polar bear ; Pinguïn//Penguin ; Zeehond//Seal ; Walrus
+rb 🐝🏠 | Bijenkorf//Beehive ; Mierenhoop//Anthill ; Vogelnest//Bird's nest ; Spinnenweb//Spider web
+ph Okapi | Welk dier is dit? // Which animal is this? | Okapi ; Zebra ; Giraf//Giraffe ; Tapir
+ph Axolotl | Welk dier is dit? // Which animal is this? | Axolotl ; Salamander ; Gekko//Gecko ; Kikkervisje//Tadpole
+wb Ik ben een dier // I am an animal ;; Ik heb een heel lange nek // I have a very long neck ;; Ik ben het hoogste dier ter wereld // I am the tallest animal in the world | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
 
 @choice vissen
 mc Welke vis wordt vaak gevangen met boilies? // Which fish is often caught with boilies? | Karper//Carp ; Snoek//Pike ; Forel//Trout ; Zalm//Salmon
@@ -171,6 +235,36 @@ ph Northern_pike | Welke vis is dit? // Which fish is this? | Snoek//Pike ; Karp
 ph Common_carp | Welke vis is dit? // Which fish is this? | Karper//Carp ; Brasem//Bream ; Voorn//Roach ; Meerval//Catfish
 wb Ik ben een zoetwatervis // I am a freshwater fish ;; Ik heb donkere strepen en een stekelige rugvin // I have dark stripes and a spiny dorsal fin ;; Ik ben een roofvis die vaak in scholen zwemt // I am a predator that often swims in schools | Baars//Perch ; Snoek//Pike ; Zander ; Karper//Carp
 
+@choice tuin
+mc Welke bloem is het bekende symbool van Nederland? // Which flower is the famous symbol of the Netherlands? | Tulp//Tulip ; Roos//Rose ; Narcis//Daffodil ; Lelie//Lily
+mc Welk insect is het belangrijkst voor het bestuiven van fruitbomen? // Which insect is most important for pollinating fruit trees? | Bij//Bee ; Mier//Ant ; Lieveheersbeestje//Ladybird ; Mug//Mosquito
+tf Botanisch gezien is een tomaat een vrucht. // Botanically, a tomato is a fruit. | W
+tf Regenwormen zijn slecht voor de tuin. // Earthworms are bad for the garden. | N
+rb 🌻☀️ | Zonnebloem//Sunflower ; Paardenbloem//Dandelion ; Madeliefje//Daisy ; Goudsbloem//Marigold
+ph Venus_flytrap | Welke plant is dit? // Which plant is this? | Venusvliegenval//Venus flytrap ; Zonnedauw//Sundew ; Bekerplant//Pitcher plant ; Aloë vera//Aloe vera
+wb Ik ben tuingereedschap // I am a garden tool ;; Ik heb één wiel // I have one wheel ;; Je vervoert aarde of stenen met mij // You move soil or stones with me | Kruiwagen//Wheelbarrow ; Schop//Spade ; Hark//Rake ; Grasmaaier//Lawnmower
+
+@choice zeedieren
+mc Wat is het grootste dier ter wereld? // What is the largest animal in the world? | Blauwe vinvis//Blue whale ; Afrikaanse olifant//African elephant ; Walvishaai//Whale shark ; Potvis//Sperm whale
+tf Een octopus heeft drie harten. // An octopus has three hearts. | W
+mc Wat is de grootste vis ter wereld? // What is the largest fish in the world? | Walvishaai//Whale shark ; Witte haai//Great white shark ; Reuzenhaai//Basking shark ; Manta
+
+@choice huisdieren
+gs Hoeveel tanden heeft een volwassen hond? // How many teeth does an adult dog have? | 42 | tanden//teeth
+mc Welk huisdier spint als het tevreden is? // Which pet purrs when it is content? | Kat//Cat ; Hond//Dog ; Konijn//Rabbit ; Cavia//Guinea pig
+tf Een goudvis heeft een geheugen van maar drie seconden. // A goldfish has a memory of only three seconds. | N
+
+@cat eten
+mc Uit welk land komt sushi? // Which country does sushi come from? | Japan ; China ; Korea ; Thailand
+mc Wat is het hoofdingrediënt van hummus? // What is the main ingredient of hummus? | Kikkererwten//Chickpeas ; Linzen//Lentils ; Witte bonen//White beans ; Erwten//Peas
+mc Welke kaas staat bekend om zijn gaten? // Which cheese is known for its holes? | Emmentaler//Emmental ; Brie ; Gouda ; Mozzarella
+tf Witte chocolade bevat cacaopoeder. // White chocolate contains cocoa powder. | N
+rb 🐟🍟 | Fish and chips ; Sushi ; Paella ; Bouillabaisse
+ph Paella | Welk gerecht is dit? // Which dish is this? | Paella ; Risotto ; Nasi goreng ; Jambalaya
+ph Croissant | Hoe heet dit gebak? // What is this pastry called? | Croissant ; Brioche ; Pain au chocolat ; Kaneelbroodje//Cinnamon roll
+gs Hoeveel kilocalorieën levert één gram vet? // How many kilocalories does one gram of fat provide? | 9 | kcal
+wb Ik ben een gerecht // I am a dish ;; Ik kom uit Italië // I come from Italy ;; Ik ben plat deeg met tomatensaus en kaas // I am flat dough with tomato sauce and cheese | Pizza ; Lasagne ; Calzone ; Focaccia
+
 @choice koken
 mc Wat is het hoofdingrediënt van guacamole? // What is the main ingredient of guacamole? | Avocado ; Erwten//Peas ; Komkommer//Cucumber ; Courgette
 mc Bij hoeveel graden kookt water op zeeniveau? // At what temperature does water boil at sea level? | 100 °C ; 90 °C ; 110 °C ; 120 °C
@@ -180,82 +274,16 @@ rb 🍳🥓 | Spek met eieren//Bacon and eggs ; Omelet//Omelette ; Pannenkoek//P
 ph Wok | Welk kookgerei is dit? // Which cookware is this? | Wok ; Paellapan//Paella pan ; Tajine ; Braadpan//Casserole
 wb Ik ben een kooktechniek // I am a cooking technique ;; Mijn naam is Frans // My name is French ;; Je gaart vacuüm verpakt eten in een waterbad // You cook vacuum-sealed food in a water bath | Sous-vide ; Flamberen//Flambé ; Blancheren//Blanching ; Pocheren//Poaching
 
-@choice tuinieren
-mc Welke bloem is het bekende symbool van Nederland? // Which flower is the famous symbol of the Netherlands? | Tulp//Tulip ; Roos//Rose ; Narcis//Daffodil ; Lelie//Lily
-mc Welk insect is het belangrijkst voor het bestuiven van fruitbomen? // Which insect is most important for pollinating fruit trees? | Bij//Bee ; Mier//Ant ; Lieveheersbeestje//Ladybird ; Mug//Mosquito
-tf Botanisch gezien is een tomaat een vrucht. // Botanically, a tomato is a fruit. | W
-tf Regenwormen zijn slecht voor de tuin. // Earthworms are bad for the garden. | N
-rb 🌻☀️ | Zonnebloem//Sunflower ; Paardenbloem//Dandelion ; Madeliefje//Daisy ; Goudsbloem//Marigold
-ph Venus_flytrap | Welke plant is dit? // Which plant is this? | Venusvliegenval//Venus flytrap ; Zonnedauw//Sundew ; Bekerplant//Pitcher plant ; Aloë vera//Aloe vera
-wb Ik ben tuingereedschap // I am a garden tool ;; Ik heb één wiel // I have one wheel ;; Je vervoert aarde of stenen met mij // You move soil or stones with me | Kruiwagen//Wheelbarrow ; Schop//Spade ; Hark//Rake ; Grasmaaier//Lawnmower
-
-@choice fotografie
-mc Wat regelt de ISO-waarde van een camera? // What does a camera's ISO setting control? | Lichtgevoeligheid//Light sensitivity ; Scherpstelling//Focus ; Zoom ; Witbalans//White balance
-mc Welke compositieregel verdeelt het beeld in negen vakken? // Which composition rule divides the frame into nine parts? | Regel van derden//Rule of thirds ; Gulden snede//Golden ratio ; Leidende lijnen//Leading lines ; Symmetrie//Symmetry
-tf Een hoger diafragmagetal (bv. f/16) betekent een kleinere lensopening. // A higher f-number (e.g. f/16) means a smaller aperture. | W
-tf De eerste foto ooit werd in de 20e eeuw gemaakt. // The first photograph ever was taken in the 20th century. | N
-rb 🤳📸 | Selfie ; Panorama ; Portret//Portrait ; Timelapse
-ph Instant_camera | Wat voor camera is dit? // What kind of camera is this? | Instantcamera//Instant camera ; Spiegelreflex//DSLR ; Actiecamera//Action camera ; Webcam
-wb Ik ben een camera-instelling // I am a camera setting ;; Ik bepaal hoe lang de sluiter open blijft // I decide how long the shutter stays open ;; Ik word geschreven als bv. 1/250 // I am written as e.g. 1/250 | Sluitertijd//Shutter speed ; Diafragma//Aperture ; ISO ; Witbalans//White balance
-
-@cat films
-mc Wie regisseerde Titanic (1997)? // Who directed Titanic (1997)? | James Cameron ; Steven Spielberg ; Christopher Nolan ; Ridley Scott
-mc Hoe heet de tovenaarsschool in Harry Potter? // What is the wizarding school in Harry Potter called? | Zweinstein//Hogwarts ; Beauxbatons ; Durmstrang ; Klammfels//Ilvermorny
-mc In welke serie werken de personages bij Dunder Mifflin? // In which series do the characters work at Dunder Mifflin? | The Office ; Parks and Recreation ; Friends ; Brooklyn Nine-Nine
-tf Friends speelt zich af in Los Angeles. // Friends is set in Los Angeles. | N
-tf De eerste Star Wars-film kwam uit in 1977. // The first Star Wars film was released in 1977. | W
-tf Shrek is een oger. // Shrek is an ogre. | W
-rb 🦁👑 | De Leeuwenkoning//The Lion King ; Madagascar ; Jungle Book ; Tarzan
-rb 🚢🧊💔 | Titanic ; Pirates of the Caribbean ; Jaws ; Poseidon
-rb 🧙💍🌋 | The Lord of the Rings ; Harry Potter ; The Hobbit ; Narnia
-ph Hollywood_Sign | Waar staat dit beroemde teken? // Where is this famous sign? | Los Angeles ; New York ; Las Vegas ; Miami
-ph Hobbiton_Movie_Set | Uit welke filmreeks komt deze filmset? // Which film series is this set from? | The Lord of the Rings ; Harry Potter ; Narnia ; Game of Thrones
-gs In welk jaar kwam de eerste Harry Potter-film uit? // In which year was the first Harry Potter film released? | 2001 | jaar//year
-gs Hoeveel seizoenen telt Friends? // How many seasons does Friends have? | 10 | seizoenen//seasons
-wb Ik ben een tekenfilmfiguur // I am a cartoon character ;; Ik woon in een ananas onder de zee // I live in a pineapple under the sea ;; Mijn beste vriend is Patrick // My best friend is Patrick | SpongeBob ; Nemo ; Octo//Squidward ; Bart Simpson
-wb Ik ben een filmheld // I am a film hero ;; Ik ben archeoloog // I am an archaeologist ;; Ik draag een hoed en een zweep // I wear a hat and carry a whip | Indiana Jones ; James Bond ; Lara Croft ; Han Solo
-
-@cat muziek
-mc Uit welk land komt ABBA? // Which country is ABBA from? | Zweden//Sweden ; Noorwegen//Norway ; Denemarken//Denmark ; Finland
-mc Hoeveel snaren heeft een standaardgitaar? // How many strings does a standard guitar have? | 6 ; 4 ; 5 ; 7
-mc Wie wordt de 'King of Pop' genoemd? // Who is called the 'King of Pop'? | Michael Jackson ; Elvis Presley ; Prince ; Justin Timberlake
-tf Beethoven werd op latere leeftijd doof. // Beethoven became deaf later in life. | W
-tf The Beatles kwamen uit Manchester. // The Beatles came from Manchester. | N
-tf Stromae is een Belgische artiest. // Stromae is a Belgian artist. | W
-rb 🌧️💜 | Purple Rain ; November Rain ; Purple Haze ; Singing in the Rain
-rb 👑🎤🕺 | King of Pop ; Queen ; Prince ; Rock 'n' Roll
-ph Tomorrowland_(festival) | Welk Belgisch festival is dit? // Which Belgian festival is this? | Tomorrowland ; Rock Werchter ; Pukkelpop ; Graspop
-ph Theremin | Welk instrument is dit? // Which instrument is this? | Theremin ; Synthesizer ; Harp ; Xylofoon//Xylophone
-gs In welk jaar overleed Elvis Presley? // In which year did Elvis Presley die? | 1977 | jaar//year
-wb Ik ben een band // I am a band ;; Mijn vier leden kwamen uit Liverpool // My four members came from Liverpool ;; Ik zong over een gele duikboot // I sang about a yellow submarine | The Beatles ; The Rolling Stones ; Queen ; The Who
-
-@cat dieren
-mc Wat is het grootste dier ter wereld? // What is the largest animal in the world? | Blauwe vinvis//Blue whale ; Afrikaanse olifant//African elephant ; Walvishaai//Whale shark ; Potvis//Sperm whale
-mc Hoeveel poten heeft een spin? // How many legs does a spider have? | 8 ; 6 ; 10 ; 12
-mc Wat is het snelste landdier? // What is the fastest land animal? | Jachtluipaard//Cheetah ; Leeuw//Lion ; Antilope//Antelope ; Paard//Horse
-tf Pinguïns leven in het wild op de Noordpool. // Penguins live in the wild at the North Pole. | N
-tf Een octopus heeft drie harten. // An octopus has three hearts. | W
-tf Een koe heeft één maag met vier compartimenten. // A cow has one stomach with four compartments. | W
-rb 🐻‍❄️🧊 | IJsbeer//Polar bear ; Pinguïn//Penguin ; Zeehond//Seal ; Walrus
-rb 🐝🏠 | Bijenkorf//Beehive ; Mierenhoop//Anthill ; Vogelnest//Bird's nest ; Spinnenweb//Spider web
-ph Okapi | Welk dier is dit? // Which animal is this? | Okapi ; Zebra ; Giraf//Giraffe ; Tapir
-ph Axolotl | Welk dier is dit? // Which animal is this? | Axolotl ; Salamander ; Gekko//Gecko ; Kikkervisje//Tadpole
-gs Hoeveel tanden heeft een volwassen hond? // How many teeth does an adult dog have? | 42 | tanden//teeth
-wb Ik ben een dier // I am an animal ;; Ik heb een heel lange nek // I have a very long neck ;; Ik ben het hoogste dier ter wereld // I am the tallest animal in the world | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
-
-@cat eten
-mc Uit welk land komt sushi? // Which country does sushi come from? | Japan ; China ; Korea ; Thailand
-mc Wat is het hoofdingrediënt van hummus? // What is the main ingredient of hummus? | Kikkererwten//Chickpeas ; Linzen//Lentils ; Witte bonen//White beans ; Erwten//Peas
-mc Welke kaas staat bekend om zijn gaten? // Which cheese is known for its holes? | Emmentaler//Emmental ; Brie ; Gouda ; Mozzarella
+@choice belgisch
 tf Belgische frieten worden traditioneel twee keer gebakken. // Belgian fries are traditionally fried twice. | W
+mc Wat is Gentse waterzooi? // What is Ghent waterzooi? | Een stoofpot/soep//A stew/soup ; Een dessert//A dessert ; Een bier//A beer ; Een kaas//A cheese
+tf Luikse wafels zijn rechthoekig. // Liège waffles are rectangular. | N
+
+@choice cocktails
 tf Piña colada bevat ananas en kokos. // A piña colada contains pineapple and coconut. | W
-tf Witte chocolade bevat cacaopoeder. // White chocolate contains cocoa powder. | N
 rb 🥥🍍🍹 | Piña colada ; Mojito ; Margarita ; Daiquiri
-rb 🐟🍟 | Fish and chips ; Sushi ; Paella ; Bouillabaisse
-ph Paella | Welk gerecht is dit? // Which dish is this? | Paella ; Risotto ; Nasi goreng ; Jambalaya
-ph Croissant | Hoe heet dit gebak? // What is this pastry called? | Croissant ; Brioche ; Pain au chocolat ; Kaneelbroodje//Cinnamon roll
-gs Hoeveel kilocalorieën levert één gram vet? // How many kilocalories does one gram of fat provide? | 9 | kcal
-wb Ik ben een gerecht // I am a dish ;; Ik kom uit Italië // I come from Italy ;; Ik ben plat deeg met tomatensaus en kaas // I am flat dough with tomato sauce and cheese | Pizza ; Lasagne ; Calzone ; Focaccia
+mc Welke sterke drank zit in een mojito? // Which spirit is in a mojito? | Rum ; Wodka//Vodka ; Gin ; Tequila
+tf Een margarita wordt gemaakt met tequila. // A margarita is made with tequila. | W
 
 @cat geschiedenis
 mc In welk jaar viel de Berlijnse Muur? // In which year did the Berlin Wall fall? | 1989 ; 1991 ; 1985 ; 1979
@@ -263,41 +291,147 @@ mc Wie zette als eerste mens voet op de maan? // Who was the first person to wal
 mc Welk schip zonk in 1912 op zijn eerste reis? // Which ship sank on its maiden voyage in 1912? | Titanic ; Lusitania ; Britannic ; Queen Mary
 tf De Chinese Muur is met het blote oog vanuit de ruimte te zien. // The Great Wall of China is visible from space with the naked eye. | N
 tf Cleopatra leefde dichter bij de maanlanding dan bij de bouw van de Grote Piramide. // Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. | W
-tf De Romeinen spraken Latijn. // The Romans spoke Latin. | W
 rb 🐴🪵🏛️ | Paard van Troje//Trojan Horse ; Olympische Spelen//Olympic Games ; Colosseum ; Akropolis//Acropolis
 rb 🧱🇩🇪 | Berlijnse Muur//Berlin Wall ; Chinese Muur//Great Wall ; Muur van Hadrianus//Hadrian's Wall ; Klaagmuur//Western Wall
 ph Stonehenge | Welk monument is dit? // Which monument is this? | Stonehenge ; Carnac ; Newgrange ; Avebury
-ph Great_Pyramid_of_Giza | In welk land staat dit? // In which country is this? | Egypte//Egypt ; Mexico ; Soedan//Sudan ; Irak//Iraq
-gs In welk jaar eindigde de Tweede Wereldoorlog? // In which year did World War II end? | 1945 | jaar//year
 gs In welk jaar bereikte Columbus Amerika? // In which year did Columbus reach America? | 1492 | jaar//year
+
+@choice romeinen
+tf De Romeinen spraken Latijn. // The Romans spoke Latin. | W
+mc Wie was de eerste Romeinse keizer? // Who was the first Roman emperor? | Augustus ; Julius Caesar ; Nero ; Caligula
+
+@choice egypte
+ph Great_Pyramid_of_Giza | In welk land staat dit? // In which country is this? | Egypte//Egypt ; Mexico ; Soedan//Sudan ; Irak//Iraq
 wb Ik ben een historisch figuur // I am a historical figure ;; Ik was koningin van Egypte // I was queen of Egypt ;; Ik had een relatie met Julius Caesar en Marcus Antonius // I had relationships with Julius Caesar and Mark Antony | Cleopatra ; Nefertiti ; Hatsjepsoet//Hatshepsut ; Elizabeth I
+mc Hoe noemde men de koningen van het oude Egypte? // What were the kings of ancient Egypt called? | Farao's//Pharaohs ; Keizers//Emperors ; Sultans ; Tsaren//Tsars
+
+@choice wereldoorlogen
+gs In welk jaar eindigde de Tweede Wereldoorlog? // In which year did World War II end? | 1945 | jaar//year
+mc In welk jaar begon de Eerste Wereldoorlog? // In which year did World War I begin? | 1914 ; 1912 ; 1918 ; 1939
+tf De Slag om de IJzer vond plaats tijdens de Eerste Wereldoorlog. // The Battle of the Yser took place during World War I. | W
 
 @cat wetenschap
-mc Welke planeet staat het dichtst bij de zon? // Which planet is closest to the Sun? | Mercurius//Mercury ; Venus ; Mars ; Aarde//Earth
 mc Wat is het chemisch symbool van goud? // What is the chemical symbol for gold? | Au ; Ag ; Go ; Gd
 mc Hoeveel botten heeft een volwassen mens? // How many bones does an adult human have? | 206 ; 186 ; 226 ; 306
 tf Geluid gaat sneller dan licht. // Sound travels faster than light. | N
-tf Venus is de heetste planeet van ons zonnestelsel. // Venus is the hottest planet in our solar system. | W
 tf Een bliksemschicht is heter dan het oppervlak van de zon. // A lightning bolt is hotter than the surface of the Sun. | W
 rb 🍎⬇️🧠 | Zwaartekracht//Gravity ; Magnetisme//Magnetism ; Evolutie//Evolution ; Fotosynthese//Photosynthesis
 rb ☀️🔋 | Zonne-energie//Solar power ; Windenergie//Wind power ; Kernenergie//Nuclear power ; Waterkracht//Hydropower
-ph Saturn | Welke planeet is dit? // Which planet is this? | Saturnus//Saturn ; Jupiter ; Uranus ; Neptunus//Neptune
-ph International_Space_Station | Wat zie je hier? // What is this? | ISS (ruimtestation)//ISS (space station) ; Hubble-telescoop//Hubble telescope ; Spaceshuttle//Space Shuttle ; Satelliet van GPS//GPS satellite
-gs Hoeveel planeten telt ons zonnestelsel? // How many planets are in our solar system? | 8 | planeten//planets
 gs Hoeveel graden Celsius is het absolute nulpunt (afgerond)? // What is absolute zero in degrees Celsius (rounded)? | -273 | °C
 wb Ik ben een wetenschapper // I am a scientist ;; Ik bedacht de relativiteitstheorie // I came up with the theory of relativity ;; E = mc² is mijn bekendste formule // E = mc² is my most famous formula | Albert Einstein ; Isaac Newton ; Stephen Hawking ; Niels Bohr
+mc Welk gas geven planten af bij fotosynthese? // Which gas do plants release during photosynthesis? | Zuurstof//Oxygen ; Koolstofdioxide//Carbon dioxide ; Stikstof//Nitrogen ; Waterstof//Hydrogen
+tf Op een hoge berg kookt water bij een lagere temperatuur dan aan zee. // On a high mountain, water boils at a lower temperature than at sea level. | W
+ph DNA | Wat zie je hier? // What is shown here? | DNA ; Eiwit//Protein ; Virus ; Kristal//Crystal
+ph Microscope | Welk instrument is dit? // Which instrument is this? | Microscoop//Microscope ; Telescoop//Telescope ; Periscoop//Periscope ; Stethoscoop//Stethoscope
+
+@choice lichaam
+mc Wat is het grootste orgaan van het menselijk lichaam? // What is the largest organ of the human body? | Huid//Skin ; Lever//Liver ; Longen//Lungs ; Hersenen//Brain
+tf Een volwassene heeft, met verstandskiezen erbij, 32 tanden. // An adult has 32 teeth, including wisdom teeth. | W
+gs Hoeveel liter bloed heeft een volwassene ongeveer? // About how many litres of blood does an adult have? | 5 | liter//litres
+
+@choice uitvindingen
+mc Wie kreeg in 1876 het patent op de telefoon? // Who received the patent for the telephone in 1876? | Alexander Graham Bell ; Thomas Edison ; Nikola Tesla ; Guglielmo Marconi
+tf De boekdrukkunst met losse letters werd in Europa ontwikkeld door Gutenberg. // Printing with movable type was developed in Europe by Gutenberg. | W
+gs In welk jaar stelde Tim Berners-Lee het World Wide Web voor? // In which year did Tim Berners-Lee propose the World Wide Web? | 1989 | jaar//year
+
+@choice scheikunde
+mc Wat is de chemische formule van water? // What is the chemical formula of water? | H₂O ; CO₂ ; O₂ ; H₂O₂
+mc Welk element heeft het symbool O? // Which element has the symbol O? | Zuurstof//Oxygen ; Osmium ; Goud//Gold ; Zilver//Silver
+tf Diamant bestaat uit koolstof. // Diamond is made of carbon. | W
+
+@cat ruimte
+mc Welke planeet staat het dichtst bij de zon? // Which planet is closest to the Sun? | Mercurius//Mercury ; Venus ; Mars ; Aarde//Earth
+tf Venus is de heetste planeet van ons zonnestelsel. // Venus is the hottest planet in our solar system. | W
+ph International_Space_Station | Wat zie je hier? // What is this? | ISS (ruimtestation)//ISS (space station) ; Hubble-telescoop//Hubble telescope ; Spaceshuttle//Space Shuttle ; Satelliet van GPS//GPS satellite
+mc Welke planeet staat bekend als de rode planeet? // Which planet is known as the red planet? | Mars ; Jupiter ; Venus ; Saturnus//Saturn
+mc Hoe heet ons sterrenstelsel? // What is our galaxy called? | Melkweg//Milky Way ; Andromeda ; Orion ; Sombrero
+tf De zon is een ster. // The Sun is a star. | W
+tf Op de maan waait er geen wind. // There is no wind on the Moon. | W
+rb 🕳️⚫ | Zwart gat//Black hole ; Wormgat//Wormhole ; Krater//Crater ; Nevel//Nebula
+rb 🌕🚶 | Maanwandeling//Moonwalk ; Ruimtewandeling//Spacewalk ; Maansverduistering//Lunar eclipse ; Volle maan//Full moon
+ph Hubble_Space_Telescope | Welke telescoop is dit? // Which telescope is this? | Hubble ; James Webb ; Kepler ; Spitzer
+gs Hoeveel minuten doet zonlicht er ongeveer over om de aarde te bereiken? // About how many minutes does sunlight take to reach Earth? | 8 | minuten//minutes
+wb Ik ben een planeet // I am a planet ;; Ik ben de grootste van ons zonnestelsel // I am the largest in our solar system ;; Ik heb een grote rode vlek // I have a great red spot | Jupiter ; Saturnus//Saturn ; Neptunus//Neptune ; Uranus
+wb Ik ben een ruimtevaarder // I am a space traveller ;; Ik kwam uit de Sovjet-Unie // I came from the Soviet Union ;; Ik was in 1961 de eerste mens in de ruimte // In 1961 I was the first human in space | Joeri Gagarin//Yuri Gagarin ; Neil Armstrong ; Valentina Teresjkova//Valentina Tereshkova ; Buzz Aldrin
+
+@choice planeten
+ph Saturn | Welke planeet is dit? // Which planet is this? | Saturnus//Saturn ; Jupiter ; Uranus ; Neptunus//Neptune
+gs Hoeveel planeten telt ons zonnestelsel? // How many planets are in our solar system? | 8 | planeten//planets
+mc Welke planeet draait als het ware 'op zijn kant' rond de zon? // Which planet rotates 'on its side' around the Sun? | Uranus ; Neptunus//Neptune ; Mars ; Mercurius//Mercury
+tf Pluto wordt sinds 2006 niet meer als planeet beschouwd. // Since 2006, Pluto is no longer considered a planet. | W
+gs Hoeveel aardse dagen duurt een jaar op Mars ongeveer? // About how many Earth days is a year on Mars? | 687 | dagen//days
+
+@choice maan
+mc In welk jaar landden de eerste mensen op de maan? // In which year did the first humans land on the Moon? | 1969 ; 1959 ; 1972 ; 1965
+tf Vanaf de aarde zien we altijd dezelfde kant van de maan. // From Earth we always see the same side of the Moon. | W
+gs Hoeveel mensen hebben ooit op de maan gelopen? // How many people have ever walked on the Moon? | 12 | mensen//people
+
+@choice sterren
+mc Wat is de ster die het dichtst bij de aarde staat? // Which star is closest to Earth? | De zon//The Sun ; Proxima Centauri ; Sirius ; Poolster//North Star
+mc Welk sterrenbeeld heeft een 'gordel' van drie sterren op een rij? // Which constellation has a 'belt' of three stars in a row? | Orion ; Grote Beer//Great Bear ; Cassiopeia ; Leeuw//Leo
+tf De Poolster is de helderste ster aan de nachthemel. // The North Star is the brightest star in the night sky. | N
 
 @cat games
-mc Hoe heet de broer van Mario? // What is the name of Mario's brother? | Luigi ; Wario ; Toad ; Yoshi
-mc Uit welk land komt Nintendo? // Which country is Nintendo from? | Japan ; Verenigde Staten//United States ; Zuid-Korea//South Korea ; China
-mc Welke Pokémon is nummer 1 in de Pokédex? // Which Pokémon is number 1 in the Pokédex? | Bulbasaur ; Pikachu ; Charmander ; Mew
 tf Pac-Man werd oorspronkelijk in de Verenigde Staten ontwikkeld. // Pac-Man was originally developed in the United States. | N
 tf In Tetris bestaat elk blok uit vier vakjes. // In Tetris every piece is made of four squares. | W
-tf Minecraft is het best verkochte videospel ooit. // Minecraft is the best-selling video game of all time. | W
-rb 🍄⭐🔧 | Super Mario ; Zelda ; Donkey Kong ; Kirby
 rb 🦔💨 | Sonic ; Crash Bandicoot ; Spyro ; Rayman
-rb 🧱⛏️ | Minecraft ; Roblox ; Fortnite ; Terraria
-ph Game_Boy | Welke spelcomputer is dit? // Which games console is this? | Game Boy ; Game Gear ; PlayStation Portable ; Nintendo DS
-ph Nintendo_Entertainment_System | Welke spelcomputer is dit? // Which games console is this? | NES ; Sega Mega Drive ; Atari 2600 ; Super Nintendo
 gs In welk jaar kwam het spel Pong uit? // In which year was the game Pong released? | 1972 | jaar//year
 wb Ik ben een gamepersonage // I am a video game character ;; Ik ben geel en rond // I am yellow and round ;; Ik eet bolletjes en vlucht voor spookjes // I eat dots and run from ghosts | Pac-Man ; Kirby ; Pikachu ; Q*bert
+
+@choice bordspellen
+mc Hoeveel vakjes heeft een schaakbord? // How many squares does a chessboard have? | 64 ; 81 ; 100 ; 49
+tf Een standaard sudoku heeft 81 vakjes. // A standard sudoku has 81 cells. | W
+rb ♟️👑❌ | Schaakmat//Checkmate ; Rokade//Castling ; Pat//Stalemate ; Remise//Draw
+ph Rubik's_Cube | Hoe heet deze puzzel? // What is this puzzle called? | Rubiks kubus//Rubik's Cube ; Tangram ; Pyraminx ; Sudoku
+gs Met hoeveel stukken begint elke speler bij schaken? // How many pieces does each player start with in chess? | 16 | stukken//pieces
+
+@choice nintendo
+mc Hoe heet de broer van Mario? // What is the name of Mario's brother? | Luigi ; Wario ; Toad ; Yoshi
+mc Uit welk land komt Nintendo? // Which country is Nintendo from? | Japan ; Verenigde Staten//United States ; Zuid-Korea//South Korea ; China
+rb 🍄⭐🔧 | Super Mario ; Zelda ; Donkey Kong ; Kirby
+ph Game_Boy | Welke spelcomputer is dit? // Which games console is this? | Game Boy ; Game Gear ; PlayStation Portable ; Nintendo DS
+ph Nintendo_Entertainment_System | Welke spelcomputer is dit? // Which games console is this? | NES ; Sega Mega Drive ; Atari 2600 ; Super Nintendo
+
+@choice pokemon
+mc Welke Pokémon is nummer 1 in de Pokédex? // Which Pokémon is number 1 in the Pokédex? | Bulbasaur ; Pikachu ; Charmander ; Mew
+mc Welk type Pokémon is Pikachu? // What type of Pokémon is Pikachu? | Elektrisch//Electric ; Vuur//Fire ; Water ; Gras//Grass
+tf Charmander evolueert naar Charmeleon. // Charmander evolves into Charmeleon. | W
+
+@choice minecraft
+tf Minecraft is het best verkochte videospel ooit. // Minecraft is the best-selling video game of all time. | W
+rb 🧱⛏️ | Minecraft ; Roblox ; Fortnite ; Terraria
+mc Welk monster ontploft in Minecraft als het dichtbij komt? // Which mob explodes in Minecraft when it gets close? | Creeper ; Zombie ; Skelet//Skeleton ; Enderman
+
+@cat voertuigen
+mc Uit welk land komt het automerk Volvo? // Which country is the car brand Volvo from? | Zweden//Sweden ; Noorwegen//Norway ; Duitsland//Germany ; Finland
+mc Welke auto werd als eerste massaal aan de lopende band gebouwd? // Which car was the first to be mass-produced on an assembly line? | Ford Model T ; Volkswagen Kever//Volkswagen Beetle ; Fiat 500 ; Mini
+tf De Concorde vloog sneller dan het geluid. // Concorde flew faster than the speed of sound. | W
+tf Elektrische auto's bestonden al in de 19e eeuw. // Electric cars already existed in the 19th century. | W
+rb 🚗⚡ | Elektrische auto//Electric car ; Hybride auto//Hybrid car ; Raceauto//Race car ; Taxi
+rb 🚂💨 | Stoomtrein//Steam train ; Hogesnelheidstrein//High-speed train ; Metro//Subway ; Tram
+ph Concorde | Welk vliegtuig is dit? // Which aircraft is this? | Concorde ; Boeing 747 ; Airbus A380 ; Spaceshuttle//Space Shuttle
+ph Volkswagen_Beetle | Welke auto is dit? // Which car is this? | Volkswagen Kever//Volkswagen Beetle ; Fiat 500 ; Mini ; Citroën 2CV
+gs Hoeveel km/u haalde de Concorde ongeveer als topsnelheid? // About what top speed in km/h did Concorde reach? | 2180 | km/u//km/h
+gs In welk jaar maakten de gebroeders Wright hun eerste gemotoriseerde vlucht? // In which year did the Wright brothers make their first powered flight? | 1903 | jaar//year
+wb Ik ben een vervoermiddel // I am a means of transport ;; Ik heb twee wielen en geen motor // I have two wheels and no engine ;; Je trapt op mijn pedalen // You push my pedals | Fiets//Bicycle ; Step//Kick scooter ; Bromfiets//Moped ; Eenwieler//Unicycle
+wb Ik ben een vliegtuig // I am an aircraft ;; Ik heb vier motoren en een bult vooraan // I have four engines and a hump at the front ;; Mijn bijnaam is 'Jumbo Jet' // My nickname is 'Jumbo Jet' | Boeing 747 ; Airbus A380 ; Concorde ; Boeing 737
+
+@choice autos
+mc Uit welk land komt het automerk Škoda? // Which country is the car brand Škoda from? | Tsjechië//Czech Republic ; Slowakije//Slovakia ; Polen//Poland ; Duitsland//Germany
+tf Het automerk Tesla is genoemd naar uitvinder Nikola Tesla. // The car brand Tesla is named after inventor Nikola Tesla. | W
+gs In welk jaar kwam de Ford Model T op de markt? // In which year was the Ford Model T launched? | 1908 | jaar//year
+
+@choice vliegtuigen
+mc Wat is het grootste passagiersvliegtuig dat ooit in serie gebouwd werd? // What is the largest passenger aircraft ever built in series? | Airbus A380 ; Boeing 747 ; Boeing 777 ; Airbus A350
+tf De 'zwarte doos' van een vliegtuig is eigenlijk oranje. // An aircraft's 'black box' is actually orange. | W
+ph Airbus_A380 | Welk vliegtuig is dit? // Which aircraft is this? | Airbus A380 ; Boeing 747 ; Boeing 787 ; Airbus A320
+
+@choice treinen
+mc Uit welk land komt de bekende Shinkansen-hogesnelheidstrein? // Which country is the famous Shinkansen high-speed train from? | Japan ; China ; Frankrijk//France ; Duitsland//Germany
+tf De eerste spoorlijn op het Europese vasteland reed tussen Brussel en Mechelen. // The first railway line on mainland Europe ran between Brussels and Mechelen. | W
+gs In welk jaar reed de eerste trein in België? // In which year did the first train run in Belgium? | 1835 | jaar//year
+
+@choice boten
+mc Hoe heet de linkerkant van een schip (naar voren kijkend)? // What is the left side of a ship called (facing forward)? | Bakboord//Port ; Stuurboord//Starboard ; Boeg//Bow ; Achtersteven//Stern
+tf Een catamaran heeft twee rompen. // A catamaran has two hulls. | W
+ph Catamaran | Wat voor boot is dit? // What kind of boat is this? | Catamaran ; Kano//Canoe ; Sleepboot//Tugboat ; Gondel//Gondola
