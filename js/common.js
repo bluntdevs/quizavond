@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.1.3';
+const APP_VERSION = '0.2.0';
 
 const I18N = {
   nl: {
@@ -90,6 +90,31 @@ const I18N = {
     nameTaken: 'Die naam is al gekozen.',
     yourAnswer: 'Jouw antwoord',
     thanks: 'Bedankt om mee te spelen! 🥂',
+    rulesTitle: 'Spelregels',
+    rules1: 'De quiz heeft 5 rondes: algemene kennis, fun facts, raadsels, foto’s en een gokronde.',
+    rules2: 'De vraag staat alleen op dit scherm. Op je gsm kies je enkel je antwoord.',
+    rules3: 'Juist antwoord = 1 punt. Het snelste juiste antwoord krijgt 1 punt extra.',
+    rules4: 'Bij schatvragen krijgt wie het dichtst zit het punt (+1 voor de snelste).',
+    rules5: 'Tijdens een ronde zie je niet of je juist was. Na elke ronde overlopen we de antwoorden.',
+    rules6: 'Je jokervraag: één vraag over het onderwerp dat jij koos, gegarandeerd.',
+    rules7: 'Na de tussenstand bevestig je op je gsm dat je klaar bent voor de volgende ronde.',
+    readyCount: '{a}/{b} klaar',
+    goAnyway: 'Toch verder gaan',
+    nextQIn: 'Volgende vraag over',
+    roundStartsIn: 'Start over',
+    review: 'Antwoorden ronde {n}',
+    joker: 'Jokervraag',
+    jokerOf: 'jokervraag van {name}',
+    imReady: 'Ik ben klaar ✓',
+    readyNext: 'Klaar voor ronde {n} ✓',
+    waitOthers: 'Wachten op de anderen…',
+    readRules: 'Lees de spelregels op het grote scherm.',
+    reviewing: 'De antwoorden worden overlopen op het scherm.',
+    chooseJoker: 'Kies je jokervraag',
+    jokerExplain: 'Kies één van je onderwerpen en wat je daarin wilt. Je krijgt er gegarandeerd 1 vraag over.',
+    noJoker: 'Geen joker',
+    back: 'Terug',
+    nextStep: 'Volgende',
   },
   en: {
     title: 'Quiz Night',
@@ -176,6 +201,31 @@ const I18N = {
     nameTaken: 'That name is already taken.',
     yourAnswer: 'Your answer',
     thanks: 'Thanks for playing! 🥂',
+    rulesTitle: 'Rules',
+    rules1: 'The quiz has 5 rounds: general knowledge, fun facts, riddles, photos and a guessing round.',
+    rules2: 'The question is only shown on this screen. On your phone you only pick your answer.',
+    rules3: 'Correct answer = 1 point. The fastest correct answer gets 1 extra point.',
+    rules4: 'For estimation questions, the closest guess gets the point (+1 for the fastest).',
+    rules5: 'During a round you won’t see whether you were right. After each round we go over the answers.',
+    rules6: 'Your joker question: one question about the topic you chose, guaranteed.',
+    rules7: 'After the standings, confirm on your phone that you are ready for the next round.',
+    readyCount: '{a}/{b} ready',
+    goAnyway: 'Continue anyway',
+    nextQIn: 'Next question in',
+    roundStartsIn: 'Starts in',
+    review: 'Answers round {n}',
+    joker: 'Joker question',
+    jokerOf: '{name}’s joker question',
+    imReady: 'I’m ready ✓',
+    readyNext: 'Ready for round {n} ✓',
+    waitOthers: 'Waiting for the others…',
+    readRules: 'Read the rules on the big screen.',
+    reviewing: 'The answers are being reviewed on the screen.',
+    chooseJoker: 'Choose your joker question',
+    jokerExplain: 'Pick one of your topics and what you want in it. You are guaranteed 1 question about it.',
+    noJoker: 'No joker',
+    back: 'Back',
+    nextStep: 'Next',
   },
 };
 
@@ -200,6 +250,8 @@ const OPT_STYLE = [
 
 const MAX_PLAYERS = 16;
 const MIN_PLAYERS = 1; // TODO: terug naar 2 na het testen
+const COUNTDOWN_MS = 5000;
+const REVIEW_MS = 8000;
 const TOPIC_COUNT = 5;
 const MAX_CHOICES = 3;
 const ID_PREFIX = 'nyquiz-';
