@@ -1,0 +1,119 @@
+# Aardrijkskunde: rivieren, bergen, woestijnen, eilanden, oceanen
+@cat landen
+@choice rivieren
+mc Wat is de langste rivier van Zuid-Amerika? // What is the longest river in South America? | Amazone//Amazon ; Paraná ; Orinoco ; Magdalena
+mc Wat is de langste rivier van Noord-Amerika? // What is the longest river in North America? | Missouri ; Mississippi ; Yukon ; Colorado
+mc Wat is de langste rivier van Duitsland (op Duits grondgebied)? // What is the longest river within Germany? | Rijn//Rhine ; Elbe ; Donau//Danube ; Main
+mc Wat is de langste rivier van Italië? // What is the longest river in Italy? | Po ; Tiber ; Arno ; Adige
+mc Door hoeveel landen stroomt de Donau? // Through how many countries does the Danube flow? | 10 ; 4 ; 6 ; 14
+mc In welke zee mondt de Donau uit? // Into which sea does the Danube flow? | Zwarte Zee//Black Sea ; Adriatische Zee//Adriatic Sea ; Middellandse Zee//Mediterranean ; Kaspische Zee//Caspian Sea
+mc In welke zee mondt de Wolga uit? // Into which sea does the Volga flow? | Kaspische Zee//Caspian Sea ; Zwarte Zee//Black Sea ; Oostzee//Baltic Sea ; Witte Zee//White Sea
+mc Welke rivier stroomt door Antwerpen? // Which river flows through Antwerp? | Schelde//Scheldt ; Maas//Meuse ; Leie//Lys ; IJzer//Yser
+mc Welke rivier stroomt door Luik? // Which river flows through Liège? | Maas//Meuse ; Schelde//Scheldt ; Samber//Sambre ; Ourthe
+mc Welke rivier stroomt door Gent samen met de Schelde? // Which river joins the Scheldt in Ghent? | Leie//Lys ; Dender ; Demer ; Dijle
+mc Welke rivier stroomt door Boedapest? // Which river flows through Budapest? | Donau//Danube ; Wolga//Volga ; Elbe ; Oder
+mc Welke rivier stroomt door Lissabon? // Which river flows through Lisbon? | Taag//Tagus ; Douro ; Guadiana ; Ebro
+mc Welke rivier stroomt door Bangkok? // Which river flows through Bangkok? | Chao Phraya ; Mekong ; Irrawaddy ; Ping
+mc Welke rivier stroomt door Bagdad? // Which river flows through Baghdad? | Tigris ; Eufraat//Euphrates ; Jordaan//Jordan ; Nijl//Nile
+mc Welke rivier stroomt door Keulen? // Which river flows through Cologne? | Rijn//Rhine ; Main ; Moezel//Moselle ; Elbe
+mc Welke rivier vormt een groot deel van de grens tussen de VS en Mexico? // Which river forms much of the US–Mexico border? | Rio Grande ; Colorado ; Mississippi ; Pecos
+mc Welke rivier stroomt door de meeste landen ter wereld? // Which river flows through the most countries? | Donau//Danube ; Nijl//Nile ; Rijn//Rhine ; Niger
+mc Welke rivier voert het meeste water af ter wereld? // Which river carries the most water in the world? | Amazone//Amazon ; Nijl//Nile ; Congo ; Mississippi
+mc Welke rivier is de diepste ter wereld (tot ruim 200 m diep)? // Which river is the deepest in the world (over 200 m)? | Congo ; Amazone//Amazon ; Nijl//Nile ; Jangtsekiang//Yangtze
+mc Door welke zes landen stroomt de Mekong (o.a.)? Welk land hoort er NIET bij? // The Mekong flows through six countries. Which one is NOT one of them? | Maleisië//Malaysia ; Laos ; Cambodja//Cambodia ; Vietnam
+mc Wat is het grootste meer van Afrika? // What is the largest lake in Africa? | Victoriameer//Lake Victoria ; Tanganyikameer//Lake Tanganyika ; Malawimeer//Lake Malawi ; Tsjaadmeer//Lake Chad
+mc Wat is het grootste zoetwatermeer ter wereld qua oppervlakte? // What is the largest freshwater lake by area? | Lake Superior ; Baikalmeer//Lake Baikal ; Victoriameer//Lake Victoria ; Lake Michigan
+mc Welk meer ligt tussen Zwitserland en Frankrijk? // Which lake lies between Switzerland and France? | Meer van Genève//Lake Geneva ; Bodenmeer//Lake Constance ; Gardameer//Lake Garda ; Comomeer//Lake Como
+mc Aan welk meer grenzen Duitsland, Oostenrijk en Zwitserland? // Which lake borders Germany, Austria and Switzerland? | Bodenmeer//Lake Constance ; Meer van Genève//Lake Geneva ; Gardameer//Lake Garda ; Chiemsee
+mc Wat is het grootste meer van Italië? // What is the largest lake in Italy? | Gardameer//Lake Garda ; Comomeer//Lake Como ; Lago Maggiore ; Trasimeense Meer//Lake Trasimeno
+mc Welk hooggelegen meer ligt op de grens tussen Peru en Bolivia? // Which high-altitude lake lies on the Peru–Bolivia border? | Titicacameer//Lake Titicaca ; Poopómeer//Lake Poopó ; Atitlánmeer//Lake Atitlán ; Nicaraguameer//Lake Nicaragua
+mc Wat is de hoogste berg van Europa (inclusief de Kaukasus)? // What is the highest mountain in Europe (including the Caucasus)? | Elbroes//Elbrus ; Mont Blanc ; Matterhorn ; Etna
+mc Wat is de hoogste berg van de Alpen? // What is the highest mountain in the Alps? | Mont Blanc ; Matterhorn ; Eiger ; Großglockner
+mc Wat is de hoogste berg van Noord-Amerika? // What is the highest mountain in North America? | Denali ; Mount Logan ; Pico de Orizaba ; Mount Whitney
+mc Wat is de hoogste berg van Antarctica? // What is the highest mountain in Antarctica? | Mount Vinson ; Mount Erebus ; Mount Kirkpatrick ; Mount Kosciuszko
+mc Wat is de hoogste berg van het Australische vasteland? // What is the highest mountain on mainland Australia? | Mount Kosciuszko ; Uluru ; Mount Townsend ; Mount Bogong
+mc Wat is de hoogste berg van Japan? // What is the highest mountain in Japan? | Fuji ; Kita ; Aso ; Ontake
+mc Wat is de hoogste berg van Duitsland? // What is the highest mountain in Germany? | Zugspitze ; Watzmann ; Feldberg ; Brocken
+mc Wat is de hoogste berg van Griekenland? // What is the highest mountain in Greece? | Olympus ; Parnassus ; Athos ; Ida
+mc Wat is de hoogste berg van Turkije? // What is the highest mountain in Turkey? | Ararat ; Erciyes ; Uludağ ; Süphan
+mc Wat is de hoogste berg van Thailand? // What is the highest mountain in Thailand? | Doi Inthanon ; Doi Suthep ; Phu Kradueng ; Khao Luang
+mc Wat is de hoogste berg van het Verenigd Koninkrijk? // What is the highest mountain in the United Kingdom? | Ben Nevis ; Snowdon ; Scafell Pike ; Slieve Donard
+mc Wat is het hoogste punt van Nederland (incl. Caribisch deel)? // What is the highest point of the Netherlands (incl. Caribbean)? | Mount Scenery (Saba) ; Vaalserberg ; Brandaris ; Sint-Pietersberg
+mc Wat is het hoogste punt van het Europese deel van Nederland? // What is the highest point of European Netherlands? | Vaalserberg ; Signal de Botrange ; Kemmelberg ; Sint-Pietersberg
+mc Op welke berg in West-Vlaanderen werd tijdens WO I zwaar gevochten? // On which West Flemish hill was there heavy fighting in WWI? | Kemmelberg ; Rodeberg ; Kluisberg ; Koppenberg
+mc In welk gebergte ligt de Mount Everest? // In which mountain range is Mount Everest? | Himalaya ; Karakoram ; Andes ; Hindoekoesj//Hindu Kush
+mc Op de grens van welke twee landen ligt de Mount Everest? // On the border of which two countries is Mount Everest? | Nepal en China//Nepal and China ; Nepal en India//Nepal and India ; India en China//India and China ; Bhutan en China//Bhutan and China
+mc Wat is het langste gebergte ter wereld (boven water)? // What is the longest mountain range above water? | Andes ; Rocky Mountains ; Himalaya ; Oeral//Ural
+mc Welk gebergte scheidt Frankrijk van Spanje? // Which mountain range separates France from Spain? | Pyreneeën//Pyrenees ; Alpen//Alps ; Vogezen//Vosges ; Jura
+mc Welk gebergte loopt door het westen van de Verenigde Staten en Canada? // Which mountain range runs through western USA and Canada? | Rocky Mountains ; Appalachen//Appalachians ; Andes ; Sierra Madre
+mc Wat is de actiefste vulkaan van Europa? // What is the most active volcano in Europe? | Etna ; Vesuvius ; Stromboli ; Hekla
+mc Welke vulkaan bedolf Pompeji in het jaar 79? // Which volcano buried Pompeii in 79 AD? | Vesuvius ; Etna ; Stromboli ; Vulcano
+mc Wat is de hoogste waterval van Europa? // What is the highest waterfall in Europe? | Vinnufossen (Noorwegen)//Vinnufossen (Norway) ; Rijnwaterval//Rhine Falls ; Gullfoss ; Krimmler Wasserfälle//Krimml Falls
+mc Wat is de breedste waterval-reeks ter wereld, op de grens van Argentinië en Brazilië? // Which huge waterfall system lies on the Argentina–Brazil border? | Iguazú-watervallen//Iguazu Falls ; Victoriawatervallen//Victoria Falls ; Niagarawatervallen//Niagara Falls ; Angel Falls
+mc Tussen welke twee landen liggen de Victoriawatervallen? // Between which two countries are Victoria Falls? | Zambia en Zimbabwe//Zambia and Zimbabwe ; Kenia en Tanzania//Kenya and Tanzania ; Zuid-Afrika en Botswana//South Africa and Botswana ; Congo en Angola//Congo and Angola
+mc Tussen welke twee landen liggen de Niagarawatervallen? // Between which two countries are Niagara Falls? | Verenigde Staten en Canada//USA and Canada ; VS en Mexico//USA and Mexico ; Canada en Groenland//Canada and Greenland ; Argentinië en Brazilië//Argentina and Brazil
+@choice -
+mc Wat is de grootste woestijn ter wereld (incl. koude woestijnen)? // What is the largest desert in the world (incl. cold deserts)? | Antarctica ; Sahara ; Gobi ; Arabische woestijn//Arabian Desert
+mc Wat is de grootste hete woestijn ter wereld? // What is the largest hot desert in the world? | Sahara ; Kalahari ; Gobi ; Arabische woestijn//Arabian Desert
+mc Wat is de droogste woestijn ter wereld (niet-polair)? // What is the driest non-polar desert? | Atacama ; Sahara ; Namib ; Mojave
+mc In welk land ligt het grootste deel van de Atacamawoestijn? // In which country is most of the Atacama Desert? | Chili//Chile ; Peru ; Bolivia ; Argentinië//Argentina
+mc In welke twee landen ligt de Gobiwoestijn? // In which two countries is the Gobi Desert? | Mongolië en China//Mongolia and China ; China en India//China and India ; Kazachstan en Rusland//Kazakhstan and Russia ; Iran en Pakistan//Iran and Pakistan
+mc Welke Amerikaanse woestijn bevat Death Valley? // Which American desert contains Death Valley? | Mojave ; Sonora ; Chihuahua ; Great Basin
+mc Wat is het op één na grootste eiland ter wereld? // What is the second-largest island in the world? | Nieuw-Guinea//New Guinea ; Borneo ; Madagaskar//Madagascar ; Groenland//Greenland
+mc Wat is het grootste eiland van Europa? // What is the largest island in Europe? | Groot-Brittannië//Great Britain ; IJsland//Iceland ; Ierland//Ireland ; Sicilië//Sicily
+mc Bij welk land hoort het eiland Kreta? // To which country does Crete belong? | Griekenland//Greece ; Turkije//Turkey ; Italië//Italy ; Cyprus
+mc Bij welk land horen de Canarische Eilanden? // To which country do the Canary Islands belong? | Spanje//Spain ; Portugal ; Marokko//Morocco ; Frankrijk//France
+mc Bij welk land horen de Azoren? // To which country do the Azores belong? | Portugal ; Spanje//Spain ; Frankrijk//France ; Verenigd Koninkrijk//United Kingdom
+mc Bij welk land hoort Groenland? // To which country does Greenland belong? | Denemarken//Denmark ; Canada ; Noorwegen//Norway ; IJsland//Iceland
+mc Bij welk land horen de Galapagoseilanden? // To which country do the Galápagos Islands belong? | Ecuador ; Peru ; Chili//Chile ; Colombia
+mc Bij welk land hoort Bali? // To which country does Bali belong? | Indonesië//Indonesia ; Thailand ; Filipijnen//Philippines ; Maleisië//Malaysia
+mc Wat is het grootste eiland van Thailand? // What is the largest island of Thailand? | Phuket ; Koh Samui ; Koh Chang ; Koh Lanta
+mc Uit hoeveel grote eilanden bestaat Japan (de vier hoofdeilanden)? // How many main islands does Japan have? | 4 ; 2 ; 6 ; 9
+mc Welk land bestaat uit meer dan 17.000 eilanden? // Which country consists of more than 17,000 islands? | Indonesië//Indonesia ; Filipijnen//Philippines ; Japan ; Griekenland//Greece
+mc Wat is de grootste oceaan? // What is the largest ocean? | Grote Oceaan//Pacific Ocean ; Atlantische Oceaan//Atlantic Ocean ; Indische Oceaan//Indian Ocean ; Zuidelijke Oceaan//Southern Ocean
+mc Wat is het diepste punt van de oceanen? // What is the deepest point in the oceans? | Challengerdiepte (Marianentrog)//Challenger Deep (Mariana Trench) ; Puerto Ricotrog//Puerto Rico Trench ; Tongatrog//Tonga Trench ; Javatrog//Java Trench
+mc Welke oceaan ligt tussen Afrika en Australië? // Which ocean lies between Africa and Australia? | Indische Oceaan//Indian Ocean ; Grote Oceaan//Pacific Ocean ; Atlantische Oceaan//Atlantic Ocean ; Zuidelijke Oceaan//Southern Ocean
+mc Welke zee is zo zout dat je erin blijft drijven? // Which sea is so salty you float in it? | Dode Zee//Dead Sea ; Rode Zee//Red Sea ; Zwarte Zee//Black Sea ; Kaspische Zee//Caspian Sea
+mc Wat is het laagste punt op het land ter wereld? // What is the lowest point on land in the world? | Oever van de Dode Zee//Shore of the Dead Sea ; Death Valley ; Kaspische laagte//Caspian Depression ; Danakil
+mc Welke zeestraat loopt door Istanboel? // Which strait runs through Istanbul? | Bosporus//Bosphorus ; Dardanellen//Dardanelles ; Straat van Hormuz//Strait of Hormuz ; Straat van Gibraltar//Strait of Gibraltar
+mc Welk kanaal verbindt de Middellandse Zee met de Rode Zee? // Which canal connects the Mediterranean with the Red Sea? | Suezkanaal//Suez Canal ; Panamakanaal//Panama Canal ; Kielkanaal//Kiel Canal ; Korinthekanaal//Corinth Canal
+mc Welk kanaal verbindt de Atlantische Oceaan met de Grote Oceaan? // Which canal connects the Atlantic and Pacific Oceans? | Panamakanaal//Panama Canal ; Suezkanaal//Suez Canal ; Kielkanaal//Kiel Canal ; Erie-kanaal//Erie Canal
+mc Welk continent heeft geen vaste bewoners? // Which continent has no permanent residents? | Antarctica ; Australië//Australia ; Arctis//Arctic ; Groenland//Greenland
+mc Wat is het grootste land van Zuid-Amerika? // What is the largest country in South America? | Brazilië//Brazil ; Argentinië//Argentina ; Peru ; Colombia
+mc Welk land grenst aan de meeste andere landen? // Which country borders the most other countries? | China (en Rusland, beide 14)//China (and Russia, both 14) ; Brazilië//Brazil ; Duitsland//Germany ; India
+mc Welke landen grenzen aan België? // Which countries border Belgium? | Nederland, Duitsland, Luxemburg en Frankrijk//Netherlands, Germany, Luxembourg and France ; Nederland, Duitsland en Frankrijk//Netherlands, Germany and France ; Nederland, Frankrijk, Luxemburg en het VK//Netherlands, France, Luxembourg and UK ; Nederland, Duitsland, Luxemburg en Zwitserland//Netherlands, Germany, Luxembourg and Switzerland
+mc Wat is de grootste provincie van België qua oppervlakte? // What is Belgium's largest province by area? | Luxemburg ; Henegouwen//Hainaut ; Luik//Liège ; West-Vlaanderen//West Flanders
+mc Hoe lang is de Belgische kust (ongeveer)? // About how long is the Belgian coast? | 67 km ; 25 km ; 120 km ; 200 km
+mc Wat is de enige Belgische provincie die aan zee ligt? // What is the only Belgian province on the sea? | West-Vlaanderen//West Flanders ; Oost-Vlaanderen//East Flanders ; Antwerpen//Antwerp ; Henegouwen//Hainaut
+mc Welk Belgisch natuurgebied is een hoogveen in de Oostkantons? // Which Belgian nature reserve is a raised bog in the East Cantons? | Hoge Venen//High Fens ; Zwin ; Kalmthoutse Heide ; Westhoek
+tf De Nijl stroomt van zuid naar noord. // The Nile flows from south to north. | W
+tf De Amazone mondt uit in de Grote Oceaan. // The Amazon flows into the Pacific Ocean. | N
+tf De Mont Blanc ligt op de grens van Frankrijk en Italië. // Mont Blanc lies on the France–Italy border. | W
+tf De Kilimanjaro ligt in Kenia. // Kilimanjaro is in Kenya. | N
+tf De Sahara is groter dan de Verenigde Staten zonder Alaska. // The Sahara is larger than the contiguous USA. | W
+tf IJsland ligt op de grens van twee tektonische platen. // Iceland lies on the boundary of two tectonic plates. | W
+tf De Rijn ontspringt in Duitsland. // The Rhine rises in Germany. | N
+tf De Schelde ontspringt in Frankrijk. // The Scheldt rises in France. | W
+tf De Maas ontspringt in België. // The Meuse rises in Belgium. | N
+tf Het Baikalmeer bevat ongeveer 20% van al het zoete oppervlaktewater ter wereld. // Lake Baikal holds about 20% of the world's fresh surface water. | W
+tf Madagaskar is groter dan Frankrijk. // Madagascar is larger than France (mainland). | W
+tf De evenaar loopt door Brazilië. // The equator passes through Brazil. | W
+tf De evenaar loopt door India. // The equator passes through India. | N
+tf Er liggen geen rivieren in Saoedi-Arabië die het hele jaar stromen. // Saudi Arabia has no permanent rivers. | W
+tf Rusland ligt in twee werelddelen. // Russia lies on two continents. | W
+gs Hoe lang is de Donau? // How long is the Danube? | 2850 | km
+gs Hoe lang is de Rijn? // How long is the Rhine? | 1230 | km
+gs Hoe lang is de Schelde? // How long is the Scheldt? | 350 | km
+gs Hoe lang is de Maas? // How long is the Meuse? | 925 | km
+gs Hoe hoog is de Mont Blanc? // How high is Mont Blanc? | 4806 | meter
+gs Hoe hoog is de Kilimanjaro? // How high is Kilimanjaro? | 5895 | meter
+gs Hoe hoog is de Fuji? // How high is Mount Fuji? | 3776 | meter
+gs Hoe diep is het Baikalmeer op zijn diepste punt? // How deep is Lake Baikal at its deepest? | 1642 | meter
+gs Hoe diep is de Marianentrog (Challengerdiepte)? // How deep is the Mariana Trench (Challenger Deep)? | 10935 | meter
+gs Hoeveel km² is de Sahara (in miljoen km²)? // How large is the Sahara (in million km²)? | 9.2 | miljoen km²//million km²
+gs Hoeveel landen zijn er in Europa (ongeveer, VN-erkend)? // About how many countries are in Europe (UN-recognised)? | 44 | landen//countries
+gs Hoeveel km² is België? // How many km² is Belgium? | 30689 | km²
+wb Ik ben een rivier // I am a river ;; Ik ontspring in het Zwarte Woud // I rise in the Black Forest ;; Ik stroom door vier hoofdsteden // I flow through four capitals | Donau//Danube ; Rijn//Rhine ; Elbe ; Wolga//Volga
+wb Ik ben een berg // I am a mountain ;; Ik sta in Zwitserland en Italië // I stand in Switzerland and Italy ;; Mijn piramidevorm staat op Toblerone // My pyramid shape is on Toblerone | Matterhorn ; Mont Blanc ; Eiger ; Jungfrau
+wb Ik ben een woestijn // I am a desert ;; Ik ben de droogste niet-polaire woestijn // I am the driest non-polar desert ;; Ik lig in Chili // I am in Chile | Atacama ; Namib ; Sahara ; Gobi
+wb Ik ben een gebergte // I am a mountain range ;; Ik loop door 7 landen in Zuid-Amerika // I run through 7 South American countries ;; Machu Picchu ligt in mij // Machu Picchu lies in me | Andes ; Rocky Mountains ; Sierra Madre ; Himalaya

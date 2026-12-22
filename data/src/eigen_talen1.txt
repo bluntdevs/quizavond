@@ -1,0 +1,159 @@
+# Zelf geschreven taalvragen (deel 1)
+@cat talen
+@choice aziatisch
+mc Hoe zeg je 'hallo' in het Chinees (Mandarijn)? // How do you say 'hello' in Chinese (Mandarin)? | Nǐ hǎo ; Konnichiwa ; Annyeong ; Sawasdee
+mc Hoe zeg je 'hallo' (overdag) in het Japans? // How do you say 'hello' (during the day) in Japanese? | Konnichiwa ; Nǐ hǎo ; Annyeong ; Namaste
+mc Hoe zeg je 'hallo' in het Koreaans? // How do you say 'hello' in Korean? | Annyeong(haseyo) ; Konnichiwa ; Nǐ hǎo ; Xin chào
+mc Hoe zeg je 'hallo' in het Thais? // How do you say 'hello' in Thai? | Sawasdee ; Selamat ; Xin chào ; Namaste
+mc Hoe zeg je 'dankjewel' in het Japans? // How do you say 'thank you' in Japanese? | Arigatō ; Xièxie ; Kamsahamnida ; Khob khun
+mc Hoe zeg je 'dankjewel' in het Chinees (Mandarijn)? // How do you say 'thank you' in Chinese (Mandarin)? | Xièxie ; Arigatō ; Kamsahamnida ; Terima kasih
+mc Hoe zeg je 'dankjewel' in het Thais? // How do you say 'thank you' in Thai? | Khob khun (krap/ka) ; Xièxie ; Arigatō ; Cảm ơn
+mc Wat betekent 'sayonara' in het Japans? // What does 'sayonara' mean in Japanese? | Tot ziens//Goodbye ; Goedemorgen//Good morning ; Proost//Cheers ; Smakelijk//Enjoy your meal
+mc Hoe heet het Koreaanse alfabet? // What is the Korean alphabet called? | Hangul ; Kanji ; Hiragana ; Pinyin
+mc Hoe heet het systeem om Chinees in Latijnse letters te schrijven? // What is the system for writing Chinese in Latin letters called? | Pinyin ; Hangul ; Romaji ; Katakana
+mc Welke twee Japanse lettergreepschriften bestaan er naast kanji? // Which two Japanese syllabaries exist besides kanji? | Hiragana en katakana//Hiragana and katakana ; Hangul en pinyin//Hangul and pinyin ; Devanagari en Thai//Devanagari and Thai ; Romaji en kana//Romaji and kana
+mc Wat betekent 'kanpai' in het Japans? // What does 'kanpai' mean in Japanese? | Proost//Cheers ; Dankjewel//Thank you ; Sorry ; Welkom//Welcome
+mc Wat betekent 'sabai sabai' in het Thais ongeveer? // What does 'sabai sabai' roughly mean in Thai? | Ontspannen, alles goed//Relaxed, all good ; Snel snel//Hurry hurry ; Te duur//Too expensive ; Lekker eten//Tasty food
+mc Wat betekent 'aroi' in het Thais? // What does 'aroi' mean in Thai? | Lekker//Delicious ; Duur//Expensive ; Heet//Hot ; Mooi//Beautiful
+mc Wat betekent 'farang' in Thailand? // What does 'farang' mean in Thailand? | Westerse buitenlander//Western foreigner ; Rijst//Rice ; Tempel//Temple ; Strand//Beach
+mc Wat betekent 'mai pen rai' in het Thais? // What does 'mai pen rai' mean in Thai? | Geen probleem, maakt niet uit//No problem, never mind ; Ik begrijp het niet//I don't understand ; Hoeveel kost dat?//How much is it? ; Waar is het toilet?//Where is the toilet?
+mc Welke taal heeft de meeste moedertaalsprekers ter wereld? // Which language has the most native speakers in the world? | Chinees (Mandarijn)//Chinese (Mandarin) ; Engels//English ; Spaans//Spanish ; Hindi
+mc Wat betekent 'namaste' in het Hindi? // What does 'namaste' mean in Hindi? | Een groet: 'ik buig voor jou'//A greeting: 'I bow to you' ; Dankjewel//Thank you ; Smakelijk//Enjoy your meal ; Tot morgen//See you tomorrow
+mc Wat betekent het Japanse woord 'tsunami' letterlijk? // What does the Japanese word 'tsunami' literally mean? | Havengolf//Harbour wave ; Grote storm//Big storm ; Bevende zee//Shaking sea ; Witte muur//White wall
+mc Wat betekent het Japanse woord 'karaoke' letterlijk? // What does the Japanese word 'karaoke' literally mean? | Leeg orkest//Empty orchestra ; Zingende mond//Singing mouth ; Muziekfeest//Music party ; Microfoon//Microphone
+mc Wat betekent 'Beijing' (Peking) letterlijk? // What does 'Beijing' literally mean? | Noordelijke hoofdstad//Northern capital ; Hemelse stad//Heavenly city ; Grote muur//Great wall ; Rode stad//Red city
+mc Wat betekent 'Tokio' letterlijk? // What does 'Tokyo' literally mean? | Oostelijke hoofdstad//Eastern capital ; Rijzende zon//Rising sun ; Grote stad//Big city ; Bergstad//Mountain city
+@choice engels
+mc Welk Engels woord is het meest gebruikte in de Engelse taal? // What is the most used word in the English language? | The ; And ; Is ; I
+mc Wat betekent het Engelse woord 'butterfly' in het Nederlands? // What does the English word 'butterfly' mean in Dutch? | Vlinder//Butterfly ; Boterbloem//Buttercup ; Libel//Dragonfly ; Bij//Bee
+mc Wat is de meervoudsvorm van 'mouse' in het Engels? // What is the plural of 'mouse' in English? | Mice ; Mouses ; Meese ; Mousen
+mc Wat is de meervoudsvorm van 'child' in het Engels? // What is the plural of 'child' in English? | Children ; Childs ; Childes ; Childer
+mc Wat is de verleden tijd van 'to go' in het Engels? // What is the past tense of 'to go' in English? | Went ; Goed ; Gone ; Goes
+mc Hoeveel letters telt het Engelse alfabet? // How many letters are in the English alphabet? | 26 ; 24 ; 28 ; 30
+mc Welke Engelse zin bevat alle letters van het alfabet? // Which English sentence contains every letter of the alphabet? | The quick brown fox jumps over the lazy dog ; To be or not to be ; Hello world ; Keep calm and carry on
+mc Wat betekent 'LOL' in internettaal? // What does 'LOL' mean in internet slang? | Laughing out loud ; Lots of love ; Lord of Love ; Look out loud
+mc Waar staat 'ASAP' voor? // What does 'ASAP' stand for? | As soon as possible ; Always say a prayer ; As simple as possible ; All systems are perfect
+mc Hoe noem je een woord dat achterstevoren hetzelfde is, zoals 'level'? // What is a word that reads the same backwards, like 'level', called? | Een palindroom//A palindrome ; Een anagram//An anagram ; Een synoniem//A synonym ; Een homoniem//A homonym
+mc Welk Engels woord leende het Nederlands voor 'weekend'? // Which word did Dutch borrow from English for the end of the week? | Weekend ; Holiday ; Sunday ; Break
+mc In hoeveel landen is Engels een officiële taal (ongeveer)? // In about how many countries is English an official language? | Meer dan 50//More than 50 ; Ongeveer 10//About 10 ; Ongeveer 25//About 25 ; Meer dan 150//More than 150
+mc Wat betekent 'cheers' in Groot-Brittannië behalve 'proost'? // Besides 'cheers' as a toast, what else does 'cheers' mean in Britain? | Bedankt//Thanks ; Sorry ; Goedemorgen//Good morning ; Tot ziens//Goodbye
+@choice frans
+mc Wat betekent 'merci beaucoup'? // What does 'merci beaucoup' mean? | Hartelijk dank//Thank you very much ; Tot ziens//Goodbye ; Goedemorgen//Good morning ; Smakelijk//Enjoy your meal
+mc Wat betekent 'bon appétit'? // What does 'bon appétit' mean? | Smakelijk eten//Enjoy your meal ; Goede reis//Have a good trip ; Gezondheid//Bless you ; Veel succes//Good luck
+mc Wat betekent 'déjà vu' letterlijk? // What does 'déjà vu' literally mean? | Al gezien//Already seen ; Nooit gezien//Never seen ; Opnieuw beginnen//Start again ; Dromen//Dreaming
+mc Wat betekent 'RSVP' (répondez s'il vous plaît)? // What does 'RSVP' (répondez s'il vous plaît) mean? | Gelieve te antwoorden//Please reply ; Kom op tijd//Be on time ; Neem iemand mee//Bring someone ; Formele kledij//Formal dress
+mc Hoe zeg je 'zestig' in het Frans? // How do you say 'sixty' in French? | Soixante ; Seize ; Septante ; Six cents
+mc Hoe zeg je 'zeventig' in het Belgisch Frans? // How do you say 'seventy' in Belgian French? | Septante ; Soixante-dix ; Septième ; Sept cents
+mc Hoe zeggen Fransen in Frankrijk 'tachtig'? // How do the French in France say 'eighty'? | Quatre-vingts ; Huitante ; Octante ; Quatre-dix
+mc Wat betekent 'à bientôt'? // What does 'à bientôt' mean? | Tot binnenkort//See you soon ; Goede nacht//Good night ; Pas op//Watch out ; Proost//Cheers
+mc Wat betekent 'croissant' letterlijk? // What does 'croissant' literally mean? | Wassend (halve maan)//Crescent (growing) ; Boterbroodje//Butter roll ; Ochtend//Morning ; Krokant//Crunchy
+mc Wat betekent 'rendez-vous' letterlijk? // What does 'rendez-vous' literally mean? | Meld u aan//Present yourselves ; Kom terug//Come back ; Tot ziens//Goodbye ; Feest//Party
+mc Wat betekent 'S'il vous plaît'? // What does 's'il vous plaît' mean? | Alstublieft//Please ; Dankjewel//Thank you ; Pardon//Excuse me ; Graag gedaan//You're welcome
+mc Wat betekent het Franse 'chaussée' in een Belgische straatnaam? // What does the French 'chaussée' mean in a Belgian street name? | Steenweg//Main road ; Plein//Square ; Brug//Bridge ; Kerk//Church
+mc Hoe heet de Franse instelling die over de Franse taal waakt? // What is the institution that guards the French language called? | Académie française ; Sorbonne ; Louvre ; Alliance française
+@choice spaans
+mc Wat betekent 'gracias'? // What does 'gracias' mean? | Dankjewel//Thank you ; Alstublieft//Please ; Goedendag//Hello ; Sorry
+mc Wat betekent 'buenos días'? // What does 'buenos días' mean? | Goedemorgen//Good morning ; Goedenavond//Good evening ; Tot ziens//Goodbye ; Welterusten//Good night
+mc Wat betekent 'fiesta'? // What does 'fiesta' mean? | Feest//Party ; Siësta (dutje)//Nap ; Vis//Fish ; Vakantie//Holiday
+mc Wat betekent 'cerveza'? // What does 'cerveza' mean? | Bier//Beer ; Wijn//Wine ; Water ; Kaas//Cheese
+mc Wat betekent '¿Dónde está el baño?' // What does '¿Dónde está el baño?' mean? | Waar is het toilet?//Where is the toilet? ; Hoeveel kost dat?//How much is it? ; Hoe laat is het?//What time is it? ; Waar is het strand?//Where is the beach?
+mc Wat betekent 'hasta mañana'? // What does 'hasta mañana' mean? | Tot morgen//See you tomorrow ; Tot straks//See you later ; Goede reis//Have a good trip ; Smakelijk//Enjoy your meal
+mc Welke letter is typisch voor het Spaans (zoals in 'España')? // Which letter is typical of Spanish (as in 'España')? | Ñ ; Ç ; Ø ; ß
+mc Waarom staan er in het Spaans omgekeerde vraagtekens (¿)? // Why does Spanish use upside-down question marks (¿)? | Om het begin van een vraag aan te duiden//To mark the start of a question ; Voor uitroepen//For exclamations ; Uit gewoonte zonder betekenis//Habit with no meaning ; Bij citaten//For quotations
+mc In welk land wonen de meeste Spaanstaligen? // Which country has the most Spanish speakers? | Mexico ; Spanje//Spain ; Colombia ; Argentinië//Argentina
+mc Wat betekent 'el niño'? // What does 'el niño' mean? | Het jongetje//The little boy ; De storm//The storm ; De zon//The sun ; De warmte//The heat
+mc Wat betekent 'amigo'? // What does 'amigo' mean? | Vriend//Friend ; Buurman//Neighbour ; Broer//Brother ; Collega//Colleague
+@choice portugees
+mc Wat betekent 'obrigado' in het Portugees? // What does 'obrigado' mean in Portuguese? | Dankjewel//Thank you ; Goedemorgen//Good morning ; Tot ziens//Goodbye ; Alstublieft//Please
+mc Welk land heeft de meeste Portugeessprekenden? // Which country has the most Portuguese speakers? | Brazilië//Brazil ; Portugal ; Angola ; Mozambique
+mc In welk Afrikaans land is Portugees de officiële taal? // In which African country is Portuguese the official language? | Angola ; Senegal ; Kenia//Kenya ; Ghana
+mc Wat betekent 'saudade' in het Portugees ongeveer? // What does 'saudade' roughly mean in Portuguese? | Weemoedig verlangen//Melancholic longing ; Grote vreugde//Great joy ; Zondag//Sunday ; Zeewind//Sea breeze
+mc Wat betekent 'bom dia' in het Portugees? // What does 'bom dia' mean in Portuguese? | Goedemorgen//Good morning ; Goede reis//Have a good trip ; Proost//Cheers ; Welterusten//Good night
+mc Welke Aziatische stad had tot 1999 Portugees als officiële taal (onder Portugees bestuur)? // Which Asian city was under Portuguese rule with Portuguese as official language until 1999? | Macau ; Hongkong//Hong Kong ; Singapore ; Manilla//Manila
+@choice duits
+mc Wat betekent 'Kindergarten' letterlijk? // What does 'Kindergarten' literally mean? | Kindertuin//Children's garden ; Kinderschool//Children's school ; Speelplaats//Playground ; Crèche//Nursery
+mc Welke letter bestaat alleen in het Duits (de 'scherpe s')? // Which letter exists only in German (the 'sharp s')? | ß ; ñ ; ø ; æ
+mc Wat betekent 'Gesundheit'? // What does 'Gesundheit' mean? | Gezondheid (na niezen)//Bless you (health) ; Smakelijk//Enjoy your meal ; Proost//Cheers ; Veel geluk//Good luck
+mc Wat betekent 'Zeitgeist' letterlijk? // What does 'Zeitgeist' literally mean? | Tijdgeest//Spirit of the time ; Tijdverlies//Waste of time ; Geestig//Witty ; Klok//Clock
+mc Wat betekent 'Schadenfreude'? // What does 'Schadenfreude' mean? | Leedvermaak//Joy at others' misfortune ; Groot verdriet//Great sorrow ; Opluchting//Relief ; Heimwee//Homesickness
+mc In welke landen is Duits een officiële taal? // In which countries is German an official language? | Duitsland, Oostenrijk, Zwitserland, België, Luxemburg en Liechtenstein//Germany, Austria, Switzerland, Belgium, Luxembourg and Liechtenstein ; Alleen Duitsland en Oostenrijk//Only Germany and Austria ; Duitsland en Nederland//Germany and the Netherlands ; Duitsland, Polen en Tsjechië//Germany, Poland and Czechia
+mc Hoeveel naamvallen kent het Duits? // How many grammatical cases does German have? | 4 ; 2 ; 6 ; 8
+mc Wat betekent 'Wanderlust'? // What does 'Wanderlust' mean? | Reislust//Desire to travel ; Wandelschoenen//Hiking boots ; Verdwalen//Getting lost ; Heimwee//Homesickness
+mc Wat betekent 'Prost!'? // What does 'Prost!' mean? | Proost!//Cheers! ; Pas op!//Watch out! ; Bedankt!//Thanks! ; Hallo!//Hello!
+@choice italiaans
+mc Wat betekent 'ciao' in het Italiaans? // What does 'ciao' mean in Italian? | Hallo én tot ziens//Hello and goodbye ; Alleen goedemorgen//Only good morning ; Dankjewel//Thank you ; Smakelijk//Enjoy your meal
+mc Wat betekent 'grazie mille'? // What does 'grazie mille' mean? | Duizendmaal dank//Thanks a thousand ; Duizend kussen//A thousand kisses ; Tot ziens//Goodbye ; Veel plezier//Have fun
+mc Wat betekent 'buongiorno'? // What does 'buongiorno' mean? | Goedendag//Good day ; Goede nacht//Good night ; Smakelijk//Enjoy your meal ; Proost//Cheers
+mc Wat betekent 'gelato'? // What does 'gelato' mean? | Ijs//Ice cream ; Taart//Cake ; Koffie//Coffee ; Brood//Bread
+mc Wat betekent 'dolce vita'? // What does 'dolce vita' mean? | Het zoete leven//The sweet life ; Snel leven//Fast life ; Rustig wonen//Quiet living ; Lekker eten//Good food
+mc Wat betekent 'piano' als muziekterm in het Italiaans? // What does 'piano' mean as an Italian music term? | Zacht//Soft ; Snel//Fast ; Luid//Loud ; Langzaam//Slow
+mc Wat betekent 'latte' in het Italiaans? // What does 'latte' mean in Italian? | Melk//Milk ; Koffie//Coffee ; Laat//Late ; Schuim//Foam
+mc Wat betekent 'arrivederci'? // What does 'arrivederci' mean? | Tot ziens//Goodbye ; Welkom//Welcome ; Goede reis//Have a good trip ; Ik kom eraan//I'm coming
+mc Wat betekent 'mamma mia' letterlijk? // What does 'mamma mia' literally mean? | Mijn moeder//My mother ; Oh mijn god//Oh my god ; Wat mooi//How beautiful ; Help//Help
+@choice -
+mc Hoeveel officiële talen heeft België? // How many official languages does Belgium have? | 3 ; 2 ; 4 ; 1
+mc Hoeveel officiële talen heeft Zwitserland? // How many official languages does Switzerland have? | 4 ; 2 ; 3 ; 5
+mc Welke taal is, naast Duits, Frans en Italiaans, ook officieel in Zwitserland? // Besides German, French and Italian, which language is also official in Switzerland? | Reto-Romaans//Romansh ; Engels//English ; Latijn//Latin ; Luxemburgs//Luxembourgish
+mc Welke talen worden officieel gesproken in Luxemburg? // Which languages are official in Luxembourg? | Luxemburgs, Frans en Duits//Luxembourgish, French and German ; Alleen Frans//Only French ; Frans en Nederlands//French and Dutch ; Duits en Engels//German and English
+mc Welke taal spreekt men in Suriname officieel? // What is the official language of Suriname? | Nederlands//Dutch ; Engels//English ; Portugees//Portuguese ; Spaans//Spanish
+mc Welke taal stamt af van het Nederlands en spreekt men in Zuid-Afrika? // Which language derived from Dutch is spoken in South Africa? | Afrikaans ; Zoeloe//Zulu ; Swahili ; Xhosa
+mc Welke taal spreekt men vooral in Argentinië? // What language is mainly spoken in Argentina? | Spaans//Spanish ; Portugees//Portuguese ; Argentijns//Argentinian ; Italiaans//Italian
+mc Welke kunsttaal werd in 1887 bedacht als wereldtaal? // Which constructed language was created in 1887 as a world language? | Esperanto ; Klingon ; Volapük ; Latijn//Latin
+mc Welke taal spreken de Klingons in Star Trek? // What language do the Klingons speak in Star Trek? | Klingon (tlhIngan Hol) ; Elfs//Elvish ; Na'vi ; Dothraki
+mc Welke schrijver bedacht de Elfentalen Quenya en Sindarin? // Which writer invented the Elvish languages Quenya and Sindarin? | J.R.R. Tolkien ; J.K. Rowling ; C.S. Lewis ; George R.R. Martin
+mc Welke taal heeft het Cyrillische alfabet? // Which language uses the Cyrillic alphabet? | Russisch//Russian ; Grieks//Greek ; Arabisch//Arabic ; Hebreeuws//Hebrew
+mc In welke richting schrijf je Arabisch? // In which direction is Arabic written? | Van rechts naar links//Right to left ; Van links naar rechts//Left to right ; Van boven naar onder//Top to bottom ; Afwisselend//Alternating
+mc Welke taal werd in het Romeinse Rijk gesproken? // What language was spoken in the Roman Empire? | Latijn//Latin ; Grieks alleen//Only Greek ; Italiaans//Italian ; Romeins//Roman
+mc Welke taal is de officiële taal van Vaticaanstad (naast Italiaans)? // Which language is official in Vatican City (besides Italian)? | Latijn//Latin ; Grieks//Greek ; Hebreeuws//Hebrew ; Frans//French
+mc Wat is de officiële taal van Iran? // What is the official language of Iran? | Perzisch (Farsi)//Persian (Farsi) ; Arabisch//Arabic ; Turks//Turkish ; Koerdisch//Kurdish
+mc Wat is de officiële taal van Egypte? // What is the official language of Egypt? | Arabisch//Arabic ; Egyptisch//Egyptian ; Koptisch//Coptic ; Frans//French
+mc Wat is de nationale taal van Indonesië? // What is the national language of Indonesia? | Indonesisch (Bahasa Indonesia)//Indonesian ; Maleis//Malay ; Javaans//Javanese ; Nederlands//Dutch
+mc Welke taal spreken veel mensen in Oost-Afrika als gemeenschappelijke taal? // Which language is widely used as a common language in East Africa? | Swahili ; Afrikaans ; Amhaars//Amharic ; Zoeloe//Zulu
+mc Welke taal spreekt men in de Belgische Oostkantons (Eupen, Sankt Vith)? // Which language is spoken in Belgium's East Cantons (Eupen, Sankt Vith)? | Duits//German ; Frans//French ; Luxemburgs//Luxembourgish ; Waals//Walloon
+mc In welk land spreekt men Catalaans, naast Spaans? // In which country is Catalan spoken alongside Spanish? | Spanje//Spain ; Portugal ; Italië//Italy ; Mexico
+mc In welk land spreekt men Fries? // In which country is Frisian spoken? | Nederland (Friesland)//The Netherlands (Friesland) ; België//Belgium ; Denemarken//Denmark ; Zweden//Sweden
+mc Hoe heet de taal van de Basken? // What is the language of the Basques called? | Euskara (Baskisch)//Euskara (Basque) ; Catalaans//Catalan ; Galicisch//Galician ; Occitaans//Occitan
+mc Welke taal heeft de meeste sprekers in totaal (moedertaal én tweede taal)? // Which language has the most speakers in total (native and second language)? | Engels//English ; Chinees//Chinese ; Spaans//Spanish ; Hindi
+mc Uit welke taal komt het woord 'robot'? // From which language does the word 'robot' come? | Tsjechisch//Czech ; Russisch//Russian ; Duits//German ; Japans//Japanese
+mc Uit welke taal komt het woord 'kangoeroe'? // From which language does the word 'kangaroo' come? | Een Aboriginaltaal (Guugu Yimithirr)//An Aboriginal language (Guugu Yimithirr) ; Engels//English ; Maori ; Nederlands//Dutch
+mc Uit welke taal komt het woord 'iglo'? // From which language does the word 'igloo' come? | Inuktitut (Inuit)//Inuktitut (Inuit) ; Russisch//Russian ; Noors//Norwegian ; Fins//Finnish
+mc Uit welke taal komt het woord 'pyjama'? // From which language does the word 'pyjama' come? | Perzisch/Hindi//Persian/Hindi ; Frans//French ; Engels//English ; Japans//Japanese
+mc Uit welke taal komt het woord 'ketchup' waarschijnlijk? // From which language does the word 'ketchup' probably come? | Chinees (Hokkien)//Chinese (Hokkien) ; Engels//English ; Hindi ; Spaans//Spanish
+mc Welk Nederlands woord leenden de Amerikanen voor 'koekje'? // Which Dutch word did Americans borrow for a small biscuit? | Cookie (koekje) ; Cracker ; Muffin ; Donut
+mc Welke taal heeft het meeste woorden voor 'sneeuw', volgens een bekende (overdreven) mythe? // According to a famous (exaggerated) myth, which language has the most words for snow? | De Inuittalen//The Inuit languages ; Russisch//Russian ; Fins//Finnish ; IJslands//Icelandic
+mc Wat is een dialect? // What is a dialect? | Een streektaal of regionale variant//A regional variety of a language ; Een geheimtaal//A secret language ; Een dode taal//A dead language ; Een kunsttaal//A constructed language
+mc Wat is gebarentaal? // What is sign language? | Een taal met handgebaren en gezichtsuitdrukkingen//A language of hand signs and facial expressions ; Een soort morse//A kind of Morse code ; Een schrift voor blinden//A script for blind people ; Een kindertaal//A children's language
+mc Hoe heet het schrift voor blinden met voelbare puntjes? // What is the raised-dot writing system for blind people called? | Braille ; Morse ; Pinyin ; Runen//Runes
+mc Hoe noem je iemand die vlot twee talen spreekt? // What do you call someone who speaks two languages fluently? | Tweetalig//Bilingual ; Polyglot ; Tolk//Interpreter ; Vertaler//Translator
+mc Welk oud schrift ontcijferde men dankzij de Steen van Rosetta? // Which ancient script was deciphered thanks to the Rosetta Stone? | Egyptische hiërogliefen//Egyptian hieroglyphs ; Spijkerschrift//Cuneiform ; Runen//Runes ; Maya-glyphen//Maya glyphs
+mc Welk schrift gebruikten de Vikingen? // Which script did the Vikings use? | Runen//Runes ; Hiërogliefen//Hieroglyphs ; Latijnse letters//Latin letters ; Spijkerschrift//Cuneiform
+tf Esperanto is een kunsttaal. // Esperanto is a constructed language. | W
+tf In Brazilië spreekt men Spaans. // People in Brazil speak Spanish. | N
+tf In het Japans bestaan drie schriftsystemen. // Japanese has three writing systems. | W
+tf Chinees is een tonale taal: dezelfde klank kan verschillende betekenissen hebben. // Chinese is a tonal language. | W
+tf Het Engelse alfabet heeft meer letters dan het Nederlandse. // The English alphabet has more letters than the Dutch one. | N
+tf Hebreeuws schrijf je van rechts naar links. // Hebrew is written from right to left. | W
+tf 'Septante' betekent zeventig in het Belgisch Frans. // 'Septante' means seventy in Belgian French. | W
+tf Latijn wordt nergens meer officieel gebruikt. // Latin is no longer used officially anywhere. | N
+tf In Canada zijn Engels en Frans de officiële talen. // English and French are Canada's official languages. | W
+tf In India is Hindi de enige officiële taal. // Hindi is India's only official language. | N
+tf Het woord 'boss' (baas) komt uit het Nederlands. // The English word 'boss' comes from Dutch. | W
+tf Het Russische alfabet heet het Cyrillische alfabet. // The Russian alphabet is called the Cyrillic alphabet. | W
+tf In Zwitserland spreekt men vooral Engels. // People in Switzerland mainly speak English. | N
+tf Swahili wordt in Oost-Afrika veel gesproken. // Swahili is widely spoken in East Africa. | W
+gs Hoeveel talen worden er ongeveer gesproken in de wereld? // About how many languages are spoken in the world? | 7000 | talen//languages
+gs Hoeveel letters telt het Griekse alfabet? // How many letters are in the Greek alphabet? | 24 | letters//letters
+gs Hoeveel letters telt het Russische (Cyrillische) alfabet? // How many letters are in the Russian (Cyrillic) alphabet? | 33 | letters//letters
+gs Hoeveel miljoen mensen spreken Nederlands als moedertaal (ongeveer)? // About how many million people speak Dutch as a native language? | 24 | miljoen//million
+gs Hoeveel letters telt het Hangul (Koreaans alfabet, basisletters)? // How many basic letters does Hangul (Korean alphabet) have? | 24 | letters//letters
+gs Hoeveel officiële talen heeft de Europese Unie? // How many official languages does the European Union have? | 24 | talen//languages
+gs Hoeveel officiële talen heeft Zuid-Afrika? // How many official languages does South Africa have? | 12 | talen//languages
+gs Hoeveel miljoen mensen spreken Spaans als moedertaal (ongeveer)? // About how many million people speak Spanish natively? | 485 | miljoen//million
+wb Ik ben een taal // I am a language ;; Ik word gesproken in Vlaanderen en Nederland // I am spoken in Flanders and the Netherlands ;; Je leest mij nu // You are reading me now | Nederlands//Dutch ; Duits//German ; Afrikaans ; Fries//Frisian
+wb Ik ben een taal // I am a language ;; Ik ben dood maar nog overal te zien // I am dead but still visible everywhere ;; De Romeinen spraken mij // The Romans spoke me | Latijn//Latin ; Oudgrieks//Ancient Greek ; Sanskriet//Sanskrit ; Hebreeuws//Hebrew
+wb Ik ben een taal // I am a language ;; Ik heb tonen // I have tones ;; Ik heb de meeste moedertaalsprekers ter wereld // I have the most native speakers in the world | Mandarijn (Chinees)//Mandarin Chinese ; Hindi ; Japans//Japanese ; Thais//Thai
+wb Ik ben een taal // I am a language ;; Ik ben bedacht door een Poolse dokter // I was invented by a Polish doctor ;; Ik moest een wereldtaal worden // I was meant to be a world language | Esperanto ; Volapük ; Klingon ; Latijn//Latin
+wb Ik ben een taal // I am a language ;; Mijn alfabet heet Hangul // My alphabet is called Hangul ;; K-pop wordt in mij gezongen // K-pop is sung in me | Koreaans//Korean ; Japans//Japanese ; Chinees//Chinese ; Vietnamees//Vietnamese
+wb Ik ben een taal // I am a language ;; Ik word gesproken in Spanje en Zuid-Amerika // I am spoken in Spain and South America ;; Ik heb omgekeerde vraagtekens // I have upside-down question marks | Spaans//Spanish ; Portugees//Portuguese ; Italiaans//Italian ; Catalaans//Catalan
+wb Ik ben een taal // I am a language ;; Ik word gesproken op een eiland bij Noorwegen // I am spoken on an island near Norway ;; Ik ben nauwelijks veranderd sinds de Vikingen // I have barely changed since the Vikings | IJslands//Icelandic ; Noors//Norwegian ; Fins//Finnish ; Faeröers//Faroese
+wb Ik ben een schrift // I am a script ;; Ik besta uit puntjes // I consist of dots ;; Blinde mensen lezen mij met hun vingers // Blind people read me with their fingers | Braille ; Morse ; Runen//Runes ; Hangul

@@ -1,0 +1,75 @@
+# Vlaggen in de fotoronde — afbeelding via Wikipedia (Flag_of_X)
+@cat landen
+@choice vlaggen
+ph Flag_of_Belgium | Van welk land is deze vlag? // Which country's flag is this? | België//Belgium ; Duitsland//Germany ; Roemenië//Romania ; Tsjaad//Chad
+ph Flag_of_Germany | Van welk land is deze vlag? // Which country's flag is this? | Duitsland//Germany ; België//Belgium ; Oostenrijk//Austria ; Litouwen//Lithuania
+ph Flag_of_France | Van welk land is deze vlag? // Which country's flag is this? | Frankrijk//France ; Nederland//Netherlands ; Italië//Italy ; Rusland//Russia
+ph Flag_of_the_Netherlands | Van welk land is deze vlag? // Which country's flag is this? | Nederland//Netherlands ; Luxemburg//Luxembourg ; Frankrijk//France ; Rusland//Russia
+ph Flag_of_Luxembourg | Van welk land is deze vlag? // Which country's flag is this? | Luxemburg//Luxembourg ; Nederland//Netherlands ; Kroatië//Croatia ; Paraguay
+ph Flag_of_Italy | Van welk land is deze vlag? // Which country's flag is this? | Italië//Italy ; Ierland//Ireland ; Mexico ; Hongarije//Hungary
+ph Flag_of_Ireland | Van welk land is deze vlag? // Which country's flag is this? | Ierland//Ireland ; Ivoorkust//Ivory Coast ; Italië//Italy ; India
+ph Flag_of_Ivory_Coast | Van welk land is deze vlag? // Which country's flag is this? | Ivoorkust//Ivory Coast ; Ierland//Ireland ; Italië//Italy ; Niger
+ph Flag_of_Mexico | Van welk land is deze vlag? // Which country's flag is this? | Mexico ; Italië//Italy ; Hongarije//Hungary ; Iran
+ph Flag_of_Hungary | Van welk land is deze vlag? // Which country's flag is this? | Hongarije//Hungary ; Italië//Italy ; Bulgarije//Bulgaria ; Iran
+ph Flag_of_Bulgaria | Van welk land is deze vlag? // Which country's flag is this? | Bulgarije//Bulgaria ; Hongarije//Hungary ; Litouwen//Lithuania ; Rusland//Russia
+ph Flag_of_Russia | Van welk land is deze vlag? // Which country's flag is this? | Rusland//Russia ; Slovenië//Slovenia ; Servië//Serbia ; Nederland//Netherlands
+ph Flag_of_Austria | Van welk land is deze vlag? // Which country's flag is this? | Oostenrijk//Austria ; Letland//Latvia ; Polen//Poland ; Libanon//Lebanon
+ph Flag_of_Poland | Van welk land is deze vlag? // Which country's flag is this? | Polen//Poland ; Indonesië//Indonesia ; Monaco ; Oostenrijk//Austria
+ph Flag_of_Indonesia | Van welk land is deze vlag? // Which country's flag is this? | Indonesië//Indonesia ; Polen//Poland ; Singapore ; Oostenrijk//Austria
+ph Flag_of_Spain | Van welk land is deze vlag? // Which country's flag is this? | Spanje//Spain ; Portugal ; Colombia ; Catalonië//Catalonia
+ph Flag_of_Portugal | Van welk land is deze vlag? // Which country's flag is this? | Portugal ; Spanje//Spain ; Brazilië//Brazil ; Marokko//Morocco
+ph Flag_of_Switzerland | Van welk land is deze vlag? // Which country's flag is this? | Zwitserland//Switzerland ; Denemarken//Denmark ; Oostenrijk//Austria ; Georgië//Georgia
+ph Flag_of_Denmark | Van welk land is deze vlag? // Which country's flag is this? | Denemarken//Denmark ; Zwitserland//Switzerland ; Noorwegen//Norway ; Engeland//England
+ph Flag_of_Norway | Van welk land is deze vlag? // Which country's flag is this? | Noorwegen//Norway ; IJsland//Iceland ; Denemarken//Denmark ; Finland
+ph Flag_of_Iceland | Van welk land is deze vlag? // Which country's flag is this? | IJsland//Iceland ; Noorwegen//Norway ; Zweden//Sweden ; Finland
+ph Flag_of_Sweden | Van welk land is deze vlag? // Which country's flag is this? | Zweden//Sweden ; Finland ; IJsland//Iceland ; Oekraïne//Ukraine
+ph Flag_of_Finland | Van welk land is deze vlag? // Which country's flag is this? | Finland ; Zweden//Sweden ; Griekenland//Greece ; IJsland//Iceland
+ph Flag_of_Greece | Van welk land is deze vlag? // Which country's flag is this? | Griekenland//Greece ; Finland ; Israël//Israel ; Uruguay
+ph Flag_of_Ukraine | Van welk land is deze vlag? // Which country's flag is this? | Oekraïne//Ukraine ; Zweden//Sweden ; Colombia ; Roemenië//Romania
+ph Flag_of_Romania | Van welk land is deze vlag? // Which country's flag is this? | Roemenië//Romania ; Tsjaad//Chad ; Moldavië//Moldova ; België//Belgium
+ph Flag_of_Croatia | Van welk land is deze vlag? // Which country's flag is this? | Kroatië//Croatia ; Servië//Serbia ; Slovenië//Slovenia ; Slowakije//Slovakia
+ph Flag_of_the_Czech_Republic | Van welk land is deze vlag? // Which country's flag is this? | Tsjechië//Czechia ; Slowakije//Slovakia ; Filipijnen//Philippines ; Polen//Poland
+ph Flag_of_Turkey | Van welk land is deze vlag? // Which country's flag is this? | Turkije//Turkey ; Tunesië//Tunisia ; Pakistan ; Algerije//Algeria
+ph Flag_of_the_United_Kingdom | Van welk land is deze vlag? // Which country's flag is this? | Verenigd Koninkrijk//United Kingdom ; Australië//Australia ; Nieuw-Zeeland//New Zealand ; IJsland//Iceland
+ph Flag_of_Scotland | Van welk land/welke regio is deze vlag? // Whose flag is this? | Schotland//Scotland ; Finland ; Griekenland//Greece ; Engeland//England
+ph Flag_of_Wales | Van welk land/welke regio is deze vlag? // Whose flag is this? | Wales ; Bhutan ; Schotland//Scotland ; Malta
+ph Flag_of_Malta | Van welk land is deze vlag? // Which country's flag is this? | Malta ; Polen//Poland ; Monaco ; Zwitserland//Switzerland
+ph Flag_of_Cyprus | Van welk land is deze vlag? // Which country's flag is this? | Cyprus ; Kosovo ; Griekenland//Greece ; Malta
+ph Flag_of_the_United_States | Van welk land is deze vlag? // Which country's flag is this? | Verenigde Staten//United States ; Liberia ; Maleisië//Malaysia ; Puerto Rico
+ph Flag_of_Liberia | Van welk land is deze vlag? // Which country's flag is this? | Liberia ; Verenigde Staten//United States ; Maleisië//Malaysia ; Chili//Chile
+ph Flag_of_Canada | Van welk land is deze vlag? // Which country's flag is this? | Canada ; Peru ; Libanon//Lebanon ; Oostenrijk//Austria
+ph Flag_of_Brazil | Van welk land is deze vlag? // Which country's flag is this? | Brazilië//Brazil ; Portugal ; Jamaica ; Colombia
+ph Flag_of_Argentina | Van welk land is deze vlag? // Which country's flag is this? | Argentinië//Argentina ; Uruguay ; Guatemala ; Nicaragua
+ph Flag_of_Uruguay | Van welk land is deze vlag? // Which country's flag is this? | Uruguay ; Argentinië//Argentina ; Griekenland//Greece ; Paraguay
+ph Flag_of_Chile | Van welk land is deze vlag? // Which country's flag is this? | Chili//Chile ; Texas ; Cuba ; Tsjechië//Czechia
+ph Flag_of_Colombia | Van welk land is deze vlag? // Which country's flag is this? | Colombia ; Ecuador ; Venezuela ; Oekraïne//Ukraine
+ph Flag_of_Peru | Van welk land is deze vlag? // Which country's flag is this? | Peru ; Canada ; Oostenrijk//Austria ; Libanon//Lebanon
+ph Flag_of_Cuba | Van welk land is deze vlag? // Which country's flag is this? | Cuba ; Puerto Rico ; Chili//Chile ; Griekenland//Greece
+ph Flag_of_Jamaica | Van welk land is deze vlag? // Which country's flag is this? | Jamaica ; Brazilië//Brazil ; Zuid-Afrika//South Africa ; Tanzania
+ph Flag_of_Japan | Van welk land is deze vlag? // Which country's flag is this? | Japan ; Bangladesh ; Zuid-Korea//South Korea ; Palau
+ph Flag_of_Bangladesh | Van welk land is deze vlag? // Which country's flag is this? | Bangladesh ; Japan ; Palau ; Pakistan
+ph Flag_of_South_Korea | Van welk land is deze vlag? // Which country's flag is this? | Zuid-Korea//South Korea ; Japan ; Noord-Korea//North Korea ; Taiwan
+ph Flag_of_China | Van welk land is deze vlag? // Which country's flag is this? | China ; Vietnam ; Noord-Korea//North Korea ; Turkije//Turkey
+ph Flag_of_Vietnam | Van welk land is deze vlag? // Which country's flag is this? | Vietnam ; China ; Marokko//Morocco ; Turkije//Turkey
+ph Flag_of_Thailand | Van welk land is deze vlag? // Which country's flag is this? | Thailand ; Costa Rica ; Noord-Korea//North Korea ; Laos
+ph Flag_of_India | Van welk land is deze vlag? // Which country's flag is this? | India ; Niger ; Ierland//Ireland ; Ivoorkust//Ivory Coast
+ph Flag_of_Niger | Van welk land is deze vlag? // Which country's flag is this? | Niger ; India ; Ivoorkust//Ivory Coast ; Ierland//Ireland
+ph Flag_of_Nepal | Van welk land is deze vlag? // Which country's flag is this? | Nepal ; Bhutan ; Tibet ; Sri Lanka
+ph Flag_of_Bhutan | Van welk land is deze vlag? // Which country's flag is this? | Bhutan ; Nepal ; Wales ; Sri Lanka
+ph Flag_of_Sri_Lanka | Van welk land is deze vlag? // Which country's flag is this? | Sri Lanka ; Bhutan ; Nepal ; India
+ph Flag_of_Pakistan | Van welk land is deze vlag? // Which country's flag is this? | Pakistan ; Turkije//Turkey ; Algerije//Algeria ; Saoedi-Arabië//Saudi Arabia
+ph Flag_of_Saudi_Arabia | Van welk land is deze vlag? // Which country's flag is this? | Saoedi-Arabië//Saudi Arabia ; Pakistan ; Iran ; Irak//Iraq
+ph Flag_of_Israel | Van welk land is deze vlag? // Which country's flag is this? | Israël//Israel ; Griekenland//Greece ; Finland ; Argentinië//Argentina
+ph Flag_of_Lebanon | Van welk land is deze vlag? // Which country's flag is this? | Libanon//Lebanon ; Canada ; Peru ; Oostenrijk//Austria
+ph Flag_of_Australia | Van welk land is deze vlag? // Which country's flag is this? | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Verenigd Koninkrijk//United Kingdom ; Fiji
+ph Flag_of_New_Zealand | Van welk land is deze vlag? // Which country's flag is this? | Nieuw-Zeeland//New Zealand ; Australië//Australia ; Fiji ; Tuvalu
+ph Flag_of_South_Africa | Van welk land is deze vlag? // Which country's flag is this? | Zuid-Afrika//South Africa ; Jamaica ; Zimbabwe ; Kenia//Kenya
+ph Flag_of_Kenya | Van welk land is deze vlag? // Which country's flag is this? | Kenia//Kenya ; Tanzania ; Oeganda//Uganda ; Zuid-Afrika//South Africa
+ph Flag_of_Ghana | Van welk land is deze vlag? // Which country's flag is this? | Ghana ; Senegal ; Kameroen//Cameroon ; Ethiopië//Ethiopia
+ph Flag_of_Tanzania | Van welk land is deze vlag? // Which country's flag is this? | Tanzania ; Jamaica ; Kenia//Kenya ; Namibië//Namibia
+ph Flag_of_Egypt | Van welk land is deze vlag? // Which country's flag is this? | Egypte//Egypt ; Irak//Iraq ; Syrië//Syria ; Jemen//Yemen
+ph Flag_of_Morocco | Van welk land is deze vlag? // Which country's flag is this? | Marokko//Morocco ; Vietnam ; Tunesië//Tunisia ; Turkije//Turkey
+ph Flag_of_Nigeria | Van welk land is deze vlag? // Which country's flag is this? | Nigeria ; Ierland//Ireland ; Italië//Italy ; Ivoorkust//Ivory Coast
+ph Flag_of_Nepal | Waarom is deze vlag uniek? // Why is this flag unique? | Ze is niet rechthoekig//It is not rectangular ; Ze heeft 7 kleuren//It has 7 colours ; Ze is volledig wit//It is all white ; Ze heeft geen symbool//It has no symbol
+ph Flag_of_Cyprus | Wat staat er op deze vlag? // What is shown on this flag? | De vorm van het eiland//The shape of the island ; Een olijfboom//An olive tree ; Een kroon//A crown ; Een zon//A sun
+ph Flag_of_Canada | Welk blad staat op deze vlag? // Which leaf is on this flag? | Esdoornblad//Maple leaf ; Eikenblad//Oak leaf ; Klaverblad//Clover leaf ; Palmblad//Palm leaf
