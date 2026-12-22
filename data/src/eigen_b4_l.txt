@@ -1,0 +1,158 @@
+# Batch 4l: extra jokervragen (muziek, dieren, games, voertuigen, ruimte)
+@cat muziek
+@choice jaren80
+mc Welke Britse band zong 'Wake Me Up Before You Go-Go'? // Which British duo sang 'Wake Me Up Before You Go-Go'? | Wham! ; Tears for Fears ; Erasure ; Soft Cell
+mc Welke band zong 'Everybody Wants to Rule the World'? // Which band sang 'Everybody Wants to Rule the World'? | Tears for Fears ; Simple Minds ; Duran Duran ; Talk Talk
+mc Welke Schotse band zong 'Don't You (Forget About Me)'? // Which Scottish band sang 'Don't You (Forget About Me)'? | Simple Minds ; Big Country ; Texas ; Deacon Blue
+mc Welke Britse band zong 'Tainted Love' (1981)? // Which British band sang 'Tainted Love' (1981)? | Soft Cell ; Depeche Mode ; Yazoo ; Erasure
+mc Welke Britse band zong 'Just Can't Get Enough' en 'Enjoy the Silence'? // Which British band sang 'Just Can't Get Enough' and 'Enjoy the Silence'? | Depeche Mode ; New Order ; The Cure ; OMD
+mc Welke zangeres zong 'What's Love Got to Do with It'? // Which singer sang 'What's Love Got to Do with It'? | Tina Turner ; Whitney Houston ; Diana Ross ; Cher
+mc Welke zangeres zong 'I Wanna Dance with Somebody'? // Which singer sang 'I Wanna Dance with Somebody'? | Whitney Houston ; Madonna ; Janet Jackson ; Paula Abdul
+mc Welke Britse zanger zong 'Careless Whisper' met een beroemde saxofoon-intro? // Which British singer sang 'Careless Whisper' with a famous sax intro? | George Michael ; Elton John ; Phil Collins ; Rick Astley
+mc Welke film uit 1987 bevat het nummer '(I've Had) The Time of My Life'? // Which 1987 film features '(I've Had) The Time of My Life'? | Dirty Dancing ; Footloose ; Flashdance ; Grease
+mc Welke film uit 1984 had de titelsong 'Ghostbusters' van Ray Parker Jr.? // Which 1984 film had the theme by Ray Parker Jr.? | Ghostbusters ; Gremlins ; Back to the Future ; Beetlejuice
+mc Welke Australische band zong 'Down Under'? // Which Australian band sang 'Down Under'? | Men at Work ; INXS ; Midnight Oil ; Crowded House
+mc Welke Zweedse band scoorde met 'The Look' en 'It Must Have Been Love'? // Which Swedish duo scored with 'The Look' and 'It Must Have Been Love'? | Roxette ; Europe ; ABBA ; Ace of Base
+tf Queen trad op tijdens Live Aid in 1985. // Queen performed at Live Aid in 1985. | W
+@choice rock
+mc Welke metalband zong 'Enter Sandman'? // Which metal band sang 'Enter Sandman'? | Metallica ; Iron Maiden ; Megadeth ; Slayer
+mc Welke Britse metalband heeft mascotte 'Eddie'? // Which British metal band has the mascot 'Eddie'? | Iron Maiden ; Judas Priest ; Motörhead ; Black Sabbath
+mc Wie was de zanger van Black Sabbath, ook 'Prince of Darkness' genoemd? // Who was Black Sabbath's singer, the 'Prince of Darkness'? | Ozzy Osbourne ; Ronnie James Dio ; Lemmy ; Alice Cooper
+mc Welke band zong 'Seven Nation Army'? // Which band sang 'Seven Nation Army'? | The White Stripes ; The Black Keys ; Arctic Monkeys ; The Strokes
+mc Welke Amerikaanse band zong 'Mr. Brightside'? // Which American band sang 'Mr. Brightside'? | The Killers ; Kings of Leon ; Green Day ; The Strokes
+mc Welke band zong 'Basket Case' en 'American Idiot'? // Which band sang 'Basket Case' and 'American Idiot'? | Green Day ; Blink-182 ; The Offspring ; Sum 41
+mc Welke band zong 'In the End' en 'Numb'? // Which band sang 'In the End' and 'Numb'? | Linkin Park ; Evanescence ; Limp Bizkit ; Papa Roach
+mc Welke Britse band zong 'Creep' (1992)? // Which British band sang 'Creep' (1992)? | Radiohead ; Oasis ; Blur ; Muse
+mc Welke Belgische rockband zong 'Instant Street'? // Which Belgian rock band sang 'Instant Street'? | dEUS ; Triggerfinger ; Ghinzu ; Soulwax
+mc Welke Belgische band van de broers Dewaele maakte 'NY Excuse'? // Which Belgian band of the Dewaele brothers made 'NY Excuse'? | Soulwax ; dEUS ; Goose ; Hooverphonic
+tf Kurt Cobain was de zanger van Nirvana. // Kurt Cobain was Nirvana's singer. | W
+@choice eurovisie
+mc Welke Zweedse zangeres won het Songfestival twee keer (2012 en 2023)? // Which Swedish singer won Eurovision twice (2012 and 2023)? | Loreen ; Måns Zelmerlöw ; Carola ; Charlotte Perrelli
+mc Welke Oekraïense groep won in 2022 met 'Stefania'? // Which Ukrainian group won in 2022 with 'Stefania'? | Kalush Orchestra ; Go_A ; Verka Serduchka ; Jamala
+mc Welke Zwitserse artiest won in 2024 met 'The Code'? // Which Swiss artist won in 2024 with 'The Code'? | Nemo ; Gjon's Tears ; Céline Dion ; Luca Hänni
+mc Welk land organiseert het Songfestival meestal na een overwinning? // Which country usually hosts Eurovision? | Het winnende land van het vorige jaar//The previous year's winner ; Altijd Zweden//Always Sweden ; Het land met de meeste punten ooit//Most points ever ; Willekeurig//Random
+mc Welk land kreeg in 2003 beroemd 'nul points'? // Which English-speaking country famously got 'nul points' in 2003? | Verenigd Koninkrijk//United Kingdom ; Ierland//Ireland ; Australië//Australia ; Malta
+mc Hoeveel punten geeft een land maximaal aan één ander land (per jury of televoting)? // What's the maximum points one country gives another (per jury/televote)? | 12 ; 10 ; 15 ; 8
+mc Welke Belgische groep zong 'Sanomi' in een verzonnen taal (2003, 2e plaats)? // Which Belgian group sang 'Sanomi' in an invented language (2003, 2nd)? | Urban Trad ; Hooverphonic ; Blanche ; Tom Dice
+mc Welke Belgische zangeres eindigde in 2017 vierde met 'City Lights'? // Which Belgian singer finished fourth in 2017 with 'City Lights'? | Blanche ; Angèle ; Loïc Nottet ; Laura Tesoro
+tf Het Songfestival van 2025 werd gehouden in Bazel (Zwitserland). // Eurovision 2025 was held in Basel (Switzerland). | W
+@cat dieren
+@choice huisdieren
+mc Hoeveel uur per dag slapen honden ongeveer? // About how many hours a day do dogs sleep? | 12-14 ; 6-8 ; 2-4 ; 20-22
+mc Welk hondenras staat bekend om zijn blauw-zwarte tong? // Which dog breed is known for its blue-black tongue? | Chow chow ; Labrador ; Beagle ; Poedel//Poodle
+mc Welke hond is het snelste hondenras? // Which is the fastest dog breed? | Windhond (greyhound)//Greyhound ; Husky ; Border collie ; Dobermann
+mc Welk hondenras trekt sleeën in het hoge noorden? // Which breed pulls sleds in the far north? | Husky ; Sint-Bernard//St Bernard ; Labrador ; Bulldog
+mc Welk hondenras is wit met zwarte vlekken? // Which breed is white with black spots? | Dalmatiër//Dalmatian ; Beagle ; Boxer ; Collie
+mc Welke hondenras van de Engelse koningin Elizabeth II was haar favoriet? // Which breed was Queen Elizabeth II's favourite? | Corgi ; Labrador ; Beagle ; Poedel//Poodle
+mc Welk knaagdier is een populair huisdier uit Zuid-Amerika en piept? // Which squeaking rodent pet comes from South America? | Cavia//Guinea pig ; Hamster ; Gerbil ; Chinchilla
+mc Hoeveel snorharen heeft een kat ongeveer? // About how many whiskers does a cat have? | 24 ; 8 ; 50 ; 100
+mc Waarom spint een kat meestal? // Why does a cat usually purr? | Uit tevredenheid (en soms stress)//Contentment (and sometimes stress) ; Uit honger alleen//Hunger only ; Om te jagen//To hunt ; Om te slapen//To sleep
+tf Chocolade is giftig voor honden. // Chocolate is toxic to dogs. | W
+@choice vogels
+mc Welke vogel is het symbool van Nieuw-Zeeland? // Which bird is New Zealand's symbol? | Kiwi ; Emoe//Emu ; Kea ; Albatros//Albatross
+mc Welke vogel kan menselijke woorden nadoen? // Which bird can imitate human words? | Papegaai//Parrot ; Merel//Blackbird ; Uil//Owl ; Duif//Pigeon
+mc Wat is een 'vliegende vos' eigenlijk? // A 'flying fox' is actually a...? | Vleermuis//Bat ; Uil//Owl ; Eekhoorn//Squirrel ; Vos//Fox
+mc Welke kleine vogel heeft een rode borst? // Which small bird has a red breast? | Roodborstje//Robin ; Mus//Sparrow ; Merel//Blackbird ; Koolmees//Great tit
+mc Welke zwarte vogel met gele snavel zingt veel in de tuin? // Which black bird with a yellow beak sings in gardens? | Merel (mannetje)//Blackbird (male) ; Kraai//Crow ; Spreeuw//Starling ; Kauw//Jackdaw
+mc Welke vogel brengt volgens de legende baby's? // Which bird brings babies according to legend? | Ooievaar//Stork ; Zwaan//Swan ; Pelikaan//Pelican ; Kraanvogel//Crane
+mc Welke vogels vliegen in een V-vorm in de herfst? // Which birds fly in a V-shape in autumn? | Ganzen//Geese ; Mussen//Sparrows ; Merels//Blackbirds ; Uilen//Owls
+mc Welke vogel kan het langst onafgebroken vliegen (maanden)? // Which bird can fly non-stop the longest (months)? | Gierzwaluw//Common swift ; Albatros//Albatross ; Arend//Eagle ; Meeuw//Gull
+mc Welke vogel heeft de grootste eieren? // Which bird lays the largest eggs? | Struisvogel//Ostrich ; Emoe//Emu ; Zwaan//Swan ; Pinguïn//Penguin
+mc Welke pinguïn is de grootste? // Which penguin is the largest? | Keizerspinguïn//Emperor penguin ; Koningspinguïn//King penguin ; Adeliepinguïn//Adélie ; Galápagospinguïn//Galápagos penguin
+tf Uilen kunnen hun ogen niet bewegen in hun oogkassen. // Owls cannot move their eyes in their sockets. | W
+@choice vissen
+mc Welke vis zwemt in grote scholen en is populair als zure haring of maatjes? // Which fish swims in schools and is eaten as 'maatjes'? | Haring//Herring ; Makreel//Mackerel ; Sardine ; Ansjovis//Anchovy
+mc Welke platvis heeft beide ogen aan één kant? // Which flatfish has both eyes on one side? | Tong (en schol)//Sole (and plaice) ; Kabeljauw//Cod ; Zalm//Salmon ; Forel//Trout
+mc Welke vis eet men als 'fish and chips' in Engeland meestal? // Which fish is usually used for fish and chips in England? | Kabeljauw (of schelvis)//Cod (or haddock) ; Zalm//Salmon ; Tonijn//Tuna ; Haring//Herring
+mc Welke vis is giftig maar een delicatesse in Japan (fugu)? // Which fish is poisonous but a delicacy in Japan (fugu)? | Kogelvis//Pufferfish ; Zalm//Salmon ; Tonijn//Tuna ; Paling//Eel
+mc Welke grote vis wordt gebruikt voor sushi en kan 600 kg wegen? // Which big fish used for sushi can weigh 600 kg? | Blauwvintonijn//Bluefin tuna ; Zalm//Salmon ; Zwaardvis//Swordfish ; Kabeljauw//Cod
+mc Welke vis is een Aziatische karperachtige siervis met kleurige vlekken? // Which Asian carp-like ornamental fish has colourful patches? | Koi ; Goudvis//Goldfish ; Guppy ; Neon
+mc Welke vis 'loopt' met zijn vinnen over modder in mangroves? // Which fish 'walks' on mud in mangroves? | Slijkspringer//Mudskipper ; Paling//Eel ; Meerval//Catfish ; Karper//Carp
+mc Welke rivierroofvis heeft een gestreept lijf en een stekelige rugvin? // Which river predator has a striped body and spiky dorsal fin? | Baars//Perch ; Snoek//Pike ; Voorn//Roach ; Brasem//Bream
+tf Een karper kan meer dan 50 jaar oud worden. // A carp can live more than 50 years. | W
+@choice tuin
+mc Welke plant is giftig maar wordt in Kerstmis vaak met bessen opgehangen (kus eronder)? // Which plant is hung at Christmas (kiss underneath)? | Maretak (mistletoe)//Mistletoe ; Hulst//Holly ; Klimop//Ivy ; Kerstster//Poinsettia
+mc Welke rode plant is typisch met Kerstmis in huis? // Which red plant is typical indoors at Christmas? | Kerstster//Poinsettia ; Roos//Rose ; Tulp//Tulip ; Geranium
+mc Welke boom heeft naalden en blijft groen in de winter (kerstboom)? // Which tree has needles and stays green in winter (Christmas tree)? | Spar (of den)//Spruce (or fir) ; Eik//Oak ; Beuk//Beech ; Wilg//Willow
+mc Welke bloem staat in het wapen van Frankrijk (de 'fleur-de-lis')? // Which flower is the French 'fleur-de-lis'? | Lelie (iris)//Lily (iris) ; Roos//Rose ; Tulp//Tulip ; Klaproos//Poppy
+mc Welke groente groeit ondergronds en is oranje? // Which orange vegetable grows underground? | Wortel//Carrot ; Pompoen//Pumpkin ; Paprika ; Tomaat//Tomato
+mc Welke plant gebruik je om bier te brouwen (bloemen)? // Which plant's flowers are used to brew beer? | Hop//Hops ; Gerst alleen//Only barley ; Tarwe//Wheat ; Rogge//Rye
+mc Welke boom levert kurk? // Which tree provides cork? | Kurkeik//Cork oak ; Beuk//Beech ; Berk//Birch ; Den//Pine
+mc Welke boom is de grootste (hoogste) ter wereld? // Which tree is the tallest in the world? | Kustmammoetboom (redwood)//Coast redwood ; Baobab ; Eik//Oak ; Eucalyptus
+tf Bamboe is eigenlijk een soort gras. // Bamboo is actually a type of grass. | W
+@cat games
+@choice nintendo
+mc Hoe heet de vijandige paddenstoel-achtige vijandjes in Mario? // What are the small mushroom enemies in Mario called? | Goomba's//Goombas ; Koopa's//Koopas ; Boo's//Boos ; Shy Guys
+mc Wat geeft een groene paddenstoel in Mario? // What does a green mushroom give in Mario? | Een extra leven//An extra life ; Groter worden//Growing bigger ; Vuurballen//Fireballs ; Onkwetsbaarheid//Invincibility
+mc Wat geeft een ster in Mario? // What does a star give in Mario? | Tijdelijk onkwetsbaar//Temporary invincibility ; Een extra leven//An extra life ; Vliegen//Flying ; Munten//Coins
+mc Hoe heet de prinses in 'The Legend of Zelda'? // What is the princess in 'The Legend of Zelda' called? | Zelda ; Peach ; Daisy ; Midna
+mc Hoe heet de slechterik in 'The Legend of Zelda'? // What is the villain in 'The Legend of Zelda' called? | Ganon (Ganondorf) ; Bowser ; Ridley ; King Dedede
+mc Welk Nintendo-spel laat kleurrijke inktvisjes elkaar met inkt bespuiten? // Which Nintendo game has squid kids spraying ink? | Splatoon ; Pikmin ; ARMS ; Kirby
+mc In welk Nintendo-spel vechten Mario, Link, Pikachu en anderen tegen elkaar? // In which Nintendo game do Mario, Link, Pikachu and others fight? | Super Smash Bros. ; Mario Party ; Mario Kart ; Nintendo Land
+mc Welk Nintendo-spel is een digitaal bordspel met minigames? // Which Nintendo game is a digital board game with minigames? | Mario Party ; Mario Kart ; Wii Sports ; Smash Bros.
+mc Welke Nintendo-held is een premiejager in een pantser? // Which Nintendo hero is a bounty hunter in armour? | Samus Aran (Metroid) ; Fox McCloud ; Captain Falcon ; Link
+mc Welke Nintendo-game met kleine plantwezentjes speel je als kapitein Olimar? // Which Nintendo game with little plant creatures stars Captain Olimar? | Pikmin ; Splatoon ; Animal Crossing ; Kirby
+tf De Nintendo Switch is een van de best verkochte consoles ooit. // The Nintendo Switch is one of the best-selling consoles ever. | W
+@choice playstation
+mc In welk spel overleven Joel en Ellie in een wereld vol geïnfecteerden? // In which game do Joel and Ellie survive among the infected? | The Last of Us ; Resident Evil ; Days Gone ; Dead Island
+mc In welke PlayStation-game speel je met een jager tegen robotdinosaurussen (Aloy)? // In which PlayStation game does hunter Aloy fight robot dinosaurs? | Horizon Zero Dawn ; Monster Hunter ; Ark ; Jurassic World Evolution
+mc In welke game speel je als Spider-Man door New York (2018, PS4)? // In which game do you swing through New York as Spider-Man (2018)? | Marvel's Spider-Man ; Spider-Man 3 ; Web of Shadows ; Ultimate Spider-Man
+mc Welke populaire racegame-reeks is exclusief voor PlayStation? // Which popular racing series is exclusive to PlayStation? | Gran Turismo ; Forza ; Need for Speed ; Mario Kart
+mc Welke kleine robot is de mascotte in de PS5-game die met de console meekomt? // Which little robot is the mascot of the PS5 pack-in game? | Astro (Astro's Playroom) ; Ratchet ; Clank ; Sackboy
+mc Welke draagbare console van Sony kwam uit in 2004? // Which Sony handheld came out in 2004? | PSP ; PS Vita ; Game Boy ; PS One
+mc Wat is de VR-bril van PlayStation? // What is PlayStation's VR headset called? | PlayStation VR ; Oculus Rift ; HoloLens ; Vision Pro
+tf De PlayStation 2 kon ook dvd's afspelen. // The PlayStation 2 could also play DVDs. | W
+@choice bordspellen
+mc Wat gebeurt er als een pion de overkant bereikt bij schaken? // What happens when a pawn reaches the other side in chess? | Hij promoveert (meestal tot dame)//It promotes (usually to queen) ; Hij gaat terug//It goes back ; Hij verdwijnt//It disappears ; Niets//Nothing
+mc Welk spel speel je met 'Ganzenbord'-vakjes en een dobbelsteen? // Which game has goose squares and a die? | Ganzenbord//Game of the Goose ; Mens-erger-je-niet//Ludo ; Monopoly ; Dammen//Draughts
+mc Welk spel heet in het Engels 'Ludo' en in Nederland 'Mens-erger-je-niet'? // Which game is 'Ludo' in English? | Mens-erger-je-niet ; Ganzenbord ; Halma ; Dammen
+mc Welk spel speel je met 28 stenen met puntjes? // Which game uses 28 tiles with dots? | Domino ; Mahjong ; Rummikub ; Yahtzee
+mc Welk spel speel je met vijf dobbelstenen om combinaties te gooien? // Which game uses five dice to roll combinations? | Yahtzee ; Monopoly ; Risk ; Backgammon
+mc Welk spel speel je met getallenstenen in vier kleuren (reeksen en groepen)? // Which game uses number tiles in four colours (runs and groups)? | Rummikub ; Domino ; Mahjong ; Uno
+mc Bij welk kaartspel is de troefboer de hoogste kaart? // In which card game is the trump jack the highest card? | Klaverjassen//Klaverjas ; Poker ; Pesten ; Bridge
+mc Welke puzzel vul je in met de cijfers 1 tot 9 in een raster van 9 bij 9? // Which puzzle fills a 9x9 grid with digits 1-9? | Sudoku ; Kruiswoordpuzzel//Crossword ; Scrabble ; Wordle
+mc Welk online woordspel liet je in 2022 elke dag een woord van vijf letters raden? // Which online word game in 2022 had you guess a five-letter word daily? | Wordle ; Lingo ; Boggle ; Scrabble GO
+tf Schaken komt oorspronkelijk uit India. // Chess originally comes from India. | W
+@cat voertuigen
+@choice autos
+mc Welk automerk maakt de Golf? // Which car brand makes the Golf? | Volkswagen ; Opel ; Ford ; Renault
+mc Welk automerk maakt de Clio? // Which car brand makes the Clio? | Renault ; Peugeot ; Citroën ; Fiat
+mc Welk automerk maakt de Corolla, de meest verkochte auto ooit? // Which car brand makes the Corolla, the best-selling car ever? | Toyota ; Honda ; Nissan ; Hyundai
+mc Welk automerk maakt de Model 3 en Model Y? // Which car brand makes the Model 3 and Model Y? | Tesla ; BYD ; Polestar ; Lucid
+mc Welk Chinees automerk verkocht in 2024 de meeste elektrische en plug-in hybride auto's? // Which Chinese brand sold the most EVs worldwide in 2024? | BYD ; NIO ; Geely ; Xpeng
+mc Welk Brits automerk heeft een 'Spirit of Ecstasy'-beeldje op de motorkap? // Which British car brand has the 'Spirit of Ecstasy' mascot? | Rolls-Royce ; Bentley ; Jaguar ; Aston Martin
+mc Welk Brits merk is eigendom van BMW en maakt kleine stadsauto's? // Which British brand owned by BMW makes small city cars? | Mini ; Jaguar ; Land Rover ; Lotus
+mc Welk automerk maakt de Mustang? // Which car brand makes the Mustang? | Ford ; Chevrolet ; Dodge ; Pontiac
+mc Wat betekent 'Volkswagen' letterlijk? // What does 'Volkswagen' literally mean? | Auto van het volk//People's car ; Snelle wagen//Fast car ; Duitse auto//German car ; Kleine wagen//Small car
+tf Lamborghini begon als maker van tractoren. // Lamborghini started as a tractor maker. | W
+@choice motoren
+mc Hoeveel wielen heeft een trike? // How many wheels does a trike have? | 3 ; 2 ; 4 ; 6
+mc Wat is een 'quad'? // What is a 'quad'? | Een terreinvoertuig met vier wielen//A four-wheeled off-road vehicle ; Een motor met vier cilinders//A four-cylinder motorbike ; Een vierpersoonsfiets//A four-person bike ; Een drone
+mc Welke Amerikaanse film (1969) maakte de 'chopper'-motor beroemd? // Which 1969 film made the chopper motorcycle famous? | Easy Rider ; Grease ; The Wild One ; Mad Max
+mc Welk merk maakt de 'Ninja'-motoren? // Which brand makes the 'Ninja' motorcycles? | Kawasaki ; Honda ; Suzuki ; Yamaha
+mc Welke Spaanse MotoGP-coureur won meerdere wereldtitels (o.a. met Honda en Ducati)? // Which Spanish MotoGP rider won several world titles (with Honda and Ducati)? | Marc Márquez ; Jorge Lorenzo ; Dani Pedrosa ; Álex Rins
+mc Welk land organiseert de Dakar-rally tegenwoordig? // Which country hosts the Dakar Rally nowadays? | Saoedi-Arabië//Saudi Arabia ; Senegal ; Argentinië//Argentina ; Marokko//Morocco
+mc Welke rijbewijscategorie heb je in België nodig voor een zware motor? // Which licence category is needed in Belgium for a large motorbike? | A ; B ; C ; D
+tf Een bromfiets klasse B mag in België maximaal 45 km/u. // A class B moped may go up to 45 km/h in Belgium. | W
+@cat ruimte
+@choice planeten
+mc Welke planeet heeft de langste dag (draait het traagst)? // Which planet has the longest day (spins slowest)? | Venus ; Mercurius//Mercury ; Mars ; Neptunus//Neptune
+mc Welke planeet heeft een maan genaamd Europa met een oceaan onder het ijs? // Which planet has a moon called Europa with an ocean under the ice? | Jupiter ; Saturnus//Saturn ; Uranus ; Neptunus//Neptune
+mc Welke planeet heeft een maan die 'Triton' heet en achteruit draait? // Which planet has a backward-orbiting moon called Triton? | Neptunus//Neptune ; Uranus ; Saturnus//Saturn ; Jupiter
+mc Welke planeten zijn 'gasreuzen'? Welke hoort er NIET bij? // Which of these is NOT a giant planet? | Mars ; Jupiter ; Saturnus//Saturn ; Neptunus//Neptune
+mc Welke planeet werd in 1781 ontdekt door William Herschel? // Which planet did William Herschel discover in 1781? | Uranus ; Neptunus//Neptune ; Saturnus//Saturn ; Pluto
+@choice maan
+mc Hoe heet de eerste fase na nieuwe maan? // What is the first phase after new moon? | Wassende maan//Waxing crescent ; Afnemende maan//Waning ; Volle maan//Full moon ; Laatste kwartier//Last quarter
+mc Wat is een 'supermaan'? // What is a 'supermoon'? | Volle maan als de maan het dichtst bij de aarde staat//Full moon at closest approach ; Een rode maan//A red moon ; Twee volle manen in een maand//Two full moons in a month ; Een maan van Jupiter//A moon of Jupiter
+mc Wat is een 'blauwe maan'? // What is a 'blue moon'? | De tweede volle maan in één kalendermaand//The second full moon in a calendar month ; Een blauwgekleurde maan//A blue-coloured moon ; Een maansverduistering//A lunar eclipse ; Nieuwe maan//New moon
+mc Waarom ziet de maan er rood uit tijdens een maansverduistering? // Why does the Moon look red during a lunar eclipse? | Door zonlicht dat door de aardatmosfeer gebroken wordt//Sunlight refracted by Earth's atmosphere ; Door vulkanen op de maan//Volcanoes on the Moon ; Door ijzer//Iron ; Door de zon//The Sun
+mc Welke Apollo-missie bracht als laatste mensen naar de maan (1972)? // Which Apollo mission last took people to the Moon (1972)? | Apollo 17 ; Apollo 13 ; Apollo 15 ; Apollo 20
+mc Hoe heette de module van Apollo 11 die op de maan landde? // What was the Apollo 11 module that landed on the Moon? | Eagle ; Columbia ; Falcon ; Odyssey
+tf De maan verwijdert zich elk jaar een klein beetje van de aarde. // The Moon moves slightly further from Earth each year. | W
+@choice sterren
+mc Welke kleur hebben de heetste sterren? // What colour are the hottest stars? | Blauw//Blue ; Rood//Red ; Geel//Yellow ; Oranje//Orange
+mc Wat voor ster is onze zon? // What kind of star is our Sun? | Gele dwerg//Yellow dwarf ; Rode reus//Red giant ; Witte dwerg//White dwarf ; Neutronenster//Neutron star
+mc Wat wordt onze zon over miljarden jaren? // What will our Sun become in billions of years? | Een rode reus en dan een witte dwerg//A red giant then a white dwarf ; Een zwart gat//A black hole ; Een supernova//A supernova ; Een planeet//A planet
+mc Hoe heet een ontploffende zware ster? // What is an exploding massive star called? | Supernova ; Nova ; Pulsar ; Quasar
+mc Welk sterrenbeeld is een van de twaalf dierenriemtekens: welk hoort er NIET bij? // Which of these is NOT a zodiac sign? | Orion ; Leeuw//Leo ; Schorpioen//Scorpio ; Weegschaal//Libra
+tf Sterren twinkelen door de bewegende lucht in onze atmosfeer. // Stars twinkle because of moving air in our atmosphere. | W

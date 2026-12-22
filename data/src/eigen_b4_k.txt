@@ -1,0 +1,163 @@
+# Batch 4k: extra jokervragen per keuze
+@cat landen
+@choice japan
+mc Wat is 'origami'? // What is origami? | Papiervouwen//Paper folding ; Bloemschikken//Flower arranging ; Theeceremonie//Tea ceremony ; Kalligrafie//Calligraphy
+mc Wat is 'ikebana'? // What is ikebana? | Japans bloemschikken//Japanese flower arranging ; Papiervouwen//Paper folding ; Een gerecht//A dish ; Een vechtkunst//A martial art
+mc Hoe heet een Japanse dichtvorm van drie regels (5-7-5)? // What is the three-line Japanese poem form (5-7-5)? | Haiku ; Tanka ; Sonnet ; Limerick
+mc Hoe heet de Japanse krijgersklasse met zwaarden? // What is the Japanese warrior class with swords? | Samoerai//Samurai ; Ninja ; Shogun ; Sumo
+mc Hoe heet een Japanse stripverhaal? // What is a Japanese comic called? | Manga ; Anime ; Manhwa ; Kawaii
+mc Hoe heet Japanse animatie? // What is Japanese animation called? | Anime ; Manga ; Cosplay ; Kabuki
+mc Welke Japanse studio maakte 'Spirited Away' en 'Mijn buurman Totoro'? // Which Japanese studio made 'Spirited Away' and 'My Neighbor Totoro'? | Studio Ghibli ; Toei ; Sanrio ; Pixar Japan
+mc Welke Japanse figuur is een wit katje zonder mond? // Which Japanese character is a white kitten without a mouth? | Hello Kitty ; Pikachu ; Doraemon ; Totoro
+mc Welk Japans bedrijf maakte de Walkman? // Which Japanese company made the Walkman? | Sony ; Panasonic ; Toshiba ; Nintendo
+mc Op welk eiland ligt Tokio? // On which island is Tokyo? | Honshu ; Hokkaido ; Kyushu ; Shikoku
+mc Welke Japanse stad organiseerde de Olympische Winterspelen van 1972? // Which Japanese city hosted the 1972 Winter Olympics? | Sapporo ; Nagano ; Tokio//Tokyo ; Osaka
+mc Wat betekent 'Nihon' of 'Nippon'? // What does 'Nihon' or 'Nippon' mean? | Oorsprong van de zon//Origin of the sun ; Land van de bergen//Land of mountains ; Eilandrijk//Island empire ; Keizerrijk//Empire
+tf In Japan is fooien geven niet gebruikelijk. // Tipping is not customary in Japan. | W
+@choice vs
+mc Welke stad heeft de bijnaam 'The Big Apple'? // Which city is nicknamed 'The Big Apple'? | New York ; Chicago ; Boston ; Los Angeles
+mc In welke staat ligt Miami? // In which state is Miami? | Florida ; Californië//California ; Texas ; Georgia
+mc In welke staat ligt Hollywood? // In which state is Hollywood? | Californië//California ; Florida ; Nevada ; New York
+mc In welke staat ligt het Yellowstone National Park grotendeels? // In which state is most of Yellowstone National Park? | Wyoming ; Montana ; Idaho ; Colorado
+mc Welke staat heet 'The Lone Star State'? // Which state is 'The Lone Star State'? | Texas ; Alaska ; Arizona ; Nevada
+mc In welke stad staat het Witte Huis? // In which city is the White House? | Washington D.C. ; New York ; Philadelphia ; Boston
+mc Welke Amerikaanse stad is de bakermat van de jazz? // Which US city is the birthplace of jazz? | New Orleans ; Chicago ; Memphis ; Nashville
+mc Welke stad is de hoofdstad van de countrymuziek? // Which city is the capital of country music? | Nashville ; Memphis ; Austin ; Dallas
+mc Welke stad heeft de Golden Gate Bridge? // Which city has the Golden Gate Bridge? | San Francisco ; Los Angeles ; Seattle ; San Diego
+mc Welk feest vieren Amerikanen op de vierde donderdag van november? // What do Americans celebrate on the fourth Thursday of November? | Thanksgiving ; Halloween ; Independence Day ; Memorial Day
+mc Welke vogel is het nationale symbool van de VS? // Which bird is the national symbol of the USA? | Zeearend (Amerikaanse)//Bald eagle ; Kalkoen//Turkey ; Condor ; Havik//Hawk
+mc Welke staat werd als laatste (50e) toegevoegd in 1959? // Which state was the last (50th) added in 1959? | Hawaï//Hawaii ; Alaska ; Arizona ; New Mexico
+tf Alaska werd in 1867 gekocht van Rusland. // Alaska was bought from Russia in 1867. | W
+@choice nederland
+mc Welke Nederlandse stad heeft de Erasmusbrug? // Which Dutch city has the Erasmus Bridge? | Rotterdam ; Amsterdam ; Utrecht ; Den Haag//The Hague
+mc In welke Nederlandse stad staat het Rijksmuseum? // In which Dutch city is the Rijksmuseum? | Amsterdam ; Den Haag//The Hague ; Rotterdam ; Leiden
+mc In welke stad hangt 'Meisje met de parel'? // In which city is 'Girl with a Pearl Earring'? | Den Haag (Mauritshuis)//The Hague (Mauritshuis) ; Amsterdam ; Delft ; Rotterdam
+mc Welke Nederlandse provincie is bekend om het Elfstedentocht-schaatsen? // Which Dutch province is known for the Elfstedentocht skating tour? | Friesland ; Groningen ; Drenthe ; Overijssel
+mc Welk beroemd pretpark ligt in Kaatsheuvel? // Which famous theme park is in Kaatsheuvel? | Efteling ; Walibi Holland ; Duinrell ; Toverland
+mc Welke molens staan op de Werelderfgoedlijst bij Rotterdam? // Which windmills near Rotterdam are UNESCO-listed? | Kinderdijk ; Zaanse Schans ; Schiedam ; Leiden
+mc Wat eten Nederlanders traditioneel met oudejaarsavond? // What do the Dutch traditionally eat on New Year's Eve? | Oliebollen ; Stroopwafels ; Poffertjes ; Pannenkoeken
+mc Welk Nederlands gerecht is aardappelpuree met groenten zoals boerenkool? // Which Dutch dish is mashed potato with vegetables like kale? | Stamppot ; Hutspot alleen//Only hutspot ; Erwtensoep//Pea soup ; Kapsalon
+mc Wat is een 'kapsalon' in Nederland (gerecht)? // What is a 'kapsalon' (dish) in the Netherlands? | Friet met shoarma, kaas en salade//Fries with shawarma, cheese and salad ; Een kapperszaak//A hairdresser ; Een taart//A cake ; Een soep//A soup
+mc Welke Nederlander schilderde 'Victory Boogie Woogie' met vlakken in primaire kleuren? // Which Dutch artist painted 'Victory Boogie Woogie' in primary colours? | Piet Mondriaan//Piet Mondrian ; Karel Appel ; M.C. Escher ; Vincent van Gogh
+tf De Nederlandse koning wordt in Den Haag ingehuldigd. // The Dutch king is inaugurated in The Hague. | N
+@choice italie
+mc Op welk eiland ligt Cagliari? // On which island is Cagliari? | Sardinië//Sardinia ; Sicilië//Sicily ; Corsica ; Malta
+mc Welke Italiaanse stad heeft het grootste voetbalstadion San Siro? // Which Italian city has the San Siro stadium? | Milaan//Milan ; Rome ; Turijn//Turin ; Napels//Naples
+mc Welke Italiaanse stad is bekend om de Lijkwade en het merk Fiat? // Which Italian city is known for the Shroud and Fiat? | Turijn//Turin ; Milaan//Milan ; Genua//Genoa ; Bologna
+mc Welke Italiaanse stad is bekend om haar universiteit (oudste van Europa, 1088)? // Which Italian city has Europe's oldest university (1088)? | Bologna ; Padua ; Rome ; Pisa
+mc Welk raceteam uit Maranello is de trots van Italië? // Which Maranello racing team is Italy's pride? | Ferrari ; Lamborghini ; Maserati ; Alfa Romeo
+mc Welke Italiaanse ontdekkingsreiziger kwam uit Genua? // Which Italian explorer came from Genoa? | Christoffel Columbus//Christopher Columbus ; Marco Polo ; Amerigo Vespucci ; John Cabot
+mc Welke Italiaanse stad wordt gezien als de wieg van de renaissance? // Which Italian city is seen as the cradle of the Renaissance? | Florence ; Venetië//Venice ; Rome ; Milaan//Milan
+mc Hoe heet het grote carnaval met maskers in Italië? // What is the big Italian carnival with masks? | Carnaval van Venetië//Venice Carnival ; Carnaval van Rome//Rome Carnival ; Palio van Siena//Palio of Siena ; Festa della Repubblica
+mc Wat is de 'Palio' in Siena? // What is the 'Palio' in Siena? | Een paardenrace op het plein//A horse race in the square ; Een kaas//A cheese ; Een kerk//A church ; Een gerecht//A dish
+tf Italië won het WK voetbal vier keer. // Italy has won the football World Cup four times. | W
+@choice spanje
+mc Welke Spaanse stad heeft het Guggenheim Museum van titanium? // Which Spanish city has the titanium Guggenheim Museum? | Bilbao ; Madrid ; Barcelona ; Valencia
+mc Welk museum in Madrid is wereldberoemd? // Which museum in Madrid is world-famous? | Prado ; Louvre ; Uffizi ; Rijksmuseum
+mc Welke Spaanse regio wil soms onafhankelijk worden en heeft Barcelona als hoofdstad? // Which Spanish region sometimes seeks independence with Barcelona as capital? | Catalonië//Catalonia ; Andalusië//Andalusia ; Galicië//Galicia ; Baskenland//Basque Country
+mc Welke pelgrimsroute eindigt in Santiago de Compostela? // Which pilgrimage route ends in Santiago de Compostela? | De Camino (Jacobsweg)//Camino (Way of St James) ; Via Francigena ; Route 66 ; Pieterpad
+mc Welke Spaanse stad heeft de beroemde moskee-kathedraal Mezquita? // Which Spanish city has the famous Mezquita? | Córdoba ; Sevilla//Seville ; Granada ; Toledo
+mc Welke Spaanse koude soep met tomaat eet men in de zomer? // Which cold Spanish tomato soup is eaten in summer? | Gazpacho ; Paella ; Tortilla ; Fabada
+mc Wat is een Spaanse 'tortilla'? // What is a Spanish 'tortilla'? | Omelet met aardappel//Potato omelette ; Maïspannenkoek//Corn pancake ; Wrap ; Taart//Cake
+mc Wat is 'jamón ibérico'? // What is jamón ibérico? | Gedroogde ham van het Iberische varken//Cured ham from Iberian pigs ; Kaas//Cheese ; Wijn//Wine ; Worst//Sausage
+mc Welke Spaanse voetbalclubs spelen 'El Clásico'? // Which Spanish clubs play 'El Clásico'? | Real Madrid en FC Barcelona//Real Madrid and FC Barcelona ; Atlético en Sevilla//Atlético and Sevilla ; Valencia en Villarreal//Valencia and Villarreal ; Bilbao en Real Sociedad//Bilbao and Real Sociedad
+tf In Spanje is er een koning. // Spain has a king. | W
+@choice frankrijk
+mc Welke Franse stad wordt 'de lichtstad' genoemd? // Which French city is called 'the City of Light'? | Parijs//Paris ; Lyon ; Marseille ; Nice
+mc Welk Frans gebied staat bekend om Camembert-kaas? // Which French region is known for Camembert? | Normandië//Normandy ; Bretagne//Brittany ; Provence ; Elzas//Alsace
+mc Welke Franse regio is bekend om crêpes en cider? // Which French region is known for crêpes and cider? | Bretagne//Brittany ; Normandië//Normandy ; Bourgogne//Burgundy ; Provence
+mc In welke Franse stad zetelt het Europees Parlement (officieel)? // In which French city does the European Parliament officially sit? | Straatsburg//Strasbourg ; Parijs//Paris ; Lyon ; Lille
+mc Welk Frans pretpark ligt bij Parijs en heeft een kasteel van Doornroosje? // Which French theme park near Paris has a Sleeping Beauty castle? | Disneyland Paris ; Parc Astérix ; Futuroscope ; Puy du Fou
+mc Welke Franse rivier stroomt door Lyon samen met de Saône? // Which river flows through Lyon with the Saône? | Rhône ; Seine ; Loire ; Garonne
+mc Welke Franse stad organiseert een groot lichtfeest in december? // Which French city holds a big festival of lights in December? | Lyon ; Parijs//Paris ; Bordeaux ; Rijsel//Lille
+mc Welke Franse noordstad heeft een grote rommelmarkt (La Braderie)? // Which northern French city has a huge flea market (La Braderie)? | Rijsel//Lille ; Duinkerke//Dunkirk ; Calais ; Amiens
+mc Welk eiland in de Middellandse Zee is Frans? // Which Mediterranean island is French? | Corsica ; Sardinië//Sardinia ; Malta ; Mallorca
+tf Frankrijk is het meest bezochte land ter wereld door toeristen. // France is the world's most visited country by tourists. | W
+@choice australie
+mc Wat is de grootste stad van Australië? // What is Australia's largest city? | Sydney ; Melbourne ; Brisbane ; Canberra
+mc Welke dodelijke kwal komt voor in Australische wateren? // Which deadly jellyfish lives in Australian waters? | Zeewesp (box jellyfish)//Box jellyfish ; Kompaskwal//Compass jellyfish ; Oorkwal//Moon jellyfish ; Zeepier//Lugworm
+mc Hoe heet de grote loopvogel van Australië? // What is Australia's large flightless bird? | Emoe//Emu ; Struisvogel//Ostrich ; Kiwi ; Nandoe//Rhea
+mc Welk instrument werpen Aboriginals en komt het terug? // Which Aboriginal throwing tool comes back? | Boemerang//Boomerang ; Speer//Spear ; Didgeridoo ; Lasso
+mc Welke Australische stad organiseert de Australian Open? // Which Australian city hosts the Australian Open? | Melbourne ; Sydney ; Perth ; Adelaide
+mc Welke sport met een ovale bal is enorm populair in Melbourne ('footy')? // Which oval-ball sport is huge in Melbourne ('footy')? | Australian football ; Rugby league ; Cricket ; Basketbal//Basketball
+mc Waarom vieren Australiërs Kerstmis vaak op het strand? // Why do Australians often celebrate Christmas at the beach? | Het is dan zomer//It's summer then ; Het is dan winter//It's winter ; Het is altijd warm//It's always warm ; Door traditie//By tradition
+mc Welke uitspraak gebruiken Australiërs voor 'hallo'? // What do Australians say for 'hello'? | G'day ; Howdy ; Cheerio ; Aloha
+tf In Australië rijdt men links. // In Australia people drive on the left. | W
+@choice belgie
+mc In welke stad staat het Europees Parlement in België? // In which Belgian city is the European Parliament? | Brussel//Brussels ; Antwerpen//Antwerp ; Leuven ; Luik//Liège
+mc Welke stad is de hoofdstad van West-Vlaanderen? // Which city is the capital of West Flanders? | Brugge//Bruges ; Kortrijk ; Oostende//Ostend ; Ieper//Ypres
+mc Welke stad is de hoofdstad van Oost-Vlaanderen? // Which city is the capital of East Flanders? | Gent//Ghent ; Aalst ; Sint-Niklaas ; Dendermonde
+mc Welke stad is de hoofdstad van Vlaams-Brabant? // Which city is the capital of Flemish Brabant? | Leuven ; Vilvoorde ; Halle ; Tienen
+mc Welke stad is de hoofdstad van Henegouwen? // Which city is the capital of Hainaut? | Bergen (Mons)//Mons ; Charleroi ; Doornik//Tournai ; La Louvière
+mc Welke stad is de hoofdstad van de provincie Luxemburg? // Which city is the capital of Luxembourg province? | Aarlen//Arlon ; Bastenaken//Bastogne ; Marche ; Bouillon
+mc Welke Belgische stad was Culturele Hoofdstad van Europa in 2015? // Which Belgian city was European Capital of Culture in 2015? | Bergen (Mons)//Mons ; Leuven ; Gent//Ghent ; Antwerpen//Antwerp
+mc Uit welke stad komt het abdijbier Leffe oorspronkelijk? // Leffe beer originally comes from an abbey in which town? | Dinant ; Leuven ; Namen//Namur ; Hoei//Huy
+tf De Belgische vlag heeft verticale banden in zwart, geel en rood. // The Belgian flag has vertical bands of black, yellow and red. | W
+@cat sport
+@choice basketbal
+mc Hoe heet de Amerikaanse profcompetitie voor basketbal? // What is the American professional basketball league? | NBA ; NFL ; MLB ; NHL
+mc Hoe heet het Belgische nationale basketbalteam (vrouwen)? // What is Belgium's women's national basketball team called? | Belgian Cats ; Red Lions ; Belgian Lions ; Red Flames
+mc Welke prijs wonnen de Belgian Cats in 2023? // What did the Belgian Cats win in 2023? | Europees kampioen//European champions ; Wereldkampioen//World champions ; Olympisch goud//Olympic gold ; Niets//Nothing
+mc Bij welke club speelde Kobe Bryant zijn hele carrière? // Which club did Kobe Bryant play for his whole career? | Los Angeles Lakers ; Chicago Bulls ; Boston Celtics ; Miami Heat
+mc Welk rugnummer droeg Michael Jordan? // Which shirt number did Michael Jordan wear? | 23 ; 24 ; 33 ; 8
+mc Welke Duitse basketballer won met Dallas de NBA-titel in 2011? // Which German won the NBA title with Dallas in 2011? | Dirk Nowitzki ; Dennis Schröder ; Detlef Schrempf ; Franz Wagner
+mc Hoe lang duurt de schotklok in de NBA? // How long is the NBA shot clock? | 24 seconden//24 seconds ; 30 seconden//30 seconds ; 35 seconden//35 seconds ; 20 seconden//20 seconds
+mc Wat is een 'slam dunk'? // What is a 'slam dunk'? | De bal hard door de ring duwen//Forcing the ball down through the hoop ; Een driepunter//A three-pointer ; Een vrije worp//A free throw ; Een fout//A foul
+@choice formule1
+mc Welke Duitse coureur werd vier keer op rij wereldkampioen met Red Bull (2010-2013)? // Which German won four titles in a row with Red Bull (2010-2013)? | Sebastian Vettel ; Michael Schumacher ; Nico Hülkenberg ; Nico Rosberg
+mc Welke Spaanse coureur werd wereldkampioen in 2005 en 2006? // Which Spanish driver was world champion in 2005 and 2006? | Fernando Alonso ; Carlos Sainz ; Pedro de la Rosa ; Jaime Alguersuari
+mc Welke Belgische coureur reed in de F1 voor McLaren (2016-2018)? // Which Belgian drove in F1 for McLaren (2016-2018)? | Stoffel Vandoorne ; Thierry Boutsen ; Bertrand Gachot ; Jérôme d'Ambrosio
+mc Welke Belgische coureur won drie Grote Prijzen in de jaren '80-'90 met Williams? // Which Belgian won three GPs with Williams in the late 80s-90? | Thierry Boutsen ; Jacky Ickx ; Stoffel Vandoorne ; Olivier Gendebien
+mc Welke film van 2025 met Brad Pitt speelde zich af in de F1? // Which 2025 film with Brad Pitt was set in F1? | F1 ; Rush ; Le Mans '66 ; Days of Thunder
+mc Welke Britse coureur won in 2008 zijn eerste wereldtitel? // Which British driver won his first title in 2008? | Lewis Hamilton ; Jenson Button ; Damon Hill ; Nigel Mansell
+mc Welke Britse coureur werd wereldkampioen in 2009 met Brawn GP? // Which British driver won the 2009 title with Brawn GP? | Jenson Button ; Lewis Hamilton ; Damon Hill ; David Coulthard
+mc In welke stad wordt sinds 2008 een nachtrace gereden? // In which city has a night race been held since 2008? | Singapore ; Bahrein//Bahrain ; Abu Dhabi ; Las Vegas
+@cat geschiedenis
+@choice middeleeuwen
+mc Welke Vlaamse stad was in de middeleeuwen een rijke handelsstad met de Halle en het Belfort? // Which Flemish city was a rich medieval trade city with its Halls and Belfry? | Brugge//Bruges ; Hasselt ; Genk ; Aalst
+mc Welke stof maakte Vlaanderen rijk in de middeleeuwen? // Which product made Flanders rich in the Middle Ages? | Laken (wollen stof)//Cloth (woollen fabric) ; Goud//Gold ; Specerijen//Spices ; Zijde//Silk
+mc Welk wapen gebruikten de Vlamingen bij de Guldensporenslag? // Which weapon did the Flemish use at the Battle of the Golden Spurs? | Goedendag (knots met punt)//Goedendag (spiked club) ; Kruisboog//Crossbow ; Kanon//Cannon ; Zwaard//Sword
+mc Welke Engelse koning werd 'Leeuwenhart' genoemd? // Which English king was called 'Lionheart'? | Richard I ; Hendrik VIII//Henry VIII ; Edward I ; Jan zonder Land//John Lackland
+mc Hoe heette de legendarische Engelse dief die van de rijken stal? // What was the legendary English outlaw who stole from the rich? | Robin Hood ; Tijl Uilenspiegel//Till Eulenspiegel ; Ivanhoe ; Lancelot
+mc Hoe heet de legendarische koning met de ridders van de Ronde Tafel? // What is the legendary king with the Knights of the Round Table? | Koning Arthur//King Arthur ; Karel de Grote//Charlemagne ; Richard Leeuwenhart//Richard Lionheart ; Alfred de Grote//Alfred the Great
+mc Hoe heet het zwaard van koning Arthur? // What is King Arthur's sword called? | Excalibur ; Durendal ; Joyeuse ; Andúril
+mc Welke Vlaamse schelm uit de legende houdt mensen voor de gek? // Which Flemish legendary prankster fools people? | Tijl Uilenspiegel//Till Eulenspiegel ; Lamme Goedzak ; Reinaert ; Robin Hood
+mc Welk dier is de slimme schurk in het middeleeuwse Vlaamse dierenepos 'Van den vos Reynaerde'? // Which animal is the cunning rogue in the medieval Flemish epic? | Vos//Fox ; Wolf ; Beer//Bear ; Haan//Rooster
+tf In de middeleeuwen bouwden steden muren ter verdediging. // In the Middle Ages, towns built walls for defence. | W
+@choice wereldoorlogen
+mc Welke Belgische koning leidde het leger aan de IJzer tijdens WO I? // Which Belgian king led the army at the Yser in WWI? | Albert I ; Leopold III ; Leopold II ; Boudewijn//Baudouin
+mc Welke Belgische koning capituleerde in 1940? // Which Belgian king capitulated in 1940? | Leopold III ; Albert I ; Boudewijn//Baudouin ; Leopold II
+mc In welk jaar viel Duitsland België binnen in WO II? // In which year did Germany invade Belgium in WWII? | 1940 ; 1939 ; 1941 ; 1944
+mc Welke stad werd in september 1944 bevrijd en ontving later V-bommen? // Which Belgian city was liberated in Sept 1944 and later hit by V-bombs? | Antwerpen//Antwerp ; Gent//Ghent ; Brugge//Bruges ; Leuven
+mc Welke Britse film (2017) van Christopher Nolan gaat over de evacuatie in 1940? // Which 2017 Nolan film is about the 1940 evacuation? | Dunkirk ; 1917 ; Darkest Hour ; Overlord
+mc Welke Amerikaanse stad werd op 7 december 1941 aangevallen? // Which US base was attacked on 7 December 1941? | Pearl Harbor ; Midway ; Guam ; San Diego
+mc Welke Duitse codemachine werd door de geallieerden gekraakt? // Which German code machine did the Allies crack? | Enigma ; Lorenz alleen//Lorenz only ; Purple ; Colossus
+mc Welke Britse wiskundige hielp de Enigma-code kraken? // Which British mathematician helped crack Enigma? | Alan Turing ; Isaac Newton ; Charles Babbage ; Stephen Hawking
+mc In welke maand begon de Slag aan de Somme (1916)? // In which month did the Battle of the Somme begin (1916)? | Juli//July ; Januari//January ; Oktober//October ; Maart//March
+mc In welke jaren vond 'the Blitz' op Londen plaats? // When was the Blitz on London? | 1940-1941 ; 1914-1915 ; 1943-1944 ; 1938-1939
+tf De Eerste Wereldoorlog eindigde op 11 november 1918. // WWI ended on 11 November 1918. | W
+@cat wetenschap
+@choice scheikunde
+mc Wat is de formule van koolstofdioxide? // What is the formula of carbon dioxide? | CO2 ; CO ; C2O ; O2C2
+mc Welk element heeft het symbool Na? // Which element has the symbol Na? | Natrium (sodium)//Sodium ; Stikstof//Nitrogen ; Nikkel//Nickel ; Neon
+mc Welk element heeft het symbool K? // Which element has the symbol K? | Kalium//Potassium ; Krypton ; Koolstof//Carbon ; Calcium
+mc Welk element heeft het symbool Pb? // Which element has the symbol Pb? | Lood//Lead ; Platina//Platinum ; Fosfor//Phosphorus ; Plutonium
+mc Welk element heeft het symbool C? // Which element has the symbol C? | Koolstof//Carbon ; Calcium ; Chloor//Chlorine ; Koper//Copper
+mc Welk edelgas laat reclameborden rood oplichten? // Which noble gas makes signs glow red? | Neon ; Argon ; Helium ; Xenon
+mc Welk gas maakt je stem hoog als je het inademt? // Which gas makes your voice high when inhaled? | Helium ; Neon ; Waterstof//Hydrogen ; Stikstof//Nitrogen
+mc Waaruit bestaat roest vooral? // What is rust mainly made of? | IJzeroxide//Iron oxide ; Koperoxide//Copper oxide ; Zout//Salt ; Koolstof//Carbon
+mc Hoe heet een stof met een pH lager dan 7? // What is a substance with pH below 7 called? | Zuur//Acid ; Base ; Neutraal//Neutral ; Zout//Salt
+mc Welke vrouw ontdekte samen met haar man het element polonium, vernoemd naar haar geboorteland? // Which woman named polonium after her homeland? | Marie Curie ; Lise Meitner ; Rosalind Franklin ; Irène Joliot-Curie
+tf Water bestaat uit twee waterstofatomen en één zuurstofatoom. // Water consists of two hydrogen atoms and one oxygen atom. | W
+@choice lichaam
+mc Welk orgaan maakt gal? // Which organ produces bile? | Lever//Liver ; Galblaas//Gallbladder ; Nieren//Kidneys ; Alvleesklier//Pancreas
+mc Welk orgaan maakt insuline? // Which organ produces insulin? | Alvleesklier//Pancreas ; Lever//Liver ; Maag//Stomach ; Milt//Spleen
+mc Hoe heet het gekleurde deel van je oog? // What is the coloured part of your eye called? | Iris ; Pupil ; Netvlies//Retina ; Hoornvlies//Cornea
+mc Hoe heet het zwarte gaatje in het midden van je oog? // What is the black hole in the middle of your eye? | Pupil ; Iris ; Lens ; Netvlies//Retina
+mc Welke spier is de sterkste in verhouding tot zijn grootte? // Which muscle is the strongest relative to its size? | Kauwspier//Masseter (jaw) ; Biceps ; Hartspier//Heart ; Bilspier//Gluteus
+mc Wat is de grootste spier van het lichaam? // What is the largest muscle in the body? | Grote bilspier//Gluteus maximus ; Biceps ; Dijspier//Quadriceps ; Hartspier//Heart
+mc Hoe heet de buis tussen mond en maag? // What is the tube between mouth and stomach? | Slokdarm//Oesophagus ; Luchtpijp//Trachea ; Dunne darm//Small intestine ; Keel//Throat
+mc Waar zitten de kleinste botjes van je lichaam? // Where are the smallest bones in your body? | In het oor//In the ear ; In de neus//In the nose ; In de tenen//In the toes ; In de vingers//In the fingers
+mc Welke bloedcellen helpen tegen infecties? // Which blood cells fight infections? | Witte bloedcellen//White blood cells ; Rode bloedcellen//Red blood cells ; Bloedplaatjes//Platelets ; Plasma
+mc Welke bloedcellen zorgen voor stolling? // Which blood cells help clotting? | Bloedplaatjes//Platelets ; Rode bloedcellen//Red blood cells ; Witte bloedcellen//White blood cells ; Stamcellen//Stem cells
+tf Je neus en oren blijven je hele leven groeien. // Your nose and ears keep growing throughout life. | W
