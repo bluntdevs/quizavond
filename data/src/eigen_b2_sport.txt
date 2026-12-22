@@ -16,11 +16,9 @@ mc Welk land won het WK voetbal in 1982? // Which country won the 1982 football 
 mc Wat is de snelste zwemslag? // What is the fastest swimming stroke? | Borstcrawl (vrije slag)//Front crawl ; Schoolslag//Breaststroke ; Rugslag//Backstroke ; Vlinderslag//Butterfly
 mc Waar werden de Olympische Zomerspelen van 1912 gehouden? // Where were the 1912 Summer Olympics held? | Stockholm ; Amsterdam ; Oslo ; Helsinki
 mc Waar werden de Olympische Zomerspelen van 1956 gehouden? // Where were the 1956 Summer Olympics held? | Melbourne ; Sydney ; Rome ; Tokio//Tokyo
-mc Waar werden de Olympische Zomerspelen van 1968 gehouden? // Where were the 1968 Summer Olympics held? | Mexico-Stad//Mexico City ; München//Munich ; Montreal ; Tokio//Tokyo
 mc Waar werden de Olympische Zomerspelen van 1972 gehouden? // Where were the 1972 Summer Olympics held? | München//Munich ; Montreal ; Moskou//Moscow ; Mexico-Stad//Mexico City
 mc Waar werden de Olympische Zomerspelen van 1980 gehouden? // Where were the 1980 Summer Olympics held? | Moskou//Moscow ; Los Angeles ; Montreal ; Seoul
 mc Waar werden de Olympische Zomerspelen van 1988 gehouden? // Where were the 1988 Summer Olympics held? | Seoul ; Tokio//Tokyo ; Barcelona ; Peking//Beijing
-mc Waar werden de Olympische Zomerspelen van 1992 gehouden? // Where were the 1992 Summer Olympics held? | Barcelona ; Atlanta ; Seoul ; Madrid
 mc Welke sport gebruikt de lichtste bal? // Which sport uses the lightest ball? | Tafeltennis//Table tennis ; Squash ; Golf ; Tennis
 mc Hoeveel spelers telt een poloteam (te paard)? // How many players are in a polo team (on horseback)? | 4 ; 5 ; 6 ; 7
 mc In welk land werd judo ontwikkeld? // In which country was judo developed? | Japan ; China ; Korea ; Thailand

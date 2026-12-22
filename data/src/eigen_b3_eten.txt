@@ -1,0 +1,64 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat eten
+@choice -
+mc Uit welk land komt edammer kaas? // Which country does Edam cheese come from? | Nederland//Netherlands ; België//Belgium ; Denemarken//Denmark ; Zwitserland//Switzerland
+mc Welke frisdrank kwam in 1886 voor het eerst op de markt? // Which soft drink first went on sale in 1886? | Coca-Cola ; Pepsi ; Fanta ; 7Up
+mc Welk kruid wordt het vaakst als garnering gebruikt? // Which herb is most often used as a garnish? | Peterselie//Parsley ; Basilicum//Basil ; Munt//Mint ; Dille//Dill
+mc Wat is het hoofdingrediënt van zuurkool? // What is the main ingredient of sauerkraut? | Witte kool//White cabbage ; Rodekool//Red cabbage ; Spruitjes//Brussels sprouts ; Prei//Leek
+mc Hoe noem je een tros bananen in het Engels? // What is a bunch of bananas called in English? | A hand ; A bunch-tree ; A comb ; A finger
+mc Uit welk deel van een kalf wordt stremsel (leb) voor kaas gewonnen? // From which part of a calf is rennet obtained? | De maag//The stomach ; De lever//The liver ; Het bloed//The blood ; De botten//The bones
+mc Welke ziekte krijg je door een ernstig tekort aan vitamine C? // Which disease is caused by a severe lack of vitamin C? | Scheurbuik//Scurvy ; Rachitis//Rickets ; Beriberi ; Pellagra
+mc Uit welke Franse streek komt claret? // Which French region does claret come from? | Bordeaux ; Bourgogne//Burgundy ; Champagne ; Elzas//Alsace
+mc Wat is de meest gegeten vrucht ter wereld? // What is the most eaten fruit in the world? | Banaan//Banana ; Appel//Apple ; Sinaasappel//Orange ; Mango
+mc Welke groente noemde men vroeger 'liefdesappel' (pomme d'amour)? // Which vegetable was once called the 'love apple'? | Tomaat//Tomato ; Aubergine ; Paprika//Pepper ; Rode biet//Beetroot
+mc Uit welke Franse wijnstreek komt chablis? // Which French wine region does Chablis come from? | Bourgogne//Burgundy ; Bordeaux ; Loire ; Rhône
+mc Wat is een 'coquille Saint-Jacques'? // What is a 'coquille Saint-Jacques'? | Een sint-jakobsschelp//A scallop ; Een oester//An oyster ; Een mossel//A mussel ; Een kreeft//A lobster
+mc Boerenkool is een soort ...? // Kale is a type of ...? | Kool//Cabbage ; Sla//Lettuce ; Spinazie//Spinach ; Prei//Leek
+mc Waar komt de vanilleplant oorspronkelijk vandaan? // Where is the vanilla plant originally from? | Mexico ; Madagaskar//Madagascar ; India ; Indonesië//Indonesia
+mc Welke vruchtensmaak hoort bij crêpes Suzette? // Which fruit flavour belongs in crêpes Suzette? | Sinaasappel//Orange ; Citroen//Lemon ; Aardbei//Strawberry ; Kers//Cherry
+mc Rond welke stad ligt de wijnstreek Champagne? // Which city is the centre of the Champagne region? | Reims ; Dijon ; Lyon ; Bordeaux
+mc Uit welk land komt de wijn 'vinho verde'? // Which country does vinho verde wine come from? | Portugal ; Spanje//Spain ; Italië//Italy ; Brazilië//Brazil
+mc Uit welk land komt de wijn 'Egri Bikavér' (Stierenbloed)? // Which country does the wine Bull's Blood (Egri Bikavér) come from? | Hongarije//Hungary ; Spanje//Spain ; Roemenië//Romania ; Bulgarije//Bulgaria
+mc Van welke vogel wordt het nest voor vogelnestsoep gebruikt? // Which bird's nest is used for bird's nest soup? | Een gierzwaluw (salangaan)//A swiftlet ; Een mus//A sparrow ; Een zwaluw//A swallow ; Een spreeuw//A starling
+mc In welk decennium kwam gesneden brood voor het eerst in de winkel? // In which decade did sliced bread first appear in shops? | De jaren '20//The 1920s ; De jaren 1890//The 1890s ; De jaren '50//The 1950s ; De jaren '70//The 1970s
+mc Een tekort aan welke vitamine veroorzaakt rachitis? // A lack of which vitamin causes rickets? | Vitamine D//Vitamin D ; Vitamine C//Vitamin C ; Vitamine A//Vitamin A ; Vitamine B12//Vitamin B12
+mc Hoe heet zee-egel als sushi in het Japans? // What is sea urchin sushi called in Japanese? | Uni ; Ebi ; Ika ; Tako
+mc Wat betekent 'demi-sec' op een fles champagne? // What does 'demi-sec' mean on a champagne bottle? | Halfzoet//Medium-sweet ; Zeer droog//Very dry ; Rosé ; Zonder bubbels//Without bubbles
+mc Wat betekent 'à la carte'? // What does 'à la carte' mean? | Volgens de kaart (los van de menukaart)//From the menu, item by item ; Vast menu//Set menu ; Buffet ; Afhaal//Takeaway
+mc Welk gebak betekent letterlijk 'twee keer gebakken'? // Which baked good literally means 'twice cooked'? | Beschuit (biscuit)//Biscuit ; Croissant ; Brioche ; Wafel//Waffle
+mc Welke vrucht hoort in een dessert 'belle Hélène'? // Which fruit is in a 'belle Hélène' dessert? | Peer//Pear ; Perzik//Peach ; Appel//Apple ; Banaan//Banana
+mc Wat is het hoofdbestanddeel van mayonaise (naast olie)? // What is the main ingredient of mayonnaise (besides oil)? | Eidooier//Egg yolk ; Mosterd//Mustard ; Azijn//Vinegar ; Room//Cream
+mc Welke stof zit zowel in thee als in koffie? // Which stimulant is found in both tea and coffee? | Cafeïne//Caffeine ; Nicotine ; Theobromine alleen//Only theobromine ; Taurine
+mc Zijn bruine eieren voedzamer dan witte? // Are brown eggs more nutritious than white ones? | Nee, ze zijn even voedzaam//No, they are the same ; Ja, veel meer//Yes, much more ; Nee, witte zijn voedzamer//No, white ones are better ; Alleen in de winter//Only in winter
+mc Een tayberry is een kruising tussen welke twee vruchten? // A tayberry is a cross between which two fruits? | Braam en framboos//Blackberry and raspberry ; Aardbei en framboos//Strawberry and raspberry ; Bosbes en braam//Blueberry and blackberry ; Kers en pruim//Cherry and plum
+mc Van welk dier komt foie gras? // From which animal does foie gras come? | Gans of eend//Goose or duck ; Varken//Pig ; Kalf//Calf ; Kip//Chicken
+mc Uit welk land komt lassi (een yoghurtdrank)? // Which country does lassi (a yoghurt drink) come from? | India ; Turkije//Turkey ; Griekenland//Greece ; Iran
+mc Hoeveel gewone flessen champagne zitten er in een magnum? // How many standard bottles of champagne are in a magnum? | 2 ; 4 ; 1,5//1.5 ; 3
+mc In welke drank vind je soms een 'worm' in de fles? // In which drink might you find a 'worm' in the bottle? | Mezcal ; Tequila ; Wodka//Vodka ; Rum
+mc In welk land werden gelukskoekjes (fortune cookies) uitgevonden? // In which country were fortune cookies invented? | De Verenigde Staten (of Japan)//United States (or Japan) ; China ; Hongkong//Hong Kong ; Korea
+mc In welke maand komt de nieuwe beaujolais op de markt? // In which month does Beaujolais Nouveau arrive? | November ; September ; December ; Oktober//October
+mc Wat betekent 'secco' op een Italiaanse wijnfles? // What does 'secco' mean on an Italian wine bottle? | Droog//Dry ; Zoet//Sweet ; Mousserend//Sparkling ; Rood//Red
+mc Van welke vrucht wordt crème de cassis gemaakt? // Which fruit is crème de cassis made from? | Zwarte bessen//Blackcurrants ; Rode bessen//Redcurrants ; Kersen//Cherries ; Bramen//Blackberries
+mc Wat wordt aan wijn toegevoegd om port te maken? // What is added to wine to make port? | Brandewijn//Brandy ; Suiker//Sugar ; Honing//Honey ; Water
+mc Naar welke smaak smaakt ouzo? // What does ouzo taste of? | Anijs//Aniseed ; Munt//Mint ; Citroen//Lemon ; Kaneel//Cinnamon
+mc Wat is het hoofdingrediënt van bloedworst? // What is the main ingredient of black pudding? | Varkensbloed//Pig's blood ; Lever//Liver ; Rode bieten//Beetroot ; Rode wijn//Red wine
+mc Uit welk land komt het bier Grolsch? // Which country does Grolsch beer come from? | Nederland//Netherlands ; Duitsland//Germany ; België//Belgium ; Denemarken//Denmark
+mc Wat is agar-agar in de keuken? // What is agar-agar in cooking? | Een plantaardig geleermiddel//A plant-based gelling agent ; Een kruid//A herb ; Een soort rijst//A type of rice ; Een zoetstof//A sweetener
+mc Rijk aan welke vitamine zijn wortelen? // Which vitamin are carrots rich in? | Vitamine A//Vitamin A ; Vitamine C//Vitamin C ; Vitamine D//Vitamin D ; Vitamine K//Vitamin K
+mc Welke cocktail maak je met wodka en Kahlúa? // Which cocktail is made with vodka and Kahlúa? | Black Russian ; White Lady ; Bloody Mary ; Moscow Mule
+mc Waarvoor werd cichorei in oorlogstijd als vervanger gebruikt? // What was chicory used as a substitute for in wartime? | Koffie//Coffee ; Thee//Tea ; Suiker//Sugar ; Tabak//Tobacco
+mc Hoe heten de tanden van een vork? // What are the prongs of a fork called? | Tanden (tines)//Tines ; Spaken//Spokes ; Pinnen//Pins ; Haken//Hooks
+mc Wat is de best verkochte chocoladereep ter wereld? // What is the world's best-selling chocolate bar? | Kitkat//KitKat ; Snickers ; Mars ; Twix
+mc Waar komt chocolade oorspronkelijk vandaan? // Where does chocolate originally come from? | Midden-Amerika (Mexico)//Central America (Mexico) ; Zwitserland//Switzerland ; België//Belgium ; Ivoorkust//Ivory Coast
+mc Van welke plantenfamilie is de vanilleplant? // To which plant family does vanilla belong? | Orchideeën//Orchids ; Lelies//Lilies ; Rozen//Roses ; Peulvruchten//Legumes
+mc Welke twee gerechten zijn genoemd naar de operazangeres Nellie Melba? // Which two dishes are named after the opera singer Nellie Melba? | Peach Melba en Melba-toast//Peach Melba and Melba toast ; Melba-soep en Melba-saus//Melba soup and Melba sauce ; Melba-taart en Melba-ijs//Melba cake and Melba ice ; Melba-salade en Melba-brood//Melba salad and Melba bread
+mc Uit welk land komt sake? // Which country does sake come from? | Japan ; China ; Korea ; Vietnam
+mc Hoe noemt men kiwi's ook wel? // What are kiwi fruits also called? | Chinese kruisbessen//Chinese gooseberries ; Nieuw-Zeelandse pruimen//New Zealand plums ; Groene appels//Green apples ; Harige druiven//Hairy grapes
+mc Wat is het hoofdingrediënt van borsjtsj? // What is the main ingredient of borscht? | Rode biet//Beetroot ; Kool//Cabbage ; Aardappel//Potato ; Tomaat//Tomato
+tf De Coloradokever is een plaag voor aardappelen. // The Colorado beetle is a pest of potatoes. | W
+tf Avocado is een van de calorierijkste vruchten. // Avocado is one of the most calorie-dense fruits. | W
+tf Pens is de maag van een koe of schaap. // Tripe is the stomach of a cow or sheep. | W
+tf Marmelade werd oorspronkelijk gemaakt van kweeperen. // Marmalade was originally made from quinces. | W
+tf Duitsland drinkt per inwoner het meeste bier ter wereld. // Germany drinks the most beer per person in the world. | N
+tf Peren worden gebruikt om perenwijn (perry) te maken. // Pears are used to make perry. | W
+tf Een zucchini heet in het Nederlands ook courgette. // A zucchini is also called courgette. | W

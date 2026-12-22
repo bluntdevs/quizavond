@@ -1,0 +1,61 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat landen
+@choice -
+mc Welke tunnel verbindt Frankrijk en Italië onder de Alpen (1965)? // Which tunnel links France and Italy under the Alps (1965)? | De Mont Blanctunnel//Mont Blanc Tunnel ; De Gotthardtunnel//Gotthard Tunnel ; De Brennertunnel//Brenner Tunnel ; De Kanaaltunnel//Channel Tunnel
+mc Welk land heeft de langste kustlijn ter wereld? // Which country has the longest coastline? | Canada ; Rusland//Russia ; Australië//Australia ; Indonesië//Indonesia
+mc Wat is de grootste deelstaat van Australië? // What is the largest state of Australia? | West-Australië//Western Australia ; Queensland ; Nieuw-Zuid-Wales//New South Wales ; Victoria
+mc In welk land ligt het schiereiland Jutland? // In which country is the Jutland peninsula? | Denemarken//Denmark ; Noorwegen//Norway ; Zweden//Sweden ; Duitsland//Germany
+mc In welke oceaan liggen de Seychellen? // In which ocean are the Seychelles? | De Indische Oceaan//The Indian Ocean ; De Atlantische Oceaan//The Atlantic ; De Grote Oceaan//The Pacific ; De Middellandse Zee//The Mediterranean
+mc In welke baai mondt de Ganges uit? // Into which bay does the Ganges flow? | De Golf van Bengalen//The Bay of Bengal ; De Arabische Zee//The Arabian Sea ; De Perzische Golf//The Persian Gulf ; De Golf van Thailand//The Gulf of Thailand
+mc Op welk continent ligt de Kalahariwoestijn? // On which continent is the Kalahari Desert? | Afrika//Africa ; Azië//Asia ; Australië//Australia ; Zuid-Amerika//South America
+mc Welk land grenst in het zuiden aan Egypte? // Which country borders Egypt to the south? | Soedan//Sudan ; Libië//Libya ; Ethiopië//Ethiopia ; Tsjaad//Chad
+mc Welk land ligt direct ten noorden van Israël? // Which country lies directly north of Israel? | Libanon//Lebanon ; Syrië//Syria ; Jordanië//Jordan ; Cyprus
+mc Waar staat 'D.C.' voor in Washington D.C.? // What does D.C. stand for in Washington D.C.? | District of Columbia ; Democratic Capital ; Department of Congress ; Delaware County
+mc Welk eiland staat bekend als het 'specerijeneiland'? // Which island is known as the Spice Island? | Zanzibar ; Sri Lanka ; Madagaskar//Madagascar ; Bali
+mc Welke zee ligt tussen Italië en de Balkan? // Which sea lies between Italy and the Balkans? | De Adriatische Zee//The Adriatic ; De Egeïsche Zee//The Aegean ; De Tyrreense Zee//The Tyrrhenian Sea ; De Zwarte Zee//The Black Sea
+mc Wat is de op één na hoogste berg ter wereld? // What is the world's second highest mountain? | K2 ; Kangchenjunga ; Lhotse ; Makalu
+mc Welke drie landen grenzen aan Luxemburg? // Which three countries border Luxembourg? | Frankrijk, België en Duitsland//France, Belgium and Germany ; Frankrijk, België en Nederland//France, Belgium and Netherlands ; België, Duitsland en Nederland//Belgium, Germany and Netherlands ; Frankrijk, Duitsland en Zwitserland//France, Germany and Switzerland
+mc In welk land ligt de Mekongdelta? // In which country is the Mekong Delta? | Vietnam ; Thailand ; Cambodja//Cambodia ; Laos
+mc In welk land ligt het Hindoe Koesjgebergte vooral? // In which country is most of the Hindu Kush? | Afghanistan ; India ; Nepal ; Iran
+mc In welke zee mondt de Donau uit? // Into which sea does the Danube flow? | De Zwarte Zee//The Black Sea ; De Noordzee//The North Sea ; De Adriatische Zee//The Adriatic ; De Kaspische Zee//The Caspian Sea
+mc Uit welk meer ontspringt de Witte Nijl? // Which lake is the source of the White Nile? | Het Victoriameer//Lake Victoria ; Het Tanameer//Lake Tana ; Het Tanganyikameer//Lake Tanganyika ; Het Malawimeer//Lake Malawi
+mc Welke rivier heeft het grootste stroomgebied ter wereld? // Which river has the largest drainage basin in the world? | De Amazone//The Amazon ; De Nijl//The Nile ; De Mississippi ; De Kongo//The Congo
+mc Over welke twee landen is het historische Tirol verdeeld? // Between which two countries is historic Tyrol divided? | Oostenrijk en Italië//Austria and Italy ; Oostenrijk en Duitsland//Austria and Germany ; Zwitserland en Italië//Switzerland and Italy ; Duitsland en Zwitserland//Germany and Switzerland
+mc Welk land heeft de langste landgrens (de meeste buurlanden)? // Which country has the most neighbouring countries? | China (en Rusland)//China (and Russia) ; Brazilië//Brazil ; Duitsland//Germany ; India
+mc Wat is het kleinste continent? // What is the smallest continent? | Australië (Oceanië)//Australia ; Europa//Europe ; Antarctica ; Zuid-Amerika//South America
+mc Aan welk meer ligt Chicago? // On which lake does Chicago stand? | Het Michiganmeer//Lake Michigan ; Het Eriemeer//Lake Erie ; Het Ontariomeer//Lake Ontario ; Het Bovenmeer//Lake Superior
+mc In welke stad liggen de beroemde Tivolituinen? // In which city are the famous Tivoli Gardens? | Kopenhagen//Copenhagen ; Stockholm ; Oslo ; Wenen//Vienna
+mc Wat is het op één na grootste land van Afrika? // What is the second largest country in Africa? | Democratische Republiek Congo//DR Congo ; Soedan//Sudan ; Libië//Libya ; Nigeria
+mc Wat is het grootste land van Afrika? // What is the largest country in Africa? | Algerije//Algeria ; DR Congo ; Soedan//Sudan ; Egypte//Egypt
+mc Wat is de op één na hoogste berg van Afrika? // What is the second highest mountain in Africa? | Mount Kenya ; Kilimanjaro ; Ruwenzori ; Mount Meru
+mc Welke rivier stroomt door Florence? // Which river flows through Florence? | De Arno//The Arno ; De Tiber//The Tiber ; De Po//The Po ; De Adige//The Adige
+mc Hoe heette de Kongostroom een tijdlang? // What was the Congo River called for a time? | Zaïre//Zaire ; Ubangi ; Niger ; Kasai
+mc Waar lagen volgens de oudheid de Zuilen van Hercules? // Where were the Pillars of Hercules according to the ancients? | Bij de Straat van Gibraltar//At the Strait of Gibraltar ; Bij de Bosporus//At the Bosphorus ; In Athene//In Athens ; Bij de Nijldelta//At the Nile Delta
+mc Welk land heeft de internetextensie .me? // Which country has the internet domain .me? | Montenegro ; Mexico ; Maleisië//Malaysia ; Marokko//Morocco
+mc Welke zeestraat scheidt Alaska van Rusland? // Which strait separates Alaska from Russia? | De Beringstraat//The Bering Strait ; De Straat van Magellaan//The Strait of Magellan ; De Straat van Hormuz//The Strait of Hormuz ; De Straat Davis//Davis Strait
+mc Voor wie werd de Taj Mahal oorspronkelijk gebouwd? // What was the Taj Mahal originally built as? | Een grafmonument//A tomb ; Een paleis//A palace ; Een tempel//A temple ; Een fort//A fort
+mc In welk land ligt het Apennijnengebergte? // In which country are the Apennine Mountains? | Italië//Italy ; Spanje//Spain ; Griekenland//Greece ; Frankrijk//France
+mc In welk land is acupunctuur ontstaan? // In which country did acupuncture originate? | China ; Japan ; India ; Korea
+mc In welke zee ligt Cuba? // In which sea is Cuba located? | De Caribische Zee//The Caribbean Sea ; De Golf van Mexico alleen//Only the Gulf of Mexico ; De Sargassozee//The Sargasso Sea ; De Grote Oceaan//The Pacific Ocean
+mc Welke zee ligt tussen Griekenland en Turkije? // Which sea lies between Greece and Turkey? | De Egeïsche Zee//The Aegean Sea ; De Ionische Zee//The Ionian Sea ; De Adriatische Zee//The Adriatic Sea ; De Zwarte Zee//The Black Sea
+mc Welk land ligt op de 'Hoorn van Afrika'? // Which country occupies the Horn of Africa? | Somalië//Somalia ; Kenia//Kenya ; Soedan//Sudan ; Madagaskar//Madagascar
+mc Wat is het hoogste punt van Zuid-Amerika? // What is the highest point in South America? | Aconcagua ; Chimborazo ; Huascarán ; Illimani
+mc Welk gebergte vormt de grens tussen Europa en Azië? // Which mountain range forms the border between Europe and Asia? | De Oeral//The Urals ; De Kaukasus alleen//Only the Caucasus ; De Alpen//The Alps ; De Karpaten//The Carpathians
+mc De naam van welke Europese hoofdstad betekent 'zwarte poel'? // Which European capital's name means 'black pool'? | Dublin ; Belfast ; Edinburgh ; Kopenhagen//Copenhagen
+mc Wat is het grootste meer van Zuid-Amerika? // What is the largest lake in South America? | Het Maracaibomeer//Lake Maracaibo ; Het Titicacameer//Lake Titicaca ; Het Poopómeer//Lake Poopó ; Het Nicaraguameer//Lake Nicaragua
+mc Wat is het grootste Canarische Eiland? // What is the largest of the Canary Islands? | Tenerife ; Gran Canaria ; Lanzarote ; Fuerteventura
+mc In welk land ligt Ayers Rock (Uluru)? // In which country is Ayers Rock (Uluru)? | Australië//Australia ; Nieuw-Zeeland//New Zealand ; Zuid-Afrika//South Africa ; Namibië//Namibia
+mc In welk huidig land lag het oude Troje? // In which modern country was ancient Troy? | Turkije//Turkey ; Griekenland//Greece ; Italië//Italy ; Syrië//Syria
+mc Aan welke rivier ligt Dublin? // On which river does Dublin stand? | De Liffey ; De Shannon ; De Boyne ; De Thames
+mc Waar is surfen volgens de overlevering ontstaan? // Where is surfing believed to have originated? | Hawaï (Polynesië)//Hawaii (Polynesia) ; Australië//Australia ; Californië//California ; Brazilië//Brazil
+mc Bij welk land horen de Andamanen? // Which country do the Andaman Islands belong to? | India ; Thailand ; Myanmar ; Indonesië//Indonesia
+mc Door welk land stroomt het grootste deel van de Indus? // Through which country does most of the Indus flow? | Pakistan ; India ; China ; Afghanistan
+mc Wat is het grootste eiland van het Caribisch gebied? // What is the largest island in the Caribbean? | Cuba ; Hispaniola ; Jamaica ; Puerto Rico
+mc Wat is de op één na grootste staat van de VS? // What is the second largest US state? | Texas ; Californië//California ; Montana ; Alaska
+tf Het slagveld van Waterloo ligt in België. // The Waterloo battlefield is in Belgium. | W
+tf De Zee der Rust (Mare Tranquillitatis) ligt op de maan. // The Sea of Tranquillity is on the Moon. | W
+tf Vaticaanstad heeft het kleinste aantal inwoners van alle landen. // Vatican City has the smallest population of any country. | W
+tf De Grand Canyon ligt in de staat Arizona. // The Grand Canyon is in Arizona. | W
+tf Dublin ligt in Noord-Ierland. // Dublin is in Northern Ireland. | N
+tf Belfast ligt in Noord-Ierland. // Belfast is in Northern Ireland. | W
+tf Op de vlag van Rwanda staat een grote letter R. // The flag of Rwanda has a large letter R. | N

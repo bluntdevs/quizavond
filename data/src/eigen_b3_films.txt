@@ -1,0 +1,69 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat films
+@choice -
+mc Wat was de echte naam van Judy Garland? // What was Judy Garland's real name? | Frances Gumm ; Norma Jeane Baker ; Lucille LeSueur ; Ruby Stevens
+mc Welke acteur speelde Clyde naast Faye Dunaway in 'Bonnie and Clyde'? // Who played Clyde opposite Faye Dunaway in Bonnie and Clyde? | Warren Beatty ; Robert Redford ; Paul Newman ; Jack Nicholson
+mc Wat is de achternaam van Alfred, de butler van Batman? // What is the surname of Alfred, Batman's butler? | Pennyworth ; Jarvis ; Wayne ; Gordon
+mc Wat was de eerste tekenfilm met synchroon geluid van Mickey Mouse (1928)? // What was Mickey Mouse's first synchronised-sound cartoon (1928)? | Steamboat Willie ; Plane Crazy ; Fantasia ; The Band Concert
+mc Welke Franse acteur inspireerde het stinkdier Pepé Le Pew? // Which French actor inspired the skunk Pepé Le Pew? | Charles Boyer ; Maurice Chevalier ; Alain Delon ; Jean Gabin
+mc Welke acteur speelde Robin naast Val Kilmer in 'Batman Forever'? // Who played Robin alongside Val Kilmer in Batman Forever? | Chris O'Donnell ; Leonardo DiCaprio ; Matt Damon ; Joseph Gordon-Levitt
+mc Welke acteur speelde de hoofdrol in 'The Mask' (1994)? // Who starred in The Mask (1994)? | Jim Carrey ; Eddie Murphy ; Robin Williams ; Mike Myers
+mc Wie regisseerde 'The Birds' (1963)? // Who directed The Birds (1963)? | Alfred Hitchcock ; Stanley Kubrick ; Roman Polanski ; Brian De Palma
+mc Welke acteur speelde de hoofdrol in 'Braveheart'? // Who starred in Braveheart? | Mel Gibson ; Russell Crowe ; Liam Neeson ; Kevin Costner
+mc Welke acteur speelt Neo in 'The Matrix'? // Who plays Neo in The Matrix? | Keanu Reeves ; Laurence Fishburne ; Tom Cruise ; Will Smith
+mc Voor welke film won John Wayne zijn enige Oscar? // For which film did John Wayne win his only Oscar? | True Grit ; The Searchers ; Stagecoach ; Rio Bravo
+mc In welke film heeft de schurk een kaal katje genaamd Mr. Bigglesworth? // In which film does the villain have a hairless cat called Mr. Bigglesworth? | Austin Powers ; Inspector Gadget ; James Bond: Moonraker ; Stuart Little
+mc Hoe heet de wilde drummer van 'The Muppet Show'? // What is the name of the wild drummer on The Muppet Show? | Animal ; Gonzo ; Fozzie ; Beaker
+mc Wat is de 'Roze Panter' in de eerste Pink Panther-film? // What is the 'Pink Panther' in the first Pink Panther film? | Een diamant//A diamond ; Een kat//A cat ; Een schilderij//A painting ; Een auto//A car
+mc Welke acteur speelt de hoofdrol in de 'Naked Gun'-films? // Who plays the lead in the Naked Gun films? | Leslie Nielsen ; Steve Martin ; Chevy Chase ; Bill Murray
+mc Welke actrice speelde de Poolse vluchtelinge in 'Sophie's Choice'? // Which actress played the Polish refugee in Sophie's Choice? | Meryl Streep ; Jessica Lange ; Sigourney Weaver ; Glenn Close
+mc Welke rol speelde Alec Guinness in 'Star Wars' (1977)? // What role did Alec Guinness play in Star Wars (1977)? | Obi-Wan Kenobi ; Darth Vader ; Yoda ; Grand Moff Tarkin
+mc Welke basketbalster speelde een geest in 'Kazaam'? // Which basketball star played a genie in Kazaam? | Shaquille O'Neal ; Michael Jordan ; Magic Johnson ; Kobe Bryant
+mc Welke actrice speelde 'Erin Brockovich'? // Who played Erin Brockovich? | Julia Roberts ; Sandra Bullock ; Meg Ryan ; Nicole Kidman
+mc Hoe heet het stinkdiertje in 'Bambi'? // What is the skunk called in Bambi? | Bloem//Flower ; Stampertje//Thumper ; Faline ; Pepé
+mc Wat voor wezen is Chewbacca? // What kind of creature is Chewbacca? | Een Wookiee//A Wookiee ; Een Ewok//An Ewok ; Een Jawa//A Jawa ; Een Hutt//A Hutt
+mc Wie sprak de stem van Yoda in? // Who voiced Yoda? | Frank Oz ; Jim Henson ; Mark Hamill ; Anthony Daniels
+mc Hoe heet het konijntje in 'Bambi'? // What is the rabbit called in Bambi? | Stampertje//Thumper ; Bloem//Flower ; Roger ; Bugs
+mc Hoe heet het motel in 'Psycho'? // What is the motel called in Psycho? | Bates Motel ; Overlook Motel ; Norman Inn ; Psycho Lodge
+mc Welke actrice speelde Scarlett O'Hara in 'Gone with the Wind'? // Who played Scarlett O'Hara in Gone with the Wind? | Vivien Leigh ; Bette Davis ; Katharine Hepburn ; Olivia de Havilland
+mc Wie speelde Rick Blaine in 'Casablanca'? // Who played Rick Blaine in Casablanca? | Humphrey Bogart ; Cary Grant ; Clark Gable ; James Stewart
+mc Hoe heet de mummie in 'The Mummy' (1999)? // What is the mummy called in The Mummy (1999)? | Imhotep ; Toetanchamon//Tutankhamun ; Ramses ; Anubis
+mc In welke film schakelt het beeld over van zwart-wit naar kleur wanneer Dorothy aankomt? // In which film does the picture switch from black-and-white to colour when Dorothy arrives? | The Wizard of Oz ; Gone with the Wind ; Mary Poppins ; Singin' in the Rain
+mc Welk duo maakten William Hanna en Joseph Barbera voor MGM? // Which duo did Hanna and Barbera create for MGM? | Tom en Jerry//Tom and Jerry ; Bugs Bunny en Duffy Duck//Bugs Bunny and Daffy Duck ; Yogi en Boo-Boo//Yogi and Boo-Boo ; Fred en Barney//Fred and Barney
+mc Welke acteur speelde in 'Spartacus' (1960)? // Who starred in Spartacus (1960)? | Kirk Douglas ; Charlton Heston ; Burt Lancaster ; Tony Curtis
+mc In welke film maakte Whoopi Goldberg haar filmdebuut (1985)? // In which film did Whoopi Goldberg make her film debut (1985)? | The Color Purple ; Ghost ; Sister Act ; Jumpin' Jack Flash
+mc Welke Disneyfilm uit 1982 gebruikte als een van de eerste veel computeranimatie? // Which 1982 Disney film was among the first to use extensive computer animation? | Tron ; The Black Cauldron ; Who Framed Roger Rabbit ; The Fox and the Hound
+mc Wie speelde de president van de VS in 'Air Force One'? // Who played the US president in Air Force One? | Harrison Ford ; Michael Douglas ; Kevin Kline ; Bill Pullman
+mc In welke Bondfilm speelt de schurk vals bij het golfen? // In which Bond film does the villain cheat at golf? | Goldfinger ; Dr. No ; Thunderball ; Octopussy
+mc Wie speelde de politiepartner van Brad Pitt in 'Se7en'? // Who played Brad Pitt's police partner in Se7en? | Morgan Freeman ; Denzel Washington ; Samuel L. Jackson ; Danny Glover
+mc Waarvoor was Mel Blanc, de stem van Bugs Bunny, allergisch? // What was Mel Blanc, voice of Bugs Bunny, allergic to? | Wortelen//Carrots ; Konijnen//Rabbits ; Pinda's//Peanuts ; Katten//Cats
+mc Hoe heet het ruimteschip van Han Solo? // What is Han Solo's spaceship called? | Millennium Falcon ; X-Wing ; Death Star ; Enterprise
+mc Welke familieband hebben Superman en Supergirl? // What is the relationship between Superman and Supergirl? | Neef en nicht//Cousins ; Broer en zus//Brother and sister ; Vader en dochter//Father and daughter ; Getrouwd//Married
+mc Wie speelde Obi-Wan Kenobi in de nieuwere Star Wars-prequels? // Who played Obi-Wan Kenobi in the Star Wars prequels? | Ewan McGregor ; Liam Neeson ; Hayden Christensen ; Jude Law
+mc Wat was de eerste James Bond-film met Pierce Brosnan? // What was Pierce Brosnan's first James Bond film? | GoldenEye ; Tomorrow Never Dies ; The World Is Not Enough ; Die Another Day
+mc Wie speelde de hoofdrol in de 'Mad Max'-films (vanaf 1979)? // Who played the title role in the Mad Max films (from 1979)? | Mel Gibson ; Tom Hardy ; Russell Crowe ; Hugh Jackman
+mc Welke actrice speelde Lois Lane in 'Superman' (1978)? // Who played Lois Lane in Superman (1978)? | Margot Kidder ; Teri Hatcher ; Kate Bosworth ; Amy Adams
+mc Wie maakte de muziek voor 'Saturday Night Fever'? // Who made the music for Saturday Night Fever? | De Bee Gees//The Bee Gees ; ABBA ; Earth, Wind & Fire ; Donna Summer
+mc Welke actrice speelde Julia in 'Romeo + Juliet' (1996)? // Who played Juliet in Romeo + Juliet (1996)? | Claire Danes ; Kate Winslet ; Gwyneth Paltrow ; Natalie Portman
+mc Wie regisseerde '2001: A Space Odyssey' en 'A Clockwork Orange'? // Who directed 2001: A Space Odyssey and A Clockwork Orange? | Stanley Kubrick ; Ridley Scott ; Steven Spielberg ; George Lucas
+mc In welke film speelt Bruce Willis Korben Dallas? // In which film does Bruce Willis play Korben Dallas? | The Fifth Element ; Armageddon ; Die Hard ; 12 Monkeys
+mc Hoe heet de Volkswagen Kever in 'The Love Bug'? // What is the Volkswagen Beetle called in The Love Bug? | Herbie ; Bumblebee ; KITT ; Christine
+mc Hoe heet het personage van Eddie Murphy in 'Beverly Hills Cop'? // What is Eddie Murphy's character in Beverly Hills Cop? | Axel Foley ; Reggie Hammond ; Billy Ray Valentine ; Prince Akeem
+mc In welke Disneyfilm komt Belle voor? // In which Disney film does Belle appear? | Beauty and the Beast ; Cinderella ; Aladdin ; Sleeping Beauty
+mc Wie speelde de 'Wicked Witch of the West' in 'The Wizard of Oz'? // Who played the Wicked Witch of the West in The Wizard of Oz? | Margaret Hamilton ; Judy Garland ; Billie Burke ; Bette Davis
+mc Wie speelde Freddy Krueger in 'A Nightmare on Elm Street'? // Who played Freddy Krueger in A Nightmare on Elm Street? | Robert Englund ; Kane Hodder ; Tony Todd ; Jackie Earle Haley
+mc Welk lied uit 'Breakfast at Tiffany's' won een Oscar? // Which song from Breakfast at Tiffany's won an Oscar? | Moon River ; As Time Goes By ; Over the Rainbow ; Singin' in the Rain
+mc Welke acteur won in de jaren '90 twee keer na elkaar de Oscar voor Beste Acteur? // Which actor won Best Actor twice in a row in the 1990s? | Tom Hanks ; Jack Nicholson ; Al Pacino ; Anthony Hopkins
+mc Welke Disneyfilm uit 1940 combineert klassieke muziek met animatie? // Which 1940 Disney film combines classical music with animation? | Fantasia ; Dumbo ; Bambi ; Pinocchio
+mc Wie speelde The Scorpion King in 'The Mummy Returns'? // Who played the Scorpion King in The Mummy Returns? | Dwayne 'The Rock' Johnson ; Vin Diesel ; Brendan Fraser ; Jason Statham
+mc Waar vliegt het vliegtuig naartoe aan het einde van 'Casablanca'? // Where is the plane heading at the end of Casablanca? | Lissabon//Lisbon ; Londen//London ; New York ; Parijs//Paris
+mc Welk personage zingt 'When You Wish Upon a Star' in 'Pinokkio'? // Which character sings 'When You Wish Upon a Star' in Pinocchio? | Japie Krekel//Jiminy Cricket ; Gepetto ; Pinokkio//Pinocchio ; De blauwe fee//The Blue Fairy
+mc Welke twee figuren uit 'Sesamstraat' delen een kamer? // Which two Sesame Street characters share a room? | Bert en Ernie//Bert and Ernie ; Elmo en Koekiemonster//Elmo and Cookie Monster ; Pino en Tommie ; Kermit en Grover
+mc Voor welke film won Juliette Binoche een Oscar? // For which film did Juliette Binoche win an Oscar? | The English Patient ; Chocolat ; Three Colours: Blue ; Damage
+mc Hoe heet de garnalenliefhebbende vriend in 'Forrest Gump'? // In Forrest Gump, what is the name of the shrimp-loving friend? | Bubba ; Lieutenant Dan ; Jenny ; Forrest
+tf Kermit de Kikker is een figuur uit 'The Muppet Show'. // Kermit the Frog is a character from The Muppet Show. | W
+tf De boeven in 'Home Alone' worden gespeeld door Joe Pesci en Daniel Stern. // The burglars in Home Alone are played by Joe Pesci and Daniel Stern. | W
+tf 'Fahrenheit 451' is genoemd naar de temperatuur waarbij papier vlam vat. // Fahrenheit 451 is named after the temperature at which paper burns. | W
+tf Donald Duck werd ooit in Finland verboden omdat hij geen broek draagt. // Donald Duck was once banned in Finland for not wearing trousers. | N
+tf Gonzo uit de Muppets is een kikker. // Gonzo from the Muppets is a frog. | N
+tf Goldie Hawn was de body double van Julia Roberts in 'Pretty Woman'. // Goldie Hawn was Julia Roberts's body double in Pretty Woman. | N

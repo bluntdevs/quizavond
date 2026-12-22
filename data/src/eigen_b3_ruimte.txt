@@ -1,0 +1,70 @@
+# Zelf geschreven ruimtevragen (deel b3)
+@cat ruimte
+@choice -
+mc Wat is een lichtjaar? // What is a light-year? | De afstand die licht in een jaar aflegt//The distance light travels in a year ; De tijd die licht nodig heeft rond de zon//The time light takes to circle the Sun ; Een jaar op een andere planeet//A year on another planet ; De leeftijd van een ster//The age of a star
+mc Hoe heet de ster die altijd bijna precies in het noorden staat? // Which star is almost always due north? | De Poolster//Polaris ; Sirius ; Wega//Vega ; Arcturus
+mc Wat is de bekendste vorm in het sterrenbeeld Grote Beer? // What is the best-known shape in the Great Bear constellation? | De Steelpan (Grote Wagen)//The Big Dipper (Plough) ; Het Zomerdriehoek//The Summer Triangle ; De Gordel//The Belt ; Het Kruis//The Cross
+mc Welke drie sterren vormen de 'gordel' van Orion? // What are the three stars in Orion's Belt? | Alnitak, Alnilam en Mintaka//Alnitak, Alnilam and Mintaka ; Sirius, Wega en Deneb//Sirius, Vega and Deneb ; Rigel, Betelgeuze en Bellatrix//Rigel, Betelgeuse and Bellatrix ; Castor, Pollux en Procyon//Castor, Pollux and Procyon
+mc Wat is de hoogste berg (vulkaan) van ons zonnestelsel? // What is the tallest mountain (volcano) in our solar system? | Olympus Mons (Mars) ; Mount Everest (Aarde)//Mount Everest (Earth) ; Maxwell Montes (Venus) ; Mauna Kea (Aarde)//Mauna Kea (Earth)
+mc Hoe heet het enorme kloofsysteem op Mars? // What is the huge canyon system on Mars called? | Valles Marineris ; Grand Canyon ; Olympus Mons ; Hellas Planitia
+mc Onder het ijs van welke maan van Jupiter zit waarschijnlijk een oceaan? // Which moon of Jupiter probably has an ocean under its ice? | Europa ; Io ; Callisto ; Amalthea
+mc Welke maan van Saturnus spuit geisers van water de ruimte in? // Which moon of Saturn sprays water geysers into space? | Enceladus ; Titan ; Mimas ; Rhea
+mc Op welke maan liggen meren van vloeibaar methaan? // On which moon are there lakes of liquid methane? | Titan ; Europa ; Io ; Triton
+mc Op welke planeet waaien de hardste winden van het zonnestelsel? // Which planet has the fastest winds in the solar system? | Neptunus//Neptune ; Jupiter ; Aarde//Earth ; Mars
+mc Wie ontdekte Pluto in 1930? // Who discovered Pluto in 1930? | Clyde Tombaugh ; Edwin Hubble ; Percival Lowell ; Carl Sagan
+mc Welke planeet werd ontdekt dankzij berekeningen van Urbain Le Verrier? // Which planet was discovered thanks to Urbain Le Verrier's calculations? | Neptunus//Neptune ; Uranus ; Pluto ; Saturnus//Saturn
+mc Wie ontdekte Titan, de grootste maan van Saturnus? // Who discovered Titan, Saturn's largest moon? | Christiaan Huygens ; Galileo Galilei ; Giovanni Cassini ; William Herschel
+mc Hoe heet de grote opening in de ringen van Saturnus? // What is the large gap in Saturn's rings called? | De scheiding van Cassini//The Cassini Division ; De Huygensspleet//The Huygens Gap ; De Grote Kloof//The Great Rift ; De Rode Ring//The Red Ring
+mc Waaruit bestaan de ringen van Saturnus vooral? // What are Saturn's rings mainly made of? | IJs en steentjes//Ice and rock ; Gas ; Zand//Sand ; Metaal//Metal
+mc Hoe heet de gordel van ijzige objecten voorbij Neptunus? // What is the belt of icy objects beyond Neptune called? | De Kuipergordel//The Kuiper Belt ; De planetoïdengordel//The asteroid belt ; De Van Allengordel//The Van Allen belt ; De Melkweg//The Milky Way
+mc Tussen welke twee planeten ligt de planetoïdengordel? // Between which two planets is the asteroid belt? | Mars en Jupiter//Mars and Jupiter ; Aarde en Mars//Earth and Mars ; Jupiter en Saturnus//Jupiter and Saturn ; Venus en Aarde//Venus and Earth
+mc Welke ruimtesonde scheerde in 2015 langs Pluto? // Which probe flew past Pluto in 2015? | New Horizons ; Voyager 1 ; Cassini ; Juno
+mc Welke ruimtesonde is het verst van de aarde van alle door mensen gemaakte voorwerpen? // Which probe is the most distant human-made object? | Voyager 1 ; Voyager 2 ; New Horizons ; Pioneer 10
+mc Wat staat er op de 'Golden Record' aan boord van de Voyager-sondes? // What is on the Golden Record aboard the Voyager probes? | Geluiden en muziek van de aarde//Sounds and music from Earth ; Een kaart van alle sterren//A map of all stars ; De Bijbel//The Bible ; Een DNA-staal//A DNA sample
+mc Op welke komeet landde de Philae-lander in 2014? // On which comet did the Philae lander touch down in 2014? | 67P/Tsjoerjoemov-Gerasimenko//67P/Churyumov–Gerasimenko ; Halley ; Hale-Bopp ; Shoemaker-Levy 9
+mc Welke kleine helikopter vloog als eerste op een andere planeet (Mars, 2021)? // Which small helicopter was the first to fly on another planet (Mars, 2021)? | Ingenuity ; Perseverance ; Curiosity ; Spirit
+mc Welk land landde in 2019 als eerste op de achterkant van de maan? // Which country first landed on the far side of the Moon in 2019? | China ; Verenigde Staten//United States ; Rusland//Russia ; India
+mc Welk land landde in 2023 als eerste bij de zuidpool van de maan? // Which country first landed near the Moon's south pole in 2023? | India ; China ; Japan ; Verenigde Staten//United States
+mc Hoe heet het Chinese ruimtestation? // What is China's space station called? | Tiangong ; Mir ; Saljoet//Salyut ; Skylab
+mc Welke Apollo-missie kreeg een ontploffing aan boord ('Houston, we've had a problem')? // Which Apollo mission had an explosion on board ('Houston, we've had a problem')? | Apollo 13 ; Apollo 11 ; Apollo 1 ; Apollo 17
+mc Waar ligt de Europese lanceerbasis voor Ariane-raketten? // Where is the European spaceport for Ariane rockets? | Kourou (Frans-Guyana)//Kourou (French Guiana) ; Cape Canaveral ; Baikonoer//Baikonur ; Noordwijk
+mc Waar staat ESA voor? // What does ESA stand for? | European Space Agency ; Earth Satellite Association ; European Star Alliance ; Exploration of Space Agency
+mc Welke tweede Belg ging de ruimte in (2002 en 2009)? // Who was the second Belgian in space (2002 and 2009)? | Frank De Winne ; Dirk Frimout ; Raphaël Liégeois ; Marc Garneau
+mc Welke ruimtetelescoop ontdekte duizenden exoplaneten (2009-2018)? // Which space telescope discovered thousands of exoplanets (2009-2018)? | Kepler ; Hubble ; Spitzer ; Chandra
+mc Wat is een exoplaneet? // What is an exoplanet? | Een planeet rond een andere ster//A planet orbiting another star ; Een uitgestorven planeet//A dead planet ; Een planeet zonder maan//A planet without a moon ; Een losse planetoïde//A stray asteroid
+mc Van welk sterrenstelsel maakten wetenschappers in 2019 de eerste foto van een zwart gat? // In which galaxy did scientists photograph a black hole for the first time in 2019? | M87 ; De Melkweg//The Milky Way ; Andromeda ; De Driehoeksnevel//The Triangulum Galaxy
+mc Hoe heet het superzware zwarte gat in het centrum van de Melkweg? // What is the supermassive black hole at the centre of the Milky Way called? | Sagittarius A* ; M87* ; Cygnus X-1 ; Andromeda A
+mc Wie ontdekte dat het heelal uitdijt? // Who discovered that the universe is expanding? | Edwin Hubble ; Albert Einstein ; Isaac Newton ; Galileo Galilei
+mc Hoe noemt men de theorie over het ontstaan van het heelal uit één punt? // What is the theory of the universe expanding from a single point called? | De oerknal (Big Bang)//The Big Bang ; De steady state//The steady state ; De zwarte-gattheorie//The black hole theory ; De supernovatheorie//The supernova theory
+mc Wat is een supernova? // What is a supernova? | De explosie van een ster//An exploding star ; Een nieuwe planeet//A new planet ; Een heldere komeet//A bright comet ; Een zonnevlek//A sunspot
+mc Wat veroorzaakt het noorderlicht? // What causes the northern lights? | Deeltjes van de zon (zonnewind)//Particles from the Sun (solar wind) ; Weerkaatsing van ijs//Reflection off ice ; Bliksem//Lightning ; Maanlicht//Moonlight
+mc Wat gebeurt er bij een zonsverduistering? // What happens during a solar eclipse? | De maan schuift voor de zon//The Moon passes in front of the Sun ; De aarde schuift voor de maan//The Earth passes in front of the Moon ; De zon dooft even//The Sun briefly goes out ; Een wolk bedekt de zon//A cloud covers the Sun
+mc Wat gebeurt er bij een maansverduistering? // What happens during a lunar eclipse? | De aarde werpt haar schaduw op de maan//Earth casts its shadow on the Moon ; De maan schuift voor de zon//The Moon passes in front of the Sun ; De maan draait weg//The Moon turns away ; Venus schuift voor de maan//Venus passes in front of the Moon
+mc Op welke datum valt (ongeveer) de langste dag op het noordelijk halfrond? // On what date (roughly) is the longest day in the northern hemisphere? | 21 juni//21 June ; 21 maart//21 March ; 21 december//21 December ; 1 juli//1 July
+mc Hoe noem je de twee momenten per jaar waarop dag en nacht even lang zijn? // What are the two moments a year when day and night are equally long called? | Equinoxen (dag-en-nachteveningen)//Equinoxes ; Zonnewendes//Solstices ; Eclipsen//Eclipses ; Perihelia
+mc Waarom hebben we seizoenen op aarde? // Why do we have seasons on Earth? | Door de schuine stand van de aardas//Because of Earth's axial tilt ; Omdat de aarde dichter bij de zon komt//Because Earth gets closer to the Sun ; Door de maan//Because of the Moon ; Door de zonnevlekken//Because of sunspots
+mc Hoeveel dierenriemtekens zijn er? // How many signs of the zodiac are there? | 12 ; 10 ; 13 ; 8
+mc Welk Romeins god geeft zijn naam aan de rode planeet? // Which Roman god gives his name to the red planet? | Mars, god van de oorlog//Mars, god of war ; Jupiter, oppergod//Jupiter, king of the gods ; Saturnus, god van de landbouw//Saturn, god of farming ; Vulcanus, god van het vuur//Vulcan, god of fire
+mc Naar welke godin is Venus genoemd? // Which goddess is Venus named after? | De godin van de liefde//The goddess of love ; De godin van de jacht//The goddess of the hunt ; De godin van de wijsheid//The goddess of wisdom ; De godin van de oogst//The goddess of the harvest
+mc Hoe heet de grootste maan van Neptunus? // What is Neptune's largest moon? | Triton ; Titania ; Oberon ; Nereïde//Nereid
+mc Welke planeet heeft de manen Titania en Oberon, genoemd naar figuren van Shakespeare? // Which planet has the moons Titania and Oberon, named after Shakespeare characters? | Uranus ; Neptunus//Neptune ; Saturnus//Saturn ; Jupiter
+mc Hoe heet de grootste dwergplaneet in de planetoïdengordel? // What is the largest dwarf planet in the asteroid belt? | Ceres ; Vesta ; Eris ; Makemake
+mc Waarom hebben astronauten in het ISS geen gewicht? // Why are astronauts on the ISS weightless? | Ze vallen voortdurend rond de aarde//They are constantly falling around Earth ; Er is daar geen zwaartekracht//There is no gravity there ; Het station draait//The station spins ; Ze dragen speciale pakken//They wear special suits
+mc Hoe lang duurt een dag op de maan (van zonsopgang tot zonsopgang)? // How long is a day on the Moon (sunrise to sunrise)? | Ongeveer 29,5 aardse dagen//About 29.5 Earth days ; 24 uur//24 hours ; 12 uur//12 hours ; 7 dagen//7 days
+mc Waarom zien we altijd dezelfde kant van de maan? // Why do we always see the same side of the Moon? | Ze draait even snel om haar as als rond de aarde//It rotates once per orbit ; Ze draait niet//It doesn't rotate ; De andere kant is onzichtbaar donker//The other side is invisibly dark ; De aarde blokkeert de rest//Earth blocks the rest
+mc Wat is de kleur van de zon gezien vanuit de ruimte? // What colour is the Sun seen from space? | Wit//White ; Geel//Yellow ; Oranje//Orange ; Rood//Red
+tf De zon is een gele dwergster. // The Sun is a yellow dwarf star. | W
+tf Op Mars zijn twee manen: Phobos en Deimos. // Mars has two moons: Phobos and Deimos. | W
+tf Het ISS is met het blote oog te zien vanaf de aarde. // The ISS can be seen from Earth with the naked eye. | W
+tf Neptunus werd ontdekt vóór Uranus. // Neptune was discovered before Uranus. | N
+tf Saturnus zou kunnen drijven in een (gigantische) badkuip, want het is minder dicht dan water. // Saturn is less dense than water. | W
+tf Op de maan staan nog Amerikaanse vlaggen van de Apollo-missies. // American flags from the Apollo missions are still on the Moon. | W
+tf De afdrukken van de astronauten op de maan kunnen miljoenen jaren blijven, want er is geen wind. // Astronaut footprints on the Moon can last millions of years as there is no wind. | W
+tf Venus is de helderste planeet aan onze hemel. // Venus is the brightest planet in our sky. | W
+gs Hoeveel lichtjaar staat Proxima Centauri ongeveer van ons? // About how many light-years away is Proxima Centauri? | 4.2 | lichtjaar//light-years
+gs Hoeveel miljoen lichtjaar staat het Andromedastelsel ongeveer van ons? // About how many million light-years away is the Andromeda Galaxy? | 2.5 | miljoen lichtjaar//million light-years
+gs In welk jaar lanceerde de Sovjet-Unie Spoetnik 1? // In what year did the Soviet Union launch Sputnik 1? | 1957 | jaar//year
+gs In welk jaar werden de Voyager-sondes gelanceerd? // In what year were the Voyager probes launched? | 1977 | jaar//year
+gs In welk jaar landde Apollo 17, de laatste bemande maanmissie? // In what year did Apollo 17, the last crewed Moon landing, take place? | 1972 | jaar//year
+gs Hoeveel kilometer per seconde draait de aarde ongeveer rond de zon? // About how many km per second does Earth travel around the Sun? | 30 | km/s//km/s
+gs Hoeveel dagen telt een schrikkeljaar? // How many days are in a leap year? | 366 | dagen//days

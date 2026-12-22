@@ -1,0 +1,56 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat geschiedenis
+@choice -
+mc Hoe schrijf je 69 in Romeinse cijfers? // How do you write 69 in Roman numerals? | LXIX ; XLIX ; LXXI ; LIXX
+mc In welk land werd Adolf Hitler geboren? // In which country was Adolf Hitler born? | Oostenrijk//Austria ; Duitsland//Germany ; Zwitserland//Switzerland ; Tsjechië//Czech Republic
+mc Hoe heette het onderzoeksschip van Jacques Cousteau? // What was Jacques Cousteau's research ship called? | Calypso ; Nautilus ; Endeavour ; Beagle
+mc Welk volk heerste in de 15e eeuw over Peru? // Which people ruled Peru in the 15th century? | De Inca's//The Incas ; De Azteken//The Aztecs ; De Maya's//The Mayas ; De Olmeken//The Olmecs
+mc Welke stad wordt beschouwd als de oudste ommuurde stad ter wereld? // Which city is considered the oldest walled city in the world? | Jericho ; Rome ; Athene//Athens ; Babylon
+mc Welke Romeinse keizer volgde Claudius op? // Which Roman emperor succeeded Claudius? | Nero ; Caligula ; Tiberius ; Vespasianus//Vespasian
+mc Wie was de leider van de Rode Khmer in Cambodja? // Who was the leader of the Khmer Rouge in Cambodia? | Pol Pot ; Ho Chi Minh ; Mao Zedong ; Kim Il-sung
+mc Wie schreef 'Alice in Wonderland'? // Who wrote Alice in Wonderland? | Lewis Carroll ; Roald Dahl ; Charles Dickens ; J.M. Barrie
+mc Welk land viel Mussolini in 1935 binnen? // Which country did Mussolini invade in 1935? | Ethiopië//Ethiopia ; Libië//Libya ; Griekenland//Greece ; Albanië//Albania
+mc Wat bouwden de Romeinen om water aan te voeren? // What did the Romans build to carry water? | Aquaducten//Aqueducts ; Dijken//Dykes ; Molens//Mills ; Kanalen voor schepen//Canals for ships
+mc Wie ontdekte het graf van Toetanchamon in 1922? // Who discovered Tutankhamun's tomb in 1922? | Howard Carter ; Heinrich Schliemann ; Arthur Evans ; Lord Carnarvon alleen//Lord Carnarvon alone
+mc Wie waren Balthasar, Melchior en Caspar? // Who were Balthazar, Melchior and Caspar? | De drie wijzen (koningen)//The three wise men ; De drie musketiers//The three musketeers ; Drie pausen//Three popes ; Drie apostelen//Three apostles
+mc Hoe heette Thailand vroeger? // What was Thailand formerly called? | Siam ; Birma//Burma ; Annam ; Ceylon
+mc Welke fout maakte Coca-Cola in 1985? // What mistake did Coca-Cola make in 1985? | Het lanceerde 'New Coke' met een nieuw recept//It launched 'New Coke' with a new recipe ; Het stopte met flesjes//It stopped making bottles ; Het verkocht zijn recept//It sold its recipe ; Het verhoogde de prijs tienvoudig//It raised the price tenfold
+mc Wie wordt beschouwd als de vader van de geneeskunde? // Who is considered the father of medicine? | Hippocrates ; Galenus//Galen ; Aristoteles//Aristotle ; Avicenna
+mc Wie riep 'Eureka!'? // Who shouted 'Eureka!'? | Archimedes ; Pythagoras ; Euclides//Euclid ; Plato
+mc Ter nagedachtenis aan wie werd de Taj Mahal gebouwd? // In memory of whom was the Taj Mahal built? | Mumtaz Mahal, de vrouw van Shah Jahan//Mumtaz Mahal, Shah Jahan's wife ; Akbar de Grote//Akbar the Great ; Koningin Victoria//Queen Victoria ; Boeddha//Buddha
+mc Wie schreef 'A Christmas Carol'? // Who wrote A Christmas Carol? | Charles Dickens ; Mark Twain ; Hans Christian Andersen ; Lewis Carroll
+mc Hoe heet oudejaarsdag ook (naar een heilige)? // What is New Year's Eve also called (after a saint)? | Sint-Silvester//St Sylvester's Day ; Sint-Stefaan//St Stephen's Day ; Sint-Nicolaas//St Nicholas' Day ; Sint-Maarten//St Martin's Day
+mc In welke stad werd president Kennedy vermoord? // In which city was President Kennedy assassinated? | Dallas ; Houston ; Washington ; New York
+mc Wie was de eerste vrouwelijke premier van Israël? // Who was Israel's first female prime minister? | Golda Meir ; Indira Gandhi ; Margaret Thatcher ; Benazir Bhutto
+mc Wat gebeurde er in 1917 in Rusland? // What happened in Russia in 1917? | De Russische Revolutie//The Russian Revolution ; De val van de Muur//The fall of the Wall ; Het einde van de Sovjet-Unie//The end of the Soviet Union ; De Krimoorlog//The Crimean War
+mc Welke dictator viel in 1978 Tanzania binnen? // Which dictator invaded Tanzania in 1978? | Idi Amin ; Mobutu ; Gaddafi ; Mugabe
+mc In welk jaar werd de Berlijnse Muur gebouwd? // In what year was the Berlin Wall built? | 1961 ; 1945 ; 1949 ; 1968
+mc Hoe heette de vrouw van Alexander de Grote? // What was the name of Alexander the Great's wife? | Roxana ; Olympias ; Cleopatra ; Helena
+mc Welke dynastie werd in China in 1911-1912 afgezet? // Which dynasty was overthrown in China in 1911-1912? | De Qing-dynastie (Mantsjoes)//The Qing (Manchu) dynasty ; De Ming-dynastie//The Ming dynasty ; De Han-dynastie//The Han dynasty ; De Tang-dynastie//The Tang dynasty
+mc Welke Chinese dynastie regeerde van 1368 tot 1644? // Which Chinese dynasty ruled from 1368 to 1644? | Ming ; Qing ; Song ; Yuan
+mc Wie bouwde het ziekenhuis van Lambaréné in Gabon? // Who built the hospital at Lambaréné in Gabon? | Albert Schweitzer ; Pater Damiaan//Father Damien ; Moeder Teresa//Mother Teresa ; David Livingstone
+mc Wie leidde Sovjet-Rusland van 1917 tot 1924? // Who led Soviet Russia from 1917 to 1924? | Lenin ; Stalin ; Trotski//Trotsky ; Chroesjtsjov//Khrushchev
+mc In welk land werd voor het eerst papiergeld gebruikt? // In which country was paper money first used? | China ; Italië//Italy ; Egypte//Egypt ; Nederland//Netherlands
+mc Hoe noemden heidenen de midwinterperiode? // What did pagans call the midwinter period? | Joel (Yule)//Yule ; Samhain ; Beltane ; Ostara
+mc Welk land heeft de oudste nog gebruikte nationale vlag? // Which country has the oldest national flag still in use? | Denemarken//Denmark ; Zwitserland//Switzerland ; Nederland//Netherlands ; Frankrijk//France
+mc Welke tovenaar was de raadgever van koning Arthur? // Which wizard advised King Arthur? | Merlijn//Merlin ; Gandalf ; Morgana ; Lancelot
+mc Welk dier was heilig in het oude Egypte? // Which animal was sacred in ancient Egypt? | De kat//The cat ; De hond//The dog ; Het paard//The horse ; De koe//The cow
+mc Wie leidde volgens de Bijbel de Israëlieten uit Egypte? // According to the Bible, who led the Israelites out of Egypt? | Mozes//Moses ; Abraham ; David ; Noach//Noah
+mc Wie kreeg de bijnaam 'de tovenaar van Menlo Park'? // Who was nicknamed 'the Wizard of Menlo Park'? | Thomas Edison ; Nikola Tesla ; Alexander Graham Bell ; Henry Ford
+mc Welke oorlog duurde van 5 tot 10 juni 1967? // Which war lasted from 5 to 10 June 1967? | De Zesdaagse Oorlog//The Six-Day War ; De Jom Kipoeroorlog//The Yom Kippur War ; De Suezcrisis//The Suez Crisis ; De Golfoorlog//The Gulf War
+mc Welk kunstmatige vezel werd in 1938 voor het eerst op de markt gebracht? // Which synthetic fibre was introduced in 1938? | Nylon ; Polyester ; Rayon ; Acryl//Acrylic
+mc Wat was het eerste product dat met een streepjescode werd gescand (1974)? // What was the first product scanned with a barcode (1974)? | Een pakje Wrigley's kauwgom//A pack of Wrigley's gum ; Een blikje cola//A can of Coke ; Een brood//A loaf of bread ; Een pak melk//A carton of milk
+mc Wat begon er op 14 juli 1789? // What began on 14 July 1789? | De Franse Revolutie (bestorming van de Bastille)//The French Revolution (storming of the Bastille) ; De Amerikaanse Revolutie//The American Revolution ; De Slag bij Waterloo//The Battle of Waterloo ; De Napoleontische oorlogen//The Napoleonic Wars
+mc Hoeveel astronauten zaten er in een Apollo-capsule? // How many astronauts were aboard each Apollo flight? | 3 ; 2 ; 4 ; 5
+mc Waar vertrok de Mayflower in 1620 (uiteindelijk) vandaan? // Where did the Mayflower finally set sail from in 1620? | Plymouth ; Southampton ; Londen//London ; Bristol
+mc Wie was een beruchte gebedsgenezer aan het hof van de laatste tsaar? // Who was the notorious faith healer at the last tsar's court? | Raspoetin//Rasputin ; Trotski//Trotsky ; Tolstoj//Tolstoy ; Lenin
+mc Welke paus overleed in 1978 al 33 dagen na zijn verkiezing? // Which pope died in 1978 only 33 days after his election? | Johannes Paulus I//John Paul I ; Johannes XXIII//John XXIII ; Paulus VI//Paul VI ; Pius XII
+mc Hoe heten de eenogige reuzen uit de Griekse mythologie? // What are the one-eyed giants of Greek myth called? | Cyclopen//Cyclopes ; Titanen//Titans ; Centauren//Centaurs ; Minotaurussen//Minotaurs
+tf Elizabeth I van Engeland is nooit getrouwd. // Elizabeth I of England never married. | W
+tf Abraham Lincoln werd vermoord in 1865. // Abraham Lincoln was assassinated in 1865. | W
+tf Tibet werd in 1950 door China ingenomen. // Tibet was taken over by China in 1950. | W
+tf De Romeinen telden in hun cijfers ook een teken voor nul. // The Romans had a symbol for zero in their numerals. | N
+tf Pompeii werd verwoest in het jaar 79 na Christus. // Pompeii was destroyed in AD 79. | W
+gs Hoeveel jaar zat Nelson Mandela in de gevangenis? // How many years did Nelson Mandela spend in prison? | 27 | jaar//years
+gs Hoeveel kinderen had koningin Victoria? // How many children did Queen Victoria have? | 9 | kinderen//children
+gs In welk jaar vond de Boston Tea Party plaats? // In what year did the Boston Tea Party take place? | 1773 | jaar//year

@@ -1,0 +1,75 @@
+# Zelf geschreven gok- en wie-ben-ik-vragen (deel 5)
+@cat dieren
+@choice -
+gs Hoeveel kilo kan een volwassen mannetjesleeuw ongeveer wegen? // About how many kilos can an adult male lion weigh? | 190 | kilo//kg
+gs Hoeveel liter melk drinkt een baby blauwe vinvis ongeveer per dag? // About how many litres of milk does a baby blue whale drink per day? | 380 | liter//litres
+gs Hoeveel tanden heeft een witte haai ongeveer tegelijk in zijn bek? // About how many teeth does a great white shark have at once? | 300 | tanden//teeth
+wb Ik ben een dier // I am an animal ;; Ik leef in de Noordpool // I live in the Arctic ;; Ik ben wit en het grootste roofdier op land // I am white and the largest land predator | IJsbeer//Polar bear ; Poolvos//Arctic fox ; Sneeuwuil//Snowy owl ; Walrus
+wb Ik ben een dier // I am an animal ;; Ik heb acht poten // I have eight legs ;; Ik spin een web // I spin a web | Spin//Spider ; Schorpioen//Scorpion ; Mijt//Mite ; Krab//Crab
+wb Ik ben een dier // I am an animal ;; Ik ben een zoogdier in zee // I am a sea mammal ;; Ik heb lange slagtanden en snorharen // I have long tusks and whiskers | Walrus ; Zeehond//Seal ; Zeeleeuw//Sea lion ; Narwal//Narwhal
+@cat eten
+@choice -
+gs Hoeveel duizend liter water heb je ongeveer nodig om 1 kilo rundvlees te produceren? // About how many thousand litres of water does it take to produce 1 kg of beef? | 15 | duizend liter//thousand litres
+wb Ik ben eten // I am food ;; Ik kom uit België // I come from Belgium ;; Ik ben een kaneelkoekje dat vaak bij de koffie geserveerd wordt // I am a cinnamon biscuit often served with coffee | Speculoos ; Wafel//Waffle ; Praline ; Cuberdon
+wb Ik ben een drank // I am a drink ;; Ik ben Belgisch en word gebrouwen door monniken // I am Belgian and brewed by monks ;; Westmalle en Chimay zijn bekende voorbeelden // Westmalle and Chimay are famous examples | Trappist ; Lambiek//Lambic ; Pils//Lager ; Jenever//Gin
+wb Ik ben eten // I am food ;; Ik kom uit Zwitserland // I come from Switzerland ;; Ik ben gesmolten kaas waar je brood in doopt // I am melted cheese you dip bread into | Kaasfondue//Cheese fondue ; Raclette ; Tartiflette ; Croque monsieur
+@cat films
+@choice -
+gs Hoeveel 'Star Wars'-films telt de hoofdreeks (Skywalker-saga)? // How many films are in the main Star Wars (Skywalker) saga? | 9 | films//films
+gs In welk jaar kwam 'De Leeuwenkoning' als live-action remake uit? // In what year was The Lion King live-action remake released? | 2019 | jaar//year
+gs In welk jaar kwam de eerste 'Shrek'-film uit? // In what year was the first Shrek film released? | 2001 | jaar//year
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een robot // I am a robot ;; Ik ruim afval op op een verlaten aarde // I clean up rubbish on an abandoned Earth | WALL-E ; R2-D2 ; Baymax ; EVE
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een sprookjesfiguur // I am a fairy-tale character ;; Ik verlies mijn glazen muiltje om middernacht // I lose my glass slipper at midnight | Assepoester//Cinderella ; Sneeuwwitje//Snow White ; Doornroosje//Sleeping Beauty ; Belle
+@cat games
+@choice -
+gs Hoeveel Pokémon zijn er ongeveer in totaal (alle generaties, 2025)? // About how many Pokémon are there in total (all generations, 2025)? | 1025 | Pokémon//Pokémon
+gs Hoeveel spelers spelen er samen in een standaard potje Fortnite Battle Royale? // How many players are in a standard Fortnite Battle Royale match? | 100 | spelers//players
+gs In welk jaar kwam de Nintendo Wii uit? // In what year was the Nintendo Wii released? | 2006 | jaar//year
+wb Ik ben een spel // I am a game ;; Je speelt mij met letterblokjes // You play me with letter tiles ;; Je legt woorden op een bord voor punten // You place words on a board for points | Scrabble ; Boggle ; Wordfeud ; Rummikub
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een blokkerig mannetje met een blauw shirt // I am a blocky man in a blue shirt ;; Ik hak bomen en bouw huizen in Minecraft // I chop trees and build houses in Minecraft | Steve ; Alex ; Creeper ; Herobrine
+@cat geschiedenis
+@choice -
+gs In welk jaar stierf Napoleon? // In what year did Napoleon die? | 1821 | jaar//year
+gs In welk jaar ontdekte Howard Carter het graf van Toetanchamon? // In what year did Howard Carter discover Tutankhamun's tomb? | 1922 | jaar//year
+gs In welk jaar werd Martin Luther King vermoord? // In what year was Martin Luther King assassinated? | 1968 | jaar//year
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Britse premier // I was a British prime minister ;; Ik leidde mijn land in de Tweede Wereldoorlog en rookte sigaren // I led my country in WWII and smoked cigars | Winston Churchill ; Neville Chamberlain ; Margaret Thatcher ; Clement Attlee
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Indiase leider // I was an Indian leader ;; Ik streed geweldloos voor onafhankelijkheid // I fought non-violently for independence | Mahatma Gandhi ; Jawaharlal Nehru ; Indira Gandhi ; Nelson Mandela
+@cat landen
+@choice -
+gs Hoeveel inwoners heeft het Brussels Gewest ongeveer, in duizend? // About how many inhabitants does the Brussels Region have, in thousands? | 1250 | duizend//thousand
+gs Hoeveel meter hoog is het hoogste punt van België (Signaal van Botrange)? // How high is Belgium's highest point (Signal de Botrange), in metres? | 694 | meter//metres
+gs Hoeveel gemeenten telt Vlaanderen ongeveer (2025)? // About how many municipalities does Flanders have (2025)? | 285 | gemeenten//municipalities
+gs Hoeveel meter boven zeeniveau ligt La Paz ongeveer? // About how many metres above sea level is La Paz? | 3650 | meter//metres
+wb Ik ben een stad // I am a city ;; Ik ben de hoofdstad van Japan // I am the capital of Japan ;; Ik ben een van de grootste steden ter wereld // I am one of the largest cities in the world | Tokio//Tokyo ; Osaka ; Kyoto ; Seoul
+@cat muziek
+@choice -
+gs Hoeveel noten telt een gewone toonladder (do-re-mi tot si)? // How many notes are in a standard scale (do to ti)? | 7 | noten//notes
+gs In welk jaar overleed Mozart? // In what year did Mozart die? | 1791 | jaar//year
+gs In welk jaar stopte ABBA voor het eerst (na de start in 1972)? // In what year did ABBA originally stop (after starting in 1972)? | 1982 | jaar//year
+wb Ik ben een zangeres // I am a singer ;; Ik ben Amerikaans // I am American ;; Ik zong 'Like a Prayer' en heet de 'Queen of Pop' // I sang Like a Prayer and am called the Queen of Pop | Madonna ; Britney Spears ; Lady Gaga ; Cher
+wb Ik ben een muzikant // I am a musician ;; Ik ben een Belgische dj // I am a Belgian DJ ;; Ik maakte 'Are You With Me' // I made 'Are You With Me' | Lost Frequencies ; Dimitri Vegas ; Netsky ; Charlotte de Witte
+@cat ruimte
+@choice -
+gs Hoeveel kilometer is de diameter van de aarde ongeveer? // About how many kilometres is Earth's diameter? | 12742 | km//km
+gs Hoeveel uur duurt een dag op Jupiter ongeveer? // About how many hours is a day on Jupiter? | 10 | uur//hours
+wb Ik ben een hemellichaam // I am a celestial body ;; Ik ben een maan // I am a moon ;; Ik draai rond Saturnus en heb een dikke atmosfeer // I orbit Saturn and have a thick atmosphere | Titan ; Europa ; Io ; Triton
+@cat sport
+@choice -
+gs Hoeveel kilometer is de Tour de France ongeveer in totaal? // About how many kilometres is the Tour de France in total? | 3400 | km//km
+gs Hoeveel meter is het wereldrecord verspringen bij de mannen (afgerond)? // What is the men's long jump world record, in metres (rounded)? | 8.95 | meter//metres
+gs Hoeveel Grand Slam-titels won Novak Djokovic in het enkelspel (tot 2025)? // How many Grand Slam singles titles did Novak Djokovic win (to 2025)? | 24 | titels//titles
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische wielrenner // I am a Belgian cyclist ;; Ik werd wereldkampioen en won de Olympische tijdrit in 2024 // I became world champion and won the 2024 Olympic time trial | Remco Evenepoel ; Wout van Aert ; Tom Boonen ; Philippe Gilbert
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische atlete // I am a Belgian athlete ;; Ik won olympisch goud in de zevenkamp // I won Olympic gold in the heptathlon | Nafissatou Thiam ; Kim Gevaert ; Tia Hellebaut ; Elodie Ouédraogo
+@cat voertuigen
+@choice -
+gs Hoeveel meter lang is een standaard zeecontainer (40 voet), afgerond? // How long is a standard 40-foot shipping container, in metres (rounded)? | 12 | meter//metres
+gs Hoeveel km/u is de maximumsnelheid binnen de bebouwde kom in Brussel (meestal)? // What is the usual speed limit in built-up Brussels, in km/h? | 30 | km/u//km/h
+wb Ik ben een voertuig // I am a vehicle ;; Ik vaar op het water // I sail on water ;; Ik heb geen motor en word vooruitgeduwd door de wind // I have no engine and am pushed by the wind | Zeilboot//Sailing boat ; Roeiboot//Rowing boat ; Kano//Canoe ; Vlot//Raft
+wb Ik ben een voertuig // I am a vehicle ;; Ik rijd onder de grond // I run underground ;; In Brussel en Antwerpen zijn er stukken van mij // Brussels and Antwerp have parts of me | Metro (premetro)//Metro (premetro) ; Tram ; Trein//Train ; Bus
+@cat wetenschap
+@choice -
+gs Hoeveel botten heeft een pasgeboren baby ongeveer? // About how many bones does a newborn baby have? | 300 | botten//bones
+gs Hoeveel duizend kilometer bloedvaten zitten er ongeveer in een mens? // About how many thousand km of blood vessels are in a human body? | 100 | duizend km//thousand km
+gs Hoeveel graden Celsius is het ongeveer in de kern van de aarde? // About how hot is Earth's core, in °C? | 5400 | °C//°C
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was Belgisch // I was Belgian ;; Ik bedacht de oerknaltheorie en was priester // I proposed the Big Bang theory and was a priest | Georges Lemaître ; Albert Einstein ; Edwin Hubble ; Adolphe Quetelet
+wb Ik ben een uitvinder // I am an inventor ;; Ik was Belg // I was Belgian ;; Ik vond de saxofoon uit // I invented the saxophone | Adolphe Sax ; Zénobe Gramme ; Leo Baekeland ; Gerardus Mercator
