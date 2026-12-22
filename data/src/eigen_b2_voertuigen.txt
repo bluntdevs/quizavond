@@ -1,0 +1,85 @@
+# Zelf geschreven voertuigenvragen (deel b2)
+@cat voertuigen
+@choice -
+mc Uit welk land komt het automerk Kia? // Which country does Kia come from? | Zuid-Korea//South Korea ; Japan ; China ; Taiwan
+mc Uit welk land komt het automerk Hyundai? // Which country does Hyundai come from? | Zuid-Korea//South Korea ; Japan ; China ; Vietnam
+mc Uit welk land komt het automerk Seat? // Which country does Seat come from? | Spanje//Spain ; Italië//Italy ; Portugal ; Mexico
+mc Uit welk land komt het automerk Dacia? // Which country does Dacia come from? | Roemenië//Romania ; Bulgarije//Bulgaria ; Hongarije//Hungary ; Polen//Poland
+mc Uit welk land komt het automerk Citroën? // Which country does Citroën come from? | Frankrijk//France ; België//Belgium ; Italië//Italy ; Zwitserland//Switzerland
+mc Uit welk land komt het automerk Alfa Romeo? // Which country does Alfa Romeo come from? | Italië//Italy ; Spanje//Spain ; Frankrijk//France ; Argentinië//Argentina
+mc Uit welk land komt het automerk Land Rover? // Which country does Land Rover come from? | Groot-Brittannië//United Kingdom ; Australië//Australia ; Verenigde Staten//United States ; Zuid-Afrika//South Africa
+mc Uit welk land komt het automerk Subaru? // Which country does Subaru come from? | Japan ; Zuid-Korea//South Korea ; China ; Duitsland//Germany
+mc Uit welk land komt het motormerk KTM? // Which country does the motorcycle brand KTM come from? | Oostenrijk//Austria ; Duitsland//Germany ; Italië//Italy ; Japan
+mc Uit welk land komt het automerk BYD? // Which country does BYD come from? | China ; Japan ; Zuid-Korea//South Korea ; Taiwan
+mc Welk automerk heeft een logo met drie puntige ster? // Which car brand has a three-pointed star logo? | Mercedes-Benz ; Audi ; Subaru ; Chrysler
+mc Welk automerk heeft een blauw-wit rond logo uit Beieren? // Which car brand has a round blue-and-white logo from Bavaria? | BMW ; Volkswagen ; Opel ; Porsche
+mc Welk automerk heeft een logo met zes sterren (de Pleiaden)? // Which car brand's logo shows six stars (the Pleiades)? | Subaru ; Mitsubishi ; Mazda ; Suzuki
+mc Welk automerk heeft drie rode ruiten als logo? // Which car brand's logo is three red diamonds? | Mitsubishi ; Toyota ; Honda ; Nissan
+mc Welk dier staat in het logo van Porsche (uit het wapen van Stuttgart)? // Which animal is in the Porsche logo (from Stuttgart's coat of arms)? | Een steigerend paard//A prancing horse ; Een stier//A bull ; Een leeuw//A lion ; Een hert//A deer
+mc Welk dier staat in het logo van Jaguar? // Which animal is in the Jaguar logo? | Een jaguar (springende katachtige)//A leaping jaguar ; Een leeuw//A lion ; Een paard//A horse ; Een panter//A panther
+mc Welk dier staat in het logo van Alfa Romeo, naast het rode kruis? // Which creature appears in the Alfa Romeo logo, next to the red cross? | Een slang die een mens opeet//A serpent eating a man ; Een draak//A dragon ; Een leeuw//A lion ; Een adelaar//An eagle
+mc Wat betekent 'Volkswagen' letterlijk? // What does 'Volkswagen' literally mean? | Wagen van het volk//People's car ; Snelle wagen//Fast car ; Duitse wagen//German car ; Grote wagen//Big car
+mc Naar wie is het automerk Mercedes genoemd? // Who is the car brand Mercedes named after? | De dochter van een zakenman (Mercedes Jellinek)//A businessman's daughter (Mercedes Jellinek) ; Een Spaanse koningin//A Spanish queen ; Een racepiloot//A racing driver ; De vrouw van Karl Benz//Karl Benz's wife
+mc Wie richtte het automerk Ferrari op? // Who founded Ferrari? | Enzo Ferrari ; Ferruccio Lamborghini ; Ettore Bugatti ; Alfieri Maserati
+mc Waarom begon Ferruccio Lamborghini volgens het verhaal zijn eigen automerk? // Why, according to the story, did Ferruccio Lamborghini start his own car brand? | Hij had ruzie met Enzo Ferrari over zijn auto//He argued with Enzo Ferrari about his car ; Hij won de loterij//He won the lottery ; Hij was autocoureur//He was a racing driver ; Zijn vader had een fabriek//His father had a factory
+mc Wat maakte Lamborghini oorspronkelijk? // What did Lamborghini originally make? | Tractoren//Tractors ; Fietsen//Bicycles ; Vliegtuigen//Aeroplanes ; Naaimachines//Sewing machines
+mc Wat maakte Peugeot vroeger, nog vóór auto's? // What did Peugeot make before cars? | Pepermolens en gereedschap//Pepper mills and tools ; Klokken//Clocks ; Wapens//Weapons ; Schoenen//Shoes
+mc Wat is het best verkochte automodel aller tijden? // What is the best-selling car model of all time? | Toyota Corolla ; Volkswagen Kever//Volkswagen Beetle ; Ford Model T ; Volkswagen Golf
+mc Hoe heet het populaire kleine model van Renault dat al sinds 1990 bestaat? // What is Renault's popular small model that has existed since 1990? | Clio ; Megane ; Twingo ; Zoe
+mc Welke Britse auto werd beroemd door de film 'The Italian Job'? // Which British car became famous through the film The Italian Job? | Mini ; Jaguar E-Type ; Aston Martin DB5 ; Land Rover
+mc Met welk automerk rijdt James Bond het bekendst? // Which car brand is James Bond best known for driving? | Aston Martin ; Ferrari ; BMW ; Jaguar
+mc Welke auto had vleugeldeuren in 'Back to the Future'? // Which car had gull-wing doors in Back to the Future? | DeLorean DMC-12 ; Ford Mustang ; Lamborghini Countach ; Mercedes 300SL
+mc Wat doet een katalysator in een auto? // What does a catalytic converter do in a car? | Schadelijke uitlaatgassen omzetten//Convert harmful exhaust gases ; De motor koelen//Cool the engine ; De remmen versterken//Strengthen the brakes ; Brandstof besparen//Save fuel
+mc Wat meet een toerenteller? // What does a rev counter measure? | Het aantal omwentelingen van de motor//Engine revolutions ; De snelheid//The speed ; De brandstof//The fuel ; De temperatuur//The temperature
+mc Waar staat 'ABS' voor bij auto's? // What does ABS stand for in cars? | Antiblokkeersysteem//Anti-lock braking system ; Automatic Brake Steering ; Air Bag System ; Advanced Battery System
+mc Hoe heet de verplichte technische controle van auto's in België? // What is the mandatory technical car inspection called in Belgium? | Autokeuring//Vehicle inspection ; Rijbewijs//Driving licence ; Wegcode//Highway code ; Kilometerheffing//Road toll
+mc Welke kleur heeft een Belgische nummerplaat (letters/cijfers)? // What colour are the characters on a Belgian number plate? | Rood op wit//Red on white ; Zwart op geel//Black on yellow ; Zwart op wit//Black on white ; Wit op blauw//White on blue
+mc Welke kleur heeft een Nederlandse nummerplaat meestal? // What colour is a Dutch number plate usually? | Geel met zwarte tekens//Yellow with black characters ; Wit met rode tekens//White with red characters ; Wit met zwarte tekens//White with black characters ; Blauw met witte tekens//Blue with white characters
+mc Wat betekent een rode vlag in de Formule 1? // What does a red flag mean in Formula 1? | De race wordt stilgelegd//The race is stopped ; Laatste ronde//Last lap ; Gevaar op de baan, niet inhalen//Danger, no overtaking ; Pitstop verplicht//Pit stop required
+mc Wat betekent de zwart-wit geblokte vlag in de autosport? // What does the chequered flag mean in motorsport? | Einde van de race//End of the race ; Start//Start ; Gevaar//Danger ; Pitstop//Pit stop
+mc Hoe heet de beroemde 24-urenrace in Frankrijk? // What is the famous 24-hour race in France called? | 24 uur van Le Mans//24 Hours of Le Mans ; 24 uur van Spa//24 Hours of Spa ; 24 uur van Monaco//24 Hours of Monaco ; 24 uur van Parijs//24 Hours of Paris
+mc Welke beroemde bocht ligt op het circuit van Spa-Francorchamps? // Which famous corner is on the Spa-Francorchamps circuit? | Eau Rouge ; Tamburello ; Parabolica ; Copse
+mc Welk model van Honda is het best verkochte motorvoertuig ooit? // Which Honda model is the best-selling motor vehicle ever? | Honda Super Cub ; Honda Gold Wing ; Honda CBR ; Honda Civic
+mc Hoe heet de Italiaanse scooter die bekend werd door de film 'Roman Holiday'? // Which Italian scooter became famous through the film Roman Holiday? | Vespa ; Lambretta ; Piaggio Ape ; Ducati
+mc Wat betekent 'Vespa' in het Italiaans? // What does 'Vespa' mean in Italian? | Wesp//Wasp ; Snel//Fast ; Bij//Bee ; Vlieg//Fly
+mc Hoe heet de hogesnelheidstrein in Frankrijk? // What is France's high-speed train called? | TGV ; ICE ; AVE ; Frecciarossa
+mc Hoe heet de hogesnelheidstrein in Duitsland? // What is Germany's high-speed train called? | ICE ; TGV ; Thalys ; Railjet
+mc Hoe heet de hogesnelheidstrein in Spanje? // What is Spain's high-speed train called? | AVE ; TGV ; ICE ; Talgo
+mc Wat is een maglev-trein? // What is a maglev train? | Een zweeftrein op magneten//A magnetic levitation train ; Een stoomtrein//A steam train ; Een tandradbaan//A rack railway ; Een metro//A subway
+mc Hoe heet de beroemde luxetrein van Parijs naar Istanbul? // What is the famous luxury train from Paris to Istanbul? | Oriënt-Express//Orient Express ; Glacier Express ; Trans-Siberië Express//Trans-Siberian Express ; Blue Train
+mc Wat is de langste spoorlijn ter wereld? // What is the world's longest railway line? | De Trans-Siberische spoorlijn//The Trans-Siberian Railway ; De Canadian Pacific ; De Orient Express-lijn//The Orient Express line ; De Ghan (Australië)//The Ghan (Australia)
+mc In welke stad reed de eerste metro ter wereld (1863)? // In which city did the world's first underground railway run (1863)? | Londen//London ; Parijs//Paris ; New York ; Boedapest//Budapest
+mc Hoe heet het metronet van Londen in de volksmond? // What is London's underground network commonly called? | The Tube ; The Metro ; The Subway ; The Line
+mc Welk schip was het eerste dat door het Panamakanaal voer (officieel, 1914)? // Which ship officially first passed through the Panama Canal (1914)? | SS Ancon ; Titanic ; Mayflower ; Queen Mary
+mc Hoe heette het schip van Christoffel Columbus in 1492? // What was the name of Columbus's flagship in 1492? | Santa María ; Victoria ; Golden Hind ; Mayflower
+mc Hoe heet de grootste soort containerschepen? // What are the largest container ships called? | ULCV (Ultra Large Container Vessel) ; Panamax ; Supertanker ; Ro-ro
+mc Hoe noem je de rechterkant van een schip (met de neus vooruit)? // What is the right side of a ship called (facing forward)? | Stuurboord//Starboard ; Bakboord//Port ; Kiel//Keel ; Spiegel//Transom
+mc Wat is een knoop als snelheidseenheid op zee? // What is a knot as a unit of speed at sea? | Eén zeemijl per uur//One nautical mile per hour ; Eén kilometer per uur//One kilometre per hour ; Eén mijl per minuut//One mile per minute ; Eén meter per seconde//One metre per second
+mc Wat was de 'Spirit of St. Louis'? // What was the Spirit of St. Louis? | Het vliegtuig van Charles Lindbergh//Charles Lindbergh's plane ; Een stoomboot//A steamboat ; Een raket//A rocket ; Een trein//A train
+mc Wie maakte in 1927 de eerste solovlucht non-stop over de Atlantische Oceaan? // Who made the first solo non-stop flight across the Atlantic in 1927? | Charles Lindbergh ; Amelia Earhart ; Louis Blériot ; Howard Hughes
+mc Wie vloog in 1909 als eerste over het Kanaal? // Who first flew across the English Channel in 1909? | Louis Blériot ; Charles Lindbergh ; Orville Wright ; Roland Garros
+mc Welke Belgische luchtvaartmaatschappij werd in 2001 failliet verklaard? // Which Belgian airline went bankrupt in 2001? | Sabena ; Brussels Airlines ; TUI fly ; Sobelair
+mc Hoe heet de nationale luchtvaartmaatschappij van Nederland? // What is the national airline of the Netherlands? | KLM ; Transavia ; Martinair ; Sabena
+mc Wat is de oudste nog bestaande luchtvaartmaatschappij onder haar oorspronkelijke naam? // What is the oldest airline still operating under its original name? | KLM ; Lufthansa ; British Airways ; Air France
+mc Wat is een 'zwarte doos' in een vliegtuig eigenlijk? // What is an aircraft 'black box' really? | Een vluchtrecorder//A flight recorder ; Een noodbatterij//An emergency battery ; Een kluis//A safe ; Een radar//A radar
+mc Hoe heet de cabine waar de piloten zitten? // What is the compartment where the pilots sit called? | Cockpit ; Galley ; Romp//Fuselage ; Hangar
+mc Hoe heet het vliegtuig van de Amerikaanse president? // What is the US president's plane called? | Air Force One ; Marine One ; Eagle One ; Freedom One
+mc Hoe heet de helikopter van de Amerikaanse president? // What is the US president's helicopter called? | Marine One ; Air Force One ; Navy One ; Army One
+tf De Volkswagen Golf is een Duitse auto. // The Volkswagen Golf is a German car. | W
+tf Skoda is eigendom van de Volkswagen-groep. // Skoda is owned by the Volkswagen Group. | W
+tf Volvo is tegenwoordig eigendom van een Chinees bedrijf (Geely). // Volvo is now owned by a Chinese company (Geely). | W
+tf Een Belgische nummerplaat heeft rode tekens. // A Belgian number plate has red characters. | W
+tf In Ierland rijdt men links. // In Ireland people drive on the left. | W
+tf Een trolleybus rijdt op rails. // A trolleybus runs on rails. | N
+tf De Vespa is een Italiaanse scooter. // The Vespa is an Italian scooter. | W
+tf Een tandem heeft twee paar pedalen. // A tandem has two sets of pedals. | W
+tf De Thalys reed tussen Brussel, Parijs, Amsterdam en Keulen. // The Thalys ran between Brussels, Paris, Amsterdam and Cologne. | W
+tf Een Zeppelin werd gevuld met helium of waterstof. // A Zeppelin was filled with helium or hydrogen. | W
+gs In welk jaar werd Sabena opgericht? // In what year was Sabena founded? | 1923 | jaar//year
+gs In welk jaar ging Sabena failliet? // In what year did Sabena go bankrupt? | 2001 | jaar//year
+gs Hoeveel kilometer lang is de Trans-Siberische spoorlijn ongeveer? // About how long is the Trans-Siberian Railway, in km? | 9289 | km//km
+gs In welk jaar reed de eerste metro in Londen? // In what year did London's first underground run? | 1863 | jaar//year
+gs Hoeveel km/u haalt een Shinkansen-maglev-testtrein maximaal (record)? // What is the record speed of a Japanese maglev test train, in km/h? | 603 | km/u//km/h
+gs Hoeveel kilometer is een zeemijl (afgerond op twee decimalen)? // How many kilometres is a nautical mile (two decimals)? | 1.85 | km//km
+gs In welk jaar vloog Charles Lindbergh over de Atlantische Oceaan? // In what year did Charles Lindbergh fly across the Atlantic? | 1927 | jaar//year
+gs In welk jaar vloog Louis Blériot over het Kanaal? // In what year did Louis Blériot fly across the Channel? | 1909 | jaar//year
