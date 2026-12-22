@@ -1,0 +1,52 @@
+# Fotovragen deel 3: dieren (titels gecontroleerd)
+@cat dieren
+@choice -
+ph Red_fox | Welk dier is dit? // Which animal is this? | Vos//Red fox ; Wolf ; Jakhals//Jackal ; Coyote
+ph Hedgehog | Welk dier is dit? // Which animal is this? | Egel//Hedgehog ; Stekelvarken//Porcupine ; Mierenegel//Echidna ; Mol//Mole
+ph European_badger | Welk dier is dit? // Which animal is this? | Das//Badger ; Wasbeer//Raccoon ; Stinkdier//Skunk ; Otter
+ph Barn_owl | Welke uil is dit? // Which owl is this? | Kerkuil//Barn owl ; Sneeuwuil//Snowy owl ; Oehoe//Eagle owl ; Bosuil//Tawny owl
+ph Kingfisher | Welke vogel is dit? // Which bird is this? | IJsvogel//Kingfisher ; Kolibrie//Hummingbird ; Bijeneter//Bee-eater ; Roodborst//Robin
+ph Grey_heron | Welke vogel is dit? // Which bird is this? | Blauwe reiger//Grey heron ; Ooievaar//Stork ; Kraanvogel//Crane ; Zilverreiger//Great egret
+ph White_stork | Welke vogel is dit? // Which bird is this? | Ooievaar//White stork ; Reiger//Heron ; Zwaan//Swan ; Pelikaan//Pelican
+ph Bald_eagle | Welke vogel is dit? // Which bird is this? | Amerikaanse zeearend//Bald eagle ; Steenarend//Golden eagle ; Gier//Vulture ; Havik//Hawk
+ph Peregrine_falcon | Welke roofvogel is dit, de snelste duiker? // Which bird of prey is this, the fastest diver? | Slechtvalk//Peregrine falcon ; Torenvalk//Kestrel ; Buizerd//Buzzard ; Havik//Hawk
+ph Orca | Welk dier is dit? // Which animal is this? | Orka//Orca ; Dolfijn//Dolphin ; Bultrug//Humpback ; Beloega//Beluga
+ph Beluga_whale | Welk dier is dit? // Which animal is this? | Beloega//Beluga ; Narwal//Narwhal ; Orka//Orca ; Zeekoe//Manatee
+ph Sea_otter | Welk dier is dit? // Which animal is this? | Zeeotter//Sea otter ; Zeehond//Seal ; Bever//Beaver ; Muskusrat//Muskrat
+ph Octopus | Welk dier is dit? // Which animal is this? | Octopus ; Inktvis (pijlinktvis)//Squid ; Kwal//Jellyfish ; Zeester//Starfish
+ph Clownfish | Welke vis is dit? // Which fish is this? | Clownvis//Clownfish ; Goudvis//Goldfish ; Doktersvis//Surgeonfish ; Koi
+ph Great_white_shark | Welke haai is dit? // Which shark is this? | Witte haai//Great white shark ; Tijgerhaai//Tiger shark ; Walvishaai//Whale shark ; Hamerhaai//Hammerhead
+ph Hammerhead_shark | Welke haai is dit? // Which shark is this? | Hamerhaai//Hammerhead shark ; Witte haai//Great white ; Zaagvis//Sawfish ; Tijgerhaai//Tiger shark
+ph Manta_ray | Welk dier is dit? // Which animal is this? | Reuzenmanta//Manta ray ; Pijlstaartrog//Stingray ; Platvis//Flatfish ; Zeeduivel//Monkfish
+ph Jellyfish | Wat is dit? // What is this? | Kwal//Jellyfish ; Zeeanemoon//Sea anemone ; Octopus ; Koraal//Coral
+ph Starfish | Wat is dit? // What is this? | Zeester//Starfish ; Zee-egel//Sea urchin ; Zeekomkommer//Sea cucumber ; Koraal//Coral
+ph Polar_bear | Welk dier is dit? // Which animal is this? | IJsbeer//Polar bear ; Grizzlybeer//Grizzly bear ; Poolvos//Arctic fox ; Walrus
+ph Giant_panda | Welk dier is dit? // Which animal is this? | Reuzenpanda//Giant panda ; Rode panda//Red panda ; Lippenbeer//Sloth bear ; Koala
+ph Poison_dart_frog | Welke kikker is dit? // Which frog is this? | Pijlgifkikker//Poison dart frog ; Boomkikker//Tree frog ; Brulkikker//Bullfrog ; Pad//Toad
+ph Iguana | Welk dier is dit? // Which animal is this? | Leguaan//Iguana ; Kameleon//Chameleon ; Varaan//Monitor lizard ; Gekko//Gecko
+ph Gecko | Welk dier is dit? // Which animal is this? | Gekko//Gecko ; Salamander ; Kameleon//Chameleon ; Hagedis//Lizard
+ph Anteater | Welk dier is dit? // Which animal is this? | Miereneter//Anteater ; Gordeldier//Armadillo ; Tapir ; Aardvarken//Aardvark
+ph Armadillo | Welk dier is dit? // Which animal is this? | Gordeldier//Armadillo ; Schubdier//Pangolin ; Egel//Hedgehog ; Miereneter//Anteater
+ph Alpaca | Welk dier is dit? // Which animal is this? | Alpaca ; Lama//Llama ; Schaap//Sheep ; Vicuña
+ph Llama | Welk dier is dit? // Which animal is this? | Lama//Llama ; Alpaca ; Kameel//Camel ; Geit//Goat
+ph Yak | Welk dier is dit? // Which animal is this? | Jak//Yak ; Bizon//Bison ; Muskusos//Musk ox ; Waterbuffel//Water buffalo
+ph Bison | Welk dier is dit? // Which animal is this? | Bizon//Bison ; Jak//Yak ; Buffel//Buffalo ; Gnoe//Wildebeest
+ph Moose | Welk dier is dit? // Which animal is this? | Eland//Moose ; Edelhert//Red deer ; Rendier//Reindeer ; Wapiti//Elk
+ph Reindeer | Welk dier is dit? // Which animal is this? | Rendier//Reindeer ; Eland//Moose ; Edelhert//Red deer ; Damhert//Fallow deer
+ph Arctic_fox | Welk dier is dit? // Which animal is this? | Poolvos//Arctic fox ; Witte wolf//White wolf ; Hermelijn//Stoat ; Sneeuwhaas//Snowshoe hare
+ph Lynx | Welk dier is dit? // Which animal is this? | Lynx ; Wilde kat//Wildcat ; Poema//Puma ; Serval
+ph Cheetah | Welk dier is dit? // Which animal is this? | Jachtluipaard//Cheetah ; Luipaard//Leopard ; Jaguar ; Serval
+ph Jaguar | Welk dier is dit? // Which animal is this? | Jaguar ; Luipaard//Leopard ; Jachtluipaard//Cheetah ; Ocelot
+ph Hyena | Welk dier is dit? // Which animal is this? | Hyena ; Wilde hond//Wild dog ; Jakhals//Jackal ; Wolf
+ph Gorilla | Welk dier is dit? // Which animal is this? | Gorilla ; Chimpansee//Chimpanzee ; Orang-oetan//Orangutan ; Baviaan//Baboon
+ph Orangutan | Welk dier is dit? // Which animal is this? | Orang-oetan//Orangutan ; Gorilla ; Chimpansee//Chimpanzee ; Gibbon
+ph Chimpanzee | Welk dier is dit? // Which animal is this? | Chimpansee//Chimpanzee ; Gorilla ; Bonobo ; Orang-oetan//Orangutan
+ph Gharial | Welk dier is dit? // Which animal is this? | Gaviaal//Gharial ; Krokodil//Crocodile ; Alligator ; Kaaiman//Caiman
+ph Galápagos_tortoise | Welk dier is dit? // Which animal is this? | Galápagosreuzenschildpad//Galápagos tortoise ; Zeeschildpad//Sea turtle ; Bijtschildpad//Snapping turtle ; Gordeldier//Armadillo
+ph Dodo | Welke uitgestorven vogel is dit? // Which extinct bird is this? | Dodo ; Moa ; Reuzenalk//Great auk ; Kiwi
+ph Mammoth | Welk uitgestorven dier is dit? // Which extinct animal is this? | Mammoet//Mammoth ; Mastodont//Mastodon ; Olifant//Elephant ; Wolharige neushoorn//Woolly rhino
+ph Tyrannosaurus | Welke dinosaurus is dit? // Which dinosaur is this? | Tyrannosaurus rex ; Velociraptor ; Allosaurus ; Spinosaurus
+ph Stegosaurus | Welke dinosaurus is dit? // Which dinosaur is this? | Stegosaurus ; Ankylosaurus ; Triceratops ; Iguanodon
+ph Triceratops | Welke dinosaurus is dit? // Which dinosaur is this? | Triceratops ; Stegosaurus ; Styracosaurus ; Brachiosaurus
+ph Pteranodon | Welk prehistorisch dier is dit? // Which prehistoric animal is this? | Pteranodon ; Archaeopteryx ; Dimorphodon ; Quetzalcoatlus
+ph Brachiosaurus | Welke dinosaurus is dit? // Which dinosaur is this? | Brachiosaurus ; Diplodocus ; Stegosaurus ; T. rex
