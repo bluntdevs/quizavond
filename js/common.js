@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.4.3';
+const APP_VERSION = '0.5.0';
 
 const I18N = {
   nl: {
