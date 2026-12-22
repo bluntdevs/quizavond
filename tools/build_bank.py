@@ -6,7 +6,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CATEGORIES = [
     ("sport", "Sport", "Sport", "⚽"),
-    ("landen", "Landen", "Countries", "🌍"),
+    ("landen", "Aardrijkskunde", "Geography", "🌍"),
+    ("talen", "Talen", "Languages", "🗣️"),
     ("films", "Films & series", "Films & series", "🎬"),
     ("muziek", "Muziek", "Music", "🎵"),
     ("dieren", "Dieren & natuur", "Animals & nature", "🐾"),
@@ -24,7 +25,10 @@ CHOICES = {
               ("formule1", "Formule 1", "Formula 1", ["f1", "autosport"]), ("hengelsport", "Hengelsport", "Angling", ["vissen"]), ("olympisch", "Olympische Spelen", "Olympic Games", [])],
     "landen": [("belgie", "België", "Belgium", ["belgique"]), ("thailand", "Thailand", "Thailand", []),
                ("italie", "Italië", "Italy", ["italia"]), ("frankrijk", "Frankrijk", "France", []),
-               ("australie", "Australië", "Australia", []), ("spanje", "Spanje", "Spain", []), ("vs", "Verenigde Staten", "United States", ["usa", "amerika"]), ("japan", "Japan", "Japan", []), ("nederland", "Nederland", "Netherlands", [])],
+               ("australie", "Australië", "Australia", []), ("spanje", "Spanje", "Spain", []), ("vs", "Verenigde Staten", "United States", ["usa", "amerika"]), ("japan", "Japan", "Japan", []), ("nederland", "Nederland", "Netherlands", []),
+               ("hoofdsteden", "Hoofdsteden", "Capitals", []), ("vlaggen", "Vlaggen", "Flags", []), ("rivieren", "Rivieren & bergen", "Rivers & mountains", [])],
+    "talen": [("engels", "Engels", "English", []), ("frans", "Frans", "French", []), ("spaans", "Spaans", "Spanish", []),
+              ("portugees", "Portugees", "Portuguese", []), ("duits", "Duits", "German", []), ("italiaans", "Italiaans", "Italian", []), ("aziatisch", "Aziatische talen", "Asian languages", [])],
     "films": [("harrypotter", "Harry Potter", "Harry Potter", []), ("starwars", "Star Wars", "Star Wars", []),
               ("disney", "Disney", "Disney", []), ("marvel", "Marvel", "Marvel", []), ("jamesbond", "James Bond", "James Bond", []), ("pixar", "Pixar", "Pixar", []), ("series", "Tv-series", "TV series", [])],
     "muziek": [("belgisch", "Belgische muziek", "Belgian music", []), ("instrumenten", "Instrumenten", "Instruments", []),
@@ -153,11 +157,46 @@ def parse(path, errors):
     return out
 
 
+import re
+LANG_RE = re.compile(r"in het (Engels|Frans|Spaans|Portugees|Duits|Italiaans|Chinees|Japans|Thais|Russisch|Arabisch|Latijn|Grieks|Hebreeuws|Koreaans|Nederlands|Hindi|Swahili|Zweeds|Fins|Pools|Turks)\b|officiële taal|welke taal|\btalen\b|\btaal\b|letterlijk", re.I)
+LANG_CHOICE = [("engels", r"\bEngels"), ("frans", r"\bFrans"), ("spaans", r"\bSpaans"), ("portugees", r"Portugees|Brazili"),
+               ("duits", r"\bDuits"), ("italiaans", r"Italiaans"), ("aziatisch", r"Chinees|Japans|Koreaans|Thais|Hindi|Vietnamees|Mandarijn|Kantonees|Indonesisch")]
+GEO_CHOICE = [("hoofdsteden", r"hoofdstad|capital"), ("vlaggen", r"\bvlag|\bflag"),
+              ("rivieren", r"rivier|\bberg|gebergte|meer\b|waterval|vulkaan|river|mountain|lake|waterfall")]
+
+
+def autotag(qs):
+    """Taalvragen naar Talen, en jokerkeuzes automatisch toekennen."""
+    for q in qs:
+        if q.get("year") or q["type"] not in ("mc", "tf", "gs", "wb", "ph", "rb"):
+            continue
+        text = " ".join([q["nl"].get("q") or ""] + (q["nl"].get("h") or []))
+        full = text + " " + " ".join(q["nl"].get("o") or []) + " " + (q["en"].get("q") or "")
+        lch = None
+        for ch, rx in LANG_CHOICE:
+            if re.search(rx, text + " " + (q["nl"]["o"][0] if q["nl"].get("o") else ""), re.I):
+                lch = ch
+                break
+        if q["cat"] != "talen" and q["type"] in ("mc", "tf") and LANG_RE.search(text):
+            if q["cat"] == "landen" and re.search(r"taal|talen|in het ", text, re.I):
+                q["cat"], q["choice"] = "talen", lch
+            else:
+                q.setdefault("also", []).append(["talen", lch])
+        if q["cat"] == "talen" and not q["choice"]:
+            q["choice"] = lch
+        if q["cat"] == "landen" and not q["choice"]:
+            for ch, rx in GEO_CHOICE:
+                if re.search(rx, full, re.I):
+                    q["choice"] = ch
+                    break
+
+
 def main():
     errors = []
     qs = []
     for p in sorted(glob.glob(os.path.join(ROOT, "data", "src", "*.txt"))):
         qs += parse(p, errors)
+    autotag(qs)
     catids = {c[0] for c in CATEGORIES}
     seen = {}
     for q in qs:
