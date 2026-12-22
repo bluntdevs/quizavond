@@ -1,0 +1,184 @@
+# Batch 4c: landen-jokers, pop, series, sport, gokronde
+@cat landen
+@choice frankrijk
+mc Hoe heet de beroemde rivier door de Loirestreek met kastelen? Welk kasteel ligt er NIET? // Which château is NOT in the Loire Valley? | Versailles ; Chambord ; Chenonceau ; Amboise
+mc Welk Frans eiland met een abdij wordt bij vloed omringd door water? // Which French island abbey is surrounded by water at high tide? | Mont-Saint-Michel ; Île de Ré ; Belle-Île ; Corsica
+mc In welke Franse stad vindt elk jaar het filmfestival plaats? // In which French city is the annual film festival held? | Cannes ; Nice ; Parijs//Paris ; Lyon
+mc Welke Franse stad is bekend als 'hoofdstad van de gastronomie'? // Which French city is known as 'capital of gastronomy'? | Lyon ; Marseille ; Bordeaux ; Lille
+mc Welke Franse havenstad aan de Middellandse Zee is de tweede grootste stad van Frankrijk? // Which French Mediterranean port is France's second largest city? | Marseille ; Nice ; Toulon ; Montpellier
+mc Welk Frans gebied is beroemd om zijn lavendelvelden? // Which French region is famous for lavender fields? | Provence ; Bretagne//Brittany ; Normandië//Normandy ; Elzas//Alsace
+mc Welke Franse regio maakt mousserende wijn met dezelfde naam? // Which French region makes sparkling wine of the same name? | Champagne ; Bourgogne//Burgundy ; Bordeaux ; Elzas//Alsace
+mc Welk museum in Parijs heeft een glazen piramide? // Which Paris museum has a glass pyramid? | Louvre ; Musée d'Orsay ; Centre Pompidou ; Rodin
+mc Welke kathedraal in Parijs brandde in 2019 en heropende in 2024? // Which Paris cathedral burned in 2019 and reopened in 2024? | Notre-Dame ; Sacré-Cœur ; Sainte-Chapelle ; Saint-Denis
+mc Wat vieren de Fransen op 14 juli? // What do the French celebrate on 14 July? | De bestorming van de Bastille//Storming of the Bastille ; Het einde van WO I//End of WWI ; Napoleons verjaardag//Napoleon's birthday ; Kerstmis//Christmas
+tf De Eiffeltoren was bedoeld als tijdelijk bouwwerk. // The Eiffel Tower was meant to be temporary. | W
+@choice italie
+mc Hoe heten de typische boten in Venetië? // What are the typical boats in Venice called? | Gondels//Gondolas ; Kano's//Canoes ; Jonken//Junks ; Felucca's//Feluccas
+mc Welke kleine staat ligt helemaal binnen Rome? // Which small state lies entirely within Rome? | Vaticaanstad//Vatican City ; San Marino ; Monaco ; Liechtenstein
+mc Welke andere ministaat ligt helemaal binnen Italië (niet in Rome)? // Which other microstate lies entirely within Italy (not Rome)? | San Marino ; Andorra ; Monaco ; Malta
+mc Welke Italiaanse kustregio bestaat uit vijf kleurrijke dorpjes? // Which Italian coastal area consists of five colourful villages? | Cinque Terre ; Amalfikust//Amalfi Coast ; Riviera ; Gargano
+mc Wie schilderde het plafond van de Sixtijnse Kapel? // Who painted the Sistine Chapel ceiling? | Michelangelo ; Leonardo da Vinci ; Rafaël//Raphael ; Caravaggio
+mc Welk schilderij van Leonardo da Vinci hangt in Milaan? // Which Leonardo painting is in Milan? | Het Laatste Avondmaal//The Last Supper ; Mona Lisa ; De Geboorte van Venus//The Birth of Venus ; De Schepping van Adam//The Creation of Adam
+mc Wat gooi je volgens de traditie in de Trevifontein? // What do you throw into the Trevi Fountain by tradition? | Een muntje//A coin ; Een bloem//A flower ; Een steen//A stone ; Een brief//A letter
+tf Italië heeft de vorm van een laars. // Italy is shaped like a boot. | W
+@choice spanje
+mc Welke kerk in Barcelona van Gaudí is nog altijd niet af? // Which Gaudí church in Barcelona is still unfinished? | Sagrada Família ; Kathedraal van Sevilla//Seville Cathedral ; Alhambra ; Mezquita
+mc Welk Moors paleis staat in Granada? // Which Moorish palace is in Granada? | Alhambra ; Alcázar van Segovia//Alcázar of Segovia ; Escorial ; Mezquita
+mc Welk feest in Pamplona staat bekend om de stierenrennen? // Which festival in Pamplona is known for bull runs? | San Fermín ; La Tomatina ; Las Fallas ; Feria de Abril
+mc Bij welk Spaans feest gooit men met tomaten? // At which Spanish festival do people throw tomatoes? | La Tomatina ; San Fermín ; Las Fallas ; Semana Santa
+mc Welk gerecht met rijst komt uit Valencia? // Which rice dish comes from Valencia? | Paella ; Risotto ; Biryani ; Jambalaya
+mc Wat zijn 'tapas'? // What are 'tapas'? | Kleine hapjes//Small snacks ; Dansen//Dances ; Gitaren//Guitars ; Pleinen//Squares
+mc Welke dans met castagnetten komt uit Andalusië? // Which dance with castanets comes from Andalusia? | Flamenco ; Tango ; Salsa ; Samba
+mc Op welk Spaans eiland ligt Palma? // On which Spanish island is Palma? | Mallorca ; Ibiza ; Tenerife ; Menorca
+mc Welk Spaans eiland is beroemd om zijn feest- en clubscene? // Which Spanish island is famous for its party scene? | Ibiza ; Mallorca ; Gran Canaria ; Formentera
+mc Welke schilder maakte 'Guernica'? // Who painted 'Guernica'? | Pablo Picasso ; Salvador Dalí ; Joan Miró ; Francisco Goya
+mc Welke schilder staat bekend om smeltende klokken? // Which painter is known for melting clocks? | Salvador Dalí ; Pablo Picasso ; René Magritte ; Joan Miró
+mc Wat is 'siësta'? // What is a 'siesta'? | Een middagdutje//An afternoon nap ; Een feest//A party ; Een maaltijd//A meal ; Een dans//A dance
+tf In Spanje eet men het avondeten vaak pas na 21 uur. // In Spain dinner is often eaten after 9 pm. | W
+@choice hoofdsteden
+mc Wat is de hoofdstad van Noord-Macedonië? // What is the capital of North Macedonia? | Skopje ; Tirana ; Sofia ; Pristina
+mc Wat is de hoofdstad van Montenegro? // What is the capital of Montenegro? | Podgorica ; Kotor ; Budva ; Tirana
+mc Wat is de hoofdstad van Bosnië en Herzegovina? // What is the capital of Bosnia and Herzegovina? | Sarajevo ; Mostar ; Banja Luka ; Zagreb
+mc Wat is de hoofdstad van Moldavië? // What is the capital of Moldova? | Chișinău ; Boekarest//Bucharest ; Tiraspol ; Kiev//Kyiv
+mc Wat is de hoofdstad van Sri Lanka (officieel, bestuurlijk)? // What is Sri Lanka's official administrative capital? | Sri Jayawardenepura Kotte ; Colombo ; Kandy ; Galle
+mc Wat is de hoofdstad van Bolivia (zetel van de regering)? // What is the seat of government of Bolivia? | La Paz ; Sucre ; Santa Cruz ; Quito
+mc Wat is de hoofdstad van de Filipijnen? // What is the capital of the Philippines? | Manilla//Manila ; Cebu ; Davao ; Quezon
+tf De hoofdstad van Turkije is Istanboel. // The capital of Turkey is Istanbul. | N
+tf De hoofdstad van Zwitserland is Bern. // The capital of Switzerland is Bern. | W
+tf De hoofdstad van Canada is Toronto. // The capital of Canada is Toronto. | N
+tf De hoofdstad van Brazilië is Brasília. // The capital of Brazil is Brasília. | W
+wb Ik ben een hoofdstad // I am a capital ;; Ik heb een Kleine Zeemeermin // I have a Little Mermaid ;; Ik ben de hoofdstad van Denemarken // I am the capital of Denmark | Kopenhagen//Copenhagen ; Oslo ; Stockholm ; Helsinki
+wb Ik ben een hoofdstad // I am a capital ;; Ik heb een beroemde stenen brug, de Karelsbrug // I have a famous stone bridge, Charles Bridge ;; Ik lig aan de Moldau // I lie on the Vltava | Praag//Prague ; Wenen//Vienna ; Boedapest//Budapest ; Krakau//Krakow
+wb Ik ben een hoofdstad // I am a capital ;; Ik ben in twee delen gesplitst door de Donau // I am split in two by the Danube ;; Mijn delen heten Buda en Pest // My parts are called Buda and Pest | Boedapest//Budapest ; Belgrado//Belgrade ; Wenen//Vienna ; Bratislava
+wb Ik ben een hoofdstad // I am a capital ;; Ik heb het Brandenburger Tor // I have the Brandenburg Gate ;; Ik was ooit door een muur gesplitst // I was once split by a wall | Berlijn//Berlin ; Bonn ; Wenen//Vienna ; Warschau//Warsaw
+@cat muziek
+@choice -
+mc Welke Amerikaanse zangeres deed in 2023-2024 'The Eras Tour'? // Which American singer did 'The Eras Tour' in 2023-2024? | Taylor Swift ; Beyoncé ; Ariana Grande ; Olivia Rodrigo
+mc Welke Britse zanger had een megahit met 'Shape of You'? // Which British singer had a mega hit with 'Shape of You'? | Ed Sheeran ; Sam Smith ; Harry Styles ; Lewis Capaldi
+mc Welke Canadese zanger had een hit met 'Blinding Lights'? // Which Canadian singer had a hit with 'Blinding Lights'? | The Weeknd ; Drake ; Justin Bieber ; Shawn Mendes
+mc Welke zangeres zong 'Rolling in the Deep' en 'Hello'? // Which singer sang 'Rolling in the Deep' and 'Hello'? | Adele ; Amy Winehouse ; Duffy ; Lana Del Rey
+mc Welke Britse zanger was lid van One Direction en zong 'As It Was'? // Which British singer was in One Direction and sang 'As It Was'? | Harry Styles ; Niall Horan ; Zayn Malik ; Louis Tomlinson
+mc Welke Colombiaanse zangeres zong 'Hips Don't Lie'? // Which Colombian singer sang 'Hips Don't Lie'? | Shakira ; Jennifer Lopez ; Karol G ; Camila Cabello
+mc Welke Puerto Ricaanse hit uit 2017 werd een van de meest bekeken YouTube-video's ooit? // Which 2017 Puerto Rican hit became one of the most-viewed YouTube videos ever? | Despacito ; Gasolina ; Bailando ; Mi Gente
+mc Welke Zuid-Koreaanse zanger danste 'Gangnam Style'? // Which South Korean singer danced 'Gangnam Style'? | PSY ; BTS ; G-Dragon ; Rain
+mc Welke Zuid-Koreaanse boyband is wereldberoemd met 'Dynamite'? // Which South Korean boy band is world-famous with 'Dynamite'? | BTS ; EXO ; Big Bang ; Stray Kids
+mc Welke zangeres heet eigenlijk Stefani Germanotta? // Which singer's real name is Stefani Germanotta? | Lady Gaga ; Katy Perry ; Pink ; Madonna
+mc Welke zanger heet eigenlijk Marshall Mathers? // Which singer's real name is Marshall Mathers? | Eminem ; 50 Cent ; Dr. Dre ; Snoop Dogg
+mc Welke Barbadiaanse zangeres zong 'Umbrella'? // Which Barbadian singer sang 'Umbrella'? | Rihanna ; Beyoncé ; Nicki Minaj ; Alicia Keys
+mc Welke Zweedse dj maakte 'Wake Me Up' en 'Levels'? // Which Swedish DJ made 'Wake Me Up' and 'Levels'? | Avicii ; Swedish House Mafia ; Alesso ; Kygo
+mc Welke Nederlandse dj werd meermaals nummer 1 van de DJ Mag-lijst (o.a. 'Animals')? // Which Dutch DJ topped DJ Mag several times ('Animals')? | Martin Garrix ; Tiësto ; Armin van Buuren ; Hardwell
+mc Welke zangeres zong 'Flowers' (2023)? // Which singer sang 'Flowers' (2023)? | Miley Cyrus ; Dua Lipa ; Selena Gomez ; Billie Eilish
+mc Welke zangeres zong 'Bad Guy' (2019)? // Which singer sang 'Bad Guy' (2019)? | Billie Eilish ; Olivia Rodrigo ; Lorde ; Halsey
+mc Welke Britse zangeres zong 'Levitating' en 'Houdini'? // Which British singer sang 'Levitating' and 'Houdini'? | Dua Lipa ; Rita Ora ; Jessie J ; Ellie Goulding
+mc Welke rapper zong 'Lose Yourself' uit de film 8 Mile? // Which rapper sang 'Lose Yourself' from 8 Mile? | Eminem ; Jay-Z ; Kanye West ; Kendrick Lamar
+mc Welk lied van Mariah Carey komt elk jaar terug in de hitlijsten rond Kerstmis? // Which Mariah Carey song returns to the charts every Christmas? | All I Want for Christmas Is You ; Last Christmas ; Jingle Bell Rock ; Santa Tell Me
+mc Wie zong oorspronkelijk 'Last Christmas'? // Who originally sang 'Last Christmas'? | Wham! ; George Michael solo ; Mariah Carey ; Band Aid
+mc Welk lied speelt traditioneel om middernacht op oudejaarsavond in Engelstalige landen? // Which song is traditionally sung at midnight on New Year's Eve in English-speaking countries? | Auld Lang Syne ; Happy New Year (ABBA) ; Jingle Bells ; We Are the Champions
+mc Welke groep zong 'Happy New Year' (1980)? // Which group sang 'Happy New Year' (1980)? | ABBA ; Boney M. ; The Beatles ; Bee Gees
+tf Taylor Swift heeft ooit country gezongen. // Taylor Swift once sang country music. | W
+gs Hoeveel miljard keer is 'Despacito' ongeveer bekeken op YouTube? // About how many billion YouTube views does 'Despacito' have? | 8 | miljard//billion
+wb Ik ben een zanger // I am a singer ;; Ik heet 'The King of Rock and Roll' // I am 'The King of Rock and Roll' ;; Ik woonde in Graceland // I lived in Graceland | Elvis Presley ; Chuck Berry ; Johnny Cash ; Jerry Lee Lewis
+rb ☔🎤 | Umbrella (Rihanna) ; Purple Rain ; Singing in the Rain ; Raindrops
+rb 💃🔥 | Hips Don't Lie ; Dancing Queen ; Firework ; Girl on Fire
+@cat films
+@choice series
+mc In welke serie speelt een middelbare scholiere met de achternaam Addams? // In which series does a teenage girl surnamed Addams star? | Wednesday ; Sabrina ; Riverdale ; Stranger Things
+mc In welke Britse serie leidt Thomas Shelby een bende in Birmingham? // In which British series does Thomas Shelby lead a gang in Birmingham? | Peaky Blinders ; The Crown ; Downton Abbey ; Line of Duty
+mc Welke serie volgt het leven van koningin Elizabeth II? // Which series follows Queen Elizabeth II's life? | The Crown ; Victoria ; Downton Abbey ; Bridgerton
+mc In welke serie staat een groep nerds als Sheldon en Leonard centraal? // Which series centres on nerds like Sheldon and Leonard? | The Big Bang Theory ; Silicon Valley ; Friends ; The IT Crowd
+mc In welke serie zoekt Ted Mosby naar de moeder van zijn kinderen? // In which series does Ted Mosby look for his children's mother? | How I Met Your Mother ; Friends ; New Girl ; Scrubs
+mc In welke serie overleven mensen in een wereld vol zombies ('walkers')? // In which series do people survive a world of zombies ('walkers')? | The Walking Dead ; The Last of Us ; Z Nation ; Dead Set
+mc In welke Vlaamse politiereeks onderzoekt een commissaris met zijn kenmerkende stem misdaden in Antwerpen? // Which Flemish crime series features a famous commissioner in Antwerp? | Aspe ; Witse ; Zone Stad ; Flikken
+mc Welke Netflix-serie draait om schaakwonder Beth Harmon? // Which Netflix series is about chess prodigy Beth Harmon? | The Queen's Gambit ; The Crown ; Bridgerton ; Mindhunter
+mc Welke serie speelt zich af in de Ierse jaren '90 met tienermeisjes in Derry? // Which series follows teenage girls in 1990s Derry? | Derry Girls ; Skins ; Sex Education ; Normal People
+tf 'The Simpsons' is de langstlopende Amerikaanse sitcom. // 'The Simpsons' is the longest-running American sitcom. | W
+gs Hoeveel seizoenen telt 'Game of Thrones'? // How many seasons does 'Game of Thrones' have? | 8 | seizoenen//seasons
+@choice -
+mc Welke animatiestudio maakte 'Shrek'? // Which animation studio made 'Shrek'? | DreamWorks ; Pixar ; Disney ; Illumination
+mc Hoe heten de gele kleine wezentjes uit 'Despicable Me'? // What are the little yellow creatures from 'Despicable Me' called? | Minions ; Smurfen//Smurfs ; Trolls ; Gremlins
+mc Welke Belgische striptekenaar bedacht De Smurfen? // Which Belgian cartoonist created the Smurfs? | Peyo ; Hergé ; Willy Vandersteen ; Morris
+mc Welke Belgische tekenaar bedacht Kuifje? // Which Belgian artist created Tintin? | Hergé ; Peyo ; Morris ; Franquin
+mc Hoe heet de hond van Kuifje? // What is Tintin's dog called? | Bobbie//Snowy ; Idefix//Dogmatix ; Rataplan ; Pluto
+mc Welke Belgische stripheld schiet sneller dan zijn schaduw? // Which Belgian comic hero shoots faster than his shadow? | Lucky Luke ; Kuifje//Tintin ; Robbedoes//Spirou ; Guust//Gaston
+mc Welke Vlaamse stripreeks volgt Suske, Wiske, Lambik en Jerom? // Which Flemish comic follows Suske, Wiske, Lambik and Jerom? | Suske en Wiske ; Nero ; Jommeke ; De Kiekeboes
+mc Hoe heet de papegaai van Jommeke? // What is Jommeke's parrot called? | Flip ; Pierke ; Kroepie ; Odilon
+mc Welke Spielberg-film (2011) was gebaseerd op een Belgische strip? // Which Spielberg film (2011) was based on a Belgian comic? | The Adventures of Tintin ; The Smurfs ; Lucky Luke ; Asterix
+tf Kapitein Haddock vloekt graag met 'Miljaar duizend bommen en granaten'. // Captain Haddock likes to swear 'Billions of blistering barnacles'. | W
+gs In welk jaar verscheen het eerste Suske en Wiske-verhaal? // In which year did the first Suske en Wiske story appear? | 1945 | jaar//year
+wb Ik ben een stripfiguur // I am a comic character ;; Ik ben een blauw wezentje // I am a little blue creature ;; Ik woon in een paddenstoel // I live in a mushroom | Smurf ; Minion ; Kabouter Plop ; Stitch
+wb Ik ben een stripfiguur // I am a comic character ;; Ik ben een reporter met een kuif // I am a reporter with a quiff ;; Mijn hond heet Bobbie // My dog is called Snowy | Kuifje//Tintin ; Robbedoes//Spirou ; Suske ; Jommeke
+@cat sport
+@choice -
+mc In welke sport gooi je pijltjes naar een bord? // In which sport do you throw arrows at a board? | Darts ; Boogschieten//Archery ; Curling ; Petanque
+mc Wat is de hoogste score met drie pijlen in darts? // What is the highest score with three darts? | 180 ; 150 ; 200 ; 171
+mc Welke Belgische darter heeft de bijnaam 'The DreamMaker'? // Which Belgian darter is nicknamed 'The DreamMaker'? | Dimitri Van den Bergh ; Kim Huybrechts ; Mike De Decker ; Dirk van Duijvenbode
+mc Bij welke sport combineer je langlaufen met schieten? // Which sport combines cross-country skiing and shooting? | Biatlon//Biathlon ; Triatlon//Triathlon ; Moderne vijfkamp//Modern pentathlon ; Skeleton
+mc Uit welke drie onderdelen bestaat een triatlon? // Which three disciplines make up a triathlon? | Zwemmen, fietsen, lopen//Swim, bike, run ; Lopen, springen, werpen//Run, jump, throw ; Roeien, fietsen, lopen//Row, bike, run ; Zwemmen, roeien, lopen//Swim, row, run
+mc Hoe heet de beroemde lange triatlon op Hawaï? // What is the famous long triathlon in Hawaii called? | Ironman ; Iron Lady ; Big Kahuna ; Aloha Tri
+mc Hoe lang is een marathon? // How long is a marathon? | 42,195 km//42.195 km ; 40 km ; 50 km ; 21,1 km//21.1 km
+mc In welke sport kan je een 'hole-in-one' slaan? // In which sport can you hit a 'hole-in-one'? | Golf ; Tennis ; Cricket ; Polo
+mc In welke sport bestaat een 'touchdown'? // In which sport is there a 'touchdown'? | American football ; Basketbal//Basketball ; Honkbal//Baseball ; IJshockey//Ice hockey
+mc Hoe heet de finale van het American football-kampioenschap? // What is the American football championship final called? | Super Bowl ; World Series ; Stanley Cup ; NBA Finals
+mc Welke sport wordt gespeeld met een 'puck'? // Which sport is played with a 'puck'? | IJshockey//Ice hockey ; Hockey op gras//Field hockey ; Lacrosse ; Polo
+mc Hoeveel punten scoor je maximaal in één spel bowling (perfect game)? // What is the maximum score in one game of bowling? | 300 ; 200 ; 250 ; 500
+mc Welke sport speel je op een tafel met een net en kleine witte balletjes? // Which sport is played on a table with a net and small white balls? | Tafeltennis//Table tennis ; Badminton ; Squash ; Biljart//Billiards
+mc Waarmee sla je bij badminton? // What do you hit in badminton? | Een shuttle//A shuttlecock ; Een tennisbal//A tennis ball ; Een puck//A puck ; Een pingpongbal//A ping-pong ball
+mc Welke vechtsport komt uit Japan en betekent 'zachte weg'? // Which martial art from Japan means 'gentle way'? | Judo ; Karate ; Aikido ; Kendo
+mc Welke kleur band draagt een beginnende judoka? // What colour belt does a beginner judoka wear? | Wit//White ; Geel//Yellow ; Zwart//Black ; Groen//Green
+mc In welke sport staat de Belg Thomas Pieters bekend? // In which sport is Belgian Thomas Pieters known? | Golf ; Tennis ; Wielrennen//Cycling ; Zwemmen//Swimming
+mc In welke sport werd de Belg Philippe Gilbert wereldkampioen? // In which sport did Belgian Philippe Gilbert become world champion? | Wielrennen//Cycling ; Atletiek//Athletics ; Judo ; Tennis
+mc Welke Belgische broers zijn bekende 400 meter-lopers? // Which Belgian brothers are well-known 400 m runners? | Kevin, Jonathan en Dylan Borlée//Kevin, Jonathan and Dylan Borlée ; De broers Van Avermaet//The Van Avermaet brothers ; De broers Hazard//The Hazard brothers ; De broers Lukaku//The Lukaku brothers
+tf Curling wordt soms 'schaken op ijs' genoemd. // Curling is sometimes called 'chess on ice'. | W
+gs Hoeveel holes heeft een standaard golfbaan? // How many holes does a standard golf course have? | 18 | holes
+gs Hoe zwaar is een standaard herenkogel bij kogelstoten (kg)? // How heavy is a men's shot put (kg)? | 7.26 | kg
+@choice formule1
+mc Welke Braziliaanse F1-legende kwam in 1994 om het leven in Imola? // Which Brazilian F1 legend died at Imola in 1994? | Ayrton Senna ; Nelson Piquet ; Emerson Fittipaldi ; Rubens Barrichello
+mc Welke Belgische F1-coureur won acht Grote Prijzen in de jaren '70-'80 en zes keer Le Mans? // Which Belgian F1 driver won eight GPs and Le Mans six times? | Jacky Ickx ; Thierry Boutsen ; Stoffel Vandoorne ; Olivier Gendebien
+mc In welk land wordt de 24 uur van Le Mans gereden? // In which country is the 24 Hours of Le Mans held? | Frankrijk//France ; België//Belgium ; Duitsland//Germany ; Italië//Italy
+mc Welke 24-urenrace wordt in België gereden? // Which 24-hour race is held in Belgium? | 24 uur van Spa//24 Hours of Spa ; 24 uur van Le Mans//24 Hours of Le Mans ; 24 uur van Zolder//24 Hours of Zolder ; 24 uur van Daytona//24 Hours of Daytona
+mc Wat betekent de gele vlag? // What does the yellow flag mean? | Gevaar, niet inhalen//Danger, no overtaking ; Laatste ronde//Last lap ; Pitstop verplicht//Pit stop required ; Start//Start
+mc Wat betekent 'pole position'? // What does 'pole position' mean? | Eerste startplaats//First starting place ; Snelste pitstop//Fastest pit stop ; Laatste plaats//Last place ; Snelste ronde//Fastest lap
+mc Welk F1-team komt uit Oostenrijk en is van een energiedrankmerk? // Which F1 team is owned by an energy drink brand? | Red Bull Racing ; Ferrari ; McLaren ; Alpine
+mc Welke kleur heeft de auto van McLaren traditioneel (recent)? // What colour is the McLaren car traditionally (recently)? | Oranje (papaja)//Orange (papaya) ; Rood//Red ; Groen//Green ; Zilver//Silver
+mc Welk team wordt de 'Silver Arrows' genoemd? // Which team is called the 'Silver Arrows'? | Mercedes ; McLaren ; Williams ; Aston Martin
+tf Max Verstappen werd vier keer op rij wereldkampioen (2021-2024). // Max Verstappen became world champion four times in a row (2021-2024). | W
+gs Hoeveel Grand Prix-overwinningen haalde Lewis Hamilton ongeveer (record, tot 2025)? // About how many GP wins does Lewis Hamilton have (record, to 2025)? | 105 | overwinningen//wins
+@cat eten
+@choice cocktails
+mc Wat betekent 'on the rocks'? // What does 'on the rocks' mean? | Met ijsblokjes//With ice cubes ; Zonder ijs//Without ice ; Met zout//With salt ; Gemixt//Mixed
+mc Welke sterke drank wordt gemaakt van agave? // Which spirit is made from agave? | Tequila ; Rum ; Gin ; Wodka//Vodka
+mc Welke sterke drank wordt gemaakt van suikerriet of melasse? // Which spirit is made from sugar cane or molasses? | Rum ; Whisky ; Gin ; Tequila
+mc Welke drank krijgt zijn smaak vooral van jeneverbessen? // Which spirit gets its flavour mainly from juniper? | Gin ; Wodka//Vodka ; Rum ; Brandy
+mc Welke cocktail is prosecco met perziksap? // Which cocktail is prosecco with peach purée? | Bellini ; Mimosa ; Kir Royal ; Spritz
+mc Welke cocktail is champagne met sinaasappelsap? // Which cocktail is champagne with orange juice? | Mimosa ; Bellini ; Screwdriver ; Tequila Sunrise
+mc Welke cocktail is rum met cola en limoen? // Which cocktail is rum with cola and lime? | Cuba Libre ; Dark 'n' Stormy ; Mai Tai ; Daiquiri
+mc Welke cocktail heeft een kleurverloop van rood naar oranje door grenadine? // Which cocktail has a red-to-orange gradient from grenadine? | Tequila Sunrise ; Cosmopolitan ; Aperol Spritz ; Blue Lagoon
+mc Welke blauwe likeur gebruikt men voor blauwe cocktails? // Which blue liqueur is used for blue cocktails? | Blue Curaçao ; Midori ; Baileys ; Kahlúa
+mc Welke cocktail is gin met tonic? // Which cocktail is gin and tonic? | Gin-tonic//Gin and tonic ; Tom Collins ; Gimlet ; Martini
+mc Wat is 'jenever'? // What is 'jenever'? | Graanjenever, voorloper van gin//Grain spirit, forerunner of gin ; Bier//Beer ; Wijn//Wine ; Likeur van fruit//Fruit liqueur
+mc In welke Belgische stad is er elk jaar een jeneverfeest en een jenevermuseum? // Which Belgian city has a jenever museum and festival? | Hasselt ; Brugge//Bruges ; Leuven ; Mechelen
+tf Champagne mag enkel zo heten als hij uit de Champagnestreek komt. // Champagne may only be called so if it comes from the Champagne region. | W
+gs Hoeveel procent alcohol heeft een standaard pils ongeveer? // About what percentage of alcohol does a standard pils have? | 5 | %
+gs Hoeveel Belgische trappistenbieren zijn er erkend (2025, ongeveer)? // About how many recognised Belgian Trappist beers are there (2025)? | 5 | brouwerijen//breweries
+@cat dieren
+@choice -
+wb Ik ben een dier // I am an animal ;; Ik slaap tot 20 uur per dag // I sleep up to 20 hours a day ;; Ik eet eucalyptus // I eat eucalyptus | Koala ; Luiaard//Sloth ; Panda ; Wombat
+wb Ik ben een dier // I am an animal ;; Ik heb een buidel // I have a pouch ;; Mijn poep is kubusvormig // My poop is cube-shaped | Wombat ; Kangoeroe//Kangaroo ; Koala ; Opossum
+wb Ik ben een dier // I am an animal ;; Ik eet bijna alleen bamboe // I eat almost only bamboo ;; Ik ben zwart-wit // I am black and white | Reuzenpanda//Giant panda ; Zebra ; Das//Badger ; Orka//Orca
+wb Ik ben een dier // I am an animal ;; Ik verander van kleur // I change colour ;; Mijn ogen bewegen los van elkaar // My eyes move independently | Kameleon//Chameleon ; Gekko//Gecko ; Inktvis//Squid ; Leguaan//Iguana
+wb Ik ben een dier // I am an animal ;; Ik ben het nationale dier van Schotland // I am Scotland's national animal ;; Ik besta niet echt // I don't really exist | Eenhoorn//Unicorn ; Draak//Dragon ; Griffioen//Griffin ; Feniks//Phoenix
+wb Ik ben een dier // I am an animal ;; Ik leef in het noordpoolgebied // I live in the Arctic ;; Mijn huid is zwart onder mijn witte vacht // My skin is black under my white fur | IJsbeer//Polar bear ; Poolvos//Arctic fox ; Sneeuwuil//Snowy owl ; Walrus
+wb Ik ben een dier // I am an animal ;; Ik ben een zoogdier dat echt kan vliegen // I am a mammal that can truly fly ;; Ik hang ondersteboven te slapen // I sleep hanging upside down | Vleermuis//Bat ; Vliegende eekhoorn//Flying squirrel ; Uil//Owl ; Kolibrie//Hummingbird
+gs Hoeveel poten heeft een kreeft (incl. scharen)? // How many legs does a lobster have (incl. claws)? | 10 | poten//legs
+gs Hoe zwaar is een volwassen blauwe vinvis ongeveer (ton)? // About how heavy is an adult blue whale (tonnes)? | 150 | ton//tonnes
+gs Hoeveel km/u kan een struisvogel lopen? // How fast can an ostrich run (km/h)? | 70 | km/u//km/h
+@cat geschiedenis
+@choice -
+gs In welk jaar werd Nelson Mandela vrijgelaten? // In which year was Nelson Mandela released? | 1990 | jaar//year
+gs In welk jaar vonden de aanslagen van 11 september plaats? // In which year did the 9/11 attacks happen? | 2001 | jaar//year
+gs In welk jaar werd België lid van de NAVO (stichtend lid)? // In which year did Belgium become a founding NATO member? | 1949 | jaar//year
+gs In welk jaar werd het Verdrag van Rome getekend (EEG)? // In which year was the Treaty of Rome signed (EEC)? | 1957 | jaar//year
+gs In welk jaar werd de Brexit officieel (VK verliet de EU)? // In which year did the UK officially leave the EU? | 2020 | jaar//year
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Egyptische koningin // I was an Egyptian queen ;; Ik had een relatie met Caesar en Marcus Antonius // I had relationships with Caesar and Mark Antony | Cleopatra ; Nefertiti ; Hatsjepsoet//Hatshepsut ; Nefertari
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Zuid-Afrikaanse president // I was a South African president ;; Ik zat 27 jaar in de gevangenis // I spent 27 years in prison | Nelson Mandela ; Desmond Tutu ; F.W. de Klerk ; Jacob Zuma
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Amerikaanse president // I was an American president ;; Ik schafte de slavernij af en werd vermoord // I abolished slavery and was assassinated | Abraham Lincoln ; George Washington ; John F. Kennedy ; Thomas Jefferson

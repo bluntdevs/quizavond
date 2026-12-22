@@ -1,0 +1,227 @@
+# Batch 4b: muziek, films, sport, eten, dieren, geschiedenis (specifieker)
+@cat muziek
+@choice belgisch
+mc Welke Antwerpse rockband bracht 'Suds & Soda' uit? // Which Antwerp rock band released 'Suds & Soda'? | dEUS ; Triggerfinger ; Balthazar ; Absynthe Minded
+mc Welke Belgische band coverde 'I Follow Rivers' in een bekende versie? // Which Belgian band made a famous cover of 'I Follow Rivers'? | Triggerfinger ; Hooverphonic ; Goose ; Oscar and the Wolf
+mc Welke Belgische band vertegenwoordigde België op het Songfestival 2020/2021 met zangeres Geike? // Which Belgian band represented Belgium at Eurovision 2021 with singer Geike? | Hooverphonic ; K3 ; Clouseau ; Daan
+mc Wie is de zanger van de Belgische band Oscar and the Wolf? // Who is the singer of Belgian band Oscar and the Wolf? | Max Colombie ; Tom Barman ; Stef Kamil Carlens ; Bent Van Looy
+mc Welke Belgische meidengroep zong 'Alle kleuren'? // Which Belgian girl group sang 'Alle kleuren'? | K3 ; Spice Girls ; Samson & Gert ; X-Session
+mc Welke Vlaamse zanger heet 'de Keizer van het Vlaamse lied'? // Which Flemish singer is called 'the Emperor of Flemish song'? | Will Tura ; Johan Verminnen ; Bart Kaëll ; Jan Smit
+mc Welke Belgische zanger scoorde in de jaren '60 internationaal met 'Tombe la neige'? // Which Belgian singer scored internationally in the 1960s with 'Tombe la neige'? | Salvatore Adamo ; Jacques Brel ; Plastic Bertrand ; Arno
+mc Welke Belg zong de punkhit 'Ça plane pour moi' (1977)? // Which Belgian sang the punk hit 'Ça plane pour moi' (1977)? | Plastic Bertrand ; Arno ; Adamo ; Lio
+mc Welke Belgische groep scoorde in 1989 met de dance-klassieker 'Pump Up the Jam'? // Which Belgian group scored in 1989 with 'Pump Up the Jam'? | Technotronic ; 2 Unlimited ; Milk Inc. ; Lasgo
+mc Welke Belgische eurodancegroep zong 'Walk on Water' en 'In My Eyes'? // Which Belgian eurodance group sang 'Walk on Water' and 'In My Eyes'? | Milk Inc. ; Lasgo ; 2 Fabiola ; Kate Ryan
+mc Welke Belgische zangeres zong 'Désenchantée' in een dance-versie (2002)? // Which Belgian singer covered 'Désenchantée' in a dance version (2002)? | Kate Ryan ; Lasgo ; Natalia ; Axelle Red
+mc Welke Belgische zangeres won Idool 2003? // Which Belgian singer won Idool 2003? | Natalia ; Kate Ryan ; Axelle Red ; Belle Pérez
+mc Wie won voor België het Songfestival, en in welk jaar? // Who won Eurovision for Belgium, and when? | Sandra Kim, 1986 ; Lara Fabian, 1988 ; Justine Arts, 1998 ; Loïc Nottet, 2015
+mc Met welk lied won Sandra Kim het Songfestival? // With which song did Sandra Kim win Eurovision? | J'aime la vie ; Rhythm Inside ; Tous les deux ; Euro-Vision
+mc Welke Belgische zanger eindigde in 2015 vierde op het Songfestival met 'Rhythm Inside'? // Which Belgian singer finished fourth at Eurovision 2015 with 'Rhythm Inside'? | Loïc Nottet ; Stromae ; Blanche ; Tom Dice
+tf Toots Thielemans was een Belgische mondharmonicaspeler van wereldformaat. // Toots Thielemans was a world-class Belgian harmonica player. | W
+tf Jacques Brel werd geboren in Parijs. // Jacques Brel was born in Paris. | N
+wb Ik ben een muzikant // I am a musician ;; Ik was Brusselaar en speelde mondharmonica // I was from Brussels and played harmonica ;; Ik floot en speelde jazz met de groten // I whistled and played jazz with the greats | Toots Thielemans ; Django Reinhardt ; Adolphe Sax ; Arno
+@choice instrumenten
+mc Hoeveel snaren heeft een basgitaar meestal? // How many strings does a bass guitar usually have? | 4 ; 6 ; 5 ; 3
+mc Hoeveel toetsen heeft een standaard piano? // How many keys does a standard piano have? | 88 ; 76 ; 64 ; 100
+mc Welk instrument heeft een 'strijkstok' nodig? // Which instrument needs a bow? | Viool//Violin ; Harp ; Gitaar//Guitar ; Hobo//Oboe
+mc Welk is het grootste strijkinstrument in een orkest? // What is the largest string instrument in an orchestra? | Contrabas//Double bass ; Cello ; Altviool//Viola ; Harp
+mc Tot welke familie behoort de saxofoon, ondanks dat hij van metaal is? // To which family does the saxophone belong, though it's metal? | Houtblazers//Woodwinds ; Koperblazers//Brass ; Slagwerk//Percussion ; Snaren//Strings
+mc Welk instrument heeft een lange schuif die je in en uit beweegt? // Which instrument has a long slide moved in and out? | Trombone//Trombone ; Trompet//Trumpet ; Tuba ; Hoorn//Horn
+mc Welk instrument komt uit Schotland en heeft een zak? // Which instrument from Scotland has a bag? | Doedelzak//Bagpipes ; Accordeon//Accordion ; Harmonica ; Fluit//Flute
+mc Welk Hawaïaans instrument lijkt op een kleine gitaar met 4 snaren? // Which Hawaiian instrument looks like a small 4-string guitar? | Ukelele//Ukulele ; Banjo ; Mandoline//Mandolin ; Sitar
+mc Welk Caribisch instrument wordt van oude olievaten gemaakt? // Which Caribbean instrument is made from old oil drums? | Steeldrum//Steelpan ; Bongo ; Marimba ; Cajón
+mc Wat is een 'cajón'? // What is a 'cajón'? | Een kist-trommel om op te zitten//A box drum you sit on ; Een fluit//A flute ; Een gitaar//A guitar ; Een harp//A harp
+mc Welk instrument speelt een dirigent? // Which instrument does a conductor play? | Geen (hij leidt met een stokje)//None (leads with a baton) ; Piano ; Viool//Violin ; Pauken//Timpani
+tf Een piano is technisch gezien ook een slaginstrument. // Technically, a piano is also a percussion instrument. | W
+gs Hoeveel snaren heeft een concertharp ongeveer? // About how many strings does a concert harp have? | 47 | snaren//strings
+@choice jaren80
+mc Welke danspas maakte Michael Jackson beroemd? // Which dance move did Michael Jackson make famous? | Moonwalk ; Robot ; Floss ; Twist
+mc Welke Britse band zong 'Don't You Want Me' (1981)? // Which British band sang 'Don't You Want Me' (1981)? | The Human League ; Duran Duran ; Depeche Mode ; Pet Shop Boys
+mc Wie zong 'Girls Just Want to Have Fun'? // Who sang 'Girls Just Want to Have Fun'? | Cyndi Lauper ; Madonna ; Bananarama ; Tina Turner
+mc Welke Zweedse band zong 'The Final Countdown'? // Which Swedish band sang 'The Final Countdown'? | Europe ; Roxette ; a-ha ; ABBA
+mc Wie zong 'Never Gonna Give You Up' (1987)? // Who sang 'Never Gonna Give You Up' (1987)? | Rick Astley ; George Michael ; Phil Collins ; Simon Le Bon
+mc Hoe heet een grap op internet waarbij je onverwacht naar 'Never Gonna Give You Up' wordt geleid? // What is the internet prank of sending someone to 'Never Gonna Give You Up'? | Rickrolling ; Trolling ; Spamming ; Memeing
+mc Welk liefdadigheidslied werd in 1984 opgenomen door Band Aid? // Which charity song was recorded by Band Aid in 1984? | Do They Know It's Christmas? ; We Are the World ; Heal the World ; Imagine
+mc Welk Amerikaans liefdadigheidslied (1985) werd geschreven door Michael Jackson en Lionel Richie? // Which 1985 US charity song was written by Michael Jackson and Lionel Richie? | We Are the World ; Do They Know It's Christmas? ; Hands Across America ; Earth Song
+mc Welke band zong 'Sweet Child O' Mine'? // Which band sang 'Sweet Child O' Mine'? | Guns N' Roses ; Bon Jovi ; Def Leppard ; Mötley Crüe
+mc Welke muziekzender begon in 1981 met 'Video Killed the Radio Star'? // Which music channel started in 1981 with 'Video Killed the Radio Star'? | MTV ; VH1 ; TMF ; The Box
+tf Whitney Houston zong 'I Will Always Love You' oorspronkelijk niet zelf, het was een nummer van Dolly Parton. // 'I Will Always Love You' was originally a Dolly Parton song. | W
+@choice rock
+mc Welke band maakte het album 'The Dark Side of the Moon'? // Which band made 'The Dark Side of the Moon'? | Pink Floyd ; Led Zeppelin ; The Who ; Genesis
+mc Welke band zong 'Smoke on the Water'? // Which band sang 'Smoke on the Water'? | Deep Purple ; Led Zeppelin ; AC/DC ; Uriah Heep
+mc Welke band heeft een tong als logo? // Which band has a tongue as its logo? | The Rolling Stones ; Kiss ; AC/DC ; The Who
+mc Welke band draagt geschminkte gezichten en zingt 'I Was Made for Lovin' You'? // Which band wears face paint and sings 'I Was Made for Lovin' You'? | Kiss ; Alice Cooper ; Slipknot ; Twisted Sister
+mc Uit welk land komt AC/DC? // Which country is AC/DC from? | Australië//Australia ; Verenigd Koninkrijk//UK ; VS//USA ; Canada
+mc Welke gitarist speelde de Amerikaanse hymne op Woodstock 1969? // Which guitarist played the US anthem at Woodstock 1969? | Jimi Hendrix ; Eric Clapton ; Carlos Santana ; Jimmy Page
+mc Welke band zong 'Hotel California'? // Which band sang 'Hotel California'? | Eagles ; Fleetwood Mac ; The Doors ; Creedence Clearwater Revival
+mc Welke Britse band zong 'Wonderwall'? // Which British band sang 'Wonderwall'? | Oasis ; Blur ; Coldplay ; Radiohead
+mc Welke zanger heet 'The Boss'? // Which singer is called 'The Boss'? | Bruce Springsteen ; Bon Jovi ; Bob Dylan ; Tom Petty
+@choice eurovisie
+mc Welke Canadese zangeres won in 1988 het Songfestival voor Zwitserland? // Which Canadian singer won Eurovision 1988 for Switzerland? | Céline Dion ; Shania Twain ; Alanis Morissette ; Avril Lavigne
+mc Welk land won het Songfestival het vaakst (samen met Zweden)? // Which country has won Eurovision most often (along with Sweden)? | Ierland//Ireland ; Frankrijk//France ; Verenigd Koninkrijk//UK ; Nederland//Netherlands
+mc Welk land doet mee aan het Songfestival hoewel het niet in Europa ligt? // Which country takes part in Eurovision though not in Europe? | Australië//Australia ; Canada ; Japan ; Brazilië//Brazil
+mc Welke Nederlander won het Songfestival in 2019 met 'Arcade'? // Which Dutchman won Eurovision 2019 with 'Arcade'? | Duncan Laurence ; Douwe Bob ; Jeangu Macrooy ; Joost Klein
+mc Welke Finse hardrockband in monsterpakken won in 2006? // Which Finnish hard rock band in monster costumes won in 2006? | Lordi ; Nightwish ; HIM ; Children of Bodom
+mc Welke Italiaanse band won in 2021 met 'Zitti e buoni'? // Which Italian band won in 2021 with 'Zitti e buoni'? | Måneskin ; Il Volo ; Negramaro ; Pinguini Tattici Nucleari
+mc Wat zeggen presentatoren bij de punten voor 'twaalf punten' in het Frans? // How do presenters say 'twelve points' in French? | Douze points ; Dix points ; Douze pointes ; Treize points
+mc Welke 'Big Five'-landen mogen altijd direct naar de finale? Welk land hoort er NIET bij? // Which of these is NOT one of the 'Big Five' auto-qualifiers? | België//Belgium ; Duitsland//Germany ; Spanje//Spain ; Italië//Italy
+tf Het Songfestival bestaat sinds 1956. // Eurovision has existed since 1956. | W
+@cat films
+@choice jamesbond
+mc Welke acteur speelde James Bond in de meeste officiële films (7)? // Which actor played James Bond in the most official films (7)? | Roger Moore ; Sean Connery ; Daniel Craig ; Pierce Brosnan
+mc Hoe heet de baas van James Bond? // What is the name of James Bond's boss? | M ; Q ; Z ; X
+mc Hoe heet de uitvinder van Bonds gadgets? // What is Bond's gadget inventor called? | Q ; M ; Moneypenny ; Felix
+mc Welke acteur speelde Bond van 2006 tot 2021? // Which actor played Bond from 2006 to 2021? | Daniel Craig ; Pierce Brosnan ; Henry Cavill ; Idris Elba
+mc Welke Bond-film heeft een titelsong van Adele (2012)? // Which Bond film has a theme song by Adele (2012)? | Skyfall ; Spectre ; Casino Royale ; No Time to Die
+mc Wie zong de titelsong van 'No Time to Die'? // Who sang the theme song of 'No Time to Die'? | Billie Eilish ; Adele ; Sam Smith ; Lady Gaga
+tf In 'No Time to Die' sterft James Bond. // James Bond dies in 'No Time to Die'. | W
+@choice starwars
+mc Welke kleine groene Jedi-meester praat met omgekeerde zinnen? // Which small green Jedi master talks with inverted sentences? | Yoda ; Grogu ; Mace Windu ; Qui-Gon Jinn
+mc Hoe heet de baby-figuur uit 'The Mandalorian'? // What is the baby character in 'The Mandalorian' called? | Grogu ; Yoda Jr. ; Babu Frik ; Porg
+mc Welke twee droids zijn het bekendste duo? // Which two droids are the best-known duo? | R2-D2 en C-3PO//R2-D2 and C-3PO ; BB-8 en K-2SO//BB-8 and K-2SO ; IG-88 en R5-D4//IG-88 and R5-D4 ; L3-37 en BD-1//L3-37 and BD-1
+mc Welk wapen gebruiken Jedi's? // Which weapon do Jedi use? | Lichtzwaard//Lightsaber ; Blaster ; Bowcaster ; Phaser
+mc Hoe heet het reusachtige ruimtestation dat planeten vernietigt? // What is the giant planet-destroying space station called? | Death Star ; Starkiller ; Executor ; Ghost
+mc Wie regisseerde de eerste Star Wars-film (1977)? // Who directed the first Star Wars film (1977)? | George Lucas ; Steven Spielberg ; J.J. Abrams ; Ridley Scott
+mc Wat zegt men in Star Wars als afscheid? // What do people say in Star Wars as a farewell? | May the Force be with you ; Live long and prosper ; To infinity and beyond ; I'll be back
+tf 4 mei wordt door fans Star Wars Day genoemd. // Fans call 4 May Star Wars Day. | W
+@choice -
+mc Welke film won in 1998 elf Oscars en gaat over een zinkend schip? // Which film won 11 Oscars in 1998 and is about a sinking ship? | Titanic ; Poseidon ; Pearl Harbor ; Waterworld
+mc Wie speelde Jack in 'Titanic'? // Who played Jack in 'Titanic'? | Leonardo DiCaprio ; Brad Pitt ; Matt Damon ; Johnny Depp
+mc Welke film draait om een haai bij het strandstadje Amity? // Which film is about a shark near the beach town of Amity? | Jaws ; The Meg ; Deep Blue Sea ; Open Water
+mc In welke film reist Marty McFly terug in de tijd met een DeLorean? // In which film does Marty McFly travel back in time in a DeLorean? | Back to the Future ; Bill & Ted ; Looper ; Hot Tub Time Machine
+mc In welke film zegt E.T. 'phone home'? // In which film does a character say 'phone home'? | E.T. the Extra-Terrestrial ; Close Encounters ; Alien ; Super 8
+mc Welke film gaat over een pretpark met gekloonde dinosaurussen? // Which film is about a theme park with cloned dinosaurs? | Jurassic Park ; King Kong ; Godzilla ; The Land Before Time
+mc Wie regisseerde 'Jaws', 'E.T.' en 'Jurassic Park'? // Who directed 'Jaws', 'E.T.' and 'Jurassic Park'? | Steven Spielberg ; George Lucas ; James Cameron ; Ridley Scott
+mc In welke film kiest Neo tussen een rode en een blauwe pil? // In which film does Neo choose between a red and blue pill? | The Matrix ; Inception ; Tron ; Blade Runner
+mc In welke film zegt de hoofdpersoon 'Life is like a box of chocolates'? // In which film does the hero say 'Life is like a box of chocolates'? | Forrest Gump ; Big ; Rain Man ; Cast Away
+mc Welke film van 2023 ging over de 'vader van de atoombom'? // Which 2023 film was about the 'father of the atomic bomb'? | Oppenheimer ; Barbie ; Dunkirk ; Tenet
+mc Welke Belgische film van Lukas Dhont werd genomineerd voor een Oscar (2023)? // Which Belgian film by Lukas Dhont was Oscar-nominated (2023)? | Close ; Girl ; Rundskop ; Belgica
+mc Welke Belgische acteur speelde in 'Rundskop' en later in Hollywood? // Which Belgian actor starred in 'Rundskop' and later in Hollywood? | Matthias Schoenaerts ; Jean-Claude Van Damme ; Kevin Janssens ; Koen De Bouw
+mc Welke Belgische actiester heet 'The Muscles from Brussels'? // Which Belgian action star is called 'The Muscles from Brussels'? | Jean-Claude Van Damme ; Matthias Schoenaerts ; Jean Dujardin ; Benoît Poelvoorde
+tf 'Rundskop' werd genomineerd voor een Oscar. // 'Rundskop' (Bullhead) was nominated for an Oscar. | W
+@cat sport
+@choice voetbal
+mc Welke plaats behaalden de Rode Duivels op het WK 2018? // What place did the Red Devils achieve at the 2018 World Cup? | 3e//3rd ; 2e//2nd ; 4e//4th ; Kwartfinale//Quarter-final
+mc Welke Belgische club heeft de meeste landstitels? // Which Belgian club has the most league titles? | RSC Anderlecht ; Club Brugge ; Standard Luik//Standard Liège ; KRC Genk
+mc Hoe heet het stadion van Club Brugge? // What is Club Brugge's stadium called? | Jan Breydelstadion ; Constant Vanden Stock ; Sclessin ; Bosuil
+mc Welke club speelt in het Lotto Park (Constant Vanden Stock)? // Which club plays at Lotto Park (Constant Vanden Stock)? | RSC Anderlecht ; Union Sint-Gillis//Union SG ; Club Brugge ; KAA Gent
+mc Welke Brusselse club werd in 2025 landskampioen na 90 jaar wachten? // Which Brussels club became champions in 2025 after 90 years? | Union Sint-Gillis//Union Saint-Gilloise ; RWDM ; Anderlecht ; Daring
+mc Welke Belgische doelman won de Gouden Handschoen op het WK 2018? // Which Belgian goalkeeper won the Golden Glove at the 2018 World Cup? | Thibaut Courtois ; Simon Mignolet ; Koen Casteels ; Jean-Marie Pfaff
+mc Welke legendarische Belgische doelman speelde bij Bayern München in de jaren '80? // Which legendary Belgian goalkeeper played for Bayern Munich in the 1980s? | Jean-Marie Pfaff ; Michel Preud'homme ; Thibaut Courtois ; Filip De Wilde
+mc Welke Belgische middenvelder speelde jarenlang voor Manchester City? // Which Belgian midfielder played for years at Manchester City? | Kevin De Bruyne ; Eden Hazard ; Axel Witsel ; Youri Tielemans
+mc Bij welke club speelde Eden Hazard voor hij naar Real Madrid ging? // Which club did Eden Hazard play for before Real Madrid? | Chelsea ; Lille ; Arsenal ; PSG
+mc Wat is het 'Bosman-arrest' (1995), genoemd naar een Belgische speler? // What is the 'Bosman ruling' (1995), named after a Belgian player? | Vrije transfers bij einde contract in de EU//Free transfers at contract end in the EU ; Verbod op hands//Handball ban ; Videoscheidsrechter//VAR ; Gele kaarten//Yellow cards
+mc Hoeveel minuten duurt een gewone voetbalwedstrijd (zonder verlenging)? // How long is a regular football match (no extra time)? | 90 ; 80 ; 100 ; 60
+mc Welk land won het eerste WK voetbal in 1930? // Which country won the first World Cup in 1930? | Uruguay ; Brazilië//Brazil ; Argentinië//Argentina ; Italië//Italy
+tf België was in 2015 en 2018 nummer één op de FIFA-wereldranglijst. // Belgium was number one in the FIFA rankings around 2015-2018. | W
+gs Hoeveel goals scoorde Romelu Lukaku ongeveer voor de Rode Duivels (record, 2025)? // About how many goals has Romelu Lukaku scored for Belgium (record, 2025)? | 89 | goals
+@choice tennis
+mc Welke Belgische tennisster won vier keer Roland Garros? // Which Belgian tennis player won Roland Garros four times? | Justine Henin ; Kim Clijsters ; Elise Mertens ; Yanina Wickmayer
+mc Welke speler won het vaakst Roland Garros (14 keer)? // Which player won Roland Garros most often (14 times)? | Rafael Nadal ; Roger Federer ; Novak Djokovic ; Björn Borg
+mc Wat betekent 'love' in de tennisscore? // What does 'love' mean in tennis scoring? | Nul//Zero ; Gelijk//Deuce ; Voordeel//Advantage ; Game
+mc Wat is de score na 15? // What is the score after 15? | 30 ; 20 ; 25 ; 45
+mc Welke kleur kleding is verplicht op Wimbledon? // What colour clothing is required at Wimbledon? | Wit//White ; Groen//Green ; Zwart//Black ; Vrij//Free choice
+mc Welk fruit eet men traditioneel op Wimbledon? // Which fruit is traditionally eaten at Wimbledon? | Aardbeien met room//Strawberries and cream ; Bananen//Bananas ; Appels//Apples ; Kersen//Cherries
+mc Welke vier toernooien vormen de Grand Slam? Welke hoort er NIET bij? // Which is NOT one of the four Grand Slam tournaments? | Miami Open ; Australian Open ; Roland Garros ; US Open
+tf Novak Djokovic won meer Grand Slams dan Roger Federer. // Novak Djokovic has won more Grand Slams than Roger Federer. | W
+@choice olympisch
+mc In welke stad vonden de Olympische Zomerspelen van 1920 plaats? // In which city were the 1920 Summer Olympics held? | Antwerpen//Antwerp ; Brussel//Brussels ; Parijs//Paris ; Amsterdam
+mc Welke zwemmer won de meeste olympische medailles ooit? // Which swimmer won the most Olympic medals ever? | Michael Phelps ; Mark Spitz ; Ian Thorpe ; Caeleb Dressel
+mc Welke Jamaicaanse sprinter won drie keer op rij goud op de 100 meter? // Which Jamaican sprinter won 100 m gold three times in a row? | Usain Bolt ; Yohan Blake ; Asafa Powell ; Carl Lewis
+mc Welke Belgische atlete won olympisch goud op de zevenkamp (2016, 2020, 2024)? // Which Belgian athlete won Olympic heptathlon gold (2016, 2020, 2024)? | Nafi Thiam ; Kim Gevaert ; Tia Hellebaut ; Noor Vidts
+mc Welke Belgische hockeyploeg won olympisch goud in Tokio? // Which Belgian hockey team won Olympic gold in Tokyo? | Red Lions ; Red Panthers ; Red Devils ; Red Flames
+mc Waar vinden de Olympische Zomerspelen van 2028 plaats? // Where will the 2028 Summer Olympics be held? | Los Angeles ; Brisbane ; Parijs//Paris ; Rome
+mc Wat wordt er voor elke Spelen ontstoken in Olympia, Griekenland? // What is lit in Olympia, Greece, before each Games? | De olympische vlam//The Olympic flame ; Vuurwerk//Fireworks ; Een kaars//A candle ; Een kampvuur//A campfire
+tf Tia Hellebaut won olympisch goud in het hoogspringen in 2008. // Tia Hellebaut won Olympic high jump gold in 2008. | W
+@cat eten
+@choice aziatisch
+mc Wat is 'pad thai'? // What is 'pad thai'? | Gewokte rijstnoedels//Stir-fried rice noodles ; Thaise soep//Thai soup ; Curry met rijst//Curry with rice ; Loempia//Spring roll
+mc Wat is 'tom yum'? // What is 'tom yum'? | Pikante, zure Thaise soep//Spicy sour Thai soup ; Rijstgerecht//Rice dish ; Dessert ; Salade//Salad
+mc Uit welk land komt 'pho', een noedelsoep met kruiden? // Which country does 'pho', a herby noodle soup, come from? | Vietnam ; Thailand ; Japan ; Korea
+mc Wat is kimchi? // What is kimchi? | Gefermenteerde, pikante kool//Fermented spicy cabbage ; Rijstwijn//Rice wine ; Zeewier//Seaweed ; Tofu
+mc Uit welk land komt 'nasi goreng'? // Which country does 'nasi goreng' come from? | Indonesië//Indonesia ; Thailand ; India ; Filipijnen//Philippines
+mc Wat is 'som tam'? // What is 'som tam'? | Pittige papajasalade//Spicy papaya salad ; Kokossoep//Coconut soup ; Gefrituurde kip//Fried chicken ; Kleefrijst//Sticky rice
+mc Wat eet men in Isaan bij bijna elke maaltijd? // What is eaten with almost every meal in Isaan? | Kleefrijst//Sticky rice ; Brood//Bread ; Noedels//Noodles ; Aardappelen//Potatoes
+mc Welke groene, pittige pasta eet je bij sushi? // Which green spicy paste do you eat with sushi? | Wasabi ; Gember//Ginger ; Miso ; Pandan
+mc Wat is 'miso'? // What is 'miso'? | Gefermenteerde sojabonenpasta//Fermented soybean paste ; Zeewier//Seaweed ; Rijstazijn//Rice vinegar ; Visbouillon//Fish stock
+mc Wat is 'dim sum'? // What is 'dim sum'? | Kleine Chinese hapjes zoals dumplings//Small Chinese bites like dumplings ; Pekingeend//Peking duck ; Rijstwijn//Rice wine ; Thee//Tea
+mc Uit welk land komt 'butter chicken'? // Which country does 'butter chicken' come from? | India ; Pakistan ; Thailand ; Bangladesh
+mc Wat is 'naan'? // What is 'naan'? | Indiaas platbrood//Indian flatbread ; Rijstgerecht//Rice dish ; Linzensoep//Lentil soup ; Yoghurtdrank//Yoghurt drink
+mc Welke Thaise curry is meestal het pikantst? // Which Thai curry is usually the spiciest? | Groene curry//Green curry ; Massaman ; Panang ; Gele curry//Yellow curry
+mc Wat is 'mango sticky rice'? // What is 'mango sticky rice'? | Thais dessert met kleefrijst en kokos//Thai dessert with sticky rice and coconut ; Indisch hoofdgerecht//Indian main ; Japanse sushi//Japanese sushi ; Chinese soep//Chinese soup
+tf Tofu wordt gemaakt van sojabonen. // Tofu is made from soybeans. | W
+@choice zoet
+mc Uit welk land komt de macaron (gekleurde meringuekoekjes)? // Which country does the coloured macaron come from? | Frankrijk//France ; Italië//Italy ; België//Belgium ; Zwitserland//Switzerland
+mc Wat is 'crème brûlée'? // What is 'crème brûlée'? | Room-dessert met gekarameliseerde suikerlaag//Custard with caramelised sugar ; Chocolademousse//Chocolate mousse ; Appeltaart//Apple pie ; Ijs//Ice cream
+mc Uit welk land komt de 'pastel de nata'? // Which country does 'pastel de nata' come from? | Portugal ; Spanje//Spain ; Brazilië//Brazil ; Italië//Italy
+mc Uit welk land komt de 'churro'? // Which country does the churro come from? | Spanje//Spain ; Mexico ; Portugal ; Argentinië//Argentina
+mc Wat zit er in een 'Sachertorte'? // What is a 'Sachertorte'? | Oostenrijkse chocoladetaart met abrikozenjam//Austrian chocolate cake with apricot jam ; Kaastaart//Cheesecake ; Appelstrudel//Apple strudel ; Kersentaart//Cherry pie
+mc Uit welk land komt baklava? // Which country does baklava come from? | Turkije (Ottomaanse keuken)//Turkey (Ottoman cuisine) ; Italië//Italy ; Frankrijk//France ; India
+mc Welke Belgische chocolatier heeft een gouden ballotin? // Which Belgian chocolatier is known for a gold box? | Godiva ; Côte d'Or ; Neuhaus ; Leonidas
+mc Welke Belgische chocolademaker heeft een olifant in zijn logo? // Which Belgian chocolate maker has an elephant logo? | Côte d'Or ; Godiva ; Galler ; Callebaut
+mc Welke Belgische chocolatier vond de praline uit (1912)? // Which Belgian chocolatier invented the praline (1912)? | Neuhaus ; Godiva ; Leonidas ; Marcolini
+mc Welk snoepje is een Gentse lekkernij in de vorm van een kegel (paars, met frambozensiroop)? // Which Ghent sweet is a purple cone with raspberry syrup? | Cuberdon (neuzeke) ; Babbelaar ; Speculoos ; Lacquemant
+mc Wat is een 'babbelaar'? // What is a 'babbelaar'? | Een boter-suikersnoepje//A butter-sugar sweet ; Een koekje//A biscuit ; Een praline ; Een drankje//A drink
+@cat dieren
+@choice safari
+mc Wat is het hoogste dier ter wereld? // What is the tallest animal in the world? | Giraf//Giraffe ; Olifant//Elephant ; Struisvogel//Ostrich ; Kameel//Camel
+mc Hoe heet een groep leeuwen? // What is a group of lions called? | Troep (pride)//Pride ; Kudde//Herd ; Roedel//Pack ; Zwerm//Swarm
+mc Wat zijn de 'Big Five' op safari? Welk dier hoort er NIET bij? // Which animal is NOT one of the safari 'Big Five'? | Giraf//Giraffe ; Leeuw//Lion ; Luipaard//Leopard ; Buffel//Buffalo
+mc Welk dier lacht volgens de verhalen? // Which animal supposedly laughs? | Hyena ; Jakhals//Jackal ; Wrattenzwijn//Warthog ; Bavianen//Baboon
+mc Welke kleur heeft de huid van een zebra onder de strepen? // What colour is a zebra's skin under its stripes? | Zwart//Black ; Wit//White ; Roze//Pink ; Grijs//Grey
+mc Wat is het grootste levende landdier? // What is the largest living land animal? | Afrikaanse olifant//African elephant ; Neushoorn//Rhinoceros ; Nijlpaard//Hippopotamus ; Giraf//Giraffe
+mc Waar slaat een kameel vet in op? // Where does a camel store fat? | In zijn bult//In its hump ; In zijn poten//In its legs ; In zijn staart//In its tail ; In zijn maag//In its stomach
+mc Hoe heet de grote jaarlijkse trek van gnoes in de Serengeti? // What is the annual wildebeest movement in the Serengeti called? | De Grote Migratie//The Great Migration ; De Lange Mars//The Long March ; De Exodus//The Exodus ; De Stormloop//The Stampede
+tf Nijlpaarden kunnen zwemmen. // Hippos can swim. | N
+gs Hoe lang is de tong van een giraf ongeveer (in cm)? // About how long is a giraffe's tongue (cm)? | 50 | cm
+gs Hoeveel maanden duurt de zwangerschap van een olifant ongeveer? // About how many months is an elephant's pregnancy? | 22 | maanden//months
+@choice huisdieren
+mc Welk hondenras is het kleinste? // Which dog breed is the smallest? | Chihuahua ; Yorkshire terriër//Yorkshire terrier ; Pomeriaan//Pomeranian ; Maltezer//Maltese
+mc Welk hondenras is van oorsprong Belgisch en wordt veel bij politie gebruikt? // Which originally Belgian breed is widely used by police? | Mechelse herder (Malinois)//Belgian Malinois ; Duitse herder//German Shepherd ; Rottweiler ; Dobermann
+mc Welk klein zwart Belgisch hondenras was vroeger een waakhond op binnenschepen? // Which small black Belgian breed was once a barge watchdog? | Schipperke ; Brusselse griffon//Brussels Griffon ; Bouvier ; Laekense herder//Laekenois
+mc Welke kattensoort heeft geen staart? // Which cat breed has no tail? | Manx ; Sphynx ; Siamees//Siamese ; Pers//Persian
+mc Welke kattensoort heeft (bijna) geen haar? // Which cat breed is (almost) hairless? | Sphynx ; Maine Coon ; Ragdoll ; Bengaal//Bengal
+mc Welk knaagdier stopt eten in zijn wangzakken? // Which rodent stuffs food in its cheek pouches? | Hamster ; Cavia//Guinea pig ; Konijn//Rabbit ; Rat
+mc Is een konijn een knaagdier? // Is a rabbit a rodent? | Nee, een haasachtige//No, a lagomorph ; Ja//Yes ; Nee, een buideldier//No, a marsupial ; Nee, een insecteneter//No, an insectivore
+mc Welk huisdier kan het oudst worden? // Which pet can live the longest? | Schildpad//Tortoise ; Kat//Cat ; Papegaai//Parrot ; Hond//Dog
+mc Hoe heet een jonge kat? // What is a young cat called? | Kitten ; Pup ; Veulen//Foal ; Kalf//Calf
+mc Welk ras is de grootste kattensoort onder huiskatten? // Which is the largest domestic cat breed? | Maine Coon ; Siamees//Siamese ; Brits korthaar//British Shorthair ; Abessijn//Abyssinian
+tf Honden kunnen minder kleuren zien dan mensen. // Dogs can see fewer colours than humans. | W
+gs Hoe oud wordt een gemiddelde kat (in jaren)? // How old does an average cat get (years)? | 15 | jaar//years
+@choice vogels
+mc Welke vogel heeft de grootste spanwijdte? // Which bird has the largest wingspan? | Grote albatros//Wandering albatross ; Condor ; Pelikaan//Pelican ; Arend//Eagle
+mc Welke vogel is het snelst in een duikvlucht? // Which bird is the fastest in a dive? | Slechtvalk//Peregrine falcon ; Arend//Eagle ; Gierzwaluw//Swift ; Havik//Hawk
+mc Welke vogel legt zijn eieren in het nest van andere vogels? // Which bird lays its eggs in other birds' nests? | Koekoek//Cuckoo ; Ekster//Magpie ; Merel//Blackbird ; Mus//Sparrow
+mc Welke vogel kan zijn hoofd bijna helemaal ronddraaien? // Which bird can turn its head almost all the way round? | Uil//Owl ; Papegaai//Parrot ; Kraai//Crow ; Duif//Pigeon
+mc Welke vogel klopt met zijn snavel op bomen? // Which bird pecks on trees with its beak? | Specht//Woodpecker ; Merel//Blackbird ; Mees//Tit ; Vink//Finch
+mc Welke vogel staat bekend om het 'stelen' van glimmende dingen? // Which bird is known for 'stealing' shiny things? | Ekster//Magpie ; Mus//Sparrow ; Duif//Pigeon ; Meeuw//Gull
+mc Welke vogel is het symbool van vrede? // Which bird is the symbol of peace? | Witte duif//White dove ; Zwaan//Swan ; Adelaar//Eagle ; Pauw//Peacock
+mc Welke vogel heeft een prachtige staart met 'ogen'? // Which bird has a beautiful tail with 'eyes'? | Pauw (mannetje)//Peacock (male) ; Fazant//Pheasant ; Flamingo ; Papegaai//Parrot
+mc Waarom zijn flamingo's roze? // Why are flamingos pink? | Door hun voedsel (garnaaltjes en algen)//Because of their food (shrimp and algae) ; Ze worden zo geboren//They're born that way ; Door de zon//Because of the sun ; Door hun bloed//Because of their blood
+tf Pinguïns leven alleen op het zuidelijk halfrond (in het wild, op een paar na bij de evenaar). // Wild penguins live almost only in the Southern Hemisphere. | W
+gs Hoe snel (km/u) kan een slechtvalk in duikvlucht gaan? // How fast (km/h) can a peregrine falcon dive? | 390 | km/u//km/h
+@cat geschiedenis
+@choice romeinen
+mc Op welke dag werd Julius Caesar vermoord? // On which day was Julius Caesar murdered? | De Iden van maart (15 maart)//The Ides of March (15 March) ; 1 januari//1 January ; 25 december//25 December ; 1 april//1 April
+mc Welke muur liet een Romeinse keizer bouwen in Noord-Engeland? // Which wall did a Roman emperor build in northern England? | Muur van Hadrianus//Hadrian's Wall ; Muur van Antoninus//Antonine Wall ; Chinese Muur//Great Wall ; Limes
+mc Welke Romeinse godin heeft dezelfde naam als een planeet en stond voor liefde? // Which Roman goddess of love shares a name with a planet? | Venus ; Juno ; Minerva ; Diana
+mc Welke Romeinse oppergod komt overeen met de Griekse Zeus? // Which Roman chief god corresponds to the Greek Zeus? | Jupiter ; Mars ; Neptunus//Neptune ; Mercurius//Mercury
+mc Welke tweelingbroers stichtten volgens de legende Rome? // Which twin brothers founded Rome according to legend? | Romulus en Remus//Romulus and Remus ; Castor en Pollux//Castor and Pollux ; Kaïn en Abel//Cain and Abel ; Asterix en Obelix//Asterix and Obelix
+mc Welke Romeinse cijfers stellen 50 voor? // Which Roman numeral stands for 50? | L ; C ; D ; X
+mc Welke Germaanse stam leefde bij ons en werd door Caesar 'de dappersten' genoemd? // Which tribes in our region did Caesar call 'the bravest'? | De Belgen//The Belgae ; De Batavieren//The Batavi ; De Franken//The Franks ; De Galliërs//The Gauls
+mc Welke Romeinse stad lag op de plaats van het huidige Tongeren? // Which Roman town stood where Tongeren is today? | Atuatuca Tungrorum ; Lutetia ; Colonia Agrippina ; Londinium
+tf Tongeren wordt vaak de oudste stad van België genoemd. // Tongeren is often called the oldest town in Belgium. | W
+@choice wereldoorlogen
+mc Welke moord was de aanleiding tot WO I? // Which assassination triggered WWI? | Aartshertog Frans Ferdinand//Archduke Franz Ferdinand ; Tsaar Nicolaas II//Tsar Nicholas II ; Keizer Wilhelm II//Kaiser Wilhelm II ; Koning Albert I//King Albert I
+mc Waar ligt de grootste Britse militaire begraafplaats ter wereld? // Where is the largest British military cemetery in the world? | Tyne Cot (Zonnebeke) ; Lijssenthoek ; Arlington ; Normandië//Normandy
+mc Wat gebeurt er elke avond om 20 uur onder de Menenpoort in Ieper? // What happens every evening at 8 pm under the Menin Gate in Ypres? | De Last Post wordt geblazen//The Last Post is played ; Een vuurwerk//Fireworks ; De klokken luiden//Bells ring ; Een parade//A parade
+mc Welk gifgas werd in 1917 bij Ieper voor het eerst op grote schaal ingezet en is naar de stad genoemd? // Which poison gas, first used at Ypres, is named after the city? | Yperiet (mosterdgas)//Yperite (mustard gas) ; Chloor//Chlorine ; Sarin ; Fosgeen//Phosgene
+mc Welke rivier werd in 1914 onder water gezet om de Duitsers tegen te houden? // Which river area was flooded in 1914 to stop the Germans? | IJzer (bij Nieuwpoort)//Yser (near Nieuwpoort) ; Schelde//Scheldt ; Maas//Meuse ; Leie//Lys
+mc Hoe heet het wapenstilstandsfeest op 11 november? // What is the 11 November holiday called? | Wapenstilstand//Armistice Day ; Bevrijdingsdag//Liberation Day ; Victoriedag//Victory Day ; Veteranendag//Veterans Day
+mc Wat gebeurde er op Kerstmis 1914 aan het front? // What happened at the front on Christmas 1914? | Een spontaan kerstbestand//A spontaneous Christmas truce ; Een groot offensief//A big offensive ; Het einde van de oorlog//The end of the war ; Een gasaanval//A gas attack
+mc Op welke datum vond D-Day plaats? // On what date was D-Day? | 6 juni 1944//6 June 1944 ; 8 mei 1945//8 May 1945 ; 1 september 1939//1 September 1939 ; 11 november 1918//11 November 1918
+mc Welk Belgisch stadje was in 1944-45 het toneel van de Slag om de Ardennen (Bastogne)? // Which Belgian town was central to the Battle of the Bulge? | Bastenaken//Bastogne ; Dinant ; Spa ; Malmedy
+mc Wat antwoordde de Amerikaanse generaal McAuliffe in Bastenaken op de Duitse eis tot overgave? // What did US General McAuliffe reply at Bastogne to the German surrender demand? | Nuts! ; Never! ; Go home! ; No way!
+mc Hoe heette het geheime dagboek van een Joods meisje in Amsterdam? // What is the famous diary of a Jewish girl in Amsterdam? | Het Achterhuis (Dagboek van Anne Frank)//The Diary of Anne Frank ; Het Verdriet van België ; De Aanslag ; Max Havelaar
+mc Welke Engelse premier leidde Groot-Brittannië tijdens het grootste deel van WO II? // Which British PM led Britain for most of WWII? | Winston Churchill ; Neville Chamberlain ; Clement Attlee ; Margaret Thatcher
+tf De Slag bij Passendale vond plaats in 1917. // The Battle of Passchendaele took place in 1917. | W
+gs Hoeveel namen van vermiste soldaten staan er ongeveer op de Menenpoort? // About how many names of missing soldiers are on the Menin Gate? | 54000 | namen//names

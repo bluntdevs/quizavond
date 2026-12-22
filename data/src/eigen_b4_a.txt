@@ -1,0 +1,126 @@
+# Batch 4a: voertuigen, ruimte, games, wetenschap
+@cat voertuigen
+@choice autos
+mc Welk automerk heeft een steigerend paard als logo? // Which car brand has a prancing horse logo? | Ferrari ; Porsche ; Lamborghini ; Mustang
+mc Welk automerk heeft een stier als logo? // Which car brand has a bull as its logo? | Lamborghini ; Ferrari ; Peugeot ; Dodge
+mc Welk automerk heeft een leeuw als logo? // Which car brand has a lion as its logo? | Peugeot ; Opel ; Renault ; Citroën
+mc Welk automerk heeft vier ringen als logo? // Which car brand has four rings as its logo? | Audi ; Volkswagen ; Opel ; Mercedes
+mc Welk automerk heeft een ruit (diamant) als logo? // Which car brand has a diamond (rhombus) as its logo? | Renault ; Mitsubishi ; Citroën ; Hyundai
+mc Uit welk land komt het automerk Seat? // Which country does Seat come from? | Spanje//Spain ; Italië//Italy ; Portugal ; Mexico
+mc Welke auto werd de 'Kever' genoemd? // Which car was called the 'Beetle'? | Volkswagen Type 1 ; Fiat 500 ; Citroën 2CV ; Mini
+mc Welke Franse auto kreeg de bijnaam 'lelijke eend'? // Which French car was nicknamed 'ugly duckling'? | Citroën 2CV ; Renault 4 ; Peugeot 205 ; Citroën DS
+mc In welke Belgische stad heeft Volvo een grote autofabriek? // In which Belgian city does Volvo have a large car factory? | Gent//Ghent ; Antwerpen//Antwerp ; Genk ; Luik//Liège
+mc In welke Belgische stad sloot de Ford-fabriek in 2014? // In which Belgian city did the Ford factory close in 2014? | Genk ; Gent//Ghent ; Vorst//Forest ; Antwerpen//Antwerp
+tf Een Tesla rijdt volledig elektrisch. // A Tesla is fully electric. | W
+tf In het Verenigd Koninkrijk rijdt men rechts. // In the United Kingdom traffic drives on the right. | N
+gs Hoeveel exemplaren van de Ford Model T werden er gebouwd (in miljoen)? // How many Ford Model Ts were built (in millions)? | 15 | miljoen//million
+wb Ik ben een auto // I am a car ;; Ik kom uit Italië en ben klein // I am small and from Italy ;; Mijn nummer is een getal: 500 // My name is a number: 500 | Fiat 500 ; Mini ; Smart ; Vespa
+@choice -
+mc Wat betekent een rood verkeerslicht? // What does a red traffic light mean? | Stoppen//Stop ; Doorrijden//Go ; Opletten//Caution ; Voorrang//Priority
+mc Welke vorm heeft een stopbord? // What shape is a stop sign? | Achthoek//Octagon ; Driehoek//Triangle ; Cirkel//Circle ; Vierkant//Square
+mc Hoe snel mag je maximaal op een Belgische autosnelweg? // What is the maximum speed on a Belgian motorway? | 120 km/u//120 km/h ; 130 km/u//130 km/h ; 100 km/u//100 km/h ; 140 km/u//140 km/h
+mc Wat is in België de maximumsnelheid in de bebouwde kom (standaard, Vlaanderen)? // What is the default speed limit in built-up areas in Flanders? | 50 km/u//50 km/h ; 30 km/u//30 km/h ; 70 km/u//70 km/h ; 40 km/u//40 km/h
+mc Welk voertuig heeft geen motor maar trappers? // Which vehicle has no engine but pedals? | Fiets//Bicycle ; Bromfiets//Moped ; Scooter ; Quad
+mc Hoe heet een fiets voor twee personen achter elkaar? // What is a bicycle for two people one behind the other called? | Tandem ; Bakfiets//Cargo bike ; Driewieler//Tricycle ; Ligfiets//Recumbent
+mc Wat is een 'hovercraft'? // What is a hovercraft? | Een voertuig op een luchtkussen//A vehicle on an air cushion ; Een helikopter//A helicopter ; Een onderzeeër//A submarine ; Een zeppelin//A zeppelin
+mc Hoe heette het luchtschip dat in 1937 in brand vloog? // What was the airship that caught fire in 1937? | Hindenburg ; Graf Zeppelin ; Titanic ; Lusitania
+mc Hoe heet de kabelbaan met hangende cabines in de bergen? // What is the mountain cableway with hanging cabins called? | Gondel(baan)//Gondola lift ; Tram ; Monorail ; Funiculaire
+mc Hoe heet een bus met twee verdiepingen? // What is a bus with two floors called? | Dubbeldekker//Double-decker ; Gelede bus//Articulated bus ; Minibus ; Trolleybus
+gs Hoe snel ging de snelste productieauto (km/u, ongeveer, record Bugatti/Koenigsegg-klasse)? // How fast did the fastest production cars go (km/h, roughly)? | 490 | km/u//km/h
+wb Ik ben een voertuig // I am a vehicle ;; Ik vaar onder water // I travel underwater ;; Ik heb een periscoop // I have a periscope | Onderzeeër//Submarine ; Duikboot-taxi//Diving taxi ; Veerboot//Ferry ; Hovercraft
+wb Ik ben een voertuig // I am a vehicle ;; Ik ben geel in New York // I am yellow in New York ;; Je betaalt mij per kilometer // You pay me per kilometre | Taxi ; Schoolbus//School bus ; Tram ; Brandweerwagen//Fire truck
+rb 🚲🚲 | Tandem ; Fietsrace//Bike race ; Tweewieler//Two-wheeler ; Bakfiets//Cargo bike
+rb 🛸👽 | Vliegende schotel//Flying saucer ; Raket//Rocket ; Satelliet//Satellite ; Zeppelin
+@cat ruimte
+@choice planeten
+mc Welke planeet heeft de Grote Rode Vlek? // Which planet has the Great Red Spot? | Jupiter ; Mars ; Saturnus//Saturn ; Neptunus//Neptune
+mc Welke planeet heeft de meeste bekende manen (2025)? // Which planet has the most known moons (2025)? | Saturnus//Saturn ; Jupiter ; Uranus ; Neptunus//Neptune
+mc Hoe heet de grootste maan van Saturnus? // What is Saturn's largest moon? | Titan ; Ganymedes//Ganymede ; Europa ; Enceladus
+tf Mars heeft twee manen. // Mars has two moons. | W
+gs Hoeveel graden Celsius is het gemiddeld aan het oppervlak van Venus? // What is Venus' average surface temperature in °C? | 465 | °C
+gs Hoeveel aardes passen er ongeveer in Jupiter? // About how many Earths fit inside Jupiter? | 1300 | aardes//Earths
+wb Ik ben een planeet // I am a planet ;; Ik ben de kleinste planeet // I am the smallest planet ;; Ik heb bijna geen atmosfeer // I have almost no atmosphere | Mercurius//Mercury ; Mars ; Venus ; Pluto
+@choice maan
+mc Wat veroorzaken de maan en de zon op aarde? // What do the Moon and Sun cause on Earth? | Getijden (eb en vloed)//Tides ; Seizoenen//Seasons ; Wind ; Aardbevingen//Earthquakes
+mc Wat is een maansverduistering? // What is a lunar eclipse? | De aarde staat tussen zon en maan//Earth is between Sun and Moon ; De maan staat tussen zon en aarde//The Moon is between Sun and Earth ; Nieuwe maan//New moon ; Wolken voor de maan//Clouds before the Moon
+mc Hoe heten de donkere vlakten op de maan? // What are the dark plains on the Moon called? | Maria (zeeën)//Maria (seas) ; Kraters//Craters ; Bergen//Mountains ; Woestijnen//Deserts
+mc Hoe heet het NASA-programma om opnieuw mensen naar de maan te brengen? // What is NASA's programme to return humans to the Moon? | Artemis ; Apollo ; Gemini ; Orion
+gs Hoeveel kg weegt iemand van 60 kg ongeveer op de maan (als 'gewicht')? // About how many kg would a 60 kg person 'weigh' on the Moon? | 10 | kg
+@choice sterren
+mc Welke ster wijst ongeveer het noorden aan? // Which star roughly marks north? | Poolster//Polaris ; Sirius ; Vega ; Rigel
+mc Wat is een lichtjaar? // What is a light-year? | Een afstand//A distance ; Een tijdsduur//A length of time ; Een snelheid//A speed ; Een helderheid//A brightness
+mc In welk sterrenbeeld ligt de 'Steelpan'? // In which constellation is the 'Big Dipper'? | Grote Beer//Ursa Major ; Kleine Beer//Ursa Minor ; Orion ; Draak//Draco
+mc Wat ontstaat er als een zware ster helemaal ineenstort? // What forms when a massive star collapses completely? | Een zwart gat//A black hole ; Een komeet//A comet ; Een planeet//A planet ; Een nevel//A nebula
+mc Welk sterrenstelsel is het dichtstbijzijnde grote buursterrenstelsel? // Which is the nearest large neighbouring galaxy? | Andromeda ; Grote Magelhaense Wolk//Large Magellanic Cloud ; Sombrero ; Whirlpool
+tf Een vallende ster is eigenlijk een ster die valt. // A shooting star is actually a falling star. | N
+@choice ruimtevaart
+mc Wie was de eerste vrouw in de ruimte? // Who was the first woman in space? | Valentina Teresjkova//Valentina Tereshkova ; Sally Ride ; Helen Sharman ; Svetlana Savitskaya
+mc Hoe heet de eerste Belg in de ruimte (1992)? // Who was the first Belgian in space (1992)? | Dirk Frimout ; Frank De Winne ; Raoul Mertens ; Pieter Pijl
+mc Welke Belgische astronaut was commandant van het ISS? // Which Belgian astronaut commanded the ISS? | Frank De Winne ; Dirk Frimout ; Marc Coucke ; Jan Bonte
+mc Hoe heet de ruimtetelescoop die in 2021 werd gelanceerd als opvolger van Hubble? // What is the space telescope launched in 2021 as Hubble's successor? | James Webb ; Kepler ; Spitzer ; Chandra
+mc Hoe heet de verkenner die in 2021 op Mars landde, met een helikoptertje? // Which rover landed on Mars in 2021 with a small helicopter? | Perseverance ; Curiosity ; Opportunity ; Spirit
+mc Welk land landde in 2023 als eerste bij de zuidpool van de maan? // Which country landed first near the Moon's south pole in 2023? | India ; China ; Japan ; Rusland//Russia
+gs Op welke hoogte (km) draait het ISS ongeveer? // At about what altitude (km) does the ISS orbit? | 400 | km
+wb Ik ben een ruimtetuig // I am a spacecraft ;; Ik ben een telescoop // I am a telescope ;; Ik ben vernoemd naar Edwin // I am named after Edwin | Hubble ; James Webb ; Kepler ; Spitzer
+@cat games
+@choice nintendo
+mc Hoe heet de grote schildpadkoning, de aartsvijand van Mario? // What is the turtle king, Mario's arch-enemy, called? | Bowser ; Ganondorf ; King K. Rool ; Wario
+mc Welk roze, rond figuurtje zuigt vijanden op? // Which pink round character inhales enemies? | Kirby ; Jigglypuff ; Yoshi ; Toad
+mc Welke groene dinosaurus kan Mario berijden? // Which green dinosaur can Mario ride? | Yoshi ; Rex ; Birdo ; Dino
+mc Welk Nintendo-spel laat je een eiland inrichten met diertjes-buren? // Which Nintendo game lets you build an island with animal neighbours? | Animal Crossing ; Stardew Valley ; Pikmin ; Splatoon
+mc Welke console van Nintendo kun je zowel op tv als draagbaar spelen (2017)? // Which Nintendo console can be played on TV and handheld (2017)? | Switch ; Wii U ; 3DS ; GameCube
+mc Hoe heet de opvolger van de Nintendo Switch (2025)? // What is the successor of the Nintendo Switch (2025)? | Switch 2 ; Switch Pro ; Switch Ultra ; Nintendo NX
+gs In welk jaar werd Nintendo opgericht? // In which year was Nintendo founded? | 1889 | jaar//year
+@choice -
+mc In welk spel moet je de 'impostor' ontmaskeren? // In which game must you unmask the 'impostor'? | Among Us ; Fall Guys ; Fortnite ; Valorant
+mc In welke spelreeks steel je auto's in fictieve steden zoals Los Santos? // In which game series do you steal cars in cities like Los Santos? | Grand Theft Auto ; Need for Speed ; Watch Dogs ; Saints Row
+mc In welke voetbalgame-reeks van EA speel je met echte spelers (sinds 2023 onder een nieuwe naam)? // Which EA football series (renamed in 2023) features real players? | EA Sports FC (FIFA) ; Pro Evolution Soccer ; Football Manager ; Rocket League
+mc In welk spel bestuur je een rakettende auto die voetbal speelt? // In which game do you play football with rocket-powered cars? | Rocket League ; Mario Kart ; Trackmania ; Gran Turismo
+mc In welk spel leef je het leven van virtuele mensjes die in het 'Simlish' praten? // In which game do you control people who speak 'Simlish'? | The Sims ; SimCity ; Second Life ; Animal Crossing
+mc Welke game draait om vallende blokjes die je in rijen moet leggen? // Which game is about falling blocks you must form into lines? | Tetris ; Candy Crush ; Bejeweled ; Puyo Puyo
+mc In welke mobiele game gooi je met boze vogels naar varkens? // In which mobile game do you throw angry birds at pigs? | Angry Birds ; Flappy Bird ; Cut the Rope ; Candy Crush
+mc Hoe heet het grote gamingplatform van Valve op pc? // What is Valve's large PC gaming platform called? | Steam ; Epic Games Store ; Origin ; Battle.net
+tf Roblox is vooral populair bij kinderen en tieners. // Roblox is mostly popular with children and teens. | W
+gs Hoeveel exemplaren van Minecraft zijn er ongeveer verkocht (in miljoen, 2024)? // About how many copies of Minecraft have been sold (in millions, 2024)? | 300 | miljoen//million
+wb Ik ben een gamefiguur // I am a game character ;; Ik ben een archeologe // I am an archaeologist ;; Ik heb twee pistolen en een vlecht // I have two pistols and a braid | Lara Croft ; Aloy ; Samus Aran ; Chun-Li
+@cat wetenschap
+@choice lichaam
+mc Wat is het kleinste bot in het menselijk lichaam? // What is the smallest bone in the human body? | Stijgbeugel (in het oor)//Stapes (in the ear) ; Vingerkootje//Finger bone ; Teen//Toe bone ; Sleutelbeen//Collarbone
+mc Wat is het langste bot in het lichaam? // What is the longest bone in the body? | Dijbeen//Femur ; Scheenbeen//Shin bone ; Opperarmbeen//Humerus ; Ruggengraat//Spine
+mc Welke bloedgroep heet de 'universele donor'? // Which blood type is the 'universal donor'? | O negatief//O negative ; AB positief//AB positive ; A positief//A positive ; B negatief//B negative
+mc Welk orgaan filtert het bloed en maakt urine? // Which organ filters blood and makes urine? | Nieren//Kidneys ; Lever//Liver ; Milt//Spleen ; Maag//Stomach
+mc Welk vitamine maakt je lichaam aan onder invloed van zonlicht? // Which vitamin does your body make in sunlight? | Vitamine D//Vitamin D ; Vitamine C//Vitamin C ; Vitamine A//Vitamin A ; Vitamine B12//Vitamin B12
+tf Je hart klopt ongeveer 100.000 keer per dag. // Your heart beats about 100,000 times a day. | W
+tf Baby's hebben meer botten dan volwassenen. // Babies have more bones than adults. | W
+gs Hoeveel spieren heeft het menselijk lichaam ongeveer? // About how many muscles does the human body have? | 600 | spieren//muscles
+gs Hoeveel meter is de dunne darm ongeveer lang? // About how many metres long is the small intestine? | 6 | meter//metres
+@choice scheikunde
+mc Welk gas ademen we vooral uit? // Which gas do we mainly breathe out (more than we breathe in)? | Koolstofdioxide//Carbon dioxide ; Zuurstof//Oxygen ; Helium ; Stikstof//Nitrogen
+mc Welk gas vormt het grootste deel van de lucht? // Which gas makes up most of the air? | Stikstof//Nitrogen ; Zuurstof//Oxygen ; Koolstofdioxide//Carbon dioxide ; Argon
+mc Welk metaal is vloeibaar bij kamertemperatuur? // Which metal is liquid at room temperature? | Kwik//Mercury ; Lood//Lead ; Tin ; Natrium//Sodium
+mc Welke pH-waarde heeft zuiver water? // What pH does pure water have? | 7 ; 0 ; 14 ; 5
+mc Wie stelde het periodiek systeem op (1869)? // Who drew up the periodic table (1869)? | Dmitri Mendelejev//Dmitri Mendeleev ; Marie Curie ; Antoine Lavoisier ; John Dalton
+mc Wat is keukenzout scheikundig? // What is table salt chemically? | Natriumchloride//Sodium chloride ; Calciumcarbonaat//Calcium carbonate ; Kaliumnitraat//Potassium nitrate ; Glucose
+tf Diamant en grafiet (potloodstift) bestaan allebei uit koolstof. // Diamond and graphite are both made of carbon. | W
+@choice natuurkunde
+mc Welke wetenschapper bedacht E=mc²? // Which scientist came up with E=mc²? | Albert Einstein ; Isaac Newton ; Niels Bohr ; Stephen Hawking
+mc Welke wetenschapper zou op een idee gekomen zijn door een vallende appel? // Which scientist was supposedly inspired by a falling apple? | Isaac Newton ; Galileo Galilei ; Albert Einstein ; Archimedes
+mc Wat reist sneller: licht of geluid? // What travels faster: light or sound? | Licht//Light ; Geluid//Sound ; Even snel//Equally fast ; Hangt van het weer af//Depends on the weather
+mc Waarom zie je bij onweer eerst de bliksem en hoor je pas daarna de donder? // Why do you see lightning before hearing thunder? | Licht gaat sneller dan geluid//Light travels faster than sound ; Donder komt later//Thunder happens later ; Ogen zijn sneller//Eyes are faster ; Door de wind//Because of wind
+mc Welke kleur heeft de langste golflengte in zichtbaar licht? // Which colour has the longest wavelength of visible light? | Rood//Red ; Violet ; Groen//Green ; Blauw//Blue
+mc Hoeveel kleuren onderscheidt men traditioneel in een regenboog? // How many colours are traditionally distinguished in a rainbow? | 7 ; 5 ; 6 ; 8
+tf Geluid kan zich niet voortplanten in een vacuüm. // Sound cannot travel through a vacuum. | W
+gs Hoeveel meter per seconde legt geluid ongeveer af in lucht? // About how many metres per second does sound travel in air? | 343 | m/s
+@choice computers
+mc Hoeveel bits zitten er in een byte? // How many bits are in a byte? | 8 ; 4 ; 10 ; 16
+mc Wie richtte Apple op met Steve Wozniak? // Who founded Apple with Steve Wozniak? | Steve Jobs ; Bill Gates ; Elon Musk ; Jeff Bezos
+mc Wie richtte Facebook op? // Who founded Facebook? | Mark Zuckerberg ; Jack Dorsey ; Larry Page ; Elon Musk
+mc Hoe heet het besturingssysteem van Apple-iPhones? // What is the operating system of Apple iPhones called? | iOS ; Android ; Windows ; macOS
+mc Welk bedrijf ontwikkelt Android? // Which company develops Android? | Google ; Apple ; Samsung ; Microsoft
+mc Wat is 'phishing'? // What is 'phishing'? | Oplichting via valse berichten om gegevens te stelen//Scam messages to steal data ; Online vissen//Online fishing ; Een computerspel//A computer game ; Een virusscanner//A virus scanner
+mc Welke toetsencombinatie gebruik je in Windows om te kopiëren? // Which key combination copies in Windows? | Ctrl + C ; Ctrl + V ; Ctrl + X ; Ctrl + Z
+mc Wat doet Ctrl + Z meestal? // What does Ctrl + Z usually do? | Ongedaan maken//Undo ; Opslaan//Save ; Plakken//Paste ; Afdrukken//Print
+mc Welke toetsenbordindeling wordt in België vooral gebruikt? // Which keyboard layout is mostly used in Belgium? | AZERTY ; QWERTY ; QWERTZ ; DVORAK
+tf Het eerste computervirus voor pc's verscheen in de jaren '80. // The first PC computer virus appeared in the 1980s. | W
+gs Hoeveel megabyte is een gigabyte (decimaal)? // How many megabytes in a gigabyte (decimal)? | 1000 | MB
+wb Ik ben een bedrijf // I am a company ;; Mijn logo is een appel met een hap uit // My logo is an apple with a bite ;; Ik maak de iPhone // I make the iPhone | Apple ; Samsung ; Microsoft ; Google
