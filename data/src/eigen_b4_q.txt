@@ -1,0 +1,105 @@
+# Batch 4q: extra jokervragen
+@cat geschiedenis
+@choice belgie
+mc Welke Zweedse koningin van België stierf in 1935 bij een auto-ongeluk? // Which Swedish-born Belgian queen died in a car crash in 1935? | Koningin Astrid//Queen Astrid ; Koningin Fabiola//Queen Fabiola ; Koningin Elisabeth//Queen Elisabeth ; Koningin Paola//Queen Paola
+mc Uit welk land kwam koningin Fabiola? // Which country was Queen Fabiola from? | Spanje//Spain ; Italië//Italy ; Zweden//Sweden ; Duitsland//Germany
+mc Uit welk land komt koningin Paola? // Which country is Queen Paola from? | Italië//Italy ; Spanje//Spain ; Frankrijk//France ; Monaco
+mc Wie is de echtgenote van koning Filip? // Who is King Philippe's wife? | Koningin Mathilde//Queen Mathilde ; Koningin Paola//Queen Paola ; Prinses Astrid//Princess Astrid ; Koningin Maxima//Queen Máxima
+mc Wie is de kroonprinses van België? // Who is Belgium's crown princess? | Prinses Elisabeth//Princess Elisabeth ; Prinses Eléonore//Princess Eléonore ; Prinses Astrid//Princess Astrid ; Prinses Claire//Princess Claire
+mc Welke Belgische opstand begon in 1830 na een opera in de Muntschouwburg? // Which Belgian uprising started in 1830 after an opera at La Monnaie? | Belgische Revolutie//Belgian Revolution ; Boerenkrijg//Peasants' War ; Brabantse Omwenteling//Brabant Revolution ; Gentse opstand//Ghent revolt
+mc Hoe heette de opstand van 1798 tegen de Franse dienstplicht in Vlaanderen? // What was the 1798 revolt against French conscription in Flanders called? | Boerenkrijg//Peasants' War ; Belgische Revolutie//Belgian Revolution ; Guldensporenslag ; Kerels opstand//Kerels revolt
+mc Welke koning schonk Congo in 1908 aan de Belgische staat? // Which king handed Congo to the Belgian state in 1908? | Leopold II ; Leopold I ; Albert I ; Leopold III
+mc Welke 'Koningskwestie' na WO II ging over de terugkeer van welke koning? // The post-WWII 'Royal Question' concerned the return of which king? | Leopold III ; Albert I ; Boudewijn//Baudouin ; Leopold II
+mc Welk akkoord maakte België in 1993 tot een federale staat? // Which 1993 agreement made Belgium federal? | Sint-Michielsakkoord//St Michael's Agreement ; Egmontpact//Egmont Pact ; Lambermontakkoord//Lambermont Agreement ; Vlinderakkoord//Butterfly Agreement
+mc Welke ramp trof een Belgische mijn in 1956 in Marcinelle? // Which disaster hit a Belgian mine at Marcinelle in 1956? | Een mijnramp (Bois du Cazier)//A mining disaster (Bois du Cazier) ; Een overstroming//A flood ; Een aardbeving//An earthquake ; Een treinramp//A train crash
+mc Welke Belgische schilder van Oostende maakte 'De intrede van Christus in Brussel'? // Which Ostend painter made 'Christ's Entry into Brussels'? | James Ensor ; René Magritte ; Paul Delvaux ; Constant Permeke
+tf België werd in 1830 onafhankelijk van Nederland. // Belgium became independent from the Netherlands in 1830. | W
+@choice romeinen
+mc Wat was een 'legioen'? // What was a 'legion'? | Een Romeinse legereenheid//A Roman army unit ; Een tempel//A temple ; Een munt//A coin ; Een schip//A ship
+mc Welke Romeinse titel draagt de paus nog altijd? // Which Roman title does the Pope still carry? | Pontifex Maximus ; Imperator ; Consul ; Senator
+mc Welke Romeinse weg is de beroemdste (Rome–Brindisi)? // Which is the most famous Roman road (Rome–Brindisi)? | Via Appia ; Via Augusta ; Via Flaminia ; Via Aurelia
+mc Hoe heetten de Romeinse openbare badhuizen? // What were Roman public baths called? | Thermen//Thermae ; Aquaducten//Aqueducts ; Villa's//Villas ; Fora//Forums
+mc Welke Romeinse gladiator leidde een grote slavenopstand (73 v.Chr.)? // Which gladiator led a great slave revolt (73 BC)? | Spartacus ; Maximus ; Brutus ; Crassus
+mc Wie vermoordde Julius Caesar samen met andere senatoren ('Et tu, Brute?')? // Who murdered Caesar with other senators ('Et tu, Brute?')? | Brutus ; Marcus Antonius//Mark Antony ; Cicero ; Augustus
+mc Welke rivier stak Caesar over met de woorden 'alea iacta est'? // Which river did Caesar cross saying 'alea iacta est'? | Rubicon ; Tiber ; Po ; Rijn//Rhine
+mc Wat betekent 'alea iacta est'? // What does 'alea iacta est' mean? | De teerling is geworpen//The die is cast ; Ik kwam, zag en overwon//I came, I saw, I conquered ; Pluk de dag//Seize the day ; Brood en spelen//Bread and circuses
+mc Wat betekent 'carpe diem'? // What does 'carpe diem' mean? | Pluk de dag//Seize the day ; De teerling is geworpen//The die is cast ; Brood en spelen//Bread and circuses ; Ken uzelf//Know yourself
+mc Welke Romeinse keizer werd eerste christelijke keizer? // Which Roman emperor was the first Christian emperor? | Constantijn de Grote//Constantine the Great ; Nero ; Augustus ; Marcus Aurelius
+tf De Romeinen kenden al vloerverwarming (hypocaustum). // The Romans already had underfloor heating (hypocaust). | W
+@cat sport
+@choice olympisch
+mc Welke stad organiseert de Olympische Zomerspelen van 2032? // Which city will host the 2032 Summer Olympics? | Brisbane ; Los Angeles ; Doha ; Mumbai
+mc Welke sport maakte in Parijs 2024 zijn olympisch debuut met dansers? // Which sport debuted at Paris 2024 with dancers? | Breaking (breakdance) ; Skateboarden//Skateboarding ; Surfen//Surfing ; Klimmen//Climbing
+mc Welke Belgische judoka won olympisch goud in Atlanta 1996? // Which Belgian judoka won Olympic gold in Atlanta 1996? | Ulla Werbrouck ; Gella Vandecaveye ; Ingrid Berghmans ; Robert Van de Walle
+mc Welke kleur is NIET een van de olympische ringen? // Which colour is NOT one of the Olympic rings? | Wit//White ; Blauw//Blue ; Geel//Yellow ; Groen//Green
+mc Hoe vaak vinden de Olympische Zomerspelen plaats? // How often are the Summer Olympics held? | Om de vier jaar//Every four years ; Om de twee jaar//Every two years ; Elk jaar//Every year ; Om de vijf jaar//Every five years
+mc Welke stad organiseerde de Spelen in 2021 (uitgesteld door corona)? // Which city hosted the Games in 2021 (postponed by COVID)? | Tokio//Tokyo ; Peking//Beijing ; Rio de Janeiro ; Londen//London
+tf Bij de oude Olympische Spelen deden atleten naakt mee. // Ancient Olympic athletes competed naked. | W
+@cat eten
+@choice zoet
+mc Uit welk land komt de 'tarte tatin', een omgekeerde appeltaart? // Which country is tarte tatin from? | Frankrijk//France ; België//Belgium ; Oostenrijk//Austria ; Engeland//England
+mc Uit welk land komt 'apfelstrudel'? // Which country is apfelstrudel from? | Oostenrijk//Austria ; Duitsland//Germany ; Zwitserland//Switzerland ; Hongarije//Hungary
+mc Uit welk land komt de 'cheesecake' in New York-stijl? // Which country is New York-style cheesecake from? | VS//USA ; Engeland//England ; Frankrijk//France ; Duitsland//Germany
+mc Wat is 'mochi'? // What is mochi? | Japanse rijstcake//Japanese rice cake ; Chinese dumpling ; Indisch zoet//Indian sweet ; Thaise soep//Thai soup
+mc Wat is 'gulab jamun'? // What is gulab jamun? | Indiase gefrituurde balletjes in siroop//Indian fried balls in syrup ; Japanse cake//Japanese cake ; Turkse koffie//Turkish coffee ; Arabisch brood//Arab bread
+mc Welk zoetje wordt gemaakt van gesponnen suiker op kermissen? // Which sweet is made of spun sugar at fairs? | Suikerspin//Candyfloss ; Nougat ; Lolly ; Zuurstok//Rock
+mc Welke Belgische koek komt uit Dinant en is keihard? // Which rock-hard Belgian biscuit comes from Dinant? | Couque de Dinant ; Speculoos ; Lukken ; Peperkoek//Gingerbread
+mc Hoe noemen Gentenaars een cuberdon in de volksmond? // What is the Ghent nickname for the cuberdon? | Neuzeke ; Kegelke ; Paarske ; Snoeske
+mc Welk lekkers is typisch voor Sinterklaas in België? // Which biscuit is typical for Saint Nicholas in Belgium? | Speculaas (speculoos) en marsepein//Speculaas and marzipan ; Macarons ; Brownies ; Cookies
+mc Welke taart bestaat uit lagen biscuit met room en is genoemd naar een Frans woord voor 'duizend bladeren'? // Which pastry is named 'thousand leaves' in French? | Millefeuille (tompouce)//Mille-feuille ; Éclair ; Profiterole ; Clafoutis
+mc Wat is een 'éclair'? // What is an éclair? | Langwerpig soesje met room en glazuur//Long choux pastry with cream and glaze ; Een cake ; Een koekje//A biscuit ; Een ijsje//An ice cream
+mc Wat is een 'profiterole'? // What is a profiterole? | Soesje met room en chocoladesaus//Choux bun with cream and chocolate sauce ; Pannenkoek//Pancake ; Wafel//Waffle ; Taart//Tart
+tf Marshmallows werden oorspronkelijk gemaakt van een plant (heemst). // Marshmallows were originally made from a plant (marsh mallow). | W
+@choice aziatisch
+mc Wat is 'tom kha kai'? // What is tom kha kai? | Thaise kokossoep met kip//Thai coconut chicken soup ; Pittige papajasalade//Spicy papaya salad ; Gewokte noedels//Stir-fried noodles ; Kleefrijst//Sticky rice
+mc Wat is 'larb'? // What is larb? | Pittige gehaktsalade uit Isaan/Laos//Spicy minced meat salad from Isaan/Laos ; Rijstsoep//Rice soup ; Kokosdessert//Coconut dessert ; Noedelsoep//Noodle soup
+mc Wat is 'khao pad'? // What is khao pad? | Thaise gebakken rijst//Thai fried rice ; Kleefrijst//Sticky rice ; Rijstsoep//Rice soup ; Rijstwijn//Rice wine
+mc Wat is 'massaman curry'? // What is massaman curry? | Milde Thaise curry met aardappel en pinda//Mild Thai curry with potato and peanuts ; Zeer pikante groene curry//Very spicy green curry ; Indiase dal//Indian dal ; Japanse curry//Japanese curry
+mc Welke saus maakt men van gefermenteerde vis en gebruikt men veel in Thailand? // Which sauce made from fermented fish is common in Thailand? | Vissaus (nam pla)//Fish sauce (nam pla) ; Sojasaus//Soy sauce ; Oestersaus//Oyster sauce ; Hoisin
+mc Wat is 'bibimbap'? // What is bibimbap? | Koreaanse rijst met groenten en ei//Korean rice with vegetables and egg ; Japanse noedels//Japanese noodles ; Chinese soep//Chinese soup ; Vietnamese loempia//Vietnamese spring roll
+mc Wat is 'banh mi'? // What is banh mi? | Vietnamees stokbroodje//Vietnamese baguette sandwich ; Thaise soep//Thai soup ; Chinese dumpling ; Japanse rijstbal//Japanese rice ball
+mc Wat is 'laksa'? // What is laksa? | Pittige noedelsoep met kokos (Maleisië/Singapore)//Spicy coconut noodle soup (Malaysia/Singapore) ; Indiase curry//Indian curry ; Japanse ramen//Japanese ramen ; Koreaanse barbecue//Korean barbecue
+mc Wat is 'satay' (saté)? // What is satay? | Geroosterde spiesjes met pindasaus//Grilled skewers with peanut sauce ; Gebakken rijst//Fried rice ; Noedelsoep//Noodle soup ; Kokosdessert//Coconut dessert
+mc Wat is 'tempura'? // What is tempura? | Gefrituurde groenten of vis in beslag//Battered fried vegetables or fish ; Rauwe vis//Raw fish ; Noedels//Noodles ; Rijstwijn//Rice wine
+mc Wat is 'teriyaki'? // What is teriyaki? | Japanse zoete sojaglazuur//Japanese sweet soy glaze ; Rauwe vis//Raw fish ; Zeewier//Seaweed ; Gefrituurde tofu//Fried tofu
+mc Wat is 'pekingeend'? // What is Peking duck? | Geroosterde eend met knapperig vel//Roast duck with crispy skin ; Eendensoep//Duck soup ; Gekookte eend//Boiled duck ; Eendenpaté//Duck pâté
+tf In Thailand eet men noedels vaak met stokjes, maar rijst met lepel en vork. // In Thailand noodles are often eaten with chopsticks but rice with spoon and fork. | W
+@cat dieren
+@choice safari
+mc Welke grote kat heeft vlekken in rozetten en klimt in bomen met haar prooi? // Which big cat has rosette spots and drags prey up trees? | Luipaard//Leopard ; Jachtluipaard//Cheetah ; Leeuw//Lion ; Serval
+mc Welk dier is de grootste antilope? // Which is the largest antelope? | Elandantilope//Common eland ; Impala ; Gnoe//Wildebeest ; Koedoe//Kudu
+mc Welke antilope springt heel hoog en is talrijk in Oost-Afrika? // Which antelope leaps high and is numerous in East Africa? | Impala ; Eland ; Oryx ; Springbok (zuidelijk)//Springbok (southern)
+mc Welk dier is het nationale symbool van Zuid-Afrika (een antilope)? // Which antelope is South Africa's national animal? | Springbok ; Impala ; Koedoe//Kudu ; Gnoe//Wildebeest
+mc Welke vogel is de grootste vliegende vogel van Afrika (gewicht)? // Which is Africa's heaviest flying bird? | Koritrap (kori bustard)//Kori bustard ; Struisvogel//Ostrich ; Maraboe//Marabou ; Gier//Vulture
+mc Welk dier heeft een hoorn van keratine (zoals nagels) op de neus? // Which animal has a keratin horn on its nose? | Neushoorn//Rhinoceros ; Olifant//Elephant ; Nijlpaard//Hippo ; Wrattenzwijn//Warthog
+mc Welk dier zweet een rode vloeistof die als zonnecrème werkt? // Which animal secretes a red fluid that acts as sunscreen? | Nijlpaard//Hippopotamus ; Olifant//Elephant ; Neushoorn//Rhino ; Buffel//Buffalo
+mc Welk dier is familie van de giraf en leeft in het oerwoud van Congo? // Which animal related to the giraffe lives in the Congo rainforest? | Okapi ; Zebra ; Tapir ; Bongo
+mc Welke aap is de grootste? // Which is the largest ape? | Gorilla ; Chimpansee//Chimpanzee ; Orang-oetan//Orangutan ; Bonobo
+mc Welke aap staat genetisch het dichtst bij de mens (samen met bonobo)? // Which ape is genetically closest to humans (with the bonobo)? | Chimpansee//Chimpanzee ; Gorilla ; Orang-oetan//Orangutan ; Baviaan//Baboon
+mc Welk Afrikaans dier lijkt op een varken met slagtanden? // Which African animal looks like a pig with tusks? | Wrattenzwijn//Warthog ; Tapir ; Nijlpaard//Hippo ; Miereneter//Aardvark
+tf Leeuwen jagen vooral 's nachts en de leeuwinnen doen het meeste jachtwerk. // Lions hunt mostly at night and lionesses do most of the hunting. | W
+@cat films
+@choice series
+mc In welke serie werken artsen in het Seattle Grace Hospital? // In which series do doctors work at Seattle Grace Hospital? | Grey's Anatomy ; ER ; House ; Scrubs
+mc In welke serie lost een ongemanierde arts met een wandelstok medische raadsels op? // In which series does a rude doctor with a cane solve medical puzzles? | House ; Grey's Anatomy ; ER ; The Good Doctor
+mc In welke serie zoekt een groep overlevenden na een vliegtuigcrash op een eiland naar antwoorden? // In which series do plane crash survivors on an island seek answers? | Lost ; Survivor ; Manifest ; Yellowjackets
+mc Welke Britse serie gaat over een tijdreizende 'Doctor' met een blauwe politiecel? // Which British series is about a time-travelling Doctor with a blue police box? | Doctor Who ; Sherlock ; Torchwood ; Black Mirror
+mc Welke Britse serie met Benedict Cumberbatch speelt een moderne detective in Londen? // Which British series with Benedict Cumberbatch features a modern London detective? | Sherlock ; Luther ; Broadchurch ; Doctor Who
+mc Welke Vlaamse reeks volgt politieagenten in Gent? // Which Flemish series follows police officers in Ghent? | Flikken ; Aspe ; Witse ; Zone Stad
+mc Welke Netflix-serie draait om een koningsfamilie in het Regency-tijdperk met veel bals? // Which Netflix series is about high society in the Regency era with balls? | Bridgerton ; The Crown ; Downton Abbey ; Victoria
+mc Welke animatieserie volgt de familie Griffin? // Which animated series follows the Griffin family? | Family Guy ; The Simpsons ; American Dad ; South Park
+mc Welke animatieserie speelt in een stadje in Colorado met vier jongens? // Which animated series is set in a Colorado town with four boys? | South Park ; Family Guy ; Rick and Morty ; King of the Hill
+tf 'De Kampioenen' liep van 1990 tot 2011 op de Vlaamse tv. // 'De Kampioenen' ran on Flemish TV from 1990 to 2011. | W
+@cat muziek
+@choice instrumenten
+mc Welk koperblaasinstrument heeft (meestal) drie ventielen? // Which brass instrument has three valves? | Trompet//Trumpet ; Trombone ; Saxofoon//Saxophone ; Hobo//Oboe
+mc Welk instrument heeft 47 snaren en pedalen? // Which instrument has 47 strings and pedals? | Concertharp//Concert harp ; Piano ; Citer//Zither ; Cello
+mc Welk instrument bespeel je met stokjes en heeft houten staven? // Which instrument with wooden bars is played with mallets? | Xylofoon//Xylophone ; Triangel//Triangle ; Pauk//Timpani ; Vibrafoon (metaal)//Vibraphone (metal)
+mc Welk instrument is een grote ketelvormige trommel in het orkest? // Which instrument is a large kettle-shaped drum in an orchestra? | Pauk//Timpani ; Snaredrum ; Bongo ; Djembé
+mc Welk instrument maakt geluid zonder dat je het aanraakt (antennes)? // Which instrument makes sound without touching (antennas)? | Theremin ; Synthesizer ; Ondes Martenot ; Mellotron
+mc Welk instrument heeft een balg en knoppen of toetsen? // Which instrument has bellows and buttons or keys? | Accordeon//Accordion ; Orgel//Organ ; Doedelzak//Bagpipes ; Harmonium
+mc Welk instrument is het grootste muziekinstrument in een kerk? // Which is the largest musical instrument in a church? | Orgel//Organ ; Piano ; Klokken//Bells ; Harp
+mc Hoe heet een torenklokkenspel dat door een beiaardier bespeeld wordt? // What is a tower bell instrument played by a carillonneur? | Beiaard (carillon)//Carillon ; Orgel//Organ ; Klokkenspel//Glockenspiel ; Xylofoon//Xylophone
+mc Welk instrument is groter: een altviool of een viool? // Which is bigger: a viola or a violin? | Altviool//Viola ; Viool//Violin ; Even groot//Same size ; Hangt af van het merk//Depends on brand
+mc Welk elektronisch instrument kan allerlei klanken nabootsen (bv. Moog)? // Which electronic instrument can imitate many sounds (e.g. Moog)? | Synthesizer ; Theremin ; Elektrische gitaar//Electric guitar ; Drumcomputer//Drum machine
+tf Een piano heeft 52 witte en 36 zwarte toetsen. // A piano has 52 white and 36 black keys. | W

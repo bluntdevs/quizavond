@@ -1,0 +1,103 @@
+# Batch 4r: gokronde-schattingen per onderwerp (extra)
+@cat geschiedenis
+@choice -
+gs In welk jaar werd Brugge een Werelderfgoedstad (historisch centrum)? // In which year was Bruges' historic centre UNESCO-listed? | 2000 | jaar//year
+gs In welk jaar begon de Honderdjarige Oorlog? // In which year did the Hundred Years' War begin? | 1337 | jaar//year
+gs In welk jaar vond de Guldensporenslag plaats? // In which year was the Battle of the Golden Spurs? | 1302 | jaar//year
+gs In welk jaar werd Karel V geboren in Gent? // In which year was Charles V born in Ghent? | 1500 | jaar//year
+gs In welk jaar werd de Amerikaanse onafhankelijkheid uitgeroepen? // In which year was American independence declared? | 1776 | jaar//year
+gs In welk jaar kwam Hitler aan de macht in Duitsland? // In which year did Hitler come to power in Germany? | 1933 | jaar//year
+gs In welk jaar ging de Sovjet-Unie uiteen? // In which year did the Soviet Union dissolve? | 1991 | jaar//year
+gs In welk jaar stierf koningin Elizabeth II? // In which year did Queen Elizabeth II die? | 2022 | jaar//year
+gs In welk jaar werd Barack Obama voor het eerst verkozen tot president? // In which year was Barack Obama first elected president? | 2008 | jaar//year
+gs In welk jaar begon de coronapandemie (eerste uitbraak)? // In which year did the COVID pandemic begin (first outbreak)? | 2019 | jaar//year
+gs In welk jaar werd Facebook opgericht? // In which year was Facebook founded? | 2004 | jaar//year
+gs In welk jaar trouwden prins William en Kate? // In which year did Prince William and Kate marry? | 2011 | jaar//year
+gs Hoeveel jaar duurde de Tachtigjarige Oorlog echt (ongeveer)? // How many years did the Eighty Years' War actually last (approx)? | 80 | jaar//years
+@cat sport
+@choice -
+gs Hoeveel landen organiseerden samen het EK voetbal 2000? // How many countries co-hosted Euro 2000? | 2 | landen//countries
+gs Hoeveel keer won Eddy Merckx de Giro d'Italia? // How many times did Eddy Merckx win the Giro? | 5 | keer//times
+gs Hoeveel keer won Tom Boonen Parijs-Roubaix? // How many times did Tom Boonen win Paris-Roubaix? | 4 | keer//times
+gs Hoeveel keer werd Sven Nys wereldkampioen veldrijden bij de elite? // How many elite cyclo-cross world titles did Sven Nys win? | 2 | keer//times
+gs Hoeveel keer won Roger Federer Wimbledon? // How many times did Roger Federer win Wimbledon? | 8 | keer//times
+gs Hoeveel Grand Slams won Novak Djokovic in het enkelspel (record, 2025)? // How many Grand Slam singles titles has Novak Djokovic won (2025)? | 24 | titels//titles
+gs Hoeveel olympische medailles won Michael Phelps in totaal? // How many Olympic medals did Michael Phelps win in total? | 28 | medailles//medals
+gs Hoeveel keer won Lionel Messi de Ballon d'Or? // How many times has Lionel Messi won the Ballon d'Or? | 8 | keer//times
+gs Hoe hoog hangt een volleybalnet bij de mannen (cm)? // How high is a men's volleyball net (cm)? | 243 | cm
+gs Hoeveel meter is een atletiekpiste (één ronde, binnenste baan)? // How long is one lap of an athletics track (inner lane, m)? | 400 | meter//metres
+gs Hoeveel spelers telt een hockeyploeg op het veld (incl. keeper)? // How many players are on a field hockey team on the field (incl. keeper)? | 11 | spelers//players
+@cat landen
+@choice -
+gs Hoeveel inwoners telt Brussel (gewest, ongeveer, in miljoen)? // About how many people live in the Brussels region (millions)? | 1.25 | miljoen//million
+gs Hoeveel inwoners telt de metropool Bangkok ongeveer (in miljoen)? // About how many people live in metropolitan Bangkok (millions)? | 11 | miljoen//million
+gs Hoeveel inwoners telt Tokio (metropool) ongeveer (in miljoen)? // About how many people live in greater Tokyo (millions)? | 37 | miljoen//million
+gs Hoeveel inwoners telt China ongeveer (in miljard)? // About how many people live in China (billions)? | 1.4 | miljard//billion
+gs Hoeveel inwoners telt de wereld ongeveer (in miljard, 2025)? // About how many people live in the world (billions, 2025)? | 8.2 | miljard//billion
+gs Hoeveel landen grenzen aan Duitsland? // How many countries border Germany? | 9 | landen//countries
+gs Hoeveel landen grenzen aan Frankrijk (Europees vasteland, incl. Monaco en Andorra)? // How many countries border mainland France (incl. Monaco and Andorra)? | 8 | landen//countries
+gs Hoeveel km lang is de grens tussen België en Nederland ongeveer? // About how long is the Belgium–Netherlands border (km)? | 450 | km
+gs Hoeveel km is het van Ieper naar Brussel (ongeveer, via de weg)? // About how far is it by road from Ypres to Brussels (km)? | 130 | km
+gs Hoeveel graden is het in Bangkok gemiddeld in januari (°C)? // What is Bangkok's average temperature in January (°C)? | 27 | °C
+gs Hoeveel eilanden telt de Filipijnen ongeveer (in duizend)? // About how many thousand islands do the Philippines have? | 7.6 | duizend//thousand
+@cat dieren
+@choice -
+gs Hoeveel soorten pinguïns zijn er ongeveer? // About how many penguin species are there? | 18 | soorten//species
+gs Hoe lang kan een krokodil onder water blijven (minuten, ongeveer)? // About how long can a crocodile stay underwater (minutes)? | 60 | minuten//minutes
+gs Hoeveel poten heeft een duizendpoot meestal echt (gewone soorten)? // How many legs do common centipedes have? | 30 | poten//legs
+gs Hoeveel keer per seconde slaat een kolibrie ongeveer met zijn vleugels? // About how many times per second does a hummingbird beat its wings? | 50 | keer//times
+gs Hoeveel kilometer kan een noordse stern per jaar vliegen (heen en terug, ongeveer, in duizend)? // How many thousand km can an Arctic tern fly per year? | 70 | duizend km//thousand km
+gs Hoe lang is een anaconda maximaal ongeveer (meter)? // About how long can an anaconda get (m)? | 9 | meter//metres
+@cat eten
+@choice -
+gs Hoeveel kg kaas eet een Fransman gemiddeld per jaar (ongeveer)? // About how many kg of cheese does a French person eat per year? | 26 | kg
+gs Hoeveel kopjes koffie haal je ongeveer uit 1 kg koffiebonen? // About how many cups of coffee from 1 kg of beans? | 120 | kopjes//cups
+gs Hoeveel calorieën zitten er ongeveer in een middelgrote banaan? // About how many calories in a medium banana? | 105 | kcal
+gs Hoeveel graden Celsius moet water hebben voor groene thee (ideaal, ongeveer)? // About what temperature is ideal for green tea (°C)? | 80 | °C
+gs Hoeveel minuten moet een eitje koken voor een zacht eitje (ongeveer)? // About how many minutes for a soft-boiled egg? | 6 | minuten//minutes
+gs Hoeveel procent alcohol heeft Duvel? // What is Duvel's alcohol percentage? | 8.5 | %
+gs Hoeveel procent alcohol heeft Westmalle Tripel? // What is Westmalle Tripel's alcohol percentage? | 9.5 | %
+@cat muziek
+@choice -
+gs In welk jaar werd Stromae geboren? // In which year was Stromae born? | 1985 | jaar//year
+gs In welk jaar overleed Jacques Brel? // In which year did Jacques Brel die? | 1978 | jaar//year
+gs In welk jaar vond het eerste Woodstock-festival plaats? // In which year was the first Woodstock festival? | 1969 | jaar//year
+gs In welk jaar brachten The Beatles hun eerste single 'Love Me Do' uit? // In which year did The Beatles release 'Love Me Do'? | 1962 | jaar//year
+gs Hoeveel landen deden ongeveer mee aan het Songfestival 2025? // About how many countries took part in Eurovision 2025? | 37 | landen//countries
+@cat films
+@choice -
+gs In welk jaar kwam 'The Lion King' (tekenfilm) uit? // In which year was the animated 'The Lion King' released? | 1994 | jaar//year
+gs In welk jaar kwam 'Frozen' uit? // In which year was 'Frozen' released? | 2013 | jaar//year
+gs In welk jaar kwam 'Avatar' uit? // In which year was 'Avatar' released? | 2009 | jaar//year
+gs Hoeveel minuten duurt 'Avengers: Endgame' ongeveer? // About how many minutes long is 'Avengers: Endgame'? | 181 | minuten//minutes
+@cat games
+@choice -
+gs In welk jaar kwam Pokémon GO uit? // In which year was Pokémon GO released? | 2016 | jaar//year
+gs In welk jaar kwam Fortnite (Battle Royale) uit? // In which year was Fortnite Battle Royale released? | 2017 | jaar//year
+gs Hoeveel miljoen PlayStation 2's werden er ongeveer verkocht? // About how many million PS2s were sold? | 160 | miljoen//million
+gs Hoeveel vakjes heeft een Mens-erger-je-niet-bord ongeveer (rondgang)? // About how many squares does the Ludo track have? | 40 | vakjes//squares
+@cat voertuigen
+@choice -
+gs In welk jaar reed de eerste Tesla (Roadster)? // In which year was the first Tesla Roadster delivered? | 2008 | jaar//year
+gs In welk jaar vloog de Concorde voor het eerst? // In which year did Concorde first fly? | 1969 | jaar//year
+gs Hoeveel containers (TEU) kan het grootste containerschip vervoeren (in duizend)? // How many thousand TEU can the largest container ship carry? | 24 | duizend//thousand
+@cat ruimte
+@choice -
+gs Hoeveel kilometer is de zon van de aarde (in miljoen)? // How many million km is the Sun from Earth? | 150 | miljoen km//million km
+gs Hoeveel graden Celsius is het 's nachts op de maan ongeveer? // About how cold is the Moon at night (°C)? | -170 | °C
+gs Hoeveel kg weegt een ruimtepak van NASA ongeveer (op aarde)? // About how heavy is a NASA spacesuit on Earth (kg)? | 130 | kg
+gs Hoeveel minuten duurde de eerste ruimtevlucht van Gagarin ongeveer? // About how many minutes did Gagarin's first spaceflight last? | 108 | minuten//minutes
+@cat wetenschap
+@choice -
+gs Hoeveel procent van je lichaamsgewicht zijn je botten ongeveer? // About what percentage of your body weight are your bones? | 15 | %
+gs Hoeveel keer knipper je ongeveer per minuut? // About how many times per minute do you blink? | 15 | keer//times
+gs Hoeveel miljard zenuwcellen heeft het menselijk brein ongeveer? // About how many billion neurons are in the human brain? | 86 | miljard//billion
+gs Hoeveel liter lucht adem je ongeveer per dag in (in duizend)? // About how many thousand litres of air do you breathe per day? | 11 | duizend liter//thousand litres
+@cat talen
+@choice -
+gs Hoeveel letters telt het Spaanse alfabet (met ñ)? // How many letters are in the Spanish alphabet (with ñ)? | 27 | letters
+gs Hoeveel letters telt het Hawaïaanse alfabet? // How many letters does the Hawaiian alphabet have? | 13 | letters
+gs Hoeveel letters telt het kortste alfabet ter wereld (Rotokas)? // How many letters does the shortest alphabet (Rotokas) have? | 12 | letters
+gs Hoeveel mensen spreken Frans wereldwijd ongeveer (in miljoen)? // About how many million people speak French worldwide? | 320 | miljoen//million
+gs Hoeveel procent van de Belgen heeft Nederlands als moedertaal (ongeveer)? // About what percentage of Belgians are native Dutch speakers? | 59 | %
+gs Hoeveel mensen spreken Duits als moedertaal in België (ongeveer)? // About how many people in Belgium speak German natively? | 78000 | mensen//people
