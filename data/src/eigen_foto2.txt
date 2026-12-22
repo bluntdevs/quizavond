@@ -1,0 +1,84 @@
+# Fotovragen deel 2 (titels gecontroleerd via Wikipedia pageimages)
+@cat landen
+@choice -
+ph Alhambra | Welk paleis is dit? // Which palace is this? | Alhambra (Granada) ; Alcázar (Sevilla)//Alcázar (Seville) ; Escorial ; Mezquita (Córdoba)
+ph Hagia_Sophia | Welk gebouw is dit? // Which building is this? | Hagia Sophia (Istanboel)//Hagia Sophia (Istanbul) ; Blauwe Moskee//Blue Mosque ; Taj Mahal ; Sint-Pieter (Rome)//St Peter's (Rome)
+ph Saint_Basil's_Cathedral | Welke kathedraal is dit? // Which cathedral is this? | Basiliuskathedraal (Moskou)//St Basil's (Moscow) ; Sagrada Família ; Notre-Dame ; Hagia Sophia
+ph Marina_Bay_Sands | In welke stad staat dit hotel met een 'schip' bovenop? // In which city is this hotel with a 'ship' on top? | Singapore ; Dubai ; Hongkong//Hong Kong ; Kuala Lumpur
+ph Forbidden_City | Wat zie je hier? // What is shown here? | Verboden Stad (Peking)//Forbidden City (Beijing) ; Keizerlijk Paleis Tokio//Imperial Palace Tokyo ; Grote Paleis Bangkok//Grand Palace Bangkok ; Gyeongbokgung (Seoul)
+ph Trevi_Fountain | Welke fontein is dit? // Which fountain is this? | Trevifontein (Rome)//Trevi Fountain (Rome) ; Manneken Pis ; Fontein van Bellagio//Bellagio Fountain ; Fontaine Saint-Michel
+ph Château_de_Chambord | Welk Frans kasteel is dit? // Which French château is this? | Chambord ; Versailles ; Chenonceau ; Mont-Saint-Michel
+ph Notre-Dame_de_Paris | Welke kathedraal is dit? // Which cathedral is this? | Notre-Dame (Parijs)//Notre-Dame (Paris) ; Dom van Keulen//Cologne Cathedral ; Westminster Abbey ; Kathedraal van Reims//Reims Cathedral
+ph Cologne_Cathedral | Welke kathedraal is dit? // Which cathedral is this? | Dom van Keulen//Cologne Cathedral ; Notre-Dame ; Milaan Dom//Milan Cathedral ; Sint-Romboutskathedraal//St Rumbold's
+ph Edinburgh_Castle | Welk kasteel is dit? // Which castle is this? | Edinburgh Castle ; Windsor Castle ; Neuschwanstein ; Gravensteen
+ph The_Little_Mermaid_(statue) | In welke stad staat dit beeldje? // In which city is this statue? | Kopenhagen//Copenhagen ; Oslo ; Stockholm ; Amsterdam
+ph Menin_Gate | Welk monument in Ieper is dit? // Which monument in Ypres is this? | Menenpoort//Menin Gate ; Lakenhalle//Cloth Hall ; Tyne Cot ; IJzertoren//Yser Tower
+ph Cloth_Hall,_Ypres | Welk gebouw is dit? // Which building is this? | Lakenhalle van Ieper//Cloth Hall of Ypres ; Belfort van Brugge//Belfry of Bruges ; Stadhuis van Leuven//Leuven Town Hall ; Gravensteen
+ph Gravensteen | Welke burcht is dit? // Which castle is this? | Gravensteen (Gent)//Gravensteen (Ghent) ; Steen (Antwerpen)//Het Steen (Antwerp) ; Kasteel van Bouillon//Bouillon Castle ; Kasteel van Gaasbeek//Gaasbeek Castle
+ph Antwerpen-Centraal_railway_station | Welk station is dit? // Which station is this? | Antwerpen-Centraal//Antwerp Central ; Gent-Sint-Pieters ; Brussel-Zuid//Brussels-South ; Luik-Guillemins//Liège-Guillemins
+ph Mount_Rushmore | Wat is dit? // What is this? | Mount Rushmore ; Grand Canyon ; Hollywood Hills ; Monument Valley
+ph Space_Needle | In welke stad staat deze toren? // In which city is this tower? | Seattle ; Toronto ; Las Vegas ; San Francisco
+ph Empire_State_Building | Welk gebouw is dit? // Which building is this? | Empire State Building ; Chrysler Building ; One World Trade Center ; Burj Khalifa
+ph Victoria_Falls | Welke watervallen zijn dit? // Which waterfalls are these? | Victoriawatervallen//Victoria Falls ; Niagarawatervallen//Niagara Falls ; Iguazú ; Angel Falls
+ph Iguazu_Falls | Welke watervallen zijn dit? // Which waterfalls are these? | Iguazú-watervallen//Iguazu Falls ; Victoriawatervallen//Victoria Falls ; Niagarawatervallen//Niagara Falls ; Rijnwaterval//Rhine Falls
+ph Shwedagon_Pagoda | In welk land staat deze gouden pagode? // In which country is this golden pagoda? | Myanmar ; Thailand ; Laos ; Nepal
+ph Borobudur | In welk land staat deze tempel? // In which country is this temple? | Indonesië//Indonesia ; Cambodja//Cambodia ; India ; Thailand
+ph Potala_Palace | Welk paleis is dit? // Which palace is this? | Potalapaleis (Lhasa)//Potala Palace (Lhasa) ; Verboden Stad//Forbidden City ; Alhambra ; Grote Paleis Bangkok//Grand Palace Bangkok
+ph Mount_Kilimanjaro | Welke berg is dit? // Which mountain is this? | Kilimanjaro ; Mount Kenya ; Fuji ; Mont Blanc
+ph Mount_Everest | Welke berg is dit? // Which mountain is this? | Mount Everest ; K2 ; Matterhorn ; Kilimanjaro
+ph Burj_Al_Arab | In welke stad staat dit zeilvormige hotel? // In which city is this sail-shaped hotel? | Dubai ; Abu Dhabi ; Doha ; Singapore
+@cat dieren
+@choice -
+ph Narwhal | Welk dier is dit? // Which animal is this? | Narwal//Narwhal ; Beloega//Beluga ; Walrus ; Zwaardvis//Swordfish
+ph Pangolin | Welk dier is dit? // Which animal is this? | Schubdier//Pangolin ; Gordeldier//Armadillo ; Miereneter//Anteater ; Egel//Hedgehog
+ph Aye-aye | Welk dier is dit? // Which animal is this? | Vingerdier (aye-aye)//Aye-aye ; Spookdiertje//Tarsier ; Lori//Loris ; Opossum
+ph Quokka | Welk 'lachend' Australisch dier is dit? // Which 'smiling' Australian animal is this? | Quokka ; Wallaby ; Wombat ; Koala
+ph Kiwi_(bird) | Welke vogel is dit? // Which bird is this? | Kiwi ; Emoe//Emu ; Kasuaris//Cassowary ; Snip//Snipe
+ph Toucan | Welke vogel is dit? // Which bird is this? | Toekan//Toucan ; Neushoornvogel//Hornbill ; Papegaai//Parrot ; Pelikaan//Pelican
+ph Manatee | Welk dier is dit? // Which animal is this? | Lamantijn (zeekoe)//Manatee ; Zeehond//Seal ; Walrus ; Dolfijn//Dolphin
+ph Walrus | Welk dier is dit? // Which animal is this? | Walrus ; Zeeleeuw//Sea lion ; Zeeolifant//Elephant seal ; Lamantijn//Manatee
+ph Ring-tailed_lemur | Welk dier is dit? // Which animal is this? | Ringstaartmaki//Ring-tailed lemur ; Wasbeer//Raccoon ; Rode panda//Red panda ; Coati
+ph Wombat | Welk dier is dit? // Which animal is this? | Wombat ; Koala ; Bever//Beaver ; Marmot
+ph Tarsier | Welk dier met enorme ogen is dit? // Which animal with huge eyes is this? | Spookdiertje//Tarsier ; Lori//Loris ; Aye-aye ; Uil//Owl
+ph Shoebill | Welke vogel is dit? // Which bird is this? | Schoenbekooievaar//Shoebill ; Pelikaan//Pelican ; Reiger//Heron ; Maraboe//Marabou
+ph Proboscis_monkey | Welke aap met grote neus is dit? // Which big-nosed monkey is this? | Neusaap//Proboscis monkey ; Mandril//Mandrill ; Baviaan//Baboon ; Orang-oetan//Orangutan
+ph Snowy_owl | Welke uil is dit? // Which owl is this? | Sneeuwuil//Snowy owl ; Kerkuil//Barn owl ; Oehoe//Eagle owl ; Steenuil//Little owl
+@cat eten
+@choice -
+ph Stroopwafel | Wat is dit? // What is this? | Stroopwafel ; Luikse wafel//Liège waffle ; Speculoos ; Galette
+ph Gyoza | Wat is dit? // What is this? | Gyoza ; Loempia//Spring roll ; Ravioli ; Samosa
+ph Pho | Welk gerecht is dit? // Which dish is this? | Pho ; Ramen ; Tom yum ; Laksa
+ph Cuberdon | Welk Belgisch snoepje is dit? // Which Belgian sweet is this? | Cuberdon (neuzeke) ; Babbelaar ; Praline ; Lacquemant
+ph Moules-frites | Welk gerecht is dit? // Which dish is this? | Mosselen met frieten//Mussels and fries ; Paella ; Bouillabaisse ; Fish and chips
+ph Waterzooi | Welk Gents gerecht is dit? // Which Ghent dish is this? | Waterzooi ; Stoofvlees//Beef stew ; Hutsepot ; Konijn met pruimen//Rabbit with prunes
+ph Carbonade_flamande | Welk Vlaams gerecht is dit? // Which Flemish dish is this? | Stoofvlees (stoverij)//Flemish beef stew ; Goulash ; Chili con carne ; Boeuf bourguignon
+ph Nachos | Wat is dit? // What is this? | Nacho's//Nachos ; Taco's//Tacos ; Chips met dip//Chips and dip ; Quesadilla
+ph Falafel | Wat is dit? // What is this? | Falafel ; Bitterballen ; Arancini ; Kroketten//Croquettes
+ph Hummus | Wat is dit? // What is this? | Hummus ; Tzatziki ; Guacamole ; Baba ganoush
+ph Pierogi | Uit welk land komen deze gevulde deegflapjes? // Which country are these filled dumplings from? | Polen//Poland ; Italië//Italy ; China ; Rusland//Russia
+ph Goulash | Wat is dit? // What is this? | Goulash ; Stoofvlees//Beef stew ; Chili con carne ; Tomatensoep//Tomato soup
+@cat muziek
+@choice instrumenten
+ph Bagpipes | Welk instrument is dit? // Which instrument is this? | Doedelzak//Bagpipes ; Accordeon//Accordion ; Hobo//Oboe ; Harmonium
+ph Bassoon | Welk instrument is dit? // Which instrument is this? | Fagot//Bassoon ; Hobo//Oboe ; Klarinet//Clarinet ; Blokfluit//Recorder
+ph Oboe | Welk instrument is dit? // Which instrument is this? | Hobo//Oboe ; Klarinet//Clarinet ; Fagot//Bassoon ; Dwarsfluit//Flute
+ph Trombone | Welk instrument is dit? // Which instrument is this? | Trombone ; Trompet//Trumpet ; Tuba ; Hoorn//Horn
+ph Tuba | Welk instrument is dit? // Which instrument is this? | Tuba ; Trombone ; Sousafoon//Sousaphone ; Hoorn//Horn
+ph Mandolin | Welk instrument is dit? // Which instrument is this? | Mandoline//Mandolin ; Ukelele//Ukulele ; Luit//Lute ; Banjo
+ph Harmonica | Welk instrument is dit? // Which instrument is this? | Mondharmonica//Harmonica ; Kazoo ; Melodica ; Panfluit//Pan flute
+ph Cajón | Welk instrument is dit? // Which instrument is this? | Cajón ; Bongo ; Djembé ; Conga
+ph Bongo_drum | Welk instrument is dit? // Which instrument is this? | Bongo's//Bongos ; Djembé ; Conga ; Tamboerijn//Tambourine
+@cat voertuigen
+@choice -
+ph Monster_truck | Wat voor voertuig is dit? // What kind of vehicle is this? | Monstertruck//Monster truck ; Tractor ; Pick-up ; Legervoertuig//Military vehicle
+ph Hot_air_balloon | Wat is dit? // What is this? | Luchtballon//Hot-air balloon ; Zeppelin ; Parachute ; Weerballon//Weather balloon
+ph Snowmobile | Wat voor voertuig is dit? // What kind of vehicle is this? | Sneeuwscooter//Snowmobile ; Quad ; Jetski ; Pistenbully//Snowcat
+ph Lunar_Roving_Vehicle | Wat is dit voertuig? // What is this vehicle? | Maanwagen (Apollo)//Lunar rover (Apollo) ; Marsrover//Mars rover ; Buggy ; Golfkarretje//Golf cart
+ph Perseverance_(rover) | Wat is dit? // What is this? | Marsrover Perseverance//Mars rover Perseverance ; Maanwagen//Lunar rover ; Robotstofzuiger//Robot vacuum ; Graafmachine//Excavator
+@cat sport
+@choice -
+ph Lacrosse | Welke sport is dit? // Which sport is this? | Lacrosse ; Hockey ; Hurling ; Cricket
+ph Sepak_takraw | Welke sport is dit? // Which sport is this? | Sepak takraw ; Volleybal//Volleyball ; Footvolley ; Badminton
+ph Bobsleigh | Welke sport is dit? // Which sport is this? | Bobslee//Bobsleigh ; Rodelen//Luge ; Skeleton ; Curling
+ph Kabaddi | Welke sport is dit? // Which sport is this? | Kabaddi ; Rugby ; Worstelen//Wrestling ; Kho kho
+ph Polo | Welke sport is dit? // Which sport is this? | Polo ; Cricket ; Golf ; Lacrosse

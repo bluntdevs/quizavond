@@ -1,0 +1,114 @@
+# Batch 4h: klassieke muziek, kunst, mythologie, Disney/Pixar, koken, boten
+@cat muziek
+@choice -
+mc Welke componist schreef 'Für Elise'? // Which composer wrote 'Für Elise'? | Ludwig van Beethoven ; Wolfgang Amadeus Mozart ; Frédéric Chopin ; Franz Schubert
+mc Welke componist schreef 'De Vier Jaargetijden'? // Which composer wrote 'The Four Seasons'? | Antonio Vivaldi ; Johann Sebastian Bach ; Georg Friedrich Händel ; Joseph Haydn
+mc Welke componist schreef 'Het Zwanenmeer' en 'De Notenkraker'? // Which composer wrote 'Swan Lake' and 'The Nutcracker'? | Pjotr Tsjaikovski//Pyotr Tchaikovsky ; Sergej Rachmaninov//Sergei Rachmaninoff ; Igor Stravinsky ; Modest Moessorgski//Modest Mussorgsky
+mc Welke Oostenrijkse componist heet 'de Walskoning' (An der schönen blauen Donau)? // Which Austrian composer is the 'Waltz King' (Blue Danube)? | Johann Strauss II ; Joseph Haydn ; Franz Schubert ; Gustav Mahler
+mc Welk muziekstuk van Händel wordt vaak met Kerstmis gezongen ('Hallelujah')? // Which Händel work is often sung at Christmas ('Hallelujah')? | Messiah ; Water Music ; Requiem ; Carmina Burana
+mc Welk stuk van Carl Orff begint met het dramatische 'O Fortuna'? // Which Carl Orff work opens with the dramatic 'O Fortuna'? | Carmina Burana ; Bolero ; Requiem ; Messiah
+mc Welke componist schreef de 'Boléro'? // Which composer wrote the 'Boléro'? | Maurice Ravel ; Claude Debussy ; Erik Satie ; Georges Bizet
+mc Welke opera van Bizet speelt in Sevilla met een zigeunerin? // Which Bizet opera set in Seville features a gypsy woman? | Carmen ; La Traviata ; Aida ; Tosca
+mc Welke tenor zong 'Nessun dorma' op het WK voetbal 1990 beroemd? // Which tenor famously sang 'Nessun dorma' at the 1990 World Cup? | Luciano Pavarotti ; Plácido Domingo ; Andrea Bocelli ; José Carreras
+mc Welke Belgische componist wordt beschouwd als vader van de Franse orgelschool, geboren in Luik? // Which Liège-born composer is a father of the French organ school? | César Franck ; Adolphe Sax ; Eugène Ysaÿe ; André Grétry
+mc Welke internationale muziekwedstrijd in Brussel draagt de naam van een koningin? // Which international music competition in Brussels is named after a queen? | Koningin Elisabethwedstrijd//Queen Elisabeth Competition ; Koningin Fabiolawedstrijd ; Koningin Astridprijs ; Koningin Mathildeconcours
+tf Beethoven was Duits. // Beethoven was German. | W
+tf Mozart werd ruim 60 jaar oud. // Mozart lived to be over 60. | N
+gs Hoeveel symfonieën schreef Mozart ongeveer? // About how many symphonies did Mozart write? | 41 | symfonieën//symphonies
+@cat geschiedenis
+@choice -
+mc Wie schilderde de Mona Lisa? // Who painted the Mona Lisa? | Leonardo da Vinci ; Michelangelo ; Rafaël//Raphael ; Botticelli
+mc Welke schilder maakte 'Meisje met de parel'? // Who painted 'Girl with a Pearl Earring'? | Johannes Vermeer ; Rembrandt ; Jan Steen ; Pieter de Hooch
+mc Welke schilder maakte 'De Sterrennacht'? // Who painted 'The Starry Night'? | Vincent van Gogh ; Claude Monet ; Paul Gauguin ; Edvard Munch
+mc Welke Noorse schilder maakte 'De Schreeuw'? // Which Norwegian painter made 'The Scream'? | Edvard Munch ; Vincent van Gogh ; Gustav Klimt ; Egon Schiele
+mc Welke Oostenrijkse schilder maakte 'De Kus' met veel goud? // Which Austrian painter made 'The Kiss' with lots of gold? | Gustav Klimt ; Egon Schiele ; Edvard Munch ; Alfons Mucha
+mc Welke Franse schilder schilderde vaak waterlelies? // Which French painter often painted water lilies? | Claude Monet ; Édouard Manet ; Auguste Renoir ; Paul Cézanne
+mc Welke kunststroming is Monet een bekend voorbeeld van? // Which art movement is Monet a famous example of? | Impressionisme//Impressionism ; Kubisme//Cubism ; Surrealisme//Surrealism ; Barok//Baroque
+mc Welke kunststroming is Picasso's 'Les Demoiselles d'Avignon' een begin van? // Which movement did Picasso's 'Les Demoiselles d'Avignon' help start? | Kubisme//Cubism ; Impressionisme//Impressionism ; Pop-art//Pop art ; Romantiek//Romanticism
+mc Welke Amerikaanse kunstenaar maakte pop-art met soepblikken van Campbell? // Which American artist made pop art with Campbell's soup cans? | Andy Warhol ; Roy Lichtenstein ; Jackson Pollock ; Keith Haring
+mc Welke Belgische surrealist schilderde mannen met bolhoeden en een appel voor het gezicht? // Which Belgian surrealist painted bowler-hatted men with an apple before the face? | René Magritte ; Paul Delvaux ; James Ensor ; Pieter Bruegel
+mc Welke Vlaamse Primitief schilderde 'Het Arnolfini-portret'? // Which Flemish Primitive painted 'The Arnolfini Portrait'? | Jan van Eyck ; Hans Memling ; Rogier van der Weyden ; Hugo van der Goes
+mc Welk paneel van het Lam Gods werd in 1934 gestolen en nooit teruggevonden? // Which panel of the Ghent Altarpiece was stolen in 1934 and never found? | De Rechtvaardige Rechters//The Just Judges ; Adam en Eva//Adam and Eve ; De Zingende Engelen//The Singing Angels ; Het Mystieke Lam//The Mystic Lamb
+mc In welk museum hangt 'De Sterrennacht'? // In which museum is 'The Starry Night'? | MoMA (New York) ; Louvre ; Rijksmuseum ; Van Gogh Museum
+tf Van Gogh verkocht tijdens zijn leven honderden schilderijen. // Van Gogh sold hundreds of paintings during his life. | N
+gs Hoeveel schilderijen verkocht Van Gogh tijdens zijn leven volgens de bekende overlevering? // According to tradition, how many paintings did Van Gogh sell during his life? | 1 | schilderij(en)//painting(s)
+gs In welk jaar werd het Lam Gods voltooid? // In which year was the Ghent Altarpiece completed? | 1432 | jaar//year
+@choice -
+mc Wie is in de Griekse mythologie de god van de zee? // Who is the god of the sea in Greek mythology? | Poseidon ; Zeus ; Hades ; Apollo
+mc Wie is in de Griekse mythologie de god van de onderwereld? // Who is the god of the underworld in Greek mythology? | Hades ; Poseidon ; Ares ; Hermes
+mc Welke Griekse held had alleen een kwetsbare hiel? // Which Greek hero was vulnerable only in his heel? | Achilles ; Hercules ; Odysseus ; Perseus
+mc Welke held moest twaalf werken uitvoeren? // Which hero had to perform twelve labours? | Hercules (Herakles) ; Theseus ; Jason ; Achilles
+mc Hoe heet het monster met slangen als haar dat je in steen verandert? // What is the monster with snakes for hair that turns you to stone? | Medusa ; Hydra ; Sfinx//Sphinx ; Cerberus
+mc Hoe heet de driekoppige hond die de onderwereld bewaakt? // What is the three-headed dog guarding the underworld? | Cerberus ; Fluffy ; Orthros ; Hydra
+mc Welke Griekse held reisde tien jaar terug naar huis na de Trojaanse oorlog? // Which Greek hero spent ten years travelling home after the Trojan War? | Odysseus ; Achilles ; Agamemnon ; Hector
+mc Hoe kwamen de Grieken Troje binnen? // How did the Greeks get into Troy? | Met een houten paard//With a wooden horse ; Via een tunnel//Through a tunnel ; Met ladders//With ladders ; Over zee//By sea
+mc Wie stal volgens de Griekse mythe het vuur van de goden voor de mensen? // Who stole fire from the gods for humans in Greek myth? | Prometheus ; Icarus ; Atlas ; Pandora
+mc Wie is de oppergod in de Noorse mythologie? // Who is the chief god in Norse mythology? | Odin ; Thor ; Loki ; Freyr
+mc Welke Noorse god is bekend als bedrieger? // Which Norse god is known as a trickster? | Loki ; Odin ; Baldr ; Tyr
+mc Naar welke Noorse god is donderdag genoemd? // Which Norse god is Thursday named after? | Thor (Donar) ; Odin ; Loki ; Frigg
+mc Hoe heet het paradijs van gesneuvelde Vikingkrijgers? // What is the hall of fallen Viking warriors called? | Walhalla//Valhalla ; Asgard ; Midgard ; Olympus
+tf Pegasus is een gevleugeld paard. // Pegasus is a winged horse. | W
+@cat films
+@choice disney
+mc Hoe heet de prinses in 'Aladdin'? // What is the princess in 'Aladdin' called? | Jasmine ; Ariel ; Belle ; Mulan
+mc Hoe heet de geest in 'Aladdin'? // What is the genie's role in 'Aladdin'? | De geest uit de lamp (Genie)//The Genie of the lamp ; Jafar ; Iago ; Abu
+mc Hoe heet het aapje van Aladdin? // What is Aladdin's monkey called? | Abu ; Rafiki ; Iago ; Pascal
+mc Hoe heet de kameleon in 'Rapunzel' (Tangled)? // What is the chameleon in 'Tangled' called? | Pascal ; Maximus ; Heihei ; Sebastian
+mc Hoe heet de krab in 'De kleine zeemeermin'? // What is the crab in 'The Little Mermaid' called? | Sebastiaan//Sebastian ; Botje//Flounder ; Scuttle ; Ursula
+mc Hoe heet de zeeheks in 'De kleine zeemeermin'? // What is the sea witch in 'The Little Mermaid' called? | Ursula ; Maleficent ; Cruella ; Yzma
+mc Hoe heet de schurk in '101 Dalmatiërs'? // What is the villain in '101 Dalmatians' called? | Cruella de Vil ; Ursula ; Maleficent ; Lady Tremaine
+mc Welke Disneyprinses komt uit China en vecht als soldaat? // Which Disney heroine is from China and fights as a soldier? | Mulan ; Pocahontas ; Moana ; Raya
+mc Welke Disneyfilm speelt in Polynesië met een halfgod Maui? // Which Disney film is set in Polynesia with demigod Maui? | Moana (Vaiana) ; Lilo & Stitch ; Encanto ; Raya
+mc Hoe heet het blauwe buitenaardse wezentje dat bij Lilo woont? // What is the blue alien living with Lilo called? | Stitch ; Groot ; Grogu ; Experiment 625
+mc In welke Disneyfilm heeft een Colombiaanse familie magische krachten behalve Mirabel? // In which Disney film does a Colombian family have magic except Mirabel? | Encanto ; Coco ; Wish ; Elemental
+mc Op wie wordt Belle verliefd in 'Belle en het Beest'? // In 'Beauty and the Beast', who does Belle fall for? | Het Beest//The Beast ; Gaston ; Lumière ; Maurice
+mc Hoe heet de kandelaar in 'Belle en het Beest'? // What is the candelabra in 'Beauty and the Beast' called? | Lumière ; Tik Tak//Cogsworth ; Mevrouw Tuit//Mrs Potts ; Barstje//Chip
+mc Welke Disneyfilm volgt een jongen die door wolven werd opgevoed? // Which Disney film follows a boy raised by wolves? | Jungle Book ; Tarzan ; Peter Pan ; Robin Hood
+mc Hoe heet de beer in 'Jungle Book'? // What is the bear in 'The Jungle Book' called? | Baloe//Baloo ; Bagheera ; Shere Khan ; Kaa
+mc Hoe heet de tijger in 'Jungle Book'? // What is the tiger in 'The Jungle Book' called? | Shere Khan ; Bagheera ; Kaa ; Rajah
+mc Hoe heet de fee bij Peter Pan? // What is the fairy with Peter Pan called? | Tinkerbel//Tinker Bell ; Navi ; Fauna ; Silvermist
+mc Wat moet Pinokkio doen om een echte jongen te worden? // What must Pinocchio do to become a real boy? | Dapper, eerlijk en onzelfzuchtig zijn//Be brave, truthful and unselfish ; Een wens doen//Make a wish ; Een appel eten//Eat an apple ; Zijn neus laten groeien//Grow his nose
+mc Wat gebeurt er met de neus van Pinokkio als hij liegt? // What happens to Pinocchio's nose when he lies? | Ze groeit//It grows ; Ze wordt rood//It turns red ; Ze krimpt//It shrinks ; Ze valt af//It falls off
+tf Sneeuwwitje en de zeven dwergen (1937) was Disney's eerste lange tekenfilm. // Snow White (1937) was Disney's first animated feature. | W
+@choice pixar
+mc Hoe heet de blauwe harige reus in 'Monsters, Inc.'? // What is the big blue furry monster in 'Monsters, Inc.' called? | Sulley ; Mike ; Randall ; Boo
+mc Hoe heet de schildpad die 'dude' zegt in 'Finding Nemo'? // What is the 'dude' turtle in 'Finding Nemo' called? | Crush ; Squirt ; Marlin ; Bruce
+mc Welk superheldengezin met Mr. Incredible staat in een Pixarfilm? // Which superhero family with Mr. Incredible is in a Pixar film? | The Incredibles ; The Avengers ; Fantastic Four ; X-Men
+mc Hoe heet de stijlvolle kleine ontwerpster in 'The Incredibles'? // What is the stylish little designer in 'The Incredibles' called? | Edna Mode ; Violet ; Elastigirl ; Mirage
+mc Welke emotie is blauw in 'Inside Out'? // Which emotion is blue in 'Inside Out'? | Verdriet//Sadness ; Woede//Anger ; Angst//Fear ; Afkeer//Disgust
+mc Welke nieuwe emotie verscheen in 'Inside Out 2' (oranje)? // Which new emotion appeared in 'Inside Out 2' (orange)? | Angst (Anxiety)//Anxiety ; Jaloezie//Envy ; Schaamte//Embarrassment ; Verveling//Ennui
+mc Welke Pixarfilm speelt aan de Italiaanse kust met zeemonsters die mensen worden? // Which Pixar film is set on the Italian coast with sea monsters turning human? | Luca ; Coco ; Onward ; Brave
+mc Welke Pixarfilm speelt in Schotland met prinses Merida? // Which Pixar film is set in Scotland with Princess Merida? | Brave ; Frozen ; Tangled ; Luca
+mc Welke Pixarfilm gaat over een stad waar vuur, water, lucht en aarde wonen? // Which Pixar film is about a city of fire, water, air and earth residents? | Elemental ; Soul ; Inside Out ; Onward
+tf In 'Up' is de oude man Carl een gepensioneerde ballonverkoper. // In 'Up', old Carl is a retired balloon salesman. | W
+@cat eten
+@choice koken
+mc Wat is 'julienne' snijden? // What is 'julienne' cutting? | In dunne reepjes//Into thin strips ; In blokjes//Into cubes ; In plakjes//Into slices ; Fijnhakken//Mincing
+mc Wat is 'brunoise' snijden? // What is 'brunoise' cutting? | In heel kleine blokjes//Into very small cubes ; In reepjes//Into strips ; In ringen//Into rings ; In partjes//Into wedges
+mc Wat is 'flamberen'? // What is 'flambéing'? | Alcohol in de pan aansteken//Igniting alcohol in the pan ; Lang koken//Long boiling ; Invriezen//Freezing ; Roken//Smoking
+mc Wat is 'pocheren'? // What is 'poaching'? | Garen in net niet kokend vocht//Cooking in barely simmering liquid ; Frituren//Deep-frying ; Grillen//Grilling ; Bakken in boter//Frying in butter
+mc Wat is 'marineren'? // What is 'marinating'? | Laten intrekken in een smaakvloeistof//Soaking in a flavoured liquid ; Snel bakken//Quick frying ; Laten afkoelen//Cooling ; Pureren//Puréeing
+mc Welk kruid hoort typisch in een Thaise groene curry (bladeren)? // Which herb typically goes into Thai green curry (leaves)? | Thaise basilicum//Thai basil ; Rozemarijn//Rosemary ; Dille//Dill ; Salie//Sage
+mc Welk kruid is de basis van tzatziki naast komkommer en yoghurt? // Which ingredient besides cucumber and yoghurt is key in tzatziki? | Knoflook (en munt/dille)//Garlic (and mint/dill) ; Basilicum//Basil ; Kurkuma//Turmeric ; Kaneel//Cinnamon
+mc Welke specerij geeft curry vaak zijn gele kleur? // Which spice often gives curry its yellow colour? | Kurkuma//Turmeric ; Paprika ; Saffraan//Saffron ; Komijn//Cumin
+mc Uit welke bloem komt saffraan? // Which flower does saffron come from? | Krokus//Crocus ; Tulp//Tulip ; Roos//Rose ; Lavendel//Lavender
+mc Wat is 'umami'? // What is 'umami'? | De vijfde smaak (hartig)//The fifth taste (savoury) ; Een Japanse saus//A Japanese sauce ; Een kruid//A herb ; Een soort rijst//A kind of rice
+mc Welke saus is de basis van een lasagne naast tomatensaus? // Which sauce besides tomato is the base of lasagne? | Bechamelsaus//Béchamel ; Hollandaise ; Mayonaise ; Pesto
+mc Welke saus maak je met eidooiers, boter en citroen (bij eggs Benedict)? // Which sauce with yolks, butter and lemon goes on eggs Benedict? | Hollandaisesaus//Hollandaise ; Bearnaisesaus//Béarnaise ; Mayonaise ; Aioli
+mc Welke saus hoort typisch bij een steak in België, met dragon? // Which tarragon sauce typically goes with steak in Belgium? | Bearnaisesaus//Béarnaise ; Pepersaus//Pepper sauce ; Champignonsaus//Mushroom sauce ; Andalouse
+mc Welke Belgische frietsaus is pikant-zoet en oranje met paprika? // Which Belgian fry sauce is orange, sweet-spicy with peppers? | Andalouse ; Samurai ; Tartaar//Tartare ; Bicky
+tf Je kan rijst beter niet afspoelen als je risotto maakt. // You'd better not rinse rice when making risotto. | W
+@cat voertuigen
+@choice boten
+mc Hoe heet de keuken op een schip? // What is the kitchen on a ship called? | Kombuis//Galley ; Kajuit//Cabin ; Ruim//Hold ; Brug//Bridge
+mc In welke eenheid meet men de snelheid van een schip? // In which unit is a ship's speed measured? | Knopen//Knots ; Km/u//Km/h ; Mijl per uur//Miles per hour ; Mach
+mc Welk licht voert een schip aan bakboord? // Which light does a ship show on the port side? | Rood//Red ; Groen//Green ; Wit//White ; Geel//Yellow
+mc Wat is een 'rubberboot met harde bodem' in het Engels? // What is a rigid-hulled inflatable boat abbreviated as? | RIB ; SUP ; RHB ; IRB
+mc Welk vaarbewijs heb je in België nodig voor een snelle motorboot (>20 km/u) op binnenwateren? // Which licence is needed in Belgium for a fast motorboat (>20 km/h) on inland waters? | Algemeen stuurbrevet//General boating licence ; Rijbewijs B//Car licence ; Geen//None ; Visverlof//Fishing licence
+mc Hoe heet het zeil vooraan een zeilboot? // What is the sail at the front of a sailboat called? | Fok (of genua)//Jib (or genoa) ; Grootzeil//Mainsail ; Spinnaker ; Bezaan//Mizzen
+mc Wat is een 'trolling motor'? // What is a trolling motor? | Een stille elektrische motor voor langzaam varen//A quiet electric motor for slow trolling ; Een benzinemotor//A petrol engine ; Een onderwatermotor//An underwater engine ; Een stuurwiel//A steering wheel
+mc Welk type batterij is licht en populair voor elektrische bootmotoren? // Which light battery type is popular for electric boat motors? | LiFePO4 (lithium-ijzerfosfaat)//LiFePO4 (lithium iron phosphate) ; Loodaccu//Lead-acid ; Alkaline ; Nikkel-cadmium//Nickel-cadmium
+mc Welke boot werd door Noé gebouwd volgens de Bijbel? // Which boat did Noah build according to the Bible? | De ark//The ark ; De Mayflower ; De Victoria ; De Santa Maria
+mc Hoe heette het schip waarmee de Pilgrim Fathers in 1620 naar Amerika voeren? // What was the Pilgrim Fathers' ship in 1620? | Mayflower ; Santa Maria ; Endeavour ; Beagle
+tf Een knoop is één zeemijl per uur. // A knot is one nautical mile per hour. | W
+gs Hoeveel meter is een zeemijl? // How many metres is a nautical mile? | 1852 | meter//metres
