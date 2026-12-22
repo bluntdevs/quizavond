@@ -1,0 +1,68 @@
+# Batch 4o: wie/wat ben ik + extra mc
+@cat films
+@choice -
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een vis die alles vergeet // I am a fish who forgets everything ;; Ik zeg 'Just keep swimming' // I say 'Just keep swimming' | Dory ; Nemo ; Marlin ; Bruce
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een rat // I am a rat ;; Ik kook in een restaurant in Parijs // I cook in a Paris restaurant | Remy ; Mickey Mouse ; Splinter ; Ratje Ratjetoe
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een cowboy-speelgoedpop // I am a cowboy toy ;; Mijn eigenaar heet Andy // My owner is Andy | Woody ; Buzz Lightyear ; Jessie ; Bullseye
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een robot // I am a robot ;; Ik ruim afval op op een verlaten aarde // I clean up rubbish on an abandoned Earth | Wall-E ; R2-D2 ; Baymax ; Johnny 5
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een opblaasbare witte robot // I am an inflatable white robot ;; Ik ben een zorgrobot in 'Big Hero 6' // I'm a care robot in 'Big Hero 6' | Baymax ; Wall-E ; EVE ; Michelin-mannetje//Michelin Man
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een tovenaar met een lange baard // I am a wizard with a long beard ;; Ik roep 'You shall not pass!' // I shout 'You shall not pass!' | Gandalf ; Perkamentus//Dumbledore ; Merlijn//Merlin ; Saruman
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben klein en harig met grote voeten // I'm small and hairy-footed ;; Ik draag de Ene Ring naar Mordor // I carry the One Ring to Mordor | Frodo ; Bilbo ; Sam ; Gollum
+wb Ik ben een filmfiguur // I am a film character ;; Ik praat over 'my precious' // I talk about 'my precious' ;; Ik was vroeger Sméagol // I used to be Sméagol | Gollum ; Dobby ; Frodo ; Yoda
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een groene, wijze Jedi // I am a green, wise Jedi ;; Mijn zinnen draai ik om // My sentences I turn around | Yoda ; Grogu ; Kermit ; Shrek
+@cat muziek
+@choice -
+wb Ik ben een muzikant // I am a musician ;; Ik was de zanger van Queen // I was Queen's singer ;; Ik had een beroemde snor // I had a famous moustache | Freddie Mercury ; Brian May ; Elton John ; David Bowie
+wb Ik ben een muzikant // I am a musician ;; Ik ben Brits en draag graag gekke brillen // I'm British and like crazy glasses ;; Ik zong 'Rocket Man' // I sang 'Rocket Man' | Elton John ; David Bowie ; Freddie Mercury ; Rod Stewart
+wb Ik ben een muzikant // I am a musician ;; Ik was een Britse rockster met veel personages // I was a British rock star with many personas ;; Een van mijn alter ego's was Ziggy Stardust // One of my alter egos was Ziggy Stardust | David Bowie ; Elton John ; Mick Jagger ; Prince
+wb Ik ben een muzikant // I am a musician ;; Ik ben Amerikaanse zangeres // I'm an American singer ;; Mijn fans heten 'Swifties' // My fans are 'Swifties' | Taylor Swift ; Beyoncé ; Ariana Grande ; Katy Perry
+wb Ik ben een muzikant // I am a musician ;; Ik ben Amerikaanse zangeres // I'm an American singer ;; Ik heet 'Queen B' en was lid van Destiny's Child // I'm 'Queen B' and was in Destiny's Child | Beyoncé ; Rihanna ; Kelly Rowland ; Mariah Carey
+wb Ik ben een muzikant // I am a musician ;; Ik was een Weens wonderkind // I was a Viennese child prodigy ;; Ik schreef 'Die Zauberflöte' // I wrote 'The Magic Flute' | Mozart ; Beethoven ; Haydn ; Schubert
+wb Ik ben een instrument // I am an instrument ;; Ik werd uitgevonden door een Belg // I was invented by a Belgian ;; Ik ben van metaal maar een houtblazer // I'm metal but a woodwind | Saxofoon//Saxophone ; Trompet//Trumpet ; Klarinet//Clarinet ; Fluit//Flute
+@cat sport
+@choice -
+wb Ik ben een sport // I am a sport ;; Je speelt mij op ijs met een puck // You play me on ice with a puck ;; Canada is gek op mij // Canada loves me | IJshockey//Ice hockey ; Curling ; Bandy ; Ringette
+wb Ik ben een sport // I am a sport ;; Je speelt mij met een shuttle // You play me with a shuttlecock ;; Ik ben razend populair in Azië // I'm hugely popular in Asia | Badminton ; Tafeltennis//Table tennis ; Squash ; Padel
+wb Ik ben een sport // I am a sport ;; Je gooit stalen ballen naar een klein balletje // You throw steel balls at a small ball ;; Ik ben populair in Zuid-Frankrijk // I'm popular in southern France | Petanque ; Bowling ; Curling ; Krulbol
+wb Ik ben een sport // I am a sport ;; Je rolt een afgeplatte bol in een gebogen baan // You roll a flattened ball on a curved path ;; Ik ben een Vlaamse volkssport // I'm a Flemish folk sport | Krulbol ; Petanque ; Bowling ; Kegelen//Skittles
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Zweedse polsstokspringer // I'm a Swedish pole vaulter ;; Ik verbeterde het wereldrecord vaak met 1 cm // I often broke the world record by 1 cm | Armand Duplantis ; Sergej Boebka//Sergey Bubka ; Renaud Lavillenie ; Sam Kendricks
+@cat dieren
+@choice -
+wb Ik ben een dier // I am an animal ;; Ik heb een lange snuit die als hand werkt // I have a long trunk working as a hand ;; Ik ben het grootste landdier // I am the largest land animal | Olifant//Elephant ; Neushoorn//Rhino ; Nijlpaard//Hippo ; Tapir
+wb Ik ben een dier // I am an animal ;; Ik ben de koning van de dieren // I am the king of the animals ;; Ik heb (als mannetje) een manen // I (as a male) have a mane | Leeuw//Lion ; Tijger//Tiger ; Paard//Horse ; Luipaard//Leopard
+wb Ik ben een dier // I am an animal ;; Ik heb een harnas van schubben en rol me op // I have scaly armour and roll up ;; Ik ben het meest gesmokkelde zoogdier // I'm the most trafficked mammal | Schubdier//Pangolin ; Gordeldier//Armadillo ; Egel//Hedgehog ; Miereneter//Anteater
+wb Ik ben een dier // I am an animal ;; Ik leg eieren maar ben een zoogdier // I lay eggs but I'm a mammal ;; Ik heb een eendensnavel // I have a duck's bill | Vogelbekdier//Platypus ; Mierenegel//Echidna ; Otter ; Bever//Beaver
+wb Ik ben een dier // I am an animal ;; Ik ben het traagste zoogdier // I am the slowest mammal ;; Ik hang ondersteboven in bomen // I hang upside down in trees | Luiaard//Sloth ; Koala ; Vleermuis//Bat ; Orang-oetan//Orangutan
+wb Ik ben een dier // I am an animal ;; Ik ben een vogel die niet vliegt // I'm a bird that can't fly ;; Ik woon op Antarctica en draag een 'smoking' // I live in Antarctica and wear a 'tuxedo' | Pinguïn//Penguin ; Papegaaiduiker//Puffin ; Albatros//Albatross ; Struisvogel//Ostrich
+@cat eten
+@choice -
+wb Ik ben eten // I am food ;; Ik ben een Italiaans dessert met koffie en mascarpone // I'm an Italian dessert with coffee and mascarpone ;; Mijn naam betekent 'trek me omhoog' // My name means 'pick me up' | Tiramisu ; Panna cotta ; Cannoli ; Zabaglione
+wb Ik ben eten // I am food ;; Ik ben een Spaans rijstgerecht uit een grote pan // I'm a Spanish rice dish from a big pan ;; Ik kom uit Valencia // I come from Valencia | Paella ; Risotto ; Jambalaya ; Biryani
+wb Ik ben eten // I am food ;; Ik ben een Japans gerecht met noedels in bouillon // I'm a Japanese noodle soup ;; Ik heb vaak een eitje en varkensvlees // I often have an egg and pork | Ramen ; Udon ; Pho ; Laksa
+wb Ik ben een drank // I am a drink ;; Ik ben een Italiaanse koffie met veel melkschuim // I'm an Italian coffee with lots of foam ;; Italianen drinken mij alleen 's ochtends // Italians only drink me in the morning | Cappuccino ; Espresso ; Latte macchiato ; Americano
+wb Ik ben een drank // I am a drink ;; Ik ben een Belgisch bier met een duivel in mijn naam // I'm a Belgian beer with a devil in my name ;; Ik word gebrouwen door Moortgat // I'm brewed by Moortgat | Duvel ; Satan ; Lucifer ; Delirium
+@cat geschiedenis
+@choice -
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was koningin van Frankrijk // I was Queen of France ;; Ik zou gezegd hebben 'Qu'ils mangent de la brioche' // I supposedly said 'Let them eat cake' | Marie-Antoinette ; Catharina de' Medici ; Joséphine ; Jeanne d'Arc
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Duitse uitvinder // I was a German inventor ;; Ik drukte de eerste Bijbel met losse letters // I printed the first Bible with movable type | Johannes Gutenberg ; Martin Luther ; Albert Einstein ; Rudolf Diesel
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Duitse monnik // I was a German monk ;; Ik hing 95 stellingen aan een kerkdeur // I nailed 95 theses to a church door | Maarten Luther//Martin Luther ; Johannes Calvijn//John Calvin ; Erasmus ; Gutenberg
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Mongoolse veroveraar // I was a Mongol conqueror ;; Ik stichtte het grootste aaneengesloten rijk ooit // I founded the largest contiguous empire ever | Dzjengis Khan//Genghis Khan ; Kublai Khan ; Attila ; Timur
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Macedonische koning // I was a Macedonian king ;; Ik veroverde een rijk tot in India voor mijn 33e // I conquered an empire to India before age 33 | Alexander de Grote//Alexander the Great ; Julius Caesar ; Hannibal ; Darius
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Carthaagse generaal // I was a Carthaginian general ;; Ik trok met olifanten over de Alpen // I crossed the Alps with elephants | Hannibal ; Scipio ; Spartacus ; Attila
+@cat wetenschap
+@choice -
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was Italiaans en keek door een telescoop // I was Italian and looked through a telescope ;; Ik zei dat de aarde rond de zon draait // I said the Earth orbits the Sun | Galileo Galilei ; Copernicus ; Kepler ; Newton
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was Pools // I was Polish ;; Ik zette de zon in het midden van het heelal (1543) // I put the Sun at the centre (1543) | Nicolaas Copernicus//Nicolaus Copernicus ; Galileo ; Tycho Brahe ; Marie Curie
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was een Servisch-Amerikaanse uitvinder // I was a Serbian-American inventor ;; Een automerk is naar mij genoemd // A car brand is named after me | Nikola Tesla ; Thomas Edison ; Henry Ford ; Elon Musk
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was Frans // I was French ;; Ik vond een vaccin tegen hondsdolheid en een manier om melk te verhitten // I made a rabies vaccine and a way to heat milk | Louis Pasteur ; Marie Curie ; Edward Jenner ; Robert Koch
+wb Ik ben een wetenschapper // I am a scientist ;; Ik was een Oostenrijkse monnik // I was an Austrian monk ;; Ik deed proeven met erwten en ontdekte erfelijkheid // I experimented with peas and discovered heredity | Gregor Mendel ; Charles Darwin ; Louis Pasteur ; Erasmus
+wb Ik ben een element // I am an element ;; Ik ben een edelmetaal en geel // I'm a precious yellow metal ;; Mijn symbool is Au // My symbol is Au | Goud//Gold ; Zilver//Silver ; Koper//Copper ; Platina//Platinum
+wb Ik ben een orgaan // I am an organ ;; Ik zit in je buik en ontgift je bloed // I'm in your belly and detox your blood ;; Ik ben het grootste inwendige orgaan // I'm the largest internal organ | Lever//Liver ; Nier//Kidney ; Maag//Stomach ; Milt//Spleen
+@cat landen
+@choice -
+wb Ik ben een land // I am a country ;; Ik heb fjorden // I have fjords ;; Ik ben rijk dankzij olie en mijn hoofdstad is Oslo // I'm rich from oil; my capital is Oslo | Noorwegen//Norway ; Zweden//Sweden ; Denemarken//Denmark ; Finland
+wb Ik ben een land // I am a country ;; Ik ben het land met de meeste inwoners in Afrika // I'm Africa's most populous country ;; Mijn hoofdstad is Abuja // My capital is Abuja | Nigeria ; Egypte//Egypt ; Ethiopië//Ethiopia ; Zuid-Afrika//South Africa
+wb Ik ben een land // I am a country ;; Ik heb de vorm van een lange smalle strook // I'm a long thin strip ;; Ik lig tussen de Andes en de Grote Oceaan // I lie between the Andes and the Pacific | Chili//Chile ; Peru ; Argentinië//Argentina ; Ecuador
+wb Ik ben een land // I am a country ;; Ik heb een ceder op mijn vlag // I have a cedar on my flag ;; Mijn hoofdstad is Beiroet // My capital is Beirut | Libanon//Lebanon ; Syrië//Syria ; Israël//Israel ; Jordanië//Jordan
+wb Ik ben een land // I am a country ;; Ik ben een klein vorstendom tussen Zwitserland en Oostenrijk // I'm a small principality between Switzerland and Austria ;; Mijn hoofdstad is Vaduz // My capital is Vaduz | Liechtenstein ; Andorra ; Monaco ; San Marino
+wb Ik ben een land // I am a country ;; Ik ben een klein land tussen Frankrijk en Spanje in de Pyreneeën // I'm a small country between France and Spain ;; Ik ben een belastingparadijs voor skiërs en shoppers // I'm a tax haven for skiers and shoppers | Andorra ; Monaco ; Liechtenstein ; San Marino

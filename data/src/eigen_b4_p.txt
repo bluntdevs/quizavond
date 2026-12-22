@@ -1,0 +1,109 @@
+# Batch 4p: gemengde extra's
+@cat wetenschap
+@choice -
+mc Hoe heet de wetenschap van het weer? // What is the science of weather called? | Meteorologie//Meteorology ; Geologie//Geology ; Astronomie//Astronomy ; Ecologie//Ecology
+mc Hoe heet de wetenschap van de aardkorst en gesteenten? // What is the science of rocks and the Earth's crust? | Geologie//Geology ; Biologie//Biology ; Meteorologie//Meteorology ; Seismologie alleen//Only seismology
+mc Hoe heet de studie van planten? // What is the study of plants called? | Botanie (plantkunde)//Botany ; Zoölogie//Zoology ; Entomologie//Entomology ; Mycologie//Mycology
+mc Hoe heet de studie van insecten? // What is the study of insects called? | Entomologie//Entomology ; Ornithologie//Ornithology ; Herpetologie//Herpetology ; Ichtyologie//Ichthyology
+mc Hoe heet de studie van vogels? // What is the study of birds called? | Ornithologie//Ornithology ; Entomologie//Entomology ; Zoölogie//Zoology ; Ichtyologie//Ichthyology
+mc Hoe heet een dokter voor de ogen? // What is an eye doctor called? | Oogarts (oftalmoloog)//Ophthalmologist ; Cardioloog//Cardiologist ; Dermatoloog//Dermatologist ; Neuroloog//Neurologist
+mc Hoe heet een dokter voor het hart? // What is a heart doctor called? | Cardioloog//Cardiologist ; Neuroloog//Neurologist ; Uroloog//Urologist ; Dermatoloog//Dermatologist
+mc Wat meet een thermometer? // What does a thermometer measure? | Temperatuur//Temperature ; Luchtdruk//Air pressure ; Vochtigheid//Humidity ; Snelheid//Speed
+mc Welke eenheid gebruikt men in de VS voor temperatuur? // Which temperature unit is used in the USA? | Fahrenheit ; Celsius ; Kelvin ; Réaumur
+mc Bij hoeveel graden Fahrenheit kookt water? // At how many degrees Fahrenheit does water boil? | 212 ; 100 ; 180 ; 32
+mc Wat is de chemische naam van vitamine C? // What is the chemical name of vitamin C? | Ascorbinezuur//Ascorbic acid ; Citroenzuur//Citric acid ; Azijnzuur//Acetic acid ; Melkzuur//Lactic acid
+mc Welk zuur zit in azijn? // Which acid is in vinegar? | Azijnzuur//Acetic acid ; Zoutzuur//Hydrochloric acid ; Citroenzuur//Citric acid ; Zwavelzuur//Sulphuric acid
+mc Welk zuur zit in je maag? // Which acid is in your stomach? | Zoutzuur//Hydrochloric acid ; Azijnzuur//Acetic acid ; Melkzuur//Lactic acid ; Citroenzuur//Citric acid
+tf Een mens heeft evenveel nekwervels als een giraf. // Humans have as many neck vertebrae as a giraffe. | W
+tf Bliksem kan van de grond naar boven lopen. // Lightning can travel from the ground upward. | W
+gs Bij hoeveel graden Fahrenheit bevriest water? // At how many °F does water freeze? | 32 | °F
+gs Hoeveel nekwervels heeft een giraf? // How many neck vertebrae does a giraffe have? | 7 | wervels//vertebrae
+@cat ruimte
+@choice -
+mc Welke planeet heeft de dichtste atmosfeer van de rotsplaneten? // Which rocky planet has the densest atmosphere? | Venus ; Aarde//Earth ; Mars ; Mercurius//Mercury
+mc Waarom is de hemel blauw? // Why is the sky blue? | Blauw licht wordt het meest verstrooid door de lucht//Blue light is scattered most by air ; De zee weerspiegelt//The sea reflects ; Door ozon//Because of ozone ; Door stof//Because of dust
+mc Waarom is een zonsondergang vaak rood/oranje? // Why are sunsets often red/orange? | Licht gaat door meer lucht en blauw wordt weggestrooid//Light passes through more air and blue is scattered away ; De zon wordt kouder//The Sun cools ; Door de zee//Because of the sea ; Door wolken alleen//Clouds only
+mc Hoe heet de langste dag van het jaar? // What is the longest day of the year called? | Zomerzonnewende//Summer solstice ; Equinox ; Wintersolstitium//Winter solstice ; Lentenachtevening//Spring equinox
+mc Rond welke datum is de kortste dag op het noordelijk halfrond? // Around which date is the shortest day in the northern hemisphere? | 21 december//21 December ; 21 juni//21 June ; 1 januari//1 January ; 21 maart//21 March
+mc Wat is een equinox (dag-en-nachtevening)? // What is an equinox? | Dag en nacht even lang//Day and night equally long ; Langste dag//Longest day ; Kortste dag//Shortest day ; Volle maan//Full moon
+mc Hoe lang duurt het om rond de zon te draaien voor de aarde? // How long does Earth take to orbit the Sun? | 365,25 dagen//365.25 days ; 360 dagen//360 days ; 366 dagen//366 days ; 24 uur//24 hours
+mc Waarom bestaat er een schrikkeljaar? // Why is there a leap year? | Omdat een jaar ongeveer 365,25 dagen duurt//Because a year is about 365.25 days ; Door de maan//Because of the Moon ; Voor de belastingen//For taxes ; Zonder reden//No reason
+tf Op 29 februari geboren mensen hebben maar om de vier jaar echt verjaardag. // People born on 29 February only have a real birthday every four years. | W
+gs Hoeveel km is de omtrek van de aarde ongeveer? // About how many km is Earth's circumference? | 40000 | km
+@cat voertuigen
+@choice -
+mc Wat betekent de afkorting 'EV'? // What does 'EV' stand for? | Electric vehicle ; Extra velocity ; Easy van ; European vehicle
+mc Wat is een hybride auto? // What is a hybrid car? | Een auto met verbrandings- én elektromotor//A car with combustion and electric motors ; Een auto op waterstof//A hydrogen car ; Een auto met vier wielaandrijving//A 4x4 ; Een cabrio//A convertible
+mc Wat is het oudste automerk dat nog bestaat? // What is the oldest car brand still in existence? | Peugeot ; Ford ; Mercedes-Benz ; Opel
+mc Waarvoor dient de koppeling in een auto? // What is the clutch for in a car? | Motor en wielen loskoppelen bij schakelen//Disconnecting engine and wheels when shifting ; Remmen//Braking ; Sturen//Steering ; Tanken//Refuelling
+mc Wat is ABS in een auto? // What is ABS in a car? | Antiblokkeersysteem voor remmen//Anti-lock braking system ; Airbagsysteem//Airbag system ; Automatische versnelling//Automatic gearbox ; Achteruitrijcamera//Reversing camera
+mc Wat doet een airbag? // What does an airbag do? | Opblazen bij een botsing om je te beschermen//Inflate in a crash to protect you ; De banden oppompen//Inflate tyres ; De motor koelen//Cool the engine ; De zetel verwarmen//Heat the seat
+mc Wat is een 'gevarendriehoek'? // What is a warning triangle? | Een rode driehoek om een pech te signaleren//A red triangle to signal a breakdown ; Een verkeersbord//A road sign ; Een type airbag//An airbag type ; Een richtingaanwijzer//An indicator
+mc Wat moet je in België altijd in de auto hebben naast een gevarendriehoek? // Besides a warning triangle, what must you always carry in a car in Belgium? | Fluohesje, brandblusser en EHBO-kit//Hi-vis vest, fire extinguisher and first-aid kit ; Een reservewiel alleen//Only a spare wheel ; Een zaklamp//A torch ; Sneeuwkettingen//Snow chains
+mc Hoe heet de autokeuring in Nederland? // What is the Dutch vehicle inspection called? | APK ; Keuring//Inspection ; MOT ; TÜV
+mc Hoe heet de autokeuring in het Verenigd Koninkrijk? // What is the UK vehicle inspection called? | MOT ; APK ; TÜV ; Contrôle technique
+tf In de winter moet je in België verplicht winterbanden hebben. // Winter tyres are mandatory in Belgium in winter. | N
+gs Hoeveel autosnelwegkilometer heeft België ongeveer? // About how many km of motorway does Belgium have? | 1760 | km
+@cat games
+@choice -
+mc Welk kaartspel speel je om geld te winnen met 'Texas Hold'em'? // Which card game includes 'Texas Hold'em'? | Poker ; Blackjack ; Bridge ; Rummy
+mc Bij welk kaartspel probeer je zo dicht mogelijk bij 21 te komen? // In which card game do you try to get close to 21? | Blackjack (eenentwintigen)//Blackjack ; Poker ; Baccarat ; Bridge
+mc Wat is 'patience' (Solitaire)? // What is 'patience' (Solitaire)? | Een kaartspel voor één persoon//A one-player card game ; Een bordspel//A board game ; Een dobbelspel//A dice game ; Een videogame//A video game
+mc Hoe heet het spel waarbij je kaarten omgedraaid op tafel legt en paren zoekt? // What is the game of finding pairs among face-down cards? | Memory ; Pesten ; Uno ; Rummy
+mc Welk spel speel je met een bal en een rad met nummers in het casino? // Which casino game has a ball and a numbered wheel? | Roulette ; Poker ; Blackjack ; Bingo
+mc Hoeveel vakjes heeft een roulettewiel in Europa? // How many pockets are on a European roulette wheel? | 37 ; 36 ; 38 ; 40
+mc Hoe heet het spel 'Draughts' in het Nederlands? // What is 'Draughts' in Dutch? | Dammen ; Schaken ; Halma ; Molenspel
+mc Welk oud bordspel met 'molens' speel je met 9 stenen? // Which old board game with 'mills' uses 9 pieces each? | Molenspel//Nine men's morris ; Dammen//Draughts ; Go ; Reversi
+mc Welk strategiespel met zwarte en witte stenen komt uit China en wordt op 19x19 gespeeld? // Which Chinese strategy game uses black and white stones on 19x19? | Go ; Mahjong ; Xiangqi ; Shogi
+mc Welk computerprogramma versloeg in 2016 een Go-wereldtopper? // Which computer program beat a top Go player in 2016? | AlphaGo ; Deep Blue ; Watson ; ChatGPT
+mc Welke schaakcomputer versloeg Kasparov in 1997? // Which chess computer beat Kasparov in 1997? | Deep Blue ; AlphaZero ; Stockfish ; Watson
+mc Welke Noor was jarenlang wereldkampioen schaken (2013-2023)? // Which Norwegian was world chess champion 2013-2023? | Magnus Carlsen ; Garry Kasparov ; Viswanathan Anand ; Hikaru Nakamura
+tf Schaakmat betekent letterlijk 'de koning is dood'. // Checkmate literally means 'the king is dead'. | W
+@cat talen
+@choice -
+mc Uit welke taal komt het woord 'karaoke'? // From which language does 'karaoke' come? | Japans//Japanese ; Chinees//Chinese ; Koreaans//Korean ; Engels//English
+mc Uit welke taal komt het woord 'yoghurt'? // From which language does 'yoghurt' come? | Turks//Turkish ; Grieks//Greek ; Arabisch//Arabic ; Bulgaars//Bulgarian
+mc Uit welke taal komt het woord 'tomaat'? // From which language does 'tomato' come? | Nahuatl (Azteeks)//Nahuatl (Aztec) ; Spaans//Spanish ; Italiaans//Italian ; Latijn//Latin
+mc Uit welke taal komt het woord 'chocolade'? // From which language does 'chocolate' come? | Nahuatl (Azteeks)//Nahuatl (Aztec) ; Spaans//Spanish ; Frans//French ; Portugees//Portuguese
+mc Uit welke taal komt het woord 'safari'? // From which language does 'safari' come? | Swahili ; Arabisch alleen//Only Arabic ; Hindi ; Afrikaans
+mc Uit welke taal komt het woord 'sauna'? // From which language does 'sauna' come? | Fins//Finnish ; Zweeds//Swedish ; Russisch//Russian ; Noors//Norwegian
+mc Uit welke taal komt het woord 'bungalow'? // From which language does 'bungalow' come? | Hindi/Bengaals//Hindi/Bengali ; Engels//English ; Maleis//Malay ; Indonesisch//Indonesian
+mc Uit welke taal komt het woord 'piano'? // From which language does 'piano' come? | Italiaans//Italian ; Frans//French ; Duits//German ; Latijn//Latin
+mc Uit welke taal komt het woord 'ballet'? // From which language does 'ballet' come? | Frans (via Italiaans)//French (via Italian) ; Russisch//Russian ; Engels//English ; Spaans//Spanish
+mc Uit welke taal komt het Engelse 'yacht'? // From which language does the English 'yacht' come? | Nederlands (jacht)//Dutch (jacht) ; Noors//Norwegian ; Frans//French ; Duits//German
+mc Welk Engels woord komt van het Nederlandse 'baas'? // Which English word comes from Dutch 'baas'? | Boss ; Base ; Bass ; Boost
+mc Welk Engels woord komt van het Nederlandse 'Sinterklaas'? // Which English name comes from Dutch 'Sinterklaas'? | Santa Claus ; Saint Nick ; Father Christmas ; Kris Kringle
+mc Welke New Yorkse wijk heeft een Nederlandse naam (Breukelen)? // Which New York borough has a Dutch name (Breukelen)? | Brooklyn ; Bronx ; Queens ; Manhattan
+mc Welke New Yorkse wijk is naar het Nederlandse 'Haarlem' genoemd? // Which New York neighbourhood is named after Dutch 'Haarlem'? | Harlem ; Brooklyn ; Bronx ; SoHo
+tf Het Engelse woord 'landscape' komt van het Nederlandse 'landschap'. // The English word 'landscape' comes from Dutch 'landschap'. | W
+@cat eten
+@choice -
+mc Uit welk land komt de 'croissant' eigenlijk oorspronkelijk (als kipferl)? // Which country did the croissant originally come from (as kipferl)? | Oostenrijk//Austria ; Frankrijk//France ; België//Belgium ; Zwitserland//Switzerland
+mc Welke vrucht heet ook 'kiwibes' of komt uit China maar werd beroemd via Nieuw-Zeeland? // Which fruit came from China but became famous via New Zealand? | Kiwi ; Lychee ; Mango ; Kaki
+mc Welke vrucht stinkt maar is de 'koning der vruchten' in Zuidoost-Azië? // Which smelly fruit is the 'king of fruits' in Southeast Asia? | Durian ; Jackfruit ; Mangosteen ; Rambutan
+mc Welke vrucht heet ook 'koningin der vruchten' in Thailand, met paarse schil? // Which fruit is the 'queen of fruits' in Thailand, with purple skin? | Mangosteen ; Durian ; Lychee ; Drakenvrucht//Dragon fruit
+mc Welke harige rode vrucht komt uit Zuidoost-Azië? // Which hairy red fruit comes from Southeast Asia? | Ramboetan//Rambutan ; Lychee ; Drakenvrucht//Dragon fruit ; Kiwi
+mc Welke vrucht is de grootste boomvrucht ter wereld? // Which fruit is the largest tree-borne fruit? | Nangka (jackfruit)//Jackfruit ; Durian ; Watermeloen//Watermelon ; Pompoen//Pumpkin
+mc Welke groente is eigenlijk een bloemknop? // Which vegetable is actually a flower bud? | Broccoli (en bloemkool)//Broccoli (and cauliflower) ; Wortel//Carrot ; Prei//Leek ; Aardappel//Potato
+mc Welke nootsoort groeit onder de grond? // Which 'nut' grows underground? | Pinda//Peanut ; Walnoot//Walnut ; Hazelnoot//Hazelnut ; Amandel//Almond
+mc Van welke boom komt een walnoot? // Which tree does a walnut come from? | Notenboom (okkernoot)//Walnut tree ; Eik//Oak ; Kastanje//Chestnut ; Beuk//Beech
+mc Welk graan wordt gebruikt voor whisky en bier, naast tarwe? // Which grain is used for whisky and beer? | Gerst//Barley ; Rijst//Rice ; Maïs alleen//Only corn ; Haver//Oats
+mc Waarvan wordt wodka traditioneel gemaakt? // What is vodka traditionally made from? | Graan of aardappel//Grain or potato ; Druiven//Grapes ; Suikerriet//Sugar cane ; Agave
+tf Een aardbei heeft zijn zaadjes aan de buitenkant. // A strawberry has its seeds on the outside. | W
+@cat dieren
+@choice -
+mc Hoe heet een jong paard? // What is a young horse called? | Veulen//Foal ; Kalf//Calf ; Lam//Lamb ; Big//Piglet
+mc Hoe heet een jonge koe? // What is a young cow called? | Kalf//Calf ; Veulen//Foal ; Lam//Lamb ; Geitje//Kid
+mc Hoe heet een jong schaap? // What is a young sheep called? | Lam//Lamb ; Kalf//Calf ; Big//Piglet ; Veulen//Foal
+mc Hoe heet een jong varken? // What is a young pig called? | Big//Piglet ; Lam//Lamb ; Kalf//Calf ; Kuiken//Chick
+mc Hoe heet een mannetjeskip? // What is a male chicken called? | Haan//Rooster ; Hen ; Kuiken//Chick ; Kapoen//Capon
+mc Hoe heet een vrouwtjesvarken? // What is a female pig called? | Zeug//Sow ; Ever//Boar ; Big//Piglet ; Rund//Cattle
+mc Hoe heet een mannetjesschaap? // What is a male sheep called? | Ram ; Bok//Billy goat ; Stier//Bull ; Hengst//Stallion
+mc Hoe heet een mannetjespaard? // What is a male horse called? | Hengst//Stallion ; Merrie//Mare ; Ruin//Gelding ; Veulen//Foal
+mc Hoe heet een vrouwtjespaard? // What is a female horse called? | Merrie//Mare ; Hengst//Stallion ; Ruin//Gelding ; Pony
+mc Hoe heet een jonge beer? // What is a young bear called? | Welp//Cub ; Kalf//Calf ; Pup ; Jong veulen//Young foal
+mc Hoe heet een groep wolven? // What is a group of wolves called? | Roedel//Pack ; Kudde//Herd ; Zwerm//Swarm ; School
+mc Hoe heet een groep vissen? // What is a group of fish called? | School ; Roedel//Pack ; Kudde//Herd ; Troep//Pride
+mc Hoe heet een groep bijen? // What is a group of bees called? | Zwerm (of volk)//Swarm (or colony) ; Kudde//Herd ; School ; Roedel//Pack
+mc Hoe heet een groep koeien? // What is a group of cows called? | Kudde//Herd ; Roedel//Pack ; Zwerm//Swarm ; School
+tf Een muilezel is een kruising tussen een paard en een ezel. // A mule is a cross between a horse and a donkey. | W
