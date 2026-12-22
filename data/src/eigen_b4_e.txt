@@ -1,0 +1,139 @@
+# Batch 4e: fun facts (waar/niet waar) over alle onderwerpen
+@cat dieren
+@choice -
+tf Zeeotters houden elkaars poot vast als ze slapen. // Sea otters hold paws while sleeping. | W
+tf Een struisvogel steekt zijn kop in het zand als hij bang is. // An ostrich buries its head in the sand when scared. | N
+tf Vlinders proeven met hun voeten. // Butterflies taste with their feet. | W
+tf Ratten lachen als je ze kietelt. // Rats laugh when tickled. | W
+tf Kangoeroes kunnen niet achteruit lopen. // Kangaroos cannot walk backwards. | W
+tf Olifanten zijn de enige dieren die niet kunnen springen. // Elephants are the only animals that cannot jump. | N
+tf Een kolibrie kan minder wegen dan een muntstuk van 1 euro. // A hummingbird can weigh less than a 1 euro coin. | W
+tf Pinguïns kunnen vliegen. // Penguins can fly. | N
+tf Zebra's hebben allemaal precies hetzelfde strepenpatroon. // All zebras have exactly the same stripe pattern. | N
+tf Een octopus kan zijn kleur veranderen. // An octopus can change its colour. | W
+tf Krokodillen kunnen hun tong niet uitsteken. // Crocodiles cannot stick out their tongues. | W
+tf Vleermuizen zijn blind. // Bats are blind. | N
+tf Een kat heeft meer botten dan een mens. // A cat has more bones than a human. | W
+tf Muggen worden aangetrokken door koolstofdioxide in je adem. // Mosquitoes are attracted by CO2 in your breath. | W
+tf Alleen vrouwtjesmuggen steken. // Only female mosquitoes bite. | W
+tf Honden zweten vooral via hun tong. // Dogs mainly sweat through their tongues. | N
+tf Een bij sterft altijd nadat ze iemand gestoken heeft. // A bee always dies after stinging someone. | N
+@cat eten
+@choice -
+tf Honing kan duizenden jaren goed blijven. // Honey can stay good for thousands of years. | W
+tf Witte chocolade is technisch gezien geen echte chocolade volgens sommige definities omdat er geen cacaomassa in zit. // White chocolate isn't 'real' chocolate by some definitions. | W
+tf Ketchup werd ooit als medicijn verkocht. // Ketchup was once sold as medicine. | W
+tf Frieten komen oorspronkelijk uit Frankrijk volgens alle historici. // All historians agree fries come from France. | N
+tf Cashewnoten groeien aan een vrucht (de cashewappel). // Cashews grow on a fruit (the cashew apple). | W
+tf Spinazie bevat veel meer ijzer dan andere groenten. // Spinach contains much more iron than other vegetables. | N
+tf Komkommers bestaan voor ongeveer 95% uit water. // Cucumbers are about 95% water. | W
+tf Popcorn wordt gemaakt van een speciale maïssoort. // Popcorn is made from a special variety of corn. | W
+tf Rijst is het hoofdvoedsel voor meer dan de helft van de wereldbevolking. // Rice is a staple food for more than half the world. | W
+tf Chili-pepers zijn heet door de stof capsaïcine. // Chilli peppers are hot because of capsaicin. | W
+tf Melk drinken helpt goed tegen een brandende mond door pikant eten. // Drinking milk helps against a burning mouth from spicy food. | W
+tf Water helpt beter tegen pikant eten dan melk. // Water helps better against spicy food than milk. | N
+@cat geschiedenis
+@choice -
+tf In de middeleeuwen dachten de meeste geleerden dat de aarde plat was. // Most medieval scholars thought the Earth was flat. | N
+tf Oxford University is ouder dan het Azteekse Rijk. // Oxford University is older than the Aztec Empire. | W
+tf De Titanic had niet genoeg reddingsboten voor alle passagiers. // The Titanic didn't have enough lifeboats for everyone. | W
+tf De Eiffeltoren is in de zomer enkele centimeters hoger door de warmte. // The Eiffel Tower is a few cm taller in summer due to heat. | W
+tf Albert Einstein zakte voor wiskunde op school. // Albert Einstein failed maths at school. | N
+tf Het kortste oorlog ooit duurde minder dan een uur. // The shortest war ever lasted less than an hour. | W
+tf De Romeinen gebruikten urine om tanden te bleken. // The Romans used urine to whiten teeth. | W
+tf De eerste Olympische Spelen van de oudheid vonden plaats in Rome. // The first ancient Olympic Games took place in Rome. | N
+tf België bestond al in de middeleeuwen als land. // Belgium already existed as a country in the Middle Ages. | N
+tf Er is een kerk in Brugge met volgens de traditie een relikwie van het Heilig Bloed. // A church in Bruges holds a relic said to be of the Holy Blood. | W
+@cat wetenschap
+@choice -
+tf Diamant is het hardste natuurlijke materiaal. // Diamond is the hardest natural material. | W
+tf Je gebruikt maar 10% van je hersenen. // You only use 10% of your brain. | N
+tf Een mens heeft meer dan vijf zintuigen volgens moderne wetenschap. // Humans have more than five senses according to modern science. | W
+tf Haar en nagels groeien door na de dood. // Hair and nails keep growing after death. | N
+tf Je botten zijn sterker dan beton van hetzelfde gewicht. // Your bones are stronger than concrete of the same weight. | W
+tf Water geleidt elektriciteit vooral door de opgeloste zouten erin. // Water conducts electricity mainly due to dissolved salts. | W
+tf Kauwgom blijft zeven jaar in je maag als je het inslikt. // Swallowed chewing gum stays in your stomach for seven years. | N
+tf Een mens laat per dag gemiddeld zo'n 10 tot 20 winden. // People pass gas on average 10 to 20 times a day. | W
+tf Vingerafdrukken van eeneiige tweelingen zijn identiek. // Identical twins have identical fingerprints. | N
+tf Geluid gaat sneller door water dan door lucht. // Sound travels faster through water than air. | W
+tf Een mens kan niet niezen met de ogen open. // You cannot sneeze with your eyes open. | N
+tf Goudvissen kunnen kleuren zien die mensen niet zien (ultraviolet). // Goldfish can see colours humans can't (UV). | W
+@cat ruimte
+@choice -
+tf In de ruimte kan je niet huilen zoals op aarde: tranen blijven als een bolletje aan je oog hangen. // In space tears don't fall; they cling to your eye as a ball. | W
+tf Op de maan zijn de voetafdrukken van astronauten nog altijd zichtbaar. // Astronauts' footprints are still visible on the Moon. | W
+tf In de ruimte is het helemaal stil. // Space is completely silent. | W
+tf Een dag op Jupiter duurt korter dan tien uur. // A day on Jupiter lasts less than ten hours. | W
+tf De zon draait rond de aarde. // The Sun orbits the Earth. | N
+tf Er zijn meer sterren in het heelal dan zandkorrels op alle stranden van de aarde. // There are more stars in the universe than grains of sand on all Earth's beaches. | W
+tf Astronauten worden in de ruimte een paar centimeter langer. // Astronauts grow a few centimetres taller in space. | W
+tf De maan heeft een eigen licht. // The Moon produces its own light. | N
+@cat sport
+@choice -
+tf Golf werd al op de maan gespeeld. // Golf has been played on the Moon. | W
+tf Volleybal werd oorspronkelijk 'mintonette' genoemd. // Volleyball was originally called 'mintonette'. | W
+tf Een voetbal heeft 32 panelen in het klassieke model. // A classic football has 32 panels. | W
+tf De Tour de France bestaat sinds 1903. // The Tour de France has existed since 1903. | W
+tf Tennis werd oorspronkelijk met de hand gespeeld (jeu de paume). // Tennis was originally played with the hand (jeu de paume). | W
+tf Bij sumoworstelen verliest wie als eerste de grond raakt met iets anders dan de voeten. // In sumo you lose if anything but your feet touches the ground. | W
+tf Een marathon is precies 40 km lang. // A marathon is exactly 40 km. | N
+tf Schaken werd tot 1900 nog op de Olympische Spelen gespeeld als medaillesport. // Chess was an Olympic medal sport until 1900. | N
+tf Michael Jordan speelde ook professioneel honkbal. // Michael Jordan also played professional baseball. | W
+@cat films
+@choice -
+tf Walt Disney had schrik van muizen. // Walt Disney was afraid of mice. | N
+tf In 'Toy Story' werd Woody oorspronkelijk als een gemene figuur bedacht. // In early Toy Story drafts Woody was mean. | W
+tf Het geluid van de dinosaurussen in 'Jurassic Park' werd o.a. gemaakt met geluiden van schildpadden. // Jurassic Park dinosaur sounds were partly made from tortoise sounds. | W
+tf Sean Connery droeg een toupet in de Bond-films. // Sean Connery wore a toupee in the Bond films. | W
+tf 'Titanic' was de eerste film die meer dan een miljard dollar opbracht. // 'Titanic' was the first film to earn more than a billion dollars. | W
+tf In 'De Smurfen' heeft Grote Smurf een blauwe muts. // In The Smurfs, Papa Smurf has a blue hat. | N
+tf Kuifje is in de strips altijd even oud gebleven. // Tintin never ages in the comics. | W
+tf Er bestaat een Kuifje-album dat zich op de maan afspeelt. // There is a Tintin album set on the Moon. | W
+tf De oorspronkelijke naam van Mickey Mouse was Mortimer Mouse. // Mickey Mouse was originally going to be called Mortimer Mouse. | W
+tf Chewbacca werd gespeeld door een acteur van meer dan 2 meter. // Chewbacca was played by an actor over 2 m tall. | W
+@cat muziek
+@choice -
+tf 'Happy Birthday to You' was jarenlang auteursrechtelijk beschermd. // 'Happy Birthday to You' was under copyright for years. | W
+tf Beethoven was volledig doof toen hij zijn Negende Symfonie schreef. // Beethoven was (almost) completely deaf when writing his Ninth Symphony. | W
+tf Mozart begon al als kind te componeren. // Mozart started composing as a child. | W
+tf Een viool heeft vier snaren. // A violin has four strings. | W
+tf 'We Will Rock You' is van AC/DC. // 'We Will Rock You' is by AC/DC. | N
+tf Stromae betekent 'maestro' met de lettergrepen omgedraaid. // 'Stromae' is 'maestro' with syllables swapped. | W
+tf De Eurovisiesong 'Waterloo' gaat over de slag bij Waterloo in België. // 'Waterloo' references the Battle of Waterloo in Belgium. | W
+tf Freddie Mercury's echte naam was Farrokh Bulsara. // Freddie Mercury's real name was Farrokh Bulsara. | W
+@cat landen
+@choice -
+tf Rusland heeft meer oppervlakte dan Pluto. // Russia has more surface area than Pluto. | W
+tf In Australië leven meer schapen dan mensen. // Australia has more sheep than people. | W
+tf Frankrijk heeft de meeste tijdzones van alle landen (incl. overzeese gebieden). // France has the most time zones of any country (incl. overseas). | W
+tf Afrika is het grootste continent. // Africa is the largest continent. | N
+tf Monaco is kleiner dan Central Park in New York. // Monaco is smaller than Central Park in New York. | W
+tf Er ligt een stukje Nederland volledig omringd door België (Baarle). // There are Dutch enclaves completely surrounded by Belgium (Baarle). | W
+tf Liechtenstein en Oezbekistan zijn de enige dubbel ingesloten landen (zonder kust én omringd door landen zonder kust). // Liechtenstein and Uzbekistan are the only doubly landlocked countries. | W
+tf Japan bestaat uit meer dan 14.000 eilanden. // Japan consists of more than 14,000 islands. | W
+tf Er zijn meer dan 190 landen in de VN. // There are more than 190 countries in the UN. | W
+@cat voertuigen
+@choice -
+tf De eerste verkeerslichten werden bediend door een politieagent. // The first traffic lights were operated by a policeman. | W
+tf Vliegtuigen kunnen niet vliegen als het regent. // Aircraft cannot fly when it rains. | N
+tf De eerste fietsen hadden geen pedalen. // The first bicycles had no pedals. | W
+tf In Venetië zijn auto's toegelaten in het historisch centrum. // Cars are allowed in Venice's historic centre. | N
+tf De Belgische kusttram is een van de langste tramlijnen ter wereld. // The Belgian Coast Tram is one of the world's longest tram lines. | W
+tf Een cruiseschip is groter dan de Titanic (de grootste moderne). // The largest modern cruise ships are bigger than the Titanic. | W
+@cat games
+@choice -
+tf Mario heette in het begin 'Jumpman'. // Mario was originally called 'Jumpman'. | W
+tf Pac-Man is gebaseerd op een pizza met een ontbrekende punt. // Pac-Man was inspired by a pizza with a missing slice. | W
+tf Pikachu is gebaseerd op een muis. // Pikachu is based on a mouse. | W
+tf Sonic de egel is blauw omdat dat de kleur van het Sega-logo is. // Sonic is blue because it matches Sega's logo. | W
+tf Schaken kent meer mogelijke partijen dan er atomen zijn in het waarneembare heelal. // Chess has more possible games than atoms in the observable universe. | W
+tf Monopoly werd ooit gebruikt om ontsnappingsmateriaal naar krijgsgevangenen te smokkelen. // Monopoly sets were used to smuggle escape kits to POWs. | W
+@cat talen
+@choice -
+tf Het langste woord in het Nederlands in Van Dale is langer dan 30 letters. // The longest Dutch word in Van Dale is longer than 30 letters. | W
+tf 'Ok' is een van de meest herkende woorden ter wereld. // 'OK' is one of the most recognised words in the world. | W
+tf In het Engels is 'I' altijd met een hoofdletter. // In English 'I' is always capitalised. | W
+tf Het Hawaïaanse alfabet heeft maar 13 letters. // The Hawaiian alphabet has only 13 letters. | W
+tf Het woord 'alcohol' komt uit het Arabisch. // The word 'alcohol' comes from Arabic. | W
+tf In het Japans bestaan geen hoofdletters. // Japanese has no capital letters. | W
+tf Het woord 'Belg' komt van de Keltische stam Belgae. // The word 'Belg' comes from the Celtic Belgae tribe. | W

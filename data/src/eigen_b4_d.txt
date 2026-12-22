@@ -1,0 +1,136 @@
+# Batch 4d: emoji-rebussen voor alle onderwerpen + extra
+@cat films
+@choice -
+rb 🧙‍♂️💍🌋 | The Lord of the Rings ; The Hobbit ; Harry Potter ; Narnia
+rb 🦖🏝️🧬 | Jurassic Park ; King Kong ; Godzilla ; Ice Age
+rb 👽📞🏠 | E.T. ; Men in Black ; Independence Day ; Alien
+rb 🏴‍☠️⚓🦜 | Pirates of the Caribbean ; Peter Pan ; Hook ; Treasure Planet
+rb 🐠🔍 | Finding Nemo ; Shark Tale ; The Little Mermaid ; Luca
+rb 🤠🚀🧸 | Toy Story ; Space Jam ; Lightyear ; Cars
+rb ⏰🔙🚗 | Back to the Future ; Cars ; Tenet ; Fast & Furious
+rb ❄️👸⛄ | Frozen ; Snow White ; The Snow Queen ; Narnia
+rb 🧜‍♀️🐚 | The Little Mermaid ; Moana ; Aquaman ; Splash
+rb 🐒👑🏙️ | King Kong ; Planet of the Apes ; Tarzan ; The Jungle Book
+rb 🧟‍♂️🌍 | World War Z ; The Walking Dead ; Zombieland ; Shaun of the Dead
+rb 👨‍🚀🌽🕳️ | Interstellar ; Gravity ; The Martian ; Apollo 13
+@cat muziek
+@choice -
+rb 👑🐝 | Beyoncé (Queen Bey) ; Madonna ; Lady Gaga ; Rihanna
+rb 💍💍💍 | Single Ladies (Put a Ring on It) ; Diamonds ; Rings ; Lord of the Rings
+rb 🌧️💜 | Purple Rain ; Umbrella ; Raindrops ; November Rain
+rb 🏨🌴 | Hotel California ; Heartbreak Hotel ; Hotel Room Service ; Paradise City
+rb 🧱🧱🏫 | Another Brick in the Wall ; Wonderwall ; School's Out ; Hey Teacher
+rb 👗💃👑 | Dancing Queen ; Material Girl ; Like a Virgin ; Royals
+rb 🌈⬆️ | Somewhere Over the Rainbow ; Rainbow High ; Up Up and Away ; Skyfall
+rb 🐝👀 | Bee Gees ; Black Eyed Peas ; Beatles ; Eagles
+rb 🪲🪲🪲🪲 | The Beatles ; The Bugs ; The Crickets ; Bee Gees
+rb ❄️❄️❄️🎅 | Let It Snow ; White Christmas ; Frosty the Snowman ; Jingle Bells
+rb 🎄🔔 | Jingle Bells ; Silent Night ; Last Christmas ; Feliz Navidad
+@cat eten
+@choice -
+rb 🍟🇧🇪 | Belgische frieten//Belgian fries ; Chips ; Kroketten//Croquettes ; Patatas bravas
+rb 🧇🇧🇪 | Belgische wafel//Belgian waffle ; Pannenkoek//Pancake ; Croissant ; Stroopwafel
+rb 🐚🥔🍟 | Mosselen met frieten//Mussels and fries ; Paella ; Fish and chips ; Scampi
+rb 🍣🇯🇵 | Sushi ; Ramen ; Tempura ; Onigiri
+rb 🌮🇲🇽 | Taco ; Burrito ; Nacho's//Nachos ; Quesadilla
+rb 🍫🍓 | Chocolade-aardbeien//Chocolate strawberries ; Tiramisu ; Aardbeientaart//Strawberry tart ; Bonbon
+rb 🥚🍳🥓 | Spek met eieren//Bacon and eggs ; Omelet ; Quiche ; Carbonara
+rb 🧀🫕 | Kaasfondue//Cheese fondue ; Raclette ; Pizza ; Lasagne
+rb 🍝🍅🧄 | Spaghetti bolognese ; Pesto ; Risotto ; Lasagne
+rb 🥥🍍🍹 | Piña colada ; Mojito ; Margarita ; Mai Tai
+rb 🍋💧 | Limonade//Lemonade ; Ijsthee//Iced tea ; Spuitwater//Sparkling water ; Cola
+rb 🍞🧄🧈 | Lookbrood//Garlic bread ; Croque monsieur ; Toast ; Bruschetta
+rb 🍦🍌🍫 | Banana split ; Dame blanche ; Milkshake ; Sundae
+rb ⚪👸 | Dame blanche ; Witte prinses//White princess ; Wittekop ; Merveilleux
+rb 🥩🍟🥗 | Steak-friet//Steak and fries ; Stoofvlees ; Hamburger ; Vol-au-vent
+@cat dieren
+@choice -
+rb 🐄🥛 | Koe//Cow ; Geit//Goat ; Schaap//Sheep ; Kameel//Camel
+rb 🦒🌳 | Giraf//Giraffe ; Olifant//Elephant ; Koala ; Zebra
+rb 🐧❄️ | Pinguïn//Penguin ; IJsbeer//Polar bear ; Zeehond//Seal ; Walrus
+rb 🐨🌿 | Koala ; Panda ; Luiaard//Sloth ; Wombat
+rb 🦓⚫⚪ | Zebra ; Panda ; Okapi ; Tapir
+rb 🐊🦷 | Krokodil//Crocodile ; Haai//Shark ; Nijlpaard//Hippo ; Leguaan//Iguana
+rb 🦉🌙 | Uil//Owl ; Vleermuis//Bat ; Nachtegaal//Nightingale ; Kat//Cat
+rb 🕸️🕷️ | Spin//Spider ; Mier//Ant ; Mug//Mosquito ; Vlieg//Fly
+rb 🐌🏠 | Slak//Snail ; Schildpad//Tortoise ; Kluizenaarskreeft//Hermit crab ; Mossel//Mussel
+rb 🦘👶 | Kangoeroe//Kangaroo ; Koala ; Wallaby ; Opossum
+rb 🐺🌕 | Wolf ; Weerwolf//Werewolf ; Hond//Dog ; Vos//Fox
+@cat sport
+@choice -
+rb ⚽🏆🌍 | WK voetbal//World Cup ; Champions League ; EK voetbal//Euros ; Olympische Spelen//Olympics
+rb 🚴‍♂️🇫🇷💛 | Tour de France ; Giro d'Italia ; Vuelta ; Parijs-Roubaix//Paris-Roubaix
+rb 🎾🌱🍓 | Wimbledon ; Roland Garros ; US Open ; Australian Open
+rb 🥊💪 | Boksen//Boxing ; Judo ; Worstelen//Wrestling ; Karate
+rb 🏊‍♂️🚴‍♂️🏃‍♂️ | Triatlon//Triathlon ; Biatlon//Biathlon ; Tienkamp//Decathlon ; Marathon
+rb 🏒🧊 | IJshockey//Ice hockey ; Curling ; Schaatsen//Skating ; Bandy
+rb 🏹🎯 | Boogschieten//Archery ; Darts ; Schieten//Shooting ; Javelin
+rb 🏉🏴󠁧󠁢󠁥󠁮󠁧󠁿 | Rugby ; American football ; Cricket ; Voetbal//Football
+rb 🔴😈⚽ | Rode Duivels//Red Devils ; Manchester United ; Red Lions ; Liverpool
+rb 🎳🎳 | Bowling ; Kegelen//Ninepins ; Petanque ; Curling
+@cat landen
+@choice -
+rb 🗼🥖 | Parijs//Paris ; Lyon ; Brussel//Brussels ; Marseille
+rb 🌉🌁 | San Francisco ; Londen//London ; Seattle ; Vancouver
+rb 🐘🍛🕌 | India ; Thailand ; Pakistan ; Sri Lanka
+rb 🍷🧀🥐 | Frankrijk//France ; Italië//Italy ; Zwitserland//Switzerland ; België//Belgium
+rb 🍺🍫🍟 | België//Belgium ; Duitsland//Germany ; Nederland//Netherlands ; Zwitserland//Switzerland
+rb 🐼🧧🏯 | China ; Japan ; Korea ; Vietnam
+rb ☕💃⚽ | Brazilië//Brazil ; Colombia ; Argentinië//Argentina ; Portugal
+rb 🏔️🧀⌚ | Zwitserland//Switzerland ; Oostenrijk//Austria ; Noorwegen//Norway ; Frankrijk//France
+rb 🍝🍕🛵 | Italië//Italy ; Spanje//Spain ; Griekenland//Greece ; Frankrijk//France
+rb 🐫🏜️🔺 | Egypte//Egypt ; Marokko//Morocco ; Saoedi-Arabië//Saudi Arabia ; Mexico
+rb 🐉🏴󠁧󠁢󠁷󠁬󠁳󠁿 | Wales ; China ; Bhutan ; Schotland//Scotland
+@cat geschiedenis
+@choice -
+rb 🏰⚔️🛡️ | Middeleeuwen//Middle Ages ; Romeinen//Romans ; Vikingen//Vikings ; Renaissance
+rb 🔺👑🐫 | Oude Egypte//Ancient Egypt ; Romeinse Rijk//Roman Empire ; Azteken//Aztecs ; Babylon
+rb ⛵🌍🗺️ | Ontdekkingsreizen//Age of Discovery ; Vikingen//Vikings ; Kruistochten//Crusades ; Industriële revolutie//Industrial Revolution
+rb 🧱🇩🇪🔨 | Val van de Berlijnse Muur//Fall of the Berlin Wall ; Chinese Muur//Great Wall ; Muur van Hadrianus//Hadrian's Wall ; Klaagmuur//Western Wall
+rb 🏭💨⚙️ | Industriële revolutie//Industrial Revolution ; Renaissance ; Koude Oorlog//Cold War ; Gouden Eeuw//Golden Age
+rb 🪖🌺🇧🇪 | Eerste Wereldoorlog in Vlaanderen//WWI in Flanders ; Belgische revolutie//Belgian Revolution ; Slag bij Waterloo//Battle of Waterloo ; Guldensporenslag//Battle of the Golden Spurs
+rb ⚔️🛡️🪖🐴 | Ridders//Knights ; Samurai ; Gladiatoren//Gladiators ; Cowboys
+rb 🛶⚔️🪓 | Vikingen//Vikings ; Romeinen//Romans ; Indianen//Native Americans ; Piraten//Pirates
+@cat wetenschap
+@choice -
+rb 🍎⬇️🧑‍🔬 | Zwaartekracht (Newton)//Gravity (Newton) ; Fotosynthese//Photosynthesis ; Relativiteit//Relativity ; Evolutie//Evolution
+rb 🧬🔬 | DNA ; Virus ; Bacterie//Bacterium ; Cel//Cell
+rb 🌋🔥 | Vulkaan//Volcano ; Aardbeving//Earthquake ; Bliksem//Lightning ; Tsunami
+rb ⚡☁️ | Bliksem (onweer)//Lightning ; Regen//Rain ; Wind ; Hagel//Hail
+rb 🌈☀️🌧️ | Regenboog//Rainbow ; Zonsondergang//Sunset ; Noorderlicht//Northern lights ; Mist//Fog
+rb 🦴🦖⛏️ | Fossiel//Fossil ; Archeologie//Archaeology ; Mijn//Mine ; Skelet//Skeleton
+rb 🧲🧲 | Magnetisme//Magnetism ; Elektriciteit//Electricity ; Zwaartekracht//Gravity ; Statische elektriciteit//Static electricity
+rb 💻🦠 | Computervirus//Computer virus ; Bug ; Hacker ; Spam
+rb 📱🍎 | iPhone ; Android ; BlackBerry ; Nokia
+@cat voertuigen
+@choice -
+rb 🛳️🏝️ | Cruiseschip//Cruise ship ; Veerboot//Ferry ; Vrachtschip//Cargo ship ; Zeilboot//Sailing boat
+rb 🚜🌾 | Tractor ; Maaidorser//Combine harvester ; Vrachtwagen//Truck ; Graafmachine//Excavator
+rb 🛴⚡ | Elektrische step//E-scooter ; Hoverboard ; Skateboard ; Bromfiets//Moped
+rb 🏍️🌍🏜️ | Dakar-rally//Dakar Rally ; Tour de France ; MotoGP ; Isle of Man TT
+rb 🚕🗽 | Gele taxi (New York)//Yellow cab (New York) ; Schoolbus//School bus ; Limousine ; Uber
+rb 🎈🔥🧺 | Luchtballon//Hot-air balloon ; Zeppelin ; Parachute ; Zweefvliegtuig//Glider
+@cat ruimte
+@choice -
+rb 🌍🌕 | Aarde en maan//Earth and Moon ; Zonnestelsel//Solar System ; Melkweg//Milky Way ; Eclips//Eclipse
+rb ☀️🌑 | Zonsverduistering//Solar eclipse ; Nacht//Night ; Nieuwe maan//New moon ; Zonsondergang//Sunset
+rb 🪐💍 | Saturnus//Saturn ; Jupiter ; Uranus ; Neptunus//Neptune
+rb ⭐🌠💫 | Vallende ster//Shooting star ; Komeet//Comet ; Supernova ; Planeet//Planet
+rb 👨‍🚀🚀🌕 | Maanlanding (Apollo 11)//Moon landing (Apollo 11) ; ISS ; Spoetnik//Sputnik ; Mars-missie//Mars mission
+rb 🕳️⚫⭐ | Zwart gat//Black hole ; Nevel//Nebula ; Witte dwerg//White dwarf ; Wormgat//Wormhole
+rb 🌌🔭 | Telescoop / sterrenkijken//Telescope / stargazing ; Microscoop//Microscope ; Planetarium ; Satelliet//Satellite
+@cat games
+@choice -
+rb 🟦🟥🟩🟨⬇️ | Tetris ; Candy Crush ; Minecraft ; Uno
+rb ⛏️🟫🧱 | Minecraft ; Roblox ; Terraria ; Lego Worlds
+rb 🏎️🍌🐢 | Mario Kart ; Crash Team Racing ; Need for Speed ; Gran Turismo
+rb 🧱🚂🏙️ | SimCity / Cities: Skylines ; Lego City ; Transport Tycoon ; Minecraft
+rb 🃏🔴🟡🟢🔵 | Uno ; Poker ; Pesten ; Memory
+rb 🎲🏠🏨💸 | Monopoly ; Kolonisten van Catan//Catan ; Cluedo ; Risk
+@cat talen
+@choice -
+rb 🇳🇱🍪 | Koekje ; Cookie ; Biscuit ; Speculaas
+rb 🇬🇧🏠❤️ | Home sweet home ; Love house ; Heart home ; Sweet heart
+rb 🇯🇵🍣 | Sushi ; Sashimi ; Ramen ; Tempura
+rb 🇮🇹🍕❤️ | Amore ; Pizza ; Bella ; Ciao
+rb 🇩🇪🍺🎪 | Oktoberfest ; Biergarten ; Karneval ; Weihnachtsmarkt
