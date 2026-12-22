@@ -1,0 +1,73 @@
+# Taalvragen deel 2: rebussen, schriften (foto), gokvragen
+@cat talen
+@choice -
+rb 🇪🇸🍺 | Cerveza ; Sangria ; Cerveja ; Birra
+rb 🇮🇹🍦 | Gelato ; Glace ; Helado ; Eis
+rb 🇫🇷👋☀️ | Bonjour ; Buenos días ; Guten Morgen ; Buongiorno
+rb 🇪🇸🎉 | Fiesta ; Festa ; Fête ; Party
+rb 🇩🇪🤧 | Gesundheit ; Salud ; À vos souhaits ; Bless you
+rb 🇮🇹👋 | Ciao ; Hola ; Salut ; Olá
+rb 🇵🇹🏖️ | Praia ; Playa ; Plage ; Spiaggia
+rb 🇫🇷👀🔁 | Déjà vu ; Rendez-vous ; Encore ; Voilà
+rb 🇩🇪🧒🌳 | Kindergarten ; Waldkind ; Spielplatz ; Kinderwald
+rb 🇯🇵🌊 | Tsunami ; Typhoon ; Sushi ; Kamikaze
+rb 🇯🇵🎤 | Karaoke ; Kabuki ; Karate ; Kawaii
+rb 🇫🇷🍽️😋 | Bon appétit ; Buen provecho ; Guten Appetit ; Buon appetito
+rb 🇪🇸🤝 | Amigo ; Amico ; Ami ; Freund
+rb 🇮🇹☕🥛 | Latte ; Leche ; Lait ; Milch
+rb 🇨🇳👋 | Nǐ hǎo ; Konnichiwa ; Annyeong ; Sawasdee
+rb 🇯🇵🙏 | Arigatō ; Xièxie ; Kamsahamnida ; Khob khun
+rb 🇬🇧🦋 | Butterfly ; Dragonfly ; Ladybird ; Moth
+rb 🇩🇪🍻 | Prost ; Salud ; Santé ; Cheers
+rb 🇪🇸👋🌙 | Buenas noches ; Bonne nuit ; Gute Nacht ; Buona notte
+rb 🇫🇷🙏 | Merci ; Gracias ; Danke ; Grazie
+rb 🇩🇪⏰👻 | Zeitgeist ; Geisterstunde ; Uhrwerk ; Poltergeist
+rb 🇮🇹🍬🌍 | Dolce vita ; Dolce gusto ; Mondo dolce ; Bella vita
+ph Rosetta_Stone | Welk beroemd voorwerp hielp om hiërogliefen te ontcijferen? // Which famous object helped decipher hieroglyphs? | Steen van Rosetta//Rosetta Stone ; Codex Sinaiticus ; Dode Zeerollen//Dead Sea Scrolls ; Code van Hammurabi//Code of Hammurabi
+ph Braille | Welk schrift lezen deze vingers? // Which writing system are these fingers reading? | Braille ; Morse ; Hangul ; Runen//Runes
+ph Devanagari | Welk schrift zie je hier, onder meer gebruikt voor Hindi? // Which script is shown here, used for Hindi among others? | Devanagari ; Arabisch//Arabic ; Thais//Thai ; Hangul
+ph Egyptian_hieroglyphs | Welk schrift zie je hier? // Which script is shown here? | Egyptische hiërogliefen//Egyptian hieroglyphs ; Spijkerschrift//Cuneiform ; Maya-glyphen//Maya glyphs ; Runen//Runes
+ph Chinese_characters | Welk schrift zie je hier? // Which script is shown here? | Chinese karakters//Chinese characters ; Hangul ; Devanagari ; Arabisch//Arabic
+ph Cuneiform | Welk oud schrift zie je hier? // Which ancient script is shown here? | Spijkerschrift//Cuneiform ; Hiërogliefen//Hieroglyphs ; Runen//Runes ; Grieks//Greek
+ph Georgian_scripts | Van welk land is dit unieke schrift? // Which country's unique script is this? | Georgië//Georgia ; Armenië//Armenia ; Thailand ; Ethiopië//Ethiopia
+ph Runes | Welk schrift zie je in dit oude handschrift? // Which script is in this old manuscript? | Runen//Runes ; Ogham ; Gotisch//Gothic ; Hiërogliefen//Hieroglyphs
+ph Maya_script | Welke beschaving schreef deze glyphen? // Which civilisation wrote these glyphs? | Maya ; Azteken//Aztecs ; Inca ; Egyptenaren//Egyptians
+ph Arabic_script | Welk schrift zie je hier? // Which script is shown here? | Arabisch//Arabic ; Hebreeuws//Hebrew ; Devanagari ; Thais//Thai
+ph Hangul | Welk schrift zie je hier? // Which script is shown here? | Hangul (Koreaans)//Hangul (Korean) ; Chinees//Chinese ; Japans//Japanese ; Thais//Thai
+ph Cyrillic_script | Welk alfabet zie je hier? // Which alphabet is shown here? | Cyrillisch//Cyrillic ; Grieks//Greek ; Latijns//Latin ; Arabisch//Arabic
+gs Hoeveel letters telt het Arabische alfabet? // How many letters are in the Arabic alphabet? | 28 | letters//letters
+gs Hoeveel letters telt het Hebreeuwse alfabet? // How many letters are in the Hebrew alphabet? | 22 | letters//letters
+gs Hoeveel letters telt het Thaise alfabet (medeklinkers)? // How many consonants does the Thai alphabet have? | 44 | medeklinkers//consonants
+gs Hoeveel tekens telt het hiragana-schrift (basis)? // How many basic characters does hiragana have? | 46 | tekens//characters
+gs Hoeveel talen worden er ongeveer in Papoea-Nieuw-Guinea gesproken? // About how many languages are spoken in Papua New Guinea? | 840 | talen//languages
+gs Hoeveel officiële talen heeft India op nationaal niveau erkend (8e schema)? // How many languages are recognised in India's 8th Schedule? | 22 | talen//languages
+gs In welk jaar werd Esperanto gepubliceerd? // In which year was Esperanto published? | 1887 | jaar//year
+gs Hoeveel woorden telt het Oxford English Dictionary ongeveer (in duizend)? // About how many words are in the Oxford English Dictionary (in thousands)? | 600 | duizend//thousand
+wb Ik ben een taal // I am a language ;; Ik word gesproken in Brazilië // I am spoken in Brazil ;; Fado wordt in mij gezongen // Fado is sung in me | Portugees//Portuguese ; Spaans//Spanish ; Italiaans//Italian ; Catalaans//Catalan
+wb Ik ben een taal // I am a language ;; Ik heb een scherpe s (ß) // I have a sharp s (ß) ;; Je hoort mij in Oostenrijk // You hear me in Austria | Duits//German ; Nederlands//Dutch ; Zweeds//Swedish ; Pools//Polish
+wb Ik ben een taal // I am a language ;; Je zegt in mij 'merci' // You say 'merci' in me ;; Ik word gesproken in Wallonië // I am spoken in Wallonia | Frans//French ; Waals//Walloon ; Italiaans//Italian ; Spaans//Spanish
+wb Ik ben een taal // I am a language ;; Mijn woorden eindigen vaak op een klinker // My words often end in a vowel ;; Opera wordt vaak in mij gezongen // Opera is often sung in me | Italiaans//Italian ; Spaans//Spanish ; Portugees//Portuguese ; Grieks//Greek
+wb Ik ben een taal // I am a language ;; Ik heb 44 medeklinkers // I have 44 consonants ;; Je zegt in mij 'sawasdee' // You say 'sawasdee' in me | Thais//Thai ; Vietnamees//Vietnamese ; Khmer ; Laotiaans//Lao
+wb Ik ben een taal // I am a language ;; Ik ben afgeleid van het Nederlands // I am derived from Dutch ;; Ik word in Zuid-Afrika gesproken // I am spoken in South Africa | Afrikaans ; Zoeloe//Zulu ; Fries//Frisian ; Engels//English
+wb Ik ben een taal // I am a language ;; Ik ben een wereldtaal // I am a world language ;; Ik heb de meeste sprekers als tweede taal // I have the most second-language speakers | Engels//English ; Chinees//Chinese ; Spaans//Spanish ; Frans//French
+tf In het Japans bestaat het woord 'arigatō' uit Portugese invloed. // The Japanese word 'arigatō' comes from Portuguese. | N
+tf In Papoea-Nieuw-Guinea spreekt men meer dan 800 talen. // More than 800 languages are spoken in Papua New Guinea. | W
+tf Hangul werd in de 15e eeuw bewust ontworpen door een Koreaanse koning. // Hangul was deliberately designed by a Korean king in the 15th century. | W
+tf IJslands lijkt sterk op het Oudnoors van de Vikingen. // Icelandic closely resembles the Old Norse of the Vikings. | W
+tf Fins is verwant aan Zweeds. // Finnish is related to Swedish. | N
+tf Fins is verwant aan Hongaars. // Finnish is related to Hungarian. | W
+tf Maltees is een Semitische taal geschreven in Latijnse letters. // Maltese is a Semitic language written in Latin letters. | W
+tf Baskisch is verwant aan Spaans. // Basque is related to Spanish. | N
+tf In Brussel zijn Nederlands en Frans beide officiële talen. // Dutch and French are both official in Brussels. | W
+tf 'Pyjama' is een woord dat uit het Engels komt. // 'Pyjama' is a word that comes from English. | N
+tf In het Spaans spreek je de letter 'h' meestal niet uit. // In Spanish the letter 'h' is usually silent. | W
+tf Het Duitse woord 'Handy' betekent gsm. // The German word 'Handy' means mobile phone. | W
+tf Het Engelse 'gift' betekent hetzelfde als het Duitse 'Gift'. // English 'gift' means the same as German 'Gift'. | N
+mc Wat betekent het Duitse woord 'Gift'? // What does the German word 'Gift' mean? | Vergif//Poison ; Cadeau//Present ; Geld//Money ; Brief//Letter
+mc Wat betekent het Spaanse 'embarazada'? (valse vriend) // What does Spanish 'embarazada' mean? (false friend) | Zwanger//Pregnant ; Beschaamd//Embarrassed ; Ingepakt//Wrapped ; Verloofd//Engaged
+mc Wat betekent het Engelse 'eventually'? (valse vriend) // What does English 'eventually' mean for Dutch speakers? (false friend) | Uiteindelijk//In the end ; Eventueel//Possibly ; Vroeger//Formerly ; Meteen//Immediately
+mc Wat betekent het Engelse 'actually'? // What does English 'actually' mean in Dutch? | Eigenlijk//In fact ; Actueel//Current ; Nu//Now ; Snel//Quickly
+mc Wat betekent het Franse 'librairie'? // What does French 'librairie' mean? | Boekhandel//Bookshop ; Bibliotheek//Library ; Vrijheid//Freedom ; Weegschaal//Scales
+mc Wat betekent het Italiaanse 'camera'? // What does Italian 'camera' mean? | Kamer//Room ; Fototoestel//Camera ; Vriend//Friend ; Auto//Car
+mc Wat betekent het Duitse 'bekommen'? // What does German 'bekommen' mean? | Krijgen//To get ; Bekomen (worden)//To become ; Komen//To come ; Bekijken//To look at
+mc Wat noemt men een woord dat in twee talen hetzelfde lijkt maar iets anders betekent? // What is a word that looks the same in two languages but means something else? | Valse vriend//False friend ; Synoniem//Synonym ; Leenwoord//Loanword ; Palindroom//Palindrome

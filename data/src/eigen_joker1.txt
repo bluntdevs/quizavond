@@ -1,0 +1,174 @@
+# Aanvulling dunne jokerkeuzes (deel 1)
+@cat sport
+@choice basketbal
+mc Hoeveel spelers per ploeg staan er bij basketbal op het veld? // How many players per team are on the court in basketball? | 5 ; 6 ; 7 ; 4
+mc Hoeveel punten levert een vrije worp op? // How many points is a free throw worth? | 1 ; 2 ; 3 ; 0,5//0.5
+mc Wat gebruikte men oorspronkelijk als 'basket'? // What was originally used as the 'basket'? | Een perzikmand//A peach basket ; Een emmer//A bucket ; Een visnet//A fishing net ; Een hoed//A hat
+mc Welke speler staat sinds 2023 bovenaan de lijst van meeste punten ooit in de NBA? // Which player has led the NBA all-time scoring list since 2023? | LeBron James ; Kareem Abdul-Jabbar ; Michael Jordan ; Kobe Bryant
+mc Hoe heet het als je loopt met de bal zonder te dribbelen? // What is it called when you walk with the ball without dribbling? | Lopen (travelling)//Travelling ; Dubbel dribbel//Double dribble ; Goaltending ; Foul
+mc Welke beroemde show-basketbalploeg doet trucjes en grappen? // Which famous show basketball team does tricks and jokes? | Harlem Globetrotters ; Dream Team ; Washington Generals ; Chicago Stags
+mc Hoe werd het Amerikaanse olympische basketbalteam van 1992 genoemd? // What was the 1992 US Olympic basketball team called? | Dream Team ; Redeem Team ; All-Stars ; Golden Team
+tf Een basketbalwedstrijd in de NBA bestaat uit vier kwarten van 12 minuten. // An NBA game consists of four 12-minute quarters. | W
+@choice formule1
+mc Welke coureur won het meeste F1-wereldtitels (samen met Schumacher)? // Which driver shares the record for most F1 world titles with Schumacher? | Lewis Hamilton ; Max Verstappen ; Sebastian Vettel ; Ayrton Senna
+mc Wat betekent een blauwe vlag in F1? // What does a blue flag mean in F1? | Laat een snellere auto passeren//Let a faster car pass ; Gevaar op de baan//Danger on track ; Race stilgelegd//Race stopped ; Laatste ronde//Last lap
+mc In welke stad wordt de Grand Prix door de straten bij het casino gereden? // In which city is the Grand Prix raced through the streets near the casino? | Monaco ; Singapore ; Bakoe//Baku ; Las Vegas
+mc Welk team rijdt in rode auto's en komt uit Maranello? // Which team drives red cars and comes from Maranello? | Ferrari ; Red Bull ; McLaren ; Alfa Romeo
+mc Wat betekent 'DRS' in de Formule 1? // What does 'DRS' mean in Formula 1? | Drag Reduction System ; Driver Racing Speed ; Direct Race Start ; Downforce Rear Spoiler
+mc Hoeveel punten krijgt de winnaar van een F1-race? // How many points does the winner of an F1 race get? | 25 ; 10 ; 20 ; 15
+mc Van welk land is Max Verstappen? // What nationality is Max Verstappen? | Nederlands (met Belgische moeder)//Dutch (with Belgian mother) ; Belgisch//Belgian ; Duits//German ; Oostenrijks//Austrian
+tf Een pitstop met bandenwissel duurt in de F1 vaak minder dan 3 seconden. // An F1 tyre-change pit stop often takes less than 3 seconds. | W
+@choice hengelsport
+mc Hoe heet een hengel met een molen eronder die je vooral bij het werpen gebruikt? // What is a rod with a reel underneath used for casting called? | Werphengel met spinmolen//Spinning rod ; Vliegenhengel//Fly rod ; Vaste stok//Pole ; Pen//Float
+mc Waarvoor dient een wartel? // What is a swivel for? | Om lijndraaiing te voorkomen//To prevent line twist ; Om de vis te verdoven//To stun the fish ; Als aas//As bait ; Om te wegen//For weighing
+mc Hoe heet het visnet waarmee je een gehaakte vis uit het water schept? // What is the net used to land a hooked fish called? | Schepnet//Landing net ; Leefnet//Keepnet ; Sleepnet//Trawl ; Kieuwnet//Gill net
+mc Welk document heb je in Vlaanderen nodig om te mogen hengelen? // Which document do you need in Flanders to fish? | Visverlof//Fishing licence ; Jachtvergunning//Hunting permit ; Vaarbewijs//Boating licence ; Rijbewijs//Driving licence
+mc Wat zijn 'boilies'? // What are 'boilies'? | Gekookte aasbolletjes voor karper//Boiled bait balls for carp ; Kunstvliegjes//Artificial flies ; Soort dobber//Type of float ; Vishaken//Fish hooks
+mc Wat is een 'onthaakmat'? // What is an 'unhooking mat'? | Een zachte mat om een vis veilig op te leggen//A soft mat to lay a fish on safely ; Een mat om op te zitten//A mat to sit on ; Een mat voor in de boot//A boat mat ; Een slaapmat//A sleeping mat
+mc Wat is een kunstaas dat lijkt op een visje en draait of wiebelt? // What is a lure that looks like a small fish and wobbles? | Plug of spinner//Plug or spinner ; Boilie ; Made//Maggot ; Dobber//Float
+mc Welke roofvis heeft een lange snuit vol scherpe tanden en jaagt vanuit hinderlaag? // Which predatory fish has a long snout full of teeth and ambushes prey? | Snoek//Pike ; Brasem//Bream ; Karper//Carp ; Zeelt//Tench
+@choice wielrennen
+mc Welke kleur trui draagt de leider van de Giro d'Italia? // What colour jersey does the Giro d'Italia leader wear? | Roze//Pink ; Geel//Yellow ; Rood//Red ; Blauw//Blue
+mc Welke trui draagt de beste klimmer in de Tour? // Which jersey does the best climber wear in the Tour? | Bolletjestrui//Polka dot jersey ; Groene trui//Green jersey ; Witte trui//White jersey ; Regenboogtrui//Rainbow jersey
+mc Welke trui draagt de wereldkampioen het hele jaar? // Which jersey does the world champion wear all year? | Regenboogtrui//Rainbow jersey ; Gele trui//Yellow jersey ; Gouden trui//Gold jersey ; Witte trui//White jersey
+mc Welke helling is beroemd in de Ronde van Vlaanderen? // Which climb is famous in the Tour of Flanders? | Oude Kwaremont ; Mont Ventoux ; Alpe d'Huez ; Stelvio
+mc Op welke berg eindigt de Tour vaak met 21 haarspeldbochten? // Which climb in the Tour has 21 hairpin bends? | Alpe d'Huez ; Mont Ventoux ; Tourmalet ; Galibier
+tf Remco Evenepoel won olympisch goud op de weg in Parijs 2024. // Remco Evenepoel won Olympic road gold in Paris 2024. | W
+@cat landen
+@choice vs
+mc Welke staat bestaat uit eilanden in de Grote Oceaan? // Which state consists of islands in the Pacific? | Hawaï//Hawaii ; Alaska ; Florida ; Oregon
+mc In welke stad staat het Vrijheidsbeeld? // In which city is the Statue of Liberty? | New York ; Boston ; Washington ; Philadelphia
+mc Welke vier presidenten staan op Mount Rushmore? Wie hoort er NIET bij? // Four presidents are on Mount Rushmore. Who is NOT one of them? | John F. Kennedy ; George Washington ; Abraham Lincoln ; Theodore Roosevelt
+mc In welke staat ligt Las Vegas? // In which state is Las Vegas? | Nevada ; Californië//California ; Arizona ; Utah
+mc Hoe heette New York vroeger toen het Nederlands was? // What was New York called when it was Dutch? | Nieuw-Amsterdam//New Amsterdam ; Nieuw-Holland//New Holland ; Nieuw-Zeeland//New Zealand ; Manhattan
+mc Wat vieren Amerikanen op 4 juli? // What do Americans celebrate on 4 July? | Onafhankelijkheidsdag//Independence Day ; Thanksgiving ; Memorial Day ; Labor Day
+mc Hoeveel sterren staan er op de Amerikaanse vlag? // How many stars are on the US flag? | 50 ; 13 ; 48 ; 52
+tf Texas is groter dan Frankrijk. // Texas is larger than France. | W
+@choice japan
+mc Hoe heet de Japanse hogesnelheidstrein? // What is the Japanese high-speed train called? | Shinkansen ; Maglev ; TGV ; Hikari Express
+mc Hoe heet het Japanse feest waarbij men kersenbloesems bewondert? // What is the Japanese custom of admiring cherry blossoms called? | Hanami ; Obon ; Tanabata ; Sakura matsuri
+mc Hoe heet het traditionele Japanse kledingstuk? // What is the traditional Japanese garment called? | Kimono ; Sari ; Hanbok ; Qipao
+mc Wat is sumo? // What is sumo? | Japans worstelen//Japanese wrestling ; Een gerecht//A dish ; Een dans//A dance ; Een bordspel//A board game
+mc Op welke stad viel in 1945 de eerste atoombom? // Which city was hit by the first atomic bomb in 1945? | Hiroshima ; Nagasaki ; Tokio//Tokyo ; Osaka
+mc Welke Japanse stad heeft beroemde tamme herten in een park? // Which Japanese city has famous tame deer in a park? | Nara ; Kioto//Kyoto ; Kobe ; Nagoya
+mc Welk gerecht bestaat uit rauwe vis op rijst? // Which dish consists of raw fish on rice? | Sushi (nigiri) ; Ramen ; Tempura ; Udon
+tf Japan heeft meer dan 120 miljoen inwoners. // Japan has more than 120 million inhabitants. | W
+@choice nederland
+mc Wat is de grootste haven van Europa? // What is the largest port in Europe? | Rotterdam ; Antwerpen//Antwerp ; Hamburg ; Amsterdam
+mc Welk feest vieren Nederlanders op 27 april? // What do the Dutch celebrate on 27 April? | Koningsdag//King's Day ; Sinterklaas ; Bevrijdingsdag//Liberation Day ; Prinsjesdag
+mc Hoe heet de grote dijk die de Zuiderzee afsloot? // What is the big dike that closed off the Zuiderzee called? | Afsluitdijk ; Deltadijk ; Oosterscheldekering ; Maeslantkering
+mc Welke kaas komt NIET uit Nederland? // Which cheese does NOT come from the Netherlands? | Brie ; Gouda ; Edam ; Leerdammer
+mc Welke Nederlandse provincie is een groot eiland-achtig gebied gewonnen op het water? // Which Dutch province was reclaimed from the water? | Flevoland ; Zeeland ; Friesland ; Groningen
+mc Wie is sinds 2013 koning van Nederland? // Who has been King of the Netherlands since 2013? | Willem-Alexander ; Willem III ; Filip//Philippe ; Frederik
+mc Welke Nederlandse schilder sneed een stuk van zijn oor af? // Which Dutch painter cut off part of his ear? | Vincent van Gogh ; Rembrandt ; Vermeer ; Mondriaan//Mondrian
+tf Een groot deel van Nederland ligt onder zeeniveau. // A large part of the Netherlands lies below sea level. | W
+@choice belgie
+mc Wat is de hoofdstad van België? // What is the capital of Belgium? | Brussel//Brussels ; Antwerpen//Antwerp ; Gent//Ghent ; Luik//Liège
+mc Hoeveel gewesten telt België? // How many regions does Belgium have? | 3 ; 2 ; 4 ; 5
+mc Welk Brussels gebouw bestaat uit negen bollen? // Which Brussels building consists of nine spheres? | Atomium ; Berlaymont ; Justitiepaleis//Palace of Justice ; Manneken Pis
+mc Wat is de nationale feestdag van België? // What is Belgium's national holiday? | 21 juli//21 July ; 11 juli//11 July ; 4 oktober//4 October ; 15 november//15 November
+mc Wie werd in 2013 koning van België? // Who became King of the Belgians in 2013? | Filip//Philippe ; Albert II ; Boudewijn//Baudouin ; Leopold III
+mc Welke Belgische stad heet 'het Venetië van het Noorden'? // Which Belgian city is called 'the Venice of the North'? | Brugge//Bruges ; Gent//Ghent ; Mechelen ; Leuven
+mc Welke Belgische stad is de 'Stad van de Wereldoorlog' met de Menenpoort? // Which Belgian city has the Menin Gate? | Ieper//Ypres ; Diksmuide ; Kortrijk ; Poperinge
+mc Welke stad is de hoofdstad van Wallonië? // Which city is the capital of Wallonia? | Namen//Namur ; Luik//Liège ; Charleroi ; Bergen//Mons
+tf Het Manneken Pis is groter dan een meter. // Manneken Pis is taller than one metre. | N
+@choice thailand
+mc Hoe heet de Thaise vechtsport? // What is the Thai martial art called? | Muay thai (Thais boksen)//Muay Thai ; Karate ; Taekwondo ; Kungfu
+mc Hoe heet de Thaise driewielige taxi? // What is the Thai three-wheeled taxi called? | Tuktuk ; Riksja//Rickshaw ; Jeepney ; Becak
+mc Welk Thais nieuwjaarsfeest in april is een groot watergevecht? // Which Thai New Year festival in April is a big water fight? | Songkran ; Loy Krathong ; Yi Peng ; Chinees Nieuwjaar//Chinese New Year
+mc Hoe heet het noordoosten van Thailand? // What is northeastern Thailand called? | Isaan ; Lanna ; Andaman ; Isan Rai
+mc Welk land was nooit een Europese kolonie? // Which country was never a European colony? | Thailand ; Vietnam ; Maleisië//Malaysia ; Myanmar
+mc Welk dier is een nationaal symbool van Thailand? // Which animal is a national symbol of Thailand? | Olifant//Elephant ; Tijger//Tiger ; Panda ; Kameel//Camel
+tf In Thailand wordt in het verkeer links gereden. // In Thailand traffic drives on the left. | W
+@choice australie
+mc Hoe heet het grote koraalrif voor de kust van Australië? // What is the large coral reef off Australia called? | Groot Barrièrerif//Great Barrier Reef ; Ningaloo ; Belize-rif//Belize Reef ; Rode Zee-rif//Red Sea Reef
+mc Hoe heet de beroemde rode rots in het midden van Australië? // What is the famous red rock in central Australia called? | Uluru ; Kata Tjuta ; Ayers Peak ; Red Mountain
+mc Welk Australisch dier legt eieren maar is een zoogdier? // Which Australian animal lays eggs but is a mammal? | Vogelbekdier//Platypus ; Koala ; Wombat ; Kangoeroe//Kangaroo
+mc Hoe noemen Australiërs het binnenland? // What do Australians call the interior? | De Outback//The Outback ; De Bush//The Bush ; De Range//The Range ; De Desert//The Desert
+mc Waaraan is het Sydney Opera House qua vorm vaak vergeleken? // What is the Sydney Opera House's shape often compared to? | Zeilen//Sails ; Bloemen//Flowers ; Golven//Waves ; Bergen//Mountains
+mc Welk muziekinstrument van de Aboriginals is een lange holle buis? // Which Aboriginal instrument is a long hollow tube? | Didgeridoo ; Boemerang//Boomerang ; Ukulele ; Panfluit//Pan flute
+mc In welk deel van het jaar is het zomer in Australië? // When is summer in Australia? | December tot februari//December to February ; Juni tot augustus//June to August ; Maart tot mei//March to May ; Het hele jaar//All year
+mc Welke staat van Australië is een eiland? // Which Australian state is an island? | Tasmanië//Tasmania ; Queensland ; Victoria ; New South Wales
+tf Australië heeft meer kangoeroes dan mensen. // Australia has more kangaroos than people. | W
+@cat talen
+@choice portugees
+mc Hoe zeg je 'hallo' in het Portugees? // How do you say 'hello' in Portuguese? | Olá ; Hola ; Ciao ; Salut
+mc Wat betekent 'boa noite'? // What does 'boa noite' mean? | Goedenavond / goedenacht//Good evening / good night ; Goedemorgen//Good morning ; Smakelijk//Enjoy your meal ; Goede reis//Have a good trip
+mc Wat betekent 'tudo bem?' in het Portugees? // What does 'tudo bem?' mean in Portuguese? | Alles goed?//All good? ; Hoeveel?//How much? ; Waar?//Where? ; Wie ben jij?//Who are you?
+mc Wat betekent 'praia' in het Portugees? // What does 'praia' mean in Portuguese? | Strand//Beach ; Plein//Square ; Kerk//Church ; Brood//Bread
+mc Wat betekent 'Rio de Janeiro' letterlijk? // What does 'Rio de Janeiro' literally mean? | Rivier van januari//River of January ; Stad van de zon//City of the sun ; Grote baai//Big bay ; Heilige berg//Holy mountain
+mc Hoe heet de typisch Portugese weemoedige muziekstijl? // What is the typically Portuguese melancholic music style called? | Fado ; Samba ; Flamenco ; Bossa nova
+mc Welke Braziliaanse muziekstijl betekent 'nieuwe golf' in het Portugees? // Which Brazilian music style means 'new wave' in Portuguese? | Bossa nova ; Samba ; Forró ; Fado
+mc Wat betekent 'futebol' in het Portugees? // What does 'futebol' mean in Portuguese? | Voetbal//Football ; Feest//Party ; Muziek//Music ; Strandvolleybal//Beach volleyball
+mc Wat betekent 'pastel de nata'? // What is a 'pastel de nata'? | Portugees roomtaartje//Portuguese custard tart ; Visgerecht//Fish dish ; Soep//Soup ; Wijnsoort//Type of wine
+tf Portugees is een officiële taal in Mozambique. // Portuguese is an official language in Mozambique. | W
+tf Brazilianen spreken Spaans als moedertaal. // Brazilians speak Spanish as their mother tongue. | N
+gs Hoeveel miljoen mensen spreken Portugees als moedertaal (ongeveer)? // About how many million people speak Portuguese natively? | 250 | miljoen//million
+@choice duits
+tf Duits is de meest gesproken moedertaal in de Europese Unie. // German is the most widely spoken native language in the EU. | W
+tf In het Duits schrijf je alle zelfstandige naamwoorden met een hoofdletter. // In German all nouns are capitalised. | W
+@choice italiaans
+tf Italiaans is een officiële taal in Zwitserland. // Italian is an official language in Switzerland. | W
+tf Het woord 'pizza' komt uit het Italiaans. // The word 'pizza' comes from Italian. | W
+@choice engels
+tf Engels is de officiële taal van de Verenigde Staten op federaal niveau sinds 1776. // English has been the federal official language of the US since 1776. | N
+@cat films
+@choice harrypotter
+mc In welk huis wordt Harry ingedeeld? // Which house is Harry sorted into? | Griffoendor//Gryffindor ; Zwadderich//Slytherin ; Huffelpuf//Hufflepuff ; Ravenklauw//Ravenclaw
+mc Hoe heet de sport op bezems? // What is the sport played on broomsticks called? | Zwerkbal//Quidditch ; Bezemvoetbal//Broomball ; Vliegbal//Flyball ; Toverpolo//Wizard polo
+mc Wie speelde Harry Potter in de films? // Who played Harry Potter in the films? | Daniel Radcliffe ; Rupert Grint ; Tom Felton ; Elijah Wood
+mc Hoe heet de beste vriendin van Harry? // What is the name of Harry's best female friend? | Hermelien Griffel//Hermione Granger ; Ginny Wemel//Ginny Weasley ; Loena Leeflang//Luna Lovegood ; Cho Chang
+mc Welke spreuk ontwapent een tegenstander? // Which spell disarms an opponent? | Expelliarmus ; Lumos ; Wingardium Leviosa ; Alohomora
+mc Wat is het litteken op Harry's voorhoofd? // What is the scar on Harry's forehead? | Een bliksemschicht//A lightning bolt ; Een ster//A star ; Een maan//A moon ; Een kruis//A cross
+mc Hoe heet de huiself die Harry bevrijdt met een sok? // What is the house-elf Harry frees with a sock called? | Dobby ; Knijster//Kreacher ; Winky ; Hokey
+tf Er zijn acht Harry Potter-films. // There are eight Harry Potter films. | W
+@choice marvel
+mc Wat is de hamer van Thor genoemd? // What is Thor's hammer called? | Mjölnir ; Stormbreaker ; Gungnir ; Excalibur
+mc Welke paarse schurk wil met de Infinity Stones de helft van alle leven wissen? // Which purple villain wants to wipe out half of all life with the Infinity Stones? | Thanos ; Loki ; Ultron ; Galactus
+mc Hoeveel Infinity Stones zijn er? // How many Infinity Stones are there? | 6 ; 5 ; 7 ; 4
+mc Welke superheld wordt groen als hij boos wordt? // Which superhero turns green when angry? | Hulk ; Shrek ; Green Lantern ; Groot
+mc Wat zegt Groot altijd? // What does Groot always say? | I am Groot ; We are Groot ; Groot is me ; Hello Groot
+mc Uit welk fictief Afrikaans land komt Black Panther? // From which fictional African country does Black Panther come? | Wakanda ; Zamunda ; Genovia ; Sokovia
+mc Wie speelt Spider-Man in de recentste MCU-films? // Who plays Spider-Man in the recent MCU films? | Tom Holland ; Andrew Garfield ; Tobey Maguire ; Timothée Chalamet
+mc Welke Marvel-maker had bijna in elke film een cameo? // Which Marvel creator had a cameo in almost every film? | Stan Lee ; Jack Kirby ; Kevin Feige ; Steve Ditko
+@choice pixar
+mc Wat was de eerste lange Pixar-film (1995)? // What was Pixar's first feature film (1995)? | Toy Story ; A Bug's Life ; Monsters, Inc. ; Finding Nemo
+mc Hoe heet de vergeetachtige vis in Finding Nemo? // What is the forgetful fish in Finding Nemo called? | Dory ; Marlin ; Gill ; Bruce
+mc In welke Pixar-film vliegt een huis weg met ballonnen? // In which Pixar film does a house fly away with balloons? | Up ; Wall-E ; Brave ; Elemental
+mc Welke Pixar-film speelt zich af in het hoofd van een meisje met emoties als figuren? // Which Pixar film is set inside a girl's head with emotions as characters? | Inside Out ; Soul ; Coco ; Turning Red
+mc Hoe heet de rode raceauto in Cars? // What is the red race car in Cars called? | Bliksem McQueen//Lightning McQueen ; Takel//Mater ; Doc Hudson ; Sally
+mc In welke Pixar-film reist een jongen naar het Land van de Doden in Mexico? // In which Pixar film does a boy travel to the Land of the Dead in Mexico? | Coco ; Soul ; Onward ; Encanto
+mc Hoe heet de kleine robot die afval opruimt op een verlaten aarde? // What is the small robot cleaning up an abandoned Earth called? | Wall-E ; EVE ; Baymax ; R2-D2
+tf De lamp in het Pixar-logo heet Luxo Jr. // The lamp in the Pixar logo is called Luxo Jr. | W
+@choice series
+mc In welke serie zitten zes vrienden vaak in koffiebar Central Perk? // In which series do six friends hang out at Central Perk? | Friends ; Seinfeld ; How I Met Your Mother ; The Big Bang Theory
+mc In welke serie spelen kinderen in Hawkins tegen monsters uit de Upside Down? // In which series do kids in Hawkins fight monsters from the Upside Down? | Stranger Things ; Dark ; It ; Wednesday
+mc Welke Zuid-Koreaanse serie draait om dodelijke kinderspelletjes? // Which South Korean series is about deadly children's games? | Squid Game ; Kingdom ; Alice in Borderland ; Sweet Home
+mc In welke Spaanse serie dragen overvallers Dalí-maskers? // In which Spanish series do robbers wear Dalí masks? | La Casa de Papel (Money Heist) ; Élite ; Narcos ; Vis a Vis
+mc Welke gele familie leeft al sinds 1989 in Springfield? // Which yellow family has lived in Springfield since 1989? | The Simpsons ; Family Guy ; Bob's Burgers ; South Park
+mc Welke Vlaamse soap speelt zich af in het fictieve 'Familie Van den Bossche'? // Which Flemish soap follows the Van den Bossche family? | Familie ; Thuis ; Witse ; FC De Kampioenen
+mc Welke Vlaamse komische reeks draait rond een voetbalploeg? // Which Flemish comedy series is about a football team? | FC De Kampioenen ; Samson en Gert ; Thuis ; Aspe
+tf De serie 'Thuis' loopt al sinds 1995 op Eén. // The series 'Thuis' has been on Eén since 1995. | W
+@choice disney
+mc Hoe heet de sneeuwkoningin in Frozen? // What is the snow queen in Frozen called? | Elsa ; Anna ; Moana ; Aurora
+mc Wat zeggen Timon en Pumbaa als levensmotto? // What is Timon and Pumbaa's life motto? | Hakuna Matata ; Bibbidi-Bobbidi-Boo ; Let it go ; Supercalifragilistic
+mc Hoe heet de zeemeermin van Disney? // What is Disney's mermaid called? | Ariël//Ariel ; Moana ; Jasmine ; Belle
+mc Wat verliest Assepoester om middernacht? // What does Cinderella lose at midnight? | Een glazen muiltje//A glass slipper ; Haar kroon//Her crown ; Haar ketting//Her necklace ; Haar jurk//Her dress
+@cat muziek
+@choice belgisch
+mc Welke Belgische zangeres zong 'Balance ton quoi'? // Which Belgian singer sang 'Balance ton quoi'? | Angèle ; Selah Sue ; Lio ; Lara Fabian
+mc Welke Belgische dj scoorde met 'Are You With Me'? // Which Belgian DJ had a hit with 'Are You With Me'? | Lost Frequencies ; Dimitri Vegas & Like Mike ; Netsky ; Regi
+mc Welk Belgisch dj-duo staat vaak op Tomorrowland? // Which Belgian DJ duo often plays Tomorrowland? | Dimitri Vegas & Like Mike ; Daft Punk ; The Chainsmokers ; Showtek
+mc Welk groot rockfestival vindt elk jaar plaats in Werchter? // Which big rock festival takes place in Werchter every year? | Rock Werchter ; Pukkelpop ; Graspop ; Dour Festival
+mc Welk festival in Dessel is bekend voor metal? // Which festival in Dessel is known for metal? | Graspop Metal Meeting ; Pukkelpop ; Rock Werchter ; Lokerse Feesten
+mc Welke Belgische zanger zong 'Ne me quitte pas'? // Which Belgian singer sang 'Ne me quitte pas'? | Jacques Brel ; Adamo ; Arno ; Johnny Hallyday
+mc Welke Vlaamse band van de broers Koen en Kris Wauters zong 'Daar gaat ze'? // Which Flemish band of brothers Koen and Kris Wauters sang 'Daar gaat ze'? | Clouseau ; De Kreuners ; Bart Kaëll ; Het Goede Doel
+mc Met welke cover van een rapnummer scoorde de Belgische zanger Milow een internationale hit? // With which cover of a rap song did Belgian singer Milow score an international hit? | Ayo Technology ; Seven Nation Army ; Viva la Vida ; Hey Ya!
+tf Stromae komt uit Brussel. // Stromae is from Brussels. | W
+
+@cat landen
+@choice japan
+mc Wat is de vroegere keizerlijke hoofdstad van Japan, bekend om zijn tempels? // Which former imperial capital of Japan is famous for its temples? | Kioto//Kyoto ; Osaka ; Nagoya ; Sapporo
+@cat films
+@choice marvel
+mc Hoe wordt Steve Rogers genoemd als superheld? // What is Steve Rogers' superhero name? | Captain America ; Thor ; Hawkeye ; Ant-Man

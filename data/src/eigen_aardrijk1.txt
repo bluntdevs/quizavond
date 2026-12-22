@@ -32,7 +32,6 @@ mc Wat is de hoogste berg van de Alpen? // What is the highest mountain in the A
 mc Wat is de hoogste berg van Noord-Amerika? // What is the highest mountain in North America? | Denali ; Mount Logan ; Pico de Orizaba ; Mount Whitney
 mc Wat is de hoogste berg van Antarctica? // What is the highest mountain in Antarctica? | Mount Vinson ; Mount Erebus ; Mount Kirkpatrick ; Mount Kosciuszko
 mc Wat is de hoogste berg van het Australische vasteland? // What is the highest mountain on mainland Australia? | Mount Kosciuszko ; Uluru ; Mount Townsend ; Mount Bogong
-mc Wat is de hoogste berg van Japan? // What is the highest mountain in Japan? | Fuji ; Kita ; Aso ; Ontake
 mc Wat is de hoogste berg van Duitsland? // What is the highest mountain in Germany? | Zugspitze ; Watzmann ; Feldberg ; Brocken
 mc Wat is de hoogste berg van Griekenland? // What is the highest mountain in Greece? | Olympus ; Parnassus ; Athos ; Ida
 mc Wat is de hoogste berg van Turkije? // What is the highest mountain in Turkey? | Ararat ; Erciyes ; Uludağ ; Süphan
@@ -47,7 +46,6 @@ mc Wat is het langste gebergte ter wereld (boven water)? // What is the longest 
 mc Welk gebergte scheidt Frankrijk van Spanje? // Which mountain range separates France from Spain? | Pyreneeën//Pyrenees ; Alpen//Alps ; Vogezen//Vosges ; Jura
 mc Welk gebergte loopt door het westen van de Verenigde Staten en Canada? // Which mountain range runs through western USA and Canada? | Rocky Mountains ; Appalachen//Appalachians ; Andes ; Sierra Madre
 mc Wat is de actiefste vulkaan van Europa? // What is the most active volcano in Europe? | Etna ; Vesuvius ; Stromboli ; Hekla
-mc Welke vulkaan bedolf Pompeji in het jaar 79? // Which volcano buried Pompeii in 79 AD? | Vesuvius ; Etna ; Stromboli ; Vulcano
 mc Wat is de hoogste waterval van Europa? // What is the highest waterfall in Europe? | Vinnufossen (Noorwegen)//Vinnufossen (Norway) ; Rijnwaterval//Rhine Falls ; Gullfoss ; Krimmler Wasserfälle//Krimml Falls
 mc Wat is de breedste waterval-reeks ter wereld, op de grens van Argentinië en Brazilië? // Which huge waterfall system lies on the Argentina–Brazil border? | Iguazú-watervallen//Iguazu Falls ; Victoriawatervallen//Victoria Falls ; Niagarawatervallen//Niagara Falls ; Angel Falls
 mc Tussen welke twee landen liggen de Victoriawatervallen? // Between which two countries are Victoria Falls? | Zambia en Zimbabwe//Zambia and Zimbabwe ; Kenia en Tanzania//Kenya and Tanzania ; Zuid-Afrika en Botswana//South Africa and Botswana ; Congo en Angola//Congo and Angola

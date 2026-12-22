@@ -1,0 +1,200 @@
+# Aanvulling dunne jokerkeuzes (deel 2)
+@cat dieren
+@choice tuin
+mc Welke bloem draait als jonge plant mee met de zon? // Which flower turns to follow the sun? | Zonnebloem//Sunflower ; Tulp//Tulip ; Roos//Rose ; Narcis//Daffodil
+mc Uit welk land komen tulpen oorspronkelijk? // Where do tulips originally come from? | Centraal-Azië en Turkije//Central Asia and Turkey ; Nederland//Netherlands ; België//Belgium ; Japan
+mc Welke boom laat 'helikoptertjes' vallen? // Which tree drops 'helicopter' seeds? | Esdoorn//Maple ; Eik//Oak ; Beuk//Beech ; Berk//Birch
+mc Welke vrucht hoort bij de eik? // Which fruit belongs to the oak? | Eikel//Acorn ; Kastanje//Chestnut ; Beukennootje//Beechnut ; Hazelnoot//Hazelnut
+mc Welk proces gebruiken planten om met zonlicht suiker te maken? // Which process do plants use to make sugar from sunlight? | Fotosynthese//Photosynthesis ; Verdamping//Evaporation ; Bestuiving//Pollination ; Fermentatie//Fermentation
+mc Welk dier helpt de tuin door de grond om te woelen? // Which animal helps the garden by turning the soil? | Regenworm//Earthworm ; Slak//Snail ; Bladluis//Aphid ; Mol//Mole
+mc Welk insect eet graag bladluizen en is een vriend van de tuinier? // Which insect loves eating aphids and is a gardener's friend? | Lieveheersbeestje//Ladybird ; Wesp//Wasp ; Mier//Ant ; Mug//Mosquito
+mc Welke plant prikt als je hem aanraakt? // Which plant stings when you touch it? | Brandnetel//Stinging nettle ; Klaver//Clover ; Paardenbloem//Dandelion ; Madeliefje//Daisy
+mc Welke plant heeft pluizen die je kan wegblazen? // Which plant has fluffy seeds you can blow away? | Paardenbloem//Dandelion ; Brandnetel//Nettle ; Klaproos//Poppy ; Margriet//Daisy
+mc Als wat staat de ginkgo bekend, omdat hij al miljoenen jaren bijna onveranderd bestaat? // The ginkgo, almost unchanged for millions of years, is known as a...? | Levend fossiel//Living fossil ; Wonderboom//Wonder tree ; Zilverspar//Silver fir ; Kerstboom//Christmas tree
+mc Welke bloem is het symbool van herdenking aan WO I in Vlaanderen? // Which flower symbolises WWI remembrance in Flanders? | Klaproos//Poppy ; Witte roos//White rose ; Lelie//Lily ; Anjer//Carnation
+tf Tomaten zijn botanisch gezien vruchten. // Botanically, tomatoes are fruits. | W
+tf Cactussen hebben bladeren in de vorm van stekels. // Cacti have leaves in the form of spines. | W
+@choice zeedieren
+mc Welke kleur heeft het bloed van een octopus? // What colour is octopus blood? | Blauw//Blue ; Rood//Red ; Groen//Green ; Doorzichtig//Clear
+mc Welk zeedier heeft vijf armen en kan een verloren arm teruggroeien? // Which sea creature has five arms and can regrow a lost arm? | Zeester//Starfish ; Kwal//Jellyfish ; Zee-egel//Sea urchin ; Inktvis//Squid
+mc Bij welk zeedier draagt het mannetje de jongen? // In which sea creature does the male carry the young? | Zeepaardje//Seahorse ; Dolfijn//Dolphin ; Zeehond//Seal ; Krab//Crab
+mc Waarmee orienteren dolfijnen zich onder water? // How do dolphins navigate underwater? | Echolocatie//Echolocation ; Magnetisme//Magnetism ; Reukzin//Smell ; Sterren//Stars
+mc Welke vis leeft tussen de tentakels van een zeeanemoon? // Which fish lives among the tentacles of a sea anemone? | Clownvis//Clownfish ; Doktersvis//Surgeonfish ; Kogelvis//Pufferfish ; Zeebaars//Sea bass
+mc Welke vis blaast zich op als hij bedreigd wordt? // Which fish puffs itself up when threatened? | Kogelvis//Pufferfish ; Clownvis//Clownfish ; Zalm//Salmon ; Paling//Eel
+mc Welk zoogdier leeft in zee en wordt ook 'zeekoe' genoemd? // Which marine mammal is also called 'sea cow'? | Lamantijn//Manatee ; Walrus ; Zeeleeuw//Sea lion ; Bruinvis//Porpoise
+mc Welke walvis zingt lange, complexe liederen? // Which whale sings long, complex songs? | Bultrug//Humpback whale ; Potvis//Sperm whale ; Orka//Orca ; Narwal//Narwhal
+mc Welk zeedier heeft een lange 'hoorn' die eigenlijk een tand is? // Which sea creature has a long 'horn' that is actually a tooth? | Narwal//Narwhal ; Zwaardvis//Swordfish ; Walrus ; Beloega//Beluga
+gs Hoeveel armen heeft een inktvis (pijlinktvis), inclusief de twee tentakels? // How many arms does a squid have, including its two tentacles? | 10 | armen//arms
+@cat eten
+@choice koken
+mc Wat betekent 'al dente' bij pasta? // What does 'al dente' mean for pasta? | Nog wat beet//Still firm to the bite ; Zeer zacht//Very soft ; Met saus//With sauce ; Koud geserveerd//Served cold
+mc Wat is 'blancheren'? // What is 'blanching'? | Kort koken en dan afkoelen//Briefly boiling then cooling ; Lang stoven//Long stewing ; Roosteren//Roasting ; Rauw marineren//Raw marinating
+mc Wat is een 'roux'? // What is a 'roux'? | Boter en bloem als bindmiddel//Butter and flour as a thickener ; Soort soep//Type of soup ; Franse taart//French tart ; Kruidenmengsel//Herb mix
+mc Welke saus maak je met eierdooier, olie en wat azijn of citroen? // Which sauce do you make with egg yolk, oil and some vinegar or lemon? | Mayonaise//Mayonnaise ; Bechamelsaus//Béchamel ; Ketchup ; Pesto
+mc Uit welke ingrediënten bestaat klassieke pesto? // What are the ingredients of classic pesto? | Basilicum, pijnboompitten, parmezaan, knoflook, olijfolie//Basil, pine nuts, parmesan, garlic, olive oil ; Tomaat en ui//Tomato and onion ; Spinazie en room//Spinach and cream ; Peterselie en boter//Parsley and butter
+mc Wat doet gist in brooddeeg? // What does yeast do in bread dough? | Het deeg laten rijzen//Make the dough rise ; Het zout maken//Make it salty ; Het kleuren//Colour it ; Het droog maken//Dry it
+mc Welk keukengerei gebruik je om eiwitten stijf te kloppen? // Which kitchen tool do you use to beat egg whites stiff? | Garde//Whisk ; Pollepel//Ladle ; Spatel//Spatula ; Vergiet//Colander
+mc Wat is 'wokken'? // What is 'wok cooking'? | Snel roerbakken op hoog vuur//Quick stir-frying on high heat ; Langzaam stomen//Slow steaming ; Frituren in vet//Deep-frying ; Grillen op houtskool//Charcoal grilling
+mc Wat is 'sous-vide' koken? // What is 'sous-vide' cooking? | Vacuüm verpakt garen in warm water//Vacuum-sealed cooking in a water bath ; Koken zonder zout//Cooking without salt ; Bakken in de oven//Baking in an oven ; Rauw eten//Eating raw
+tf Zout water kookt sneller dan ongezouten water. // Salted water boils faster than unsalted water. | N
+@choice belgisch
+mc Wat is de typisch Belgische saus bij frieten? // What is the typical Belgian sauce with fries? | Mayonaise//Mayonnaise ; Ketchup ; Curry ; Mosterd//Mustard
+mc Wat is 'stoofvlees met frieten' ook genoemd? // What is 'stoofvlees' also known as? | Vlaamse stoverij (carbonade flamande)//Flemish beef stew ; Witloof met hesp//Chicory with ham ; Waterzooi//Waterzooi ; Konijn met pruimen//Rabbit with prunes
+mc Uit welke stad komt de waterzooi oorspronkelijk? // Which city does waterzooi originally come from? | Gent//Ghent ; Brugge//Bruges ; Antwerpen//Antwerp ; Luik//Liège
+mc Wat is een 'mattentaart'? // What is a 'mattentaart'? | Taartje met wrongel uit Geraardsbergen//Curd tart from Geraardsbergen ; Appeltaart//Apple pie ; Rijsttaart//Rice tart ; Chocoladetaart//Chocolate cake
+mc Welke Belgische groente is wit en wat bitter? // Which Belgian vegetable is white and slightly bitter? | Witloof//Chicory (endive) ; Prei//Leek ; Spruitjes//Brussels sprouts ; Asperge//Asparagus
+mc Welke koekjes zijn typisch Belgisch en kruidig van smaak? // Which biscuits are typically Belgian and spiced? | Speculoos ; Macarons ; Shortbread ; Stroopwafels
+mc Wat zijn 'Luikse balletjes'? // What are 'Luikse balletjes'? | Gehaktballen in zoetzure saus//Meatballs in sweet-sour sauce ; Chocolaatjes//Chocolates ; Snoepjes//Sweets ; Kaasballetjes//Cheese balls
+mc Welke frituursnack is een gefrituurde worst van gehakt? // What is the Belgian snack of a fried sausage? | Frikandel/curryworst//Frikandel/curry sausage ; Boulet ; Bitterbal ; Kroket//Croquette
+mc Welke Belgische kaas komt van de abdij van Scourmont in Henegouwen? // Which Belgian cheese comes from Scourmont Abbey in Hainaut? | Chimay ; Brie ; Gouda ; Parmezaan//Parmesan
+mc Waarom zijn trappistenbieren speciaal? // Why are Trappist beers special? | Ze worden gebrouwen in of onder toezicht van een abdij//They are brewed in or under supervision of an abbey ; Ze zijn alcoholvrij//They are alcohol-free ; Ze zijn heel goedkoop//They are very cheap ; Ze komen uit Duitsland//They come from Germany
+tf De Brusselse wafel is rechthoekig en luchtig. // The Brussels waffle is rectangular and airy. | W
+@choice italiaans
+mc Naar wie werd de pizza Margherita genoemd? // Who was pizza Margherita named after? | Koningin Margherita//Queen Margherita ; Een bloem//A flower ; De bakker//The baker ; Een actrice//An actress
+mc Welke kleuren heeft een pizza Margherita, net als de Italiaanse vlag? // Which colours does a pizza Margherita have, like the Italian flag? | Rood, wit en groen//Red, white and green ; Rood, geel en zwart//Red, yellow and black ; Wit, blauw en rood//White, blue and red ; Groen en geel//Green and yellow
+mc Wat is tiramisu letterlijk? // What does tiramisu literally mean? | Trek me omhoog//Pick me up ; Zoete wolk//Sweet cloud ; Koffietaart//Coffee cake ; Moeders dessert//Mother's dessert
+mc Wat zit er in een echte spaghetti carbonara (Romeins)? // What is in a real Roman spaghetti carbonara? | Ei, guanciale, pecorino en peper//Egg, guanciale, pecorino and pepper ; Room en ham//Cream and ham ; Tomaat en gehakt//Tomato and mince ; Kaas en champignons//Cheese and mushrooms
+mc Uit welke regio komt de Parmigiano Reggiano? // Which region does Parmigiano Reggiano come from? | Emilia-Romagna ; Toscane//Tuscany ; Sicilië//Sicily ; Piëmont//Piedmont
+mc Wat is risotto gemaakt van? // What is risotto made from? | Rijst//Rice ; Pasta ; Aardappelen//Potatoes ; Polenta
+mc Wat is 'gnocchi'? // What is 'gnocchi'? | Aardappelballetjes//Potato dumplings ; Lange pasta//Long pasta ; Ijssoort//Ice cream type ; Worst//Sausage
+mc Welke koffie is een espresso met veel melkschuim? // Which coffee is an espresso with lots of milk foam? | Cappuccino ; Ristretto ; Lungo ; Americano
+mc Welke Italiaanse ham is gedroogd en wordt flinterdun gesneden? // Which Italian ham is cured and sliced paper-thin? | Prosciutto (di Parma) ; Mortadella ; Salami ; Pancetta
+tf Echte Italianen bestellen 's middags na het eten graag een cappuccino. // Real Italians like to order a cappuccino after lunch. | N
+@choice cocktails
+mc Wat zit er in een mojito? // What is in a mojito? | Rum, munt, limoen, suiker en spuitwater//Rum, mint, lime, sugar and soda ; Gin en tonic//Gin and tonic ; Wodka en sinaasappel//Vodka and orange ; Tequila en cola//Tequila and cola
+mc Wat zit er in een piña colada? // What is in a piña colada? | Rum, kokos en ananas//Rum, coconut and pineapple ; Wodka en cranberry//Vodka and cranberry ; Gin en citroen//Gin and lemon ; Whisky en cola//Whisky and cola
+mc Welke cocktail is wodka, cranberry, limoen en Cointreau? // Which cocktail is vodka, cranberry, lime and Cointreau? | Cosmopolitan ; Bloody Mary ; Screwdriver ; Margarita
+mc Welke cocktail bevat tequila, limoen en triple sec? // Which cocktail contains tequila, lime and triple sec? | Margarita ; Daiquiri ; Caipirinha ; Negroni
+mc Wat is de basis van een caipirinha? // What is the base of a caipirinha? | Cachaça ; Rum ; Wodka//Vodka ; Gin
+mc Welke cocktail drinkt James Bond graag, 'shaken, not stirred'? // Which cocktail does James Bond like 'shaken, not stirred'? | Martini (vodka martini) ; Mojito ; Old Fashioned ; Manhattan
+mc Welke cocktail bevat wodka en tomatensap? // Which cocktail contains vodka and tomato juice? | Bloody Mary ; Sex on the Beach ; Moscow Mule ; Tequila Sunrise
+mc In welke beker wordt een Moscow Mule traditioneel geserveerd? // In what mug is a Moscow Mule traditionally served? | Koperen beker//Copper mug ; Glazen pot//Glass jar ; Houten beker//Wooden cup ; Tinnen kroes//Pewter tankard
+mc Welke Italiaanse aperitief-cocktail is oranje en bevat prosecco? // Which Italian orange aperitif cocktail contains prosecco? | Aperol Spritz ; Negroni ; Bellini ; Americano
+mc Wat zit er in een Negroni? // What is in a Negroni? | Gin, Campari en rode vermout//Gin, Campari and red vermouth ; Rum en cola//Rum and cola ; Wodka en limoen//Vodka and lime ; Whisky en ei//Whisky and egg
+tf Een 'mocktail' is een cocktail zonder alcohol. // A 'mocktail' is a cocktail without alcohol. | W
+@cat geschiedenis
+@choice ontdekkers
+mc Welke ontdekkingsreiziger bereikte in 1492 Amerika? // Which explorer reached America in 1492? | Christoffel Columbus//Christopher Columbus ; Vasco da Gama ; Magellaan//Magellan ; Amerigo Vespucci
+mc Welke Portugees vond de zeeroute naar India rond Afrika (1498)? // Which Portuguese found the sea route to India around Africa (1498)? | Vasco da Gama ; Bartolomeu Dias ; Hendrik de Zeevaarder//Henry the Navigator ; Cabral
+mc Wie bereikte als eerste de Zuidpool (1911)? // Who first reached the South Pole (1911)? | Roald Amundsen ; Robert Scott ; Ernest Shackleton ; Fridtjof Nansen
+mc Wie beklommen in 1953 als eersten de Mount Everest? // Who first climbed Mount Everest in 1953? | Edmund Hillary en Tenzing Norgay//Edmund Hillary and Tenzing Norgay ; Reinhold Messner ; George Mallory ; Amundsen en Scott//Amundsen and Scott
+mc Welke Engelse kapitein bracht de oostkust van Australië in kaart (1770)? // Which English captain charted Australia's east coast (1770)? | James Cook ; Abel Tasman ; William Bligh ; Francis Drake
+mc Welke Nederlandse zeevaarder gaf zijn naam aan Tasmanië? // Which Dutch navigator gave his name to Tasmania? | Abel Tasman ; Willem Barentsz ; Henry Hudson ; Jacob Roggeveen
+mc Welke Belgische expeditie overwinterde als eerste op Antarctica (1897-1899)? // Which Belgian expedition was the first to winter in Antarctica (1897-1899)? | De Belgica (Adrien de Gerlache)//The Belgica (Adrien de Gerlache) ; De Endurance//The Endurance ; De Fram//The Fram ; De Terra Nova//The Terra Nova
+mc Welke Vikingontdekker bereikte rond het jaar 1000 Noord-Amerika? // Which Viking explorer reached North America around the year 1000? | Leif Erikson ; Erik de Rode//Erik the Red ; Ragnar Lodbrok ; Harald Hardrada
+tf Columbus dacht dat hij in Indië was aangekomen. // Columbus thought he had arrived in the Indies. | W
+tf Magellaan zelf overleefde de reis rond de wereld. // Magellan himself survived the voyage around the world. | N
+@choice belgie
+mc Welke slag in 1302 wordt gevierd op 11 juli? // Which 1302 battle is celebrated on 11 July? | Guldensporenslag//Battle of the Golden Spurs ; Slag bij Waterloo//Battle of Waterloo ; Slag bij Kortrijk 1914//Battle of Courtrai 1914 ; Slag om de IJzer//Battle of the Yser
+mc Welk Afrikaans gebied was eerst privébezit van Leopold II? // Which African territory was first the private property of Leopold II? | Congo-Vrijstaat//Congo Free State ; Rwanda ; Angola ; Kameroen//Cameroon
+mc In welk jaar werd Congo onafhankelijk van België? // In which year did Congo gain independence from Belgium? | 1960 ; 1945 ; 1975 ; 1950
+mc Welke koning werd 'de Ridderkoning' genoemd na WO I? // Which king was called 'the Knight King' after WWI? | Albert I ; Leopold III ; Boudewijn//Baudouin ; Leopold II
+mc Welke koning stierf in 1934 bij een klimongeval in Marche-les-Dames? // Which king died in 1934 in a climbing accident at Marche-les-Dames? | Albert I ; Leopold I ; Boudewijn//Baudouin ; Leopold III
+mc Van welk land scheurde België zich in 1830 af? // From which country did Belgium break away in 1830? | Verenigd Koninkrijk der Nederlanden//United Kingdom of the Netherlands ; Frankrijk//France ; Oostenrijk//Austria ; Spanje//Spain
+mc Welke stad was in de 16e eeuw een van de rijkste handelssteden van Europa? // Which city was one of Europe's richest trading cities in the 16th century? | Antwerpen//Antwerp ; Namen//Namur ; Hasselt ; Aarlen//Arlon
+tf Koning Boudewijn had geen kinderen. // King Baudouin had no children. | W
+@choice middeleeuwen
+mc Hoe heette de ziekte die rond 1347-1351 een derde van Europa doodde? // What was the disease that killed a third of Europe around 1347-1351? | De Zwarte Dood (pest)//The Black Death (plague) ; Cholera ; Pokken//Smallpox ; Griep//Flu
+mc Hoe heetten de oorlogen om Jeruzalem tussen 1096 en 1291? // What were the wars over Jerusalem between 1096 and 1291 called? | Kruistochten//Crusades ; Honderdjarige Oorlog//Hundred Years' War ; Rozenoorlogen//Wars of the Roses ; Dertigjarige Oorlog//Thirty Years' War
+mc Welke Franse heldin werd in 1431 op de brandstapel verbrand? // Which French heroine was burned at the stake in 1431? | Jeanne d'Arc//Joan of Arc ; Marie Antoinette ; Eleonora van Aquitanië//Eleanor of Aquitaine ; Catharina de' Medici
+mc Wie werd in het jaar 800 tot keizer gekroond? // Who was crowned emperor in the year 800? | Karel de Grote//Charlemagne ; Willem de Veroveraar//William the Conqueror ; Otto de Grote//Otto the Great ; Clovis
+mc In welk jaar veroverde Willem de Veroveraar Engeland? // In which year did William the Conqueror conquer England? | 1066 ; 1215 ; 966 ; 1099
+mc Welk Engels document beperkte in 1215 de macht van de koning? // Which English document limited the king's power in 1215? | Magna Carta ; Bill of Rights ; Domesday Book ; Habeas Corpus
+mc Hoe heette een jongen die in opleiding was om ridder te worden (na page)? // What was a boy training to become a knight (after page) called? | Schildknaap//Squire ; Hofnar//Jester ; Baljuw//Bailiff ; Monnik//Monk
+tf Ridders droegen in de vroege middeleeuwen al volledige plaatharnassen. // Knights wore full plate armour already in the early Middle Ages. | N
+@choice egypte
+mc Welke rivier was de levensader van het oude Egypte? // Which river was the lifeline of ancient Egypt? | Nijl//Nile ; Tigris ; Eufraat//Euphrates ; Jordaan//Jordan
+mc Waarop schreven de oude Egyptenaren? // What did the ancient Egyptians write on? | Papyrus ; Perkament//Parchment ; Kleitabletten//Clay tablets ; Bamboe//Bamboo
+mc Welke farao's graf werd in 1922 bijna intact gevonden? // Which pharaoh's tomb was found almost intact in 1922? | Toetanchamon//Tutankhamun ; Ramses II ; Cheops//Khufu ; Cleopatra
+mc Hoe heette de laatste farao van Egypte? // Who was the last pharaoh of Egypt? | Cleopatra VII ; Nefertiti ; Toetanchamon//Tutankhamun ; Hatsjepsoet//Hatshepsut
+mc Welke god had het hoofd van een jakhals? // Which god had the head of a jackal? | Anubis ; Ra ; Horus ; Osiris
+mc Welke god had het hoofd van een valk? // Which god had the head of a falcon? | Horus ; Anubis ; Thoth ; Sobek
+mc Welke zonnegod was een van de belangrijkste Egyptische goden? // Which sun god was one of the most important Egyptian gods? | Ra ; Seth ; Bastet ; Ptah
+mc Welk dier was heilig en werd soms gemummificeerd (godin Bastet)? // Which animal was sacred and sometimes mummified (goddess Bastet)? | Kat//Cat ; Hond//Dog ; Paard//Horse ; Koe//Cow
+mc Welke vrouwelijke farao regeerde rond 1470 v.Chr. en droeg een valse baard? // Which female pharaoh ruled around 1470 BC and wore a false beard? | Hatsjepsoet//Hatshepsut ; Cleopatra ; Nefertiti ; Nefertari
+tf De piramides van Gizeh werden gebouwd door slaven volgens het huidige onderzoek. // According to current research, the Giza pyramids were built by slaves. | N
+@cat wetenschap
+@choice uitvindingen
+mc Wie verbeterde de gloeilamp en maakte ze bruikbaar (1879)? // Who improved the light bulb and made it practical (1879)? | Thomas Edison ; Nikola Tesla ; Alessandro Volta ; Michael Faraday
+mc Wie vond het World Wide Web uit (1989)? // Who invented the World Wide Web (1989)? | Tim Berners-Lee ; Bill Gates ; Steve Jobs ; Vint Cerf
+mc Welke Belg vond de saxofoon uit? // Which Belgian invented the saxophone? | Adolphe Sax ; Zénobe Gramme ; Leo Baekeland ; Ernest Solvay
+mc Welke Belg vond bakeliet, het eerste volledig synthetische plastic, uit? // Which Belgian invented Bakelite, the first fully synthetic plastic? | Leo Baekeland ; Adolphe Sax ; Georges Lemaître ; Zénobe Gramme
+mc Welke Belg ontwikkelde een industriële dynamo (gelijkstroommachine)? // Which Belgian developed an industrial dynamo? | Zénobe Gramme ; Ernest Solvay ; Leo Baekeland ; Adolphe Sax
+mc Welke Belgische priester-wetenschapper bedacht de oerknaltheorie? // Which Belgian priest-scientist proposed the Big Bang theory? | Georges Lemaître ; Gregor Mendel ; Pierre Teilhard de Chardin ; Ernest Solvay
+mc Welke Chinese uitvinding gebruikten zeevaarders om de richting te bepalen? // Which Chinese invention did sailors use to find direction? | Kompas//Compass ; Sextant ; Telescoop//Telescope ; Astrolabium//Astrolabe
+mc Wie vond de stoommachine niet uit, maar verbeterde ze sterk (1769)? // Who greatly improved the steam engine (1769)? | James Watt ; George Stephenson ; Isaac Newton ; Robert Fulton
+mc Wie vond de dynamiet uit en stichtte een bekende prijs? // Who invented dynamite and founded a famous prize? | Alfred Nobel ; Albert Einstein ; Thomas Edison ; Marie Curie
+tf Het internet en het World Wide Web zijn hetzelfde. // The internet and the World Wide Web are the same thing. | N
+@cat games
+@choice minecraft
+mc Welk materiaal heb je nodig om een Nether-portaal te bouwen? // Which material do you need to build a Nether portal? | Obsidiaan//Obsidian ; Diamant//Diamond ; Steen//Stone ; IJzer//Iron
+mc Hoe heet de eindbaas-draak in Minecraft? // What is the final boss dragon in Minecraft called? | Ender Dragon ; Wither ; Smaug ; Nether Dragon
+mc Wat is het sterkste standaard-materiaal voor gereedschap in Minecraft (na update 1.16)? // What is the strongest standard tool material in Minecraft (since 1.16)? | Netherite ; Diamant//Diamond ; Goud//Gold ; IJzer//Iron
+mc Welk bedrijf kocht Minecraft in 2014? // Which company bought Minecraft in 2014? | Microsoft ; Sony ; Nintendo ; Google
+mc Welk lange, zwarte wezen teleporteert en wordt boos als je het aankijkt? // Which tall black creature teleports and gets angry if you look at it? | Enderman ; Creeper ; Ghast ; Wither
+mc Hoe heet de standaard-speler in Minecraft? // What is the default player character in Minecraft called? | Steve (en Alex) ; Herobrine ; Notch ; Jens
+mc Wat zijn de twee hoofdmodi in Minecraft? // What are the two main modes in Minecraft? | Survival en Creative//Survival and Creative ; Story en Arena//Story and Arena ; Solo en Duo//Solo and Duo ; Easy en Hard//Easy and Hard
+mc Wie maakte Minecraft oorspronkelijk? // Who originally created Minecraft? | Markus 'Notch' Persson ; Shigeru Miyamoto ; Hideo Kojima ; Gabe Newell
+mc In welk jaar kwam de grote Minecraft-bioscoopfilm uit? // Minecraft became a big cinema film in which year? | 2025 ; 2019 ; 2022 ; 2015
+@choice bordspellen
+mc Welk schaakstuk kan alleen schuin bewegen? // Which chess piece can only move diagonally? | Loper//Bishop ; Toren//Rook ; Paard//Knight ; Koningin//Queen
+mc Welk schaakstuk kan over andere stukken springen? // Which chess piece can jump over other pieces? | Paard//Knight ; Loper//Bishop ; Toren//Rook ; Koning//King
+mc In welk spel koop je straten en bouw je hotels? // In which game do you buy streets and build hotels? | Monopoly ; Kolonisten van Catan//Catan ; Risk ; Cluedo
+mc In welk spel probeer je de moordenaar, het wapen en de kamer te raden? // In which game do you guess the murderer, weapon and room? | Cluedo ; Mastermind ; Stratego ; Scrabble
+mc Hoe heet het spel met een toren van houten blokjes die je eruit trekt? // What is the game with a tower of wooden blocks you pull out? | Jenga ; Tetris ; Mikado ; Domino
+mc In welk spel verover je de wereld met legers? // In which game do you conquer the world with armies? | Risk ; Stratego ; Catan ; Monopoly
+mc Hoeveel vlakken heeft een Rubiks kubus? // How many faces does a Rubik's Cube have? | 6 ; 8 ; 9 ; 12
+tf Bij Sudoku moet je rekenen. // Sudoku requires arithmetic. | N
+@choice playstation
+mc Wat is de best verkochte PlayStation ooit? // What is the best-selling PlayStation ever? | PlayStation 2 ; PlayStation 4 ; PlayStation 1 ; PlayStation 5
+mc Hoe heet de oranje buideldier-held uit een PlayStation-klassieker? // What is the orange bandicoot hero of a PlayStation classic? | Crash Bandicoot ; Spyro ; Sonic ; Rayman
+mc Hoe heet de paarse draak uit een PlayStation-klassieker? // What is the purple dragon of a PlayStation classic? | Spyro ; Crash ; Drogon ; Puff
+mc In welk spel speel je als Kratos, de god van de oorlog? // In which game do you play Kratos, the god of war? | God of War ; The Last of Us ; Uncharted ; Horizon
+mc Hoe heet de schattenjager in de Uncharted-reeks? // What is the treasure hunter in the Uncharted series called? | Nathan Drake ; Lara Croft ; Joel ; Aloy
+mc Hoe heet de abonnementsdienst van PlayStation om online te spelen? // What is PlayStation's subscription service for online play? | PlayStation Plus ; Xbox Live ; Switch Online ; Steam Pass
+mc In welk jaar kwam de PlayStation 5 uit? // In which year was the PlayStation 5 released? | 2020 ; 2018 ; 2021 ; 2019
+tf De PlayStation begon als samenwerking tussen Sony en Nintendo. // The PlayStation started as a collaboration between Sony and Nintendo. | W
+@choice retro
+mc Uit welk land komt Tetris? // Which country does Tetris come from? | Sovjet-Unie (Rusland)//Soviet Union (Russia) ; Japan ; VS//USA ; Duitsland//Germany
+mc Welk geel figuurtje eet bolletjes en wordt achtervolgd door spookjes? // Which yellow character eats dots and is chased by ghosts? | Pac-Man ; Kirby ; Pikachu ; Q*bert
+mc Hoe heten de vier spookjes in Pac-Man? Welke hoort er NIET bij? // The four ghosts in Pac-Man: which is NOT one of them? | Sparky ; Blinky ; Pinky ; Inky
+mc Welke aap gooit vaten naar Mario in een arcadeklassieker (1981)? // Which ape throws barrels at Mario in a 1981 arcade classic? | Donkey Kong ; Diddy Kong ; King Kong ; Bubbles
+mc Welke draagbare Nintendo-console kwam uit in 1989 met Tetris erbij? // Which handheld Nintendo console came out in 1989 bundled with Tetris? | Game Boy ; Game Gear ; Nintendo DS ; Game & Watch
+mc In welk arcadespel schiet je op aliens die in rijen naar beneden komen? // In which arcade game do you shoot aliens descending in rows? | Space Invaders ; Asteroids ; Galaga ; Defender
+mc Welk bedrijf maakte de Atari 2600? // Which company made the Atari 2600? | Atari ; Commodore ; Sega ; Nintendo
+mc Hoe heette de 8-bit thuisconsole van Nintendo uit de jaren '80 in Europa? // What was Nintendo's 8-bit home console of the 1980s called in Europe? | NES (Nintendo Entertainment System) ; SNES ; N64 ; GameCube
+tf De naam Pac-Man komt van het Japanse 'paku paku', het geluid van happen. // The name Pac-Man comes from the Japanese 'paku paku', the sound of munching. | W
+@choice pokemon
+mc In welk Pokémon evolueert Pikachu met een Donderstein? // What does Pikachu evolve into with a Thunder Stone? | Raichu ; Pichu ; Jolteon ; Electabuzz
+mc Welke drie starters kon je kiezen in Pokémon Rood en Blauw? // Which three starters could you pick in Pokémon Red and Blue? | Bulbasaur, Charmander, Squirtle ; Chikorita, Cyndaquil, Totodile ; Treecko, Torchic, Mudkip ; Pikachu, Eevee, Meowth
+mc Hoe heet de Pokémon-professor in de eerste spellen? // What is the Pokémon professor in the first games called? | Professor Oak ; Professor Elm ; Professor Birch ; Professor Willow
+mc Welk team zegt 'Prepare for trouble... make it double!'? // Which team says 'Prepare for trouble... make it double!'? | Team Rocket ; Team Aqua ; Team Magma ; Team Galactic
+mc Welke Pokémon kan in acht verschillende Pokémon evolueren? // Which Pokémon can evolve into eight different Pokémon? | Eevee ; Pikachu ; Ditto ; Tyrogue
+mc Welke Pokémon kan elke andere Pokémon nadoen (Transform)? // Which Pokémon can copy any other Pokémon (Transform)? | Ditto ; Mew ; Smeargle ; Zorua
+mc Welke Pokémon-spel uit 2016 liet je Pokémon vangen in de echte wereld met je gsm? // Which 2016 game let you catch Pokémon in the real world with your phone? | Pokémon GO ; Pokémon Sleep ; Pokémon Snap ; Pokémon Unite
+tf Charizard is een draak-type Pokémon. // Charizard is a Dragon-type Pokémon. | N
+@cat voertuigen
+@choice vliegtuigen
+mc Hoe heette het Franse-Britse supersonische passagiersvliegtuig? // What was the Anglo-French supersonic airliner called? | Concorde ; Tupolev Tu-144 ; Hindenburg ; Starliner
+mc In welk jaar maakte de Concorde zijn laatste vlucht? // In which year did Concorde make its last flight? | 2003 ; 1999 ; 2010 ; 1985
+mc Welk vliegtuig kreeg de bijnaam 'Jumbo Jet'? // Which plane was nicknamed the 'Jumbo Jet'? | Boeing 747 ; Airbus A380 ; Boeing 737 ; DC-10
+mc Hoe heet de 'zwarte doos' in een vliegtuig officieel? // What is the 'black box' in an aircraft officially? | Vluchtrecorder//Flight recorder ; Motorblok//Engine block ; Brandstoftank//Fuel tank ; Radar
+mc Wat is de grootste luchthaven van België? // What is Belgium's largest airport? | Brussels Airport (Zaventem) ; Charleroi ; Luik//Liège ; Oostende//Ostend
+mc Welk onderdeel van een vleugel klapt naar beneden om bij landen meer lift te geven? // Which wing part extends downward for more lift when landing? | Flaps (welvingskleppen)//Flaps ; Roer//Rudder ; Spoiler ; Winglet
+mc Welk alfabetwoord gebruiken piloten voor de letter A? // Which spelling-alphabet word do pilots use for the letter A? | Alfa ; Apple ; Anton ; Amsterdam
+tf Vliegtuigen vliegen meestal hoger dan de Mount Everest. // Airliners usually fly higher than Mount Everest. | W
+@choice treinen
+mc Wat is de langste spoortunnel ter wereld? // What is the world's longest railway tunnel? | Gotthard-basistunnel//Gotthard Base Tunnel ; Kanaaltunnel//Channel Tunnel ; Seikantunnel//Seikan Tunnel ; Lötschberg
+mc Wat is de langste spoorlijn ter wereld? // What is the longest railway line in the world? | Trans-Siberische spoorlijn//Trans-Siberian Railway ; Canadian Pacific ; Indian Pacific ; Ghan
+mc Hoe heet een trein die zweeft op magneten? // What is a train that floats on magnets called? | Maglev (zweeftrein)//Maglev ; Monorail ; Tram ; Hyperloop
+mc Welke Britse stoomlocomotief was in 1934 officieel de eerste die 100 mph haalde? // Which British steam locomotive officially first hit 100 mph in 1934? | Flying Scotsman ; Mallard ; Rocket ; Thomas
+tf De Thalys heet sinds 2023 Eurostar. // Since 2023, Thalys has been called Eurostar. | W
+@choice motoren
+mc Uit welk land komt Ducati? // Which country is Ducati from? | Italië//Italy ; Japan ; Duitsland//Germany ; VS//USA
+mc Welk Japans merk maakt motoren én piano's? // Which Japanese brand makes motorcycles and pianos? | Yamaha ; Honda ; Suzuki ; Kawasaki
+mc Welke kleur hebben Kawasaki-racemotoren vaak? // What colour are Kawasaki race bikes often? | Groen//Green ; Rood//Red ; Blauw//Blue ; Oranje//Orange
+mc Welk Duits automerk maakt ook motoren, zoals de GS-reeks? // Which German car brand also makes motorcycles, like the GS series? | BMW ; Audi ; Mercedes ; Volkswagen
+mc Hoe heet de kampioenschapsklasse voor de snelste motoren op circuits? // What is the top motorcycle road-racing championship called? | MotoGP ; Superbike ; Moto3 ; Dakar
+mc Welke Italiaanse coureur met nummer 46 werd negen keer wereldkampioen motorsport? // Which Italian rider with number 46 became nine-time world champion? | Valentino Rossi ; Marc Márquez ; Giacomo Agostini ; Casey Stoner
+mc Op welk eiland wordt de beroemde TT-race voor motoren gereden? // On which island is the famous TT motorcycle race held? | Isle of Man ; Ierland//Ireland ; Malta ; Sicilië//Sicily
+tf Een zijspan is een karretje naast een motor. // A sidecar is a small carriage beside a motorcycle. | W
