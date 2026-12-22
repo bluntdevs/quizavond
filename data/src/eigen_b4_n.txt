@@ -1,0 +1,98 @@
+# Batch 4n: oudejaar/nieuwjaar-thema + gemengde weetjes
+@cat geschiedenis
+@choice -
+mc Welke paus gaf zijn naam aan oudejaarsavond (Sint-Silvester)? // Which pope gave his name to New Year's Eve (St Sylvester)? | Silvester I ; Gregorius XIII ; Leo X ; Johannes XXIII
+mc Welke kalender gebruiken we vandaag, ingevoerd in 1582? // Which calendar do we use today, introduced in 1582? | Gregoriaanse kalender//Gregorian calendar ; Juliaanse kalender//Julian calendar ; Maankalender//Lunar calendar ; Mayakalender//Maya calendar
+mc Welke Romeinse leider liet 1 januari het begin van het jaar worden (46 v.Chr.)? // Which Roman leader made 1 January the start of the year (46 BC)? | Julius Caesar ; Augustus ; Nero ; Constantijn//Constantine
+mc Naar welke Romeinse god met twee gezichten is januari genoemd? // Which two-faced Roman god is January named after? | Janus ; Jupiter ; Juno ; Mars
+mc Naar welke Romeinse keizer is de maand augustus genoemd? // Which Roman emperor is August named after? | Augustus ; Julius Caesar ; Nero ; Trajanus//Trajan
+mc Naar wie is de maand juli genoemd? // Who is July named after? | Julius Caesar ; Juno ; Jupiter ; Augustus
+mc Wat betekent 'september' eigenlijk letterlijk (Latijn)? // What does 'September' literally mean (Latin)? | De zevende maand//The seventh month ; De negende maand//The ninth month ; Oogstmaand//Harvest month ; Herfst//Autumn
+mc Welk land viert als een van de eersten nieuwjaar (rond de datumgrens)? // Which country is among the first to celebrate New Year (near the date line)? | Kiribati ; Japan ; Nieuw-Zeeland (later)//New Zealand (later) ; Australië//Australia
+mc Op welk plein in New York zakt om middernacht een glazen bal? // In which New York square does a glass ball drop at midnight? | Times Square ; Central Park ; Washington Square ; Union Square
+mc Wanneer werd de 'millenniumbug' gevreesd? // When was the 'millennium bug' feared? | Bij de overgang naar 2000//At the turn to 2000 ; In 1999 zomer//Summer 1999 ; In 2012 ; In 1984
+tf In het jaar 2000 crashten wereldwijd alle computers door de millenniumbug. // In 2000 all computers worldwide crashed because of the millennium bug. | N
+tf Het nieuwe millennium begon officieel op 1 januari 2001. // The new millennium officially began on 1 January 2001. | W
+gs In welk jaar werd de gregoriaanse kalender ingevoerd? // In which year was the Gregorian calendar introduced? | 1582 | jaar//year
+@cat wetenschap
+@choice -
+mc Welk metaal geeft vuurwerk een rode kleur? // Which metal gives fireworks a red colour? | Strontium ; Natrium//Sodium ; Koper//Copper ; Barium
+mc Welk element geeft vuurwerk een gele/oranje kleur? // Which element gives fireworks a yellow/orange colour? | Natrium//Sodium ; Strontium ; Koper//Copper ; Kalium//Potassium
+mc Welk element geeft vuurwerk een groene kleur? // Which element gives fireworks a green colour? | Barium ; Strontium ; Natrium//Sodium ; Calcium
+mc Welk element geeft vuurwerk een blauwe kleur? // Which element gives fireworks a blue colour? | Koper//Copper ; Barium ; Natrium//Sodium ; Lithium
+mc Welk land vond buskruit (en eerste vuurwerk) uit? // Which country invented gunpowder (and the first fireworks)? | China ; India ; Italië//Italy ; Japan
+mc Waarom zijn er bubbels in champagne? // Why does champagne have bubbles? | Koolzuurgas door gisting//CO2 from fermentation ; Toegevoegde lucht//Added air ; Zuurstof//Oxygen ; Waterstof//Hydrogen
+mc Waarom krijg je een kater na te veel alcohol? // Why do you get a hangover after too much alcohol? | Uitdroging en afbraakstoffen//Dehydration and by-products ; Te veel suiker alleen//Only too much sugar ; Te weinig slaap alleen//Only lack of sleep ; Door de bubbels//The bubbles
+tf Champagnekurken kunnen sneller dan 40 km/u wegschieten. // Champagne corks can fly faster than 40 km/h. | W
+tf Huisdieren schrikken vaak van vuurwerk omdat ze beter horen dan wij. // Pets are often scared of fireworks because they hear better than us. | W
+gs Hoeveel bar druk staat er ongeveer in een fles champagne? // About how many bar of pressure are in a champagne bottle? | 6 | bar
+gs Hoeveel bubbels zitten er ongeveer in een glas champagne (in miljoen)? // About how many million bubbles are in a glass of champagne? | 1 | miljoen//million
+@cat eten
+@choice -
+mc Wat eten Belgen traditioneel op nieuwjaarsdag als koekje? // Which biscuit do Belgians traditionally eat on New Year's Day? | Nieuwjaarsrolletjes (lukken)//New Year's rolls (lukken) ; Speculoos ; Pralines ; Babbelaars
+mc Wat lezen kinderen in België voor op nieuwjaarsdag voor hun peter en meter? // What do Belgian children read to their godparents on New Year's Day? | Een nieuwjaarsbrief//A New Year's letter ; Een sprookje//A fairy tale ; Een gedicht van Brel//A Brel poem ; De krant//The newspaper
+mc Wat is 'wafelenbak' met nieuwjaar in Vlaanderen? // What is 'wafelenbak' at New Year in Flanders? | Samen wafels bakken//Baking waffles together ; Een wafelkraam//A waffle stall ; Een wedstrijd//A competition ; Een dans//A dance
+mc Wat is een 'cava'? // What is 'cava'? | Spaanse mousserende wijn//Spanish sparkling wine ; Italiaanse rode wijn//Italian red wine ; Franse likeur//French liqueur ; Portugese port//Portuguese port
+mc Wat is 'prosecco'? // What is 'prosecco'? | Italiaanse mousserende wijn//Italian sparkling wine ; Spaanse sherry//Spanish sherry ; Franse champagne//French champagne ; Duitse sekt//German sekt
+mc Hoe heet Duitse mousserende wijn? // What is German sparkling wine called? | Sekt ; Cava ; Prosecco ; Crémant
+mc Hoe heet een fles champagne van 1,5 liter? // What is a 1.5-litre bottle of champagne called? | Magnum ; Jeroboam ; Nebukadnezar ; Methusalem
+mc Wat is 'glühwein'? // What is 'glühwein'? | Warme gekruide wijn//Hot spiced wine ; Koude witte wijn//Cold white wine ; Bier met citroen//Beer with lemon ; Appelsap//Apple juice
+mc Wat is 'raclette'? // What is 'raclette'? | Gesmolten kaas met aardappelen (gourmet)//Melted cheese with potatoes ; Fondue met chocolade//Chocolate fondue ; Gourmet met vlees//Meat grill ; Kaastaart//Cheesecake
+mc Wat is 'gourmetten'? // What is 'gourmetten'? | Zelf kleine stukjes vlees bakken op tafel//Cooking small pieces of meat at the table ; Uit eten gaan//Dining out ; Fonduen met kaas//Cheese fondue ; Barbecueën buiten//Outdoor barbecue
+mc Wat is 'fondue bourguignonne'? // What is 'fondue bourguignonne'? | Stukjes vlees garen in hete olie//Meat cooked in hot oil ; Kaasfondue//Cheese fondue ; Chocoladefondue//Chocolate fondue ; Wijnsoep//Wine soup
+tf In Nederland eet men oliebollen vooral rond oudejaar. // In the Netherlands oliebollen are mainly eaten around New Year's Eve. | W
+gs Hoeveel liter is een 'jeroboam' champagne? // How many litres is a champagne 'jeroboam'? | 3 | liter//litres
+@cat landen
+@choice -
+mc In welke stad vindt een bekend vuurwerk plaats boven de Harbour Bridge op oudejaar? // In which city are famous NYE fireworks over the Harbour Bridge? | Sydney ; Londen//London ; New York ; Hongkong//Hong Kong
+mc Waar telt men in Brussel vaak af naar het nieuwe jaar met vuurwerk? // Where do people in Brussels often count down with fireworks? | Bij de Kunstberg / Paleizenplein//At Mont des Arts / Palace square ; Op het Atomium//On the Atomium ; In de metro//In the metro ; Op de ring//On the ring road
+mc In welk land smijt men op oudejaar oude borden tegen de deur van vrienden? // In which country do people throw old plates at friends' doors on NYE? | Denemarken//Denmark ; Zweden//Sweden ; Duitsland//Germany ; Polen//Poland
+mc In welk land kijken velen op oudejaar naar het Britse sketchje 'Dinner for One'? // In which country do many watch 'Dinner for One' on NYE? | Duitsland//Germany ; Verenigd Koninkrijk//UK ; Frankrijk//France ; Spanje//Spain
+mc In welk land luidt men om middernacht klokken en draagt men gele kleding voor geluk? // In which country do people wear yellow for luck at New Year? | Venezuela (en andere Latijns-Amerikaanse landen)//Venezuela (and other Latin American countries) ; Japan ; Zweden//Sweden ; Egypte//Egypt
+mc In welk land springt men om middernacht van een stoel 'het nieuwe jaar in'? // In which country do people jump off chairs into the new year? | Denemarken//Denmark ; Italië//Italy ; Japan ; Mexico
+mc In welk land giet men gesmolten lood of tin in water om de toekomst te voorspellen? // In which country is molten tin poured into water to predict the future? | Finland (en Duitsland)//Finland (and Germany) ; Spanje//Spain ; Ierland//Ireland ; Griekenland//Greece
+tf Samoa en Kiribati behoren tot de eerste plaatsen die het nieuwe jaar vieren. // Samoa and Kiribati are among the first places to celebrate the new year. | W
+tf Amerikaans Samoa is een van de laatste plaatsen om het nieuwe jaar te vieren. // American Samoa is among the last places to celebrate the new year. | W
+gs Hoeveel uur zit er tussen de eerste en de laatste plaats die nieuwjaar vieren (ongeveer)? // About how many hours between the first and last places to celebrate New Year? | 26 | uur//hours
+@cat muziek
+@choice -
+mc Welke Weense traditie wordt op nieuwjaarsdag wereldwijd op tv uitgezonden? // Which Viennese tradition is broadcast worldwide on New Year's Day? | Het Nieuwjaarsconcert van de Wiener Philharmoniker//The New Year's Concert of the Vienna Philharmonic ; De Weense Opera//Vienna Opera ; De Weense Ball//Vienna Ball ; De Sängerknaben//Vienna Boys' Choir
+mc Welke mars sluit het Weense Nieuwjaarsconcert traditioneel af, waarbij het publiek meeklapt? // Which march traditionally closes the Vienna New Year's Concert with clapping? | Radetzky-mars//Radetzky March ; Triomfmars//Triumphal March ; Turkse mars//Turkish March ; Bruiloftsmars//Wedding March
+mc Hoe heet de lijst met de beste nummers aller tijden die Studio Brussel rond de jaarwisseling uitzendt? // What is Studio Brussel's year-end all-time song list called? | De Tijdloze ; De Afrekening ; Top 2000 ; De Ultratop
+mc Welke Nederlandse lijst met 2000 nummers loopt tussen Kerst en Oud en Nieuw op NPO Radio 2? // Which Dutch 2000-song list runs between Christmas and New Year? | Top 2000 ; De Tijdloze ; Top 40 ; Mega Top 100
+mc Welk nummer staat traditioneel heel vaak op 1 in De Tijdloze van StuBru? // Which song is very often number 1 in StuBru's De Tijdloze? | Smells Like Teen Spirit (Nirvana) ; Bohemian Rhapsody ; Hotel California ; One (U2)
+mc Welk nummer staat het vaakst op 1 in de Top 2000? // Which song has topped the Dutch Top 2000 most often? | Bohemian Rhapsody (Queen) ; Hotel California ; Stairway to Heaven ; Imagine
+mc Welk ABBA-nummer is een klassieker op oudejaarsavond? // Which ABBA song is a New Year's Eve classic? | Happy New Year ; Dancing Queen ; Waterloo ; Mamma Mia
+mc Op welk U2-album staat 'New Year's Day'? // Which U2 album contains 'New Year's Day'? | War ; The Joshua Tree ; Achtung Baby ; Boy
+mc Wie zong '1999' (party like it's 1999)? // Who sang '1999' (party like it's 1999)? | Prince ; Michael Jackson ; Madonna ; David Bowie
+tf 'Auld Lang Syne' is een Schots gedicht van Robert Burns. // 'Auld Lang Syne' is a Scottish poem by Robert Burns. | W
+@cat sport
+@choice -
+mc Welk Belgisch sportevenement vindt traditioneel plaats in de kerstperiode in de modder? // Which Belgian sports event traditionally takes place in mud over Christmas? | Veldritten (bv. Diegem, Baal)//Cyclo-cross races (e.g. Diegem, Baal) ; Marathon van Brussel//Brussels Marathon ; Tour de France ; Ronde van Vlaanderen
+mc Welke veldrit vindt traditioneel 's avonds plaats rond Kerst in Diegem? // Which cyclo-cross race is held at night around Christmas? | Diegem Cross ; Koppenbergcross ; Superprestige Gavere ; Zilvermeercross
+mc Welk Engels voetbalfenomeen is er rond 26 december met veel wedstrijden? // Which English football tradition has many matches around 26 December? | Boxing Day ; Super Sunday ; Derby Day ; Cup Final
+mc Welke Duitse skisprong-wedstrijd begint rond oudejaar en eindigt in Bischofshofen? // Which ski jumping competition starts around NYE and ends in Bischofshofen? | Vierschansentoernooi//Four Hills Tournament ; Wereldbeker alpine//Alpine World Cup ; Hahnenkamm ; Holmenkollen
+mc Waar vindt het Vierschansentoernooi-wedstrijd op nieuwjaarsdag plaats? // Where is the Four Hills event on New Year's Day held? | Garmisch-Partenkirchen ; Innsbruck ; Oberstdorf ; Bischofshofen
+mc Welke wereldkampioenschap darts eindigt rond nieuwjaar in Londen? // Which darts world championship ends around New Year in London? | PDC WK Darts (Ally Pally)//PDC World Darts Championship (Ally Pally) ; BDO Lakeside ; Premier League Darts ; Grand Slam of Darts
+mc Hoe noemt men het Alexandra Palace in Londen, waar het WK darts plaatsvindt? // What is Alexandra Palace, the darts venue, nicknamed? | Ally Pally ; The Palace ; Big Ally ; Dart Dome
+mc Welke loopwedstrijd in Brazilië vindt elk jaar op 31 december plaats? // Which race in Brazil takes place every 31 December? | Corrida de São Silvestre ; Rio Marathon ; Copacabana Run ; Carnival Run
+mc Op welke datum lopen veel Belgische gemeenten een Sint-Silvestercorrida? // Many Belgian towns hold a 'Saint Sylvester' race on which date? | 31 december//31 December ; 1 januari//1 January ; 25 december//25 December ; 6 januari//6 January
+tf Bij de Nieuwjaarsduik springen mensen op 1 januari in de koude zee in Oostende. // At the New Year's Dive people jump into the cold sea at Ostend on 1 January. | W
+@cat films
+@choice -
+mc In welke kerstfilm speelt Will Ferrell een mens die opgroeide bij elfen? // In which Christmas film does Will Ferrell play a human raised by elves? | Elf ; The Santa Clause ; Home Alone ; Polar Express
+mc Welke film met Tom Hanks gaat over een trein naar de Noordpool? // Which Tom Hanks film is about a train to the North Pole? | The Polar Express ; Cast Away ; The Terminal ; Elf
+mc Welke Britse romantische film (2003) speelt rond Kerstmis met Hugh Grant? // Which British rom-com (2003) set at Christmas stars Hugh Grant? | Love Actually ; Notting Hill ; Bridget Jones ; The Holiday
+mc Welke Dickens-figuur haat Kerstmis tot drie geesten hem bezoeken? // Which Dickens character hates Christmas until three ghosts visit? | Ebenezer Scrooge ; Oliver Twist ; Grinch ; Fagin
+mc Over welk Mexicaans feest gaat de Pixarfilm 'Coco'? // Which Mexican festival is Pixar's 'Coco' about? | Día de los Muertos ; Cinco de Mayo ; Navidad ; Carnaval
+mc In welke film beleeft een weerman steeds opnieuw dezelfde dag? // In which film does a weatherman relive the same day? | Groundhog Day ; 50 First Dates ; Edge of Tomorrow ; Click
+tf In 'Home Alone' heet de jongen Kevin McCallister. // In 'Home Alone' the boy is called Kevin McCallister. | W
+@cat dieren
+@choice -
+mc Welke dieren trekken volgens de legende de slee van de Kerstman? // Which animals pull Santa's sleigh in legend? | Rendieren//Reindeer ; Paarden//Horses ; Honden//Dogs ; Elanden//Moose
+mc Hoe heet het rendier met de rode neus? // What is the reindeer with the red nose called? | Rudolph ; Blitzen ; Dasher ; Comet
+mc Hebben vrouwtjesrendieren ook een gewei? // Do female reindeer have antlers too? | Ja//Yes ; Nee//No ; Alleen jongen//Only young ones ; Alleen in de zomer//Only in summer
+mc Welk dier eet men traditioneel met Kerstmis in Engeland en de VS? // Which bird is traditionally eaten at Christmas in England and the US? | Kalkoen//Turkey ; Gans//Goose ; Eend//Duck ; Fazant//Pheasant
+mc Welk dier houdt een winterslaap en wordt soms verstoord door vuurwerk? // Which animal hibernates and can be disturbed by fireworks? | Egel//Hedgehog ; Merel//Blackbird ; Vos//Fox ; Haas//Hare
+tf Rendieren kunnen ultraviolet licht zien. // Reindeer can see ultraviolet light. | W
+gs Hoeveel rendieren trekken traditioneel de slee van de Kerstman (met Rudolph)? // How many reindeer traditionally pull Santa's sleigh (incl. Rudolph)? | 9 | rendieren//reindeer

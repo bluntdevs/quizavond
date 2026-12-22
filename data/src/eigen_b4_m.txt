@@ -1,0 +1,166 @@
+# Batch 4m: talen, voertuigen, ruimte, games (aanvulling)
+@cat talen
+@choice engels
+mc Wat betekent het Engelse 'fireworks'? // What does 'fireworks' mean in Dutch? | Vuurwerk ; Brandweer ; Kampvuur ; Open haard
+mc Wat betekent het Engelse 'countdown'? // What does 'countdown' mean in Dutch? | Aftellen ; Optellen ; Afrekenen ; Aflopen
+mc Wat betekent 'resolution' bij 'New Year's resolution'? // What does 'resolution' mean in 'New Year's resolution'? | Goed voornemen//Resolution (intention) ; Schermresolutie//Screen resolution ; Oplossing//Solution ; Besluit van de regering//Government decision
+mc Wat betekent het Engelse 'hangover'? // What does 'hangover' mean in Dutch? | Kater ; Hangmat ; Overhang ; Overwerk
+mc Wat betekent het Engelse 'toast' bij een feest? // What does 'toast' mean at a party? | Een heildronk//A toast (drink) ; Geroosterd brood alleen//Only toasted bread ; Een dans//A dance ; Een cadeau//A gift
+mc Hoe zeg je 'proost!' in het Engels? // How do you say 'proost!' in English? | Cheers! ; Prost! ; Salud! ; Santé!
+mc Wat betekent 'eggplant' in het Nederlands? // What does 'eggplant' mean in Dutch? | Aubergine ; Eierplant ; Courgette ; Paprika
+mc Wat betekent 'sprouts' in 'Brussels sprouts'? // What does 'sprouts' mean in 'Brussels sprouts'? | Spruitjes//Sprouts ; Kolen//Cabbages ; Bloemen//Flowers ; Wortels//Roots
+mc Hoe heet een 'stofzuiger' in het Engels? // What is 'stofzuiger' in English? | Vacuum cleaner ; Dust sucker ; Broom ; Mop
+mc Wat betekent 'crowded'? // What does 'crowded' mean? | Druk, vol mensen//Crowded ; Gekroond//Crowned ; Luid//Loud ; Leeg//Empty
+tf In het Brits-Engels heet een gsm een 'mobile' en in het Amerikaans een 'cell phone'. // In British English a phone is a 'mobile', in American a 'cell phone'. | W
+tf 'Biscuit' betekent in het Amerikaans-Engels hetzelfde als in het Brits-Engels. // 'Biscuit' means the same in American and British English. | N
+@choice frans
+mc Wat betekent 'la Saint-Sylvestre'? // What is 'la Saint-Sylvestre'? | Oudejaarsavond//New Year's Eve ; Kerstavond//Christmas Eve ; Nieuwjaarsdag//New Year's Day ; Driekoningen//Epiphany
+mc Wat betekent 'le feu d'artifice'? // What does 'le feu d'artifice' mean? | Vuurwerk//Fireworks ; Kunstvuur//Art fire ; Open haard//Fireplace ; Brand//Fire
+mc Wat betekent 'à votre santé!'? // What does 'à votre santé!' mean? | Op uw gezondheid! (proost)//To your health! (cheers) ; Smakelijk!//Enjoy! ; Goede reis!//Safe travels! ; Welkom!//Welcome!
+mc Wat betekent 'la galette des rois'? // What is 'la galette des rois'? | Driekoningentaart//Kings' cake (Epiphany) ; Pannenkoek//Pancake ; Koningsbrood//Royal bread ; Kerststronk//Yule log
+mc Wat betekent 'le réveillon'? // What is 'le réveillon'? | Feestmaal op kerst- of oudejaarsavond//Festive dinner on Christmas/New Year's Eve ; Wekker//Alarm clock ; Ontbijt//Breakfast ; Vuurwerk//Fireworks
+mc Wat betekent 'la bûche de Noël'? // What is 'la bûche de Noël'? | Kerststronk (taart)//Yule log cake ; Kerstboom//Christmas tree ; Kerstbal//Bauble ; Kerstman//Santa
+mc Wat betekent 'le Père Noël'? // Who is 'le Père Noël'? | De Kerstman//Santa Claus ; Sinterklaas ; De paus//The Pope ; Jezus//Jesus
+mc Wat betekent 'Joyeux Noël'? // What does 'Joyeux Noël' mean? | Vrolijk kerstfeest//Merry Christmas ; Gelukkig nieuwjaar//Happy New Year ; Fijne verjaardag//Happy birthday ; Goede reis//Safe travels
+mc Wat betekent 'le pain'? // What does 'le pain' mean? | Het brood//The bread ; De pijn//The pain ; De pan//The pan ; De pauw//The peacock
+mc Wat betekent 'la voiture'? // What does 'la voiture' mean? | De auto//The car ; Het voer//The feed ; De reis//The trip ; De fiets//The bike
+mc Wat betekent 'le poisson'? // What does 'le poisson' mean? | De vis//The fish ; Het gif//The poison ; De kip//The chicken ; De erwt//The pea
+mc Wat betekent 'le poison'? // What does 'le poison' mean? | Het gif//The poison ; De vis//The fish ; De drank//The drink ; De pion//The pawn
+@choice spaans
+mc Wat betekent 'Nochevieja' in het Spaans? // What is 'Nochevieja' in Spanish? | Oudejaarsavond//New Year's Eve ; Kerstavond//Christmas Eve ; Oude nacht//Old night ; Halloween
+mc Wat betekent 'Nochebuena'? // What is 'Nochebuena'? | Kerstavond//Christmas Eve ; Goede nacht//Good night ; Oudejaarsavond//New Year's Eve ; Pasen//Easter
+mc Wat betekent 'los Reyes Magos'? // Who are 'los Reyes Magos'? | De Drie Koningen//The Three Kings ; De Kerstman//Santa ; Tovenaars//Wizards ; Koningshuis//Royal family
+mc Wat betekent 'gato'? // What does 'gato' mean? | Kat//Cat ; Taart//Cake ; Hond//Dog ; Gat//Hole
+mc Wat betekent 'libro'? // What does 'libro' mean? | Boek//Book ; Vrij//Free ; Bibliotheek//Library ; Pond//Pound
+mc Wat betekent 'biblioteca'? // What does 'biblioteca' mean? | Bibliotheek//Library ; Boekhandel//Bookshop ; Bijbel//Bible ; Apotheek//Pharmacy
+mc Wat betekent 'carne'? // What does 'carne' mean? | Vlees//Meat ; Carnaval//Carnival ; Auto//Car ; Kaart//Card
+mc Wat betekent 'pollo'? // What does 'pollo' mean? | Kip//Chicken ; Paard//Horse ; Pool//Pole ; Pop//Doll
+mc Wat betekent 'queso'? // What does 'queso' mean? | Kaas//Cheese ; Vraag//Question ; Taart//Cake ; Kus//Kiss
+mc Wat betekent 'fresa'? // What does 'fresa' mean? | Aardbei//Strawberry ; Fris//Fresh ; Frans//French ; Friet//Fries
+tf In het Spaans zeg je 'hola' voor hallo. // In Spanish you say 'hola' for hello. | W
+@choice duits
+mc Wat betekent 'Silvester' in het Duits? // What is 'Silvester' in German? | Oudejaarsavond//New Year's Eve ; Kerstavond//Christmas Eve ; Zilver//Silver ; Een naam alleen//Only a name
+mc Wat betekent 'Guten Rutsch!'? // What does 'Guten Rutsch!' mean? | Goed begin van het nieuwe jaar!//Have a good start to the new year! ; Goede reis!//Safe travels! ; Goede ritsluiting!//Good zipper! ; Smakelijk!//Enjoy!
+mc Wat betekent 'Feuerwerk'? // What does 'Feuerwerk' mean? | Vuurwerk//Fireworks ; Brandweer//Fire brigade ; Haardvuur//Hearth fire ; Lasser//Welder
+mc Wat betekent 'Hund'? // What does 'Hund' mean? | Hond//Dog ; Honderd//Hundred ; Hand ; Honing//Honey
+mc Wat betekent 'Kuchen'? // What does 'Kuchen' mean? | Taart//Cake ; Keuken//Kitchen ; Koeken//Cookies (only) ; Kus//Kiss
+mc Wat betekent 'Küche'? // What does 'Küche' mean? | Keuken//Kitchen ; Taart//Cake ; Koe//Cow ; Kus//Kiss
+mc Wat betekent 'Bier'? // What does 'Bier' mean? | Bier//Beer ; Beer//Bear ; Peer//Pear ; Bij//Bee
+mc Wat betekent 'Schmetterling'? // What does 'Schmetterling' mean? | Vlinder//Butterfly ; Smeerkaas//Cheese spread ; Schoorsteenveger//Chimney sweep ; Mot//Moth
+mc Wat betekent 'Eichhörnchen'? // What does 'Eichhörnchen' mean? | Eekhoorn//Squirrel ; Eikel//Acorn ; Hoorntje//Little horn ; Uil//Owl
+mc Wat betekent 'Krankenhaus'? // What does 'Krankenhaus' mean? | Ziekenhuis//Hospital ; Kraanhuis//Crane house ; Gevangenis//Prison ; Gemeentehuis//Town hall
+tf In het Duits betekent 'bellen' blaffen. // In German 'bellen' means to bark. | W
+@choice italiaans
+mc Wat betekent 'Capodanno'? // What is 'Capodanno'? | Nieuwjaar//New Year ; Kerstmis//Christmas ; Pasen//Easter ; Carnaval//Carnival
+mc Wat dragen Italianen traditioneel met oudejaar voor geluk? // What do Italians traditionally wear on New Year's Eve for luck? | Rood ondergoed//Red underwear ; Een gele hoed//A yellow hat ; Groene sokken//Green socks ; Witte handschoenen//White gloves
+mc Wat eten Italianen met oudejaar voor rijkdom? // What do Italians eat on New Year's Eve for wealth? | Linzen (met cotechino)//Lentils (with cotechino) ; Druiven//Grapes ; Oliebollen ; Haring//Herring
+mc Wat betekent 'Buon Natale'? // What does 'Buon Natale' mean? | Vrolijk kerstfeest//Merry Christmas ; Goede reis//Safe travels ; Gelukkige verjaardag//Happy birthday ; Goedemorgen//Good morning
+mc Wat betekent 'cane'? // What does 'cane' mean in Italian? | Hond//Dog ; Riet//Cane ; Kan//Jug ; Kat//Cat
+mc Wat betekent 'gatto'? // What does 'gatto' mean? | Kat//Cat ; Taart//Cake ; Gat//Hole ; Geit//Goat
+mc Wat betekent 'formaggio'? // What does 'formaggio' mean? | Kaas//Cheese ; Vorm//Shape ; Formulier//Form ; Meel//Flour
+mc Wat betekent 'spiaggia'? // What does 'spiaggia' mean? | Strand//Beach ; Spiegel//Mirror ; Spion//Spy ; Specht//Woodpecker
+@choice portugees
+mc Wat betekent 'Feliz Ano Novo' in het Portugees? // What does 'Feliz Ano Novo' mean? | Gelukkig nieuwjaar//Happy New Year ; Vrolijk kerstfeest//Merry Christmas ; Fijne verjaardag//Happy birthday ; Goede reis//Safe travels
+mc Waar wordt een van de grootste oudejaarsfeesten ter wereld op het strand gevierd? // Where is one of the world's largest New Year's beach parties? | Copacabana (Rio de Janeiro) ; Ipanema ; Bondi Beach ; Waikiki
+mc Welke kleur kleding dragen Brazilianen traditioneel met oudejaar op het strand? // What colour do Brazilians traditionally wear on New Year's Eve on the beach? | Wit//White ; Rood//Red ; Zwart//Black ; Groen//Green
+mc Wat betekent 'cão' in het Portugees? // What does 'cão' mean in Portuguese? | Hond//Dog ; Kat//Cat ; Kaas//Cheese ; Koe//Cow
+mc Wat betekent 'queijo'? // What does 'queijo' mean? | Kaas//Cheese ; Kus//Kiss ; Koe//Cow ; Taart//Cake
+mc Wat betekent 'pão'? // What does 'pão' mean? | Brood//Bread ; Pauw//Peacock ; Pan ; Vader//Father
+mc Wat betekent 'água'? // What does 'água' mean? | Water ; Arend//Eagle ; Naald//Needle ; Lucht//Air
+mc Wat betekent 'muito obrigado'? // What does 'muito obrigado' mean? | Heel erg bedankt//Thank you very much ; Veel succes//Good luck ; Tot ziens//Goodbye ; Proost//Cheers
+mc Wat betekent 'sim' in het Portugees? // What does 'sim' mean in Portuguese? | Ja//Yes ; Nee//No ; Misschien//Maybe ; Simpel//Simple
+mc Wat betekent 'não'? // What does 'não' mean? | Nee//No ; Nu//Now ; Nacht//Night ; Neus//Nose
+@choice aziatisch
+mc Hoe heet het Chinese Nieuwjaar ook? // What is Chinese New Year also called? | Lentefestival//Spring Festival ; Maanfestival//Moon Festival ; Lantaarnfeest//Lantern Festival ; Drakenbootfestival//Dragon Boat Festival
+mc Welke kleur brengt geluk bij het Chinese Nieuwjaar? // Which colour brings luck at Chinese New Year? | Rood//Red ; Wit//White ; Zwart//Black ; Blauw//Blue
+mc Wat zit er traditioneel in de rode enveloppen bij Chinees Nieuwjaar? // What is traditionally inside red envelopes at Chinese New Year? | Geld//Money ; Snoep//Sweets ; Brieven//Letters ; Zaadjes//Seeds
+mc Welk dier is het Chinese dierenriemteken voor 2026? // Which animal is the Chinese zodiac sign for 2026? | Paard//Horse ; Slang//Snake ; Draak//Dragon ; Geit//Goat
+mc Welk dier is het Chinese teken voor 2027? // Which animal is the Chinese zodiac sign for 2027? | Geit//Goat ; Paard//Horse ; Aap//Monkey ; Haan//Rooster
+mc Hoeveel dieren telt de Chinese dierenriem? // How many animals are in the Chinese zodiac? | 12 ; 10 ; 8 ; 24
+mc Wat doen Japanners traditioneel om middernacht op oudejaarsavond in tempels? // What do Japanese temples traditionally do at midnight on New Year's Eve? | 108 keer de klok luiden//Ring the bell 108 times ; Vuurwerk afsteken//Set off fireworks ; Zingen//Sing ; Dansen//Dance
+mc Wat eten Japanners op oudejaarsavond voor een lang leven? // What do the Japanese eat on New Year's Eve for long life? | Lange noedels (toshikoshi soba)//Long noodles (toshikoshi soba) ; Sushi ; Rijstcake//Rice cake ; Ramen
+mc Wanneer viert men Thais nieuwjaar (Songkran)? // When is Thai New Year (Songkran) celebrated? | Medio april//Mid-April ; 1 januari//1 January ; Februari//February ; Oktober//October
+mc Wat betekent 'kamsahamnida' in het Koreaans? // What does 'kamsahamnida' mean in Korean? | Dankjewel//Thank you ; Hallo//Hello ; Tot ziens//Goodbye ; Proost//Cheers
+mc Wat betekent 'konbanwa' in het Japans? // What does 'konbanwa' mean in Japanese? | Goedenavond//Good evening ; Goedemorgen//Good morning ; Dankjewel//Thank you ; Welterusten//Good night
+mc Wat betekent 'ohayou' in het Japans? // What does 'ohayou' mean in Japanese? | Goedemorgen//Good morning ; Goedenavond//Good evening ; Hallo (Ohio)//Hello (Ohio) ; Ja//Yes
+mc Wat betekent 'hai' in het Japans? // What does 'hai' mean in Japanese? | Ja//Yes ; Hallo//Hi ; Haai//Shark ; Nee//No
+mc Wat betekent 'chok dee' in het Thais? // What does 'chok dee' mean in Thai? | Veel geluk//Good luck ; Goedenavond//Good evening ; Dankjewel//Thank you ; Smakelijk//Enjoy your meal
+@choice -
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Pools? // How do you say 'Happy New Year' in Polish? | Szczęśliwego Nowego Roku ; Šťastný nový rok ; Boldog új évet ; Godt nytt år
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Zweeds? // How do you say 'Happy New Year' in Swedish? | Gott nytt år ; Godt nytår ; Hyvää uutta vuotta ; Gleðilegt nýtt ár
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Russisch? // How do you say 'Happy New Year' in Russian? | S Novym godom ; Szczęśliwego Nowego Roku ; Kalí chroniá ; Mutlu yıllar
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Turks? // How do you say 'Happy New Year' in Turkish? | Mutlu yıllar ; Yeni yıl ; Kalí chroniá ; Sretna nova godina
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Grieks? // How do you say 'Happy New Year' in Greek? | Kalí chroniá ; Mutlu yıllar ; Feliz año ; Buon anno
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Arabisch? // How do you say 'Happy New Year' in Arabic? | Sana sa'ida ; Shana tova ; Eid mubarak ; Nowruz mobarak
+mc Wat betekent 'Shana tova' in het Hebreeuws? // What does 'Shana tova' mean in Hebrew? | Goed (nieuw) jaar//Good (new) year ; Vrede//Peace ; Proost//Cheers ; Goedemorgen//Good morning
+mc Hoe zeg je 'proost' in het Zweeds? // How do you say 'cheers' in Swedish? | Skål ; Prost ; Salud ; Kanpai
+mc Hoe zeg je 'proost' in het Japans? // How do you say 'cheers' in Japanese? | Kanpai ; Skål ; Salud ; Gānbēi
+mc Hoe zeg je 'proost' in het Spaans? // How do you say 'cheers' in Spanish? | Salud ; Santé ; Prost ; Cin cin
+mc Hoe zeg je 'proost' in het Italiaans (informeel)? // How do you say 'cheers' informally in Italian? | Cin cin ; Salud ; Skål ; Prost
+mc Hoe zeg je 'proost' in het Frans? // How do you say 'cheers' in French? | Santé (à la vôtre) ; Salud ; Prost ; Cheers
+gs Hoeveel keer luiden Japanse tempelklokken traditioneel met oudejaar? // How many times do Japanese temple bells traditionally ring on New Year's Eve? | 108 | keer//times
+@cat voertuigen
+@choice -
+mc Wat is een 'cabriolet'? // What is a 'cabriolet'? | Een auto met open dak//A convertible ; Een vrachtwagen//A truck ; Een busje//A van ; Een sportwagen met twee deuren//A two-door coupé
+mc Wat is een 'pick-up'? // What is a 'pick-up'? | Een auto met open laadbak//A car with an open cargo bed ; Een taxi//A taxi ; Een kleine bus//A minibus ; Een sleepwagen//A tow truck
+mc Wat is een 'camper'? // What is a 'camper'? | Een busje of wagen om in te wonen op reis//A van or vehicle to live in while travelling ; Een tent//A tent ; Een caravan zonder wielen//A wheel-less caravan ; Een boot//A boat
+mc Welke kleur heeft een Nederlandse nummerplaat? // What colour is a Dutch number plate? | Zwart op geel//Black on yellow ; Rood op wit//Red on white ; Zwart op wit//Black on white ; Blauw op wit//Blue on white
+mc Wat betekent een blauw rond verkeersbord meestal? // What does a round blue traffic sign usually mean? | Een gebod (verplichting)//An obligation ; Een verbod//A prohibition ; Gevaar//Danger ; Informatie//Information
+mc Wat betekent een driehoekig bord met rode rand? // What does a triangular sign with a red border mean? | Gevaar//Danger ; Verbod//Prohibition ; Verplichting//Obligation ; Parking
+mc Wat betekent een rond bord met rode rand? // What does a round sign with a red border mean? | Verbod//Prohibition ; Gebod//Obligation ; Gevaar//Danger ; Voorrang//Priority
+mc Wat betekent een geel ruitvormig bord in België? // What does a yellow diamond-shaped sign mean in Belgium? | Voorrangsweg//Priority road ; Gevaar//Danger ; Einde voorrang//End of priority ; Parking
+mc Wat is de 'voorrang van rechts'? // What is 'priority to the right'? | Verkeer van rechts heeft voorrang (tenzij anders aangegeven)//Traffic from the right has priority ; Altijd rechts houden//Always keep right ; Rechts inhalen//Overtake on the right ; Rechts afslaan verboden//No right turn
+mc Wat is een 'fietsstraat' in België? // What is a 'fietsstraat' in Belgium? | Straat waar auto's fietsers niet mogen inhalen//Street where cars may not overtake cyclists ; Straat alleen voor fietsen//Bikes-only street ; Fietsenstalling//Bike shed ; Fietsroute in het bos//Forest bike path
+mc Wat is een 'BOB' in België? // What is a 'BOB' in Belgium? | Een bestuurder die niet drinkt//A designated sober driver ; Een type bus//A bus type ; Een politieagent//A police officer ; Een tolweg//A toll road
+mc Wat is het maximale alcoholpromillage voor gewone bestuurders in België? // What is the maximum blood alcohol for regular drivers in Belgium? | 0,5 promille//0.5 per mille ; 0,0 ; 0,8 ; 1,0
+tf In België moeten alle inzittenden in een auto een gordel dragen. // In Belgium all car occupants must wear a seatbelt. | W
+gs Hoeveel km/u is de maximumsnelheid buiten de bebouwde kom in Vlaanderen (standaard)? // What is the default speed limit outside built-up areas in Flanders (km/h)? | 70 | km/u//km/h
+gs Hoeveel liter brandstof verbruikt een gemiddelde auto per 100 km ongeveer (benzine)? // About how many litres per 100 km does an average petrol car use? | 6 | liter//litres
+wb Ik ben een voertuig // I am a vehicle ;; Ik heb twee wielen en jij trapt // I have two wheels and you pedal ;; In Nederland zijn er meer van mij dan mensen // In the Netherlands there are more of me than people | Fiets//Bicycle ; Step//Scooter ; Bromfiets//Moped ; Motor//Motorbike
+wb Ik ben een voertuig // I am a vehicle ;; Ik rijd op rails in de stad // I run on rails in the city ;; In Antwerpen en Gent rijd ik geel/wit van De Lijn // In Antwerp and Ghent I run for De Lijn | Tram ; Trein//Train ; Metro ; Bus
+wb Ik ben een voertuig // I am a vehicle ;; Ik vlieg zonder piloot aan boord // I fly without a pilot aboard ;; Ik maak foto's vanuit de lucht // I take photos from the air | Drone ; Helikopter//Helicopter ; Zeppelin ; Vlieger//Kite
+@cat ruimte
+@choice ruimtevaart
+mc Hoe heet de Amerikaanse ruimtevaartorganisatie? // What is the American space agency called? | NASA ; ESA ; SpaceX ; NORAD
+mc Hoe heet de raket van SpaceX die vaak hergebruikt wordt? // What is SpaceX's often reused rocket called? | Falcon 9 ; Saturn V ; Atlas V ; Ariane 6
+mc Hoe heet de gigantische raket van SpaceX bedoeld voor de maan en Mars? // What is SpaceX's giant rocket meant for the Moon and Mars? | Starship ; Falcon Heavy ; Dragon ; New Glenn
+mc Hoe heet het ruimtevaartbedrijf van Jeff Bezos? // What is Jeff Bezos's space company called? | Blue Origin ; SpaceX ; Virgin Galactic ; Rocket Lab
+mc Hoe heet het ruimtestation dat China zelf bouwde? // What is China's own space station called? | Tiangong ; Mir ; Skylab ; Gateway
+mc Hoe heette het Russische ruimtestation dat in 2001 neerstortte? // What was the Russian space station that came down in 2001? | Mir ; Saljoet//Salyut ; Skylab ; Tiangong
+mc Wat aten astronauten vaak in tubes en gevriesdroogde zakjes? // What did astronauts often eat? | Gevriesdroogd voedsel//Freeze-dried food ; Verse pizza//Fresh pizza ; Soep in kommen//Soup in bowls ; Niets//Nothing
+mc Hoe heet een ruimtewandeling buiten het ruimtetuig? // What is a spacewalk outside a spacecraft called? | EVA (ruimtewandeling)//EVA (spacewalk) ; Orbit ; Docking ; Re-entry
+mc Wie maakte in 1965 de eerste ruimtewandeling? // Who made the first spacewalk in 1965? | Aleksej Leonov//Alexei Leonov ; Neil Armstrong ; Joeri Gagarin//Yuri Gagarin ; Ed White
+mc Welke sonde onderzocht Saturnus en dook er in 2017 in? // Which probe studied Saturn and plunged into it in 2017? | Cassini ; Juno ; Galileo ; Voyager 1
+tf Er wonen permanent mensen in het ISS sinds 2000. // Humans have permanently lived on the ISS since 2000. | W
+gs Hoeveel km/u vliegt het ISS ongeveer? // About how fast does the ISS travel (km/h)? | 28000 | km/u//km/h
+@choice -
+mc Wat is een meteoriet? // What is a meteorite? | Een ruimtesteen die op aarde inslaat//A space rock that hits Earth ; Een vallende ster in de lucht//A streak in the sky ; Een komeet//A comet ; Een planeetje//A small planet
+mc Wat maakte volgens de meeste wetenschappers een eind aan de dinosaurussen? // What most likely ended the dinosaurs? | Een meteorietinslag//An asteroid impact ; Een ijstijd alleen//An ice age only ; Een virus//A virus ; Holbewoners//Cavemen
+mc Waar ligt de krater van de inslag die de dinosaurussen uitroeide? // Where is the crater of the dinosaur-killing impact? | Mexico (Chicxulub) ; Arizona ; Siberië//Siberia ; Australië//Australia
+mc Hoe heet de jaarlijkse meteorenzwerm in augustus? // What is the annual meteor shower in August called? | Perseïden//Perseids ; Leoniden//Leonids ; Geminiden//Geminids ; Orioniden//Orionids
+mc Welke 'ster' zie je vaak als eerste 's avonds, maar is eigenlijk een planeet? // Which 'evening star' is actually a planet? | Venus ; Mars ; Jupiter ; Sirius
+mc Wat is een lichtjaar ongeveer in km? // About how many km is a light-year? | 9,5 biljoen km//9.5 trillion km ; 1 miljoen km//1 million km ; 300.000 km ; 150 miljoen km//150 million km
+mc Wat is een 'astronomische eenheid' (AE)? // What is an 'astronomical unit' (AU)? | De afstand aarde-zon//The Earth-Sun distance ; De afstand aarde-maan//The Earth-Moon distance ; Een lichtjaar//A light-year ; De diameter van de aarde//Earth's diameter
+tf De Melkweg en Andromeda zullen over miljarden jaren botsen. // The Milky Way and Andromeda will collide in billions of years. | W
+@cat games
+@choice minecraft
+mc Welk beest zweeft in de Nether en schiet vuurballen? // Which creature floats in the Nether and shoots fireballs? | Ghast ; Blaze ; Creeper ; Phantom
+mc Waarvan maak je in Minecraft een fakkel? // What do you craft a torch from in Minecraft? | Stok en steenkool//Stick and coal ; Hout en ijzer//Wood and iron ; Steen en zand//Stone and sand ; Wol en hout//Wool and wood
+mc Welk blok ontploft als je het aansteekt in Minecraft? // Which block explodes when lit in Minecraft? | TNT ; Obsidiaan//Obsidian ; Glowstone ; Redstone
+mc Wat gebruik je in Minecraft om stroomcircuits te bouwen? // What do you use in Minecraft to build circuits? | Redstone ; Lapis lazuli ; Glowstone ; Emerald
+mc Met welk dorpsbewoner-materiaal handel je in Minecraft? // Which currency do villagers trade in Minecraft? | Smaragden//Emeralds ; Diamanten//Diamonds ; Goud//Gold ; Munten//Coins
+mc Welk dier in Minecraft kan je temmen met botten? // Which Minecraft animal can you tame with bones? | Wolf ; Kat//Cat ; Paard//Horse ; Papegaai//Parrot
+mc Wat heb je nodig om in Minecraft een paard te berijden? // What do you need to ride a horse in Minecraft? | Een zadel//A saddle ; Een touw//A lead ; Een wortel//A carrot ; Niets//Nothing
+mc Hoe heet de geheimzinnige figuur uit Minecraft-legendes met witte ogen? // What is the mysterious Minecraft legend with white eyes called? | Herobrine ; Notch ; Steve ; Endermite
+tf In Minecraft kun je niet slapen in de Nether zonder dat je bed ontploft. // In Minecraft, sleeping in the Nether makes your bed explode. | W
+@choice -
+mc Welke game-reeks draait rond het verzamelen van monsters in 'Poké Balls'? // Which game series is about collecting monsters in Poké Balls? | Pokémon ; Digimon ; Yo-kai Watch ; Monster Hunter
+mc In welke game kies je een 'class' en loot je in de wereld Azeroth? // In which game do you play in the world of Azeroth? | World of Warcraft ; Diablo ; Elder Scrolls ; Final Fantasy
+mc Welke Finse studio maakte Cities: Skylines? // Which Finnish studio made Cities: Skylines? | Colossal Order ; Rovio ; Supercell ; Remedy
+mc Welk Fins bedrijf maakte Angry Birds? // Which Finnish company made Angry Birds? | Rovio ; Supercell ; Nokia ; Remedy
+mc Welk Fins bedrijf maakte Clash of Clans? // Which Finnish company made Clash of Clans? | Supercell ; Rovio ; King ; Zynga
+mc Welk bedrijf maakte Candy Crush? // Which company made Candy Crush? | King ; Rovio ; Zynga ; Supercell
+mc Hoe heet het grootste e-sports-evenement voor League of Legends? // What is the biggest League of Legends esports event? | Worlds ; The International ; Majors ; Masters
+mc Welke Belgische gamestudio maakte de 'Divinity'- en 'Baldur's Gate 3'-games? // Which Belgian studio made the Divinity games and Baldur's Gate 3? | Larian Studios ; Ubisoft ; CD Projekt ; Remedy
+mc Welke game van Larian won Game of the Year in 2023? // Which Larian game won Game of the Year in 2023? | Baldur's Gate 3 ; Divinity: Original Sin 2 ; Elden Ring ; Zelda: Tears of the Kingdom
+mc Hoe heet de VR-bril van Meta? // What is Meta's VR headset called? | Quest ; Vive ; Index ; Vision Pro
