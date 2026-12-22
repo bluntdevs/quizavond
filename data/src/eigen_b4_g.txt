@@ -1,0 +1,144 @@
+# Batch 4g: België, talenwoordjes, hengelsport, Pokémon, specifieke weetjes
+@cat landen
+@choice belgie
+mc Welke Belgische stad staat bekend om de Gilles met struisvogelveren tijdens carnaval? // Which Belgian town is known for the Gilles with ostrich feathers at carnival? | Binche ; Aalst ; Malmedy ; Eupen
+mc Welke Belgische stad heeft een bekende carnavalsstoet die soms controversieel is? // Which Belgian city has a well-known and sometimes controversial carnival parade? | Aalst ; Binche ; Halle ; Tienen
+mc Welke Belgische stad is de suikerstad met een grote suikerfabriek? // Which Belgian city is the 'sugar city' with a big sugar factory? | Tienen ; Leuven ; Waregem ; Roeselare
+mc Welk Belgisch kustdorp is bekend om zijn paardenvissers? // Which Belgian village has horseback shrimp fishers? | Oostduinkerke ; Nieuwpoort ; Blankenberge ; Knokke
+mc Wat vangen de paardenvissers van Oostduinkerke? // What do the horseback fishermen of Oostduinkerke catch? | Garnalen//Shrimps ; Mosselen//Mussels ; Kabeljauw//Cod ; Oesters//Oysters
+mc Welk gebouw in Brussel is het grootste gebouw dat in de 19e eeuw werd gebouwd? // Which Brussels building was the largest built in the 19th century? | Justitiepaleis//Palace of Justice ; Koninklijk Paleis//Royal Palace ; Atomium ; Stadhuis//Town Hall
+mc Welk Brussels plein staat op de Werelderfgoedlijst en heeft een bloementapijt? // Which Brussels square is UNESCO-listed and has a flower carpet? | Grote Markt//Grand-Place ; Flageyplein ; Sint-Katelijneplein ; Muntplein
+mc Welke Belgische stad heeft het Lam Gods in de Sint-Baafskathedraal? // Which Belgian city has the Ghent Altarpiece in St Bavo's? | Gent//Ghent ; Brugge//Bruges ; Antwerpen//Antwerp ; Mechelen
+mc In welke stad staat het Rubenshuis? // In which city is the Rubens House? | Antwerpen//Antwerp ; Gent//Ghent ; Brussel//Brussels ; Mechelen
+mc Welke Belgische stad heeft een bekende beiaardschool? // Which Belgian city has a famous carillon school? | Mechelen ; Leuven ; Brugge//Bruges ; Lier
+mc Welke stad heeft de Zimmertoren met een bijzondere klok? // Which town has the Zimmer Tower with a special clock? | Lier ; Mechelen ; Hasselt ; Diest
+mc In welke provincie ligt Durbuy, 'de kleinste stad ter wereld'? // In which province is Durbuy, 'the smallest town in the world'? | Luxemburg ; Namen//Namur ; Luik//Liège ; Henegouwen//Hainaut
+mc Welke grotten in de Ardennen zijn een van de bekendste van België? // Which Ardennes caves are among Belgium's best known? | Grotten van Han//Caves of Han ; Grotten van Lascaux//Lascaux Caves ; Postojna ; Grotten van Altamira//Altamira Caves
+mc Welk pretpark ligt in Adinkerke? // Which theme park is in Adinkerke? | Plopsaland De Panne ; Bobbejaanland ; Walibi ; Bellewaerde
+mc Welk pretpark ligt bij Ieper? // Which theme park is near Ypres? | Bellewaerde ; Plopsaland ; Walibi ; Bobbejaanland
+mc Welk pretpark werd opgericht door een zanger met de bijnaam 'Bobbejaan'? // Which theme park was founded by singer 'Bobbejaan'? | Bobbejaanland ; Plopsaland ; Walibi ; Efteling
+mc Hoe heet de oudste dierentuin van België, in Antwerpen? // What is Belgium's oldest zoo, in Antwerp? | ZOO Antwerpen ; Pairi Daiza ; Planckendael ; Olmense Zoo
+mc Welk Belgisch dierenpark in Henegouwen werd meermaals verkozen tot beste dierentuin van Europa? // Which Belgian zoo in Hainaut was repeatedly voted Europe's best zoo? | Pairi Daiza ; Planckendael ; ZOO Antwerpen ; Bellewaerde
+mc Welke Belgische badplaats heeft een casino en een bekende 'Koningin der Badsteden'-bijnaam? // Which Belgian resort is called 'Queen of Seaside Resorts'? | Oostende//Ostend ; Knokke ; Blankenberge ; De Haan
+tf In België is stemmen verplicht. // Voting is compulsory in Belgium. | W
+tf Brussel is officieel tweetalig. // Brussels is officially bilingual. | W
+gs Hoeveel gemeenten telt België (2025)? // How many municipalities does Belgium have (2025)? | 565 | gemeenten//municipalities
+@choice thailand
+mc Hoe heet de beroemde tempel met de liggende Boeddha in Bangkok? // What is the famous temple with the reclining Buddha in Bangkok? | Wat Pho ; Wat Arun ; Wat Phra Kaew ; Wat Rong Khun
+mc Hoe heet de 'Witte Tempel' in Chiang Rai? // What is the 'White Temple' in Chiang Rai called? | Wat Rong Khun ; Wat Pho ; Wat Arun ; Wat Chedi Luang
+mc Welke tempel in Bangkok huist de Smaragden Boeddha? // Which Bangkok temple houses the Emerald Buddha? | Wat Phra Kaew ; Wat Pho ; Wat Saket ; Wat Benchamabophit
+mc Welk festival laat men kaarsjes op bootjes van bananenblad drijven? // Which festival floats candles on banana-leaf boats? | Loy Krathong ; Songkran ; Yi Peng ; Phi Ta Khon
+mc Welke Thaise eilandengroep is bekend van de film 'The Beach'? // Which Thai islands are known from the film 'The Beach'? | Koh Phi Phi ; Koh Samui ; Koh Lipe ; Koh Chang
+mc Welke Thaise stad is bekend om de brug over de rivier Kwai? // Which Thai town is known for the bridge on the River Kwai? | Kanchanaburi ; Ayutthaya ; Hua Hin ; Lopburi
+mc Welke Thaise stad zit vol met makaken rond een oude tempel? // Which Thai town is full of macaques around an old temple? | Lopburi ; Ayutthaya ; Sukhothai ; Pattaya
+mc Welk zuidelijk Thais eiland ligt dicht bij Maleisië en staat bekend als 'de Malediven van Thailand'? // Which southern Thai island near Malaysia is called 'the Maldives of Thailand'? | Koh Lipe ; Koh Tao ; Koh Phangan ; Koh Samet
+mc Op welk Thais eiland vindt de beroemde Full Moon Party plaats? // On which Thai island is the famous Full Moon Party? | Koh Phangan ; Koh Samui ; Koh Tao ; Phuket
+mc Welk Thais eiland is erg populair om te leren duiken? // Which Thai island is very popular for learning to dive? | Koh Tao ; Koh Samui ; Koh Lanta ; Koh Kood
+mc Welke rivier vormt een groot deel van de grens tussen Thailand en Laos? // Which river forms much of the Thailand–Laos border? | Mekong ; Chao Phraya ; Salween ; Mun
+mc Hoe heet de Thaise koning sinds 2016? // What is the name of Thailand's king since 2016? | Vajiralongkorn (Rama X) ; Bhumibol (Rama IX) ; Chulalongkorn (Rama V) ; Prajadhipok (Rama VII)
+mc Wat doe je best niet in Thailand uit respect? // What should you not do in Thailand out of respect? | Iemand op het hoofd aanraken//Touch someone's head ; Rijst eten//Eat rice ; Glimlachen//Smile ; Schoenen dragen op straat//Wear shoes in the street
+mc Wat is een 'wai'? // What is a 'wai'? | Thaise groet met de handen samen//Thai greeting with palms together ; Een tempel//A temple ; Een gerecht//A dish ; Een munt//A coin
+mc Wat is 'Isaan'-eten vaak? // What is Isaan food often like? | Pikant en zuur, met kleefrijst//Spicy and sour, with sticky rice ; Zoet en romig//Sweet and creamy ; Gefrituurd en vet//Fried and greasy ; Mild en vegetarisch//Mild and vegetarian
+tf Thailand is ongeveer zestien keer zo groot als België. // Thailand is about sixteen times the size of Belgium. | W
+@cat sport
+@choice hengelsport
+mc Hoe heet de karpersoort zonder of met weinig schubben? // What is the carp variety with few or no scales called? | Spiegelkarper / naakte karper//Mirror / leather carp ; Schubkarper//Common carp ; Graskarper//Grass carp ; Koi
+mc Welke karpersoort eet vooral waterplanten? // Which carp species mainly eats water plants? | Graskarper//Grass carp ; Spiegelkarper//Mirror carp ; Schubkarper//Common carp ; Koi
+mc Wat is een 'hair rig' bij karpervissen? // What is a 'hair rig' in carp fishing? | Aas aan een draadje naast de haak//Bait on a short line beside the hook ; Een haarclip//A hair clip ; Een soort dobber//A float type ; Een hengelsteun//A rod rest
+mc Wat is een 'beetverklikker'? // What is a 'bite alarm'? | Een toestel dat piept bij een aanbeet//A device that beeps at a bite ; Een dobber//A float ; Een schepnet//A landing net ; Een vislijn//A fishing line
+mc Wat is 'voeren' of 'aanvoeren' bij het vissen? // What is 'baiting up' in fishing? | Voer in het water gooien om vis te lokken//Throwing feed in to attract fish ; Vis voederen in een aquarium//Feeding fish in an aquarium ; Vis bakken//Frying fish ; Lijn opwinden//Reeling in
+mc Welk aas zijn 'maden'? // What are 'maggots' as bait? | Larven van vliegen//Fly larvae ; Wormen//Worms ; Deegballetjes//Dough balls ; Mais//Corn
+mc Wat is 'partikels' bij karpervissen? // What are 'particles' in carp fishing? | Gekookte zaden zoals hennep en tijgernoten//Cooked seeds like hemp and tiger nuts ; Kunstaas//Lures ; Lood//Lead ; Schubben//Scales
+mc Waarom moet je tijgernoten goed koken voor gebruik? // Why must tiger nuts be properly cooked before use? | Ongekookt zijn ze schadelijk voor vissen//Uncooked they harm fish ; Anders zinken ze niet//Otherwise they don't sink ; Voor de kleur//For colour ; Om ze zoeter te maken//To sweeten them
+mc Welke vis heeft een rode/oranje vin en staat bekend als 'rietvoorn'? // Which fish has red fins and is called 'rudd'? | Rietvoorn//Rudd ; Blankvoorn//Roach ; Brasem//Bream ; Winde//Ide
+mc Wat is 'snoekbaars' ook genoemd in het Engels? // What is 'snoekbaars' called in English? | Zander (pikeperch)//Zander ; Pike ; Perch ; Walleye
+mc Welke vis kan je in de Belgische kustwateren vaak vangen vanaf een pier? // Which fish can often be caught from a pier on the Belgian coast? | Makreel//Mackerel ; Karper//Carp ; Snoek//Pike ; Zeelt//Tench
+mc Wat is 'verticaal vissen'? // What is 'vertical fishing'? | Vanaf een boot met kunstaas recht onder je vissen//Fishing lures straight below a boat ; Vissen op een rots//Fishing on a rock ; IJsvissen//Ice fishing ; Vliegvissen//Fly fishing
+mc Waarvoor gebruikt men een 'bait boat' bij karpervissen? // What is a bait boat used for in carp fishing? | Aas en voer op afstand varen//Delivering bait at distance ; Om zelf te vissen//To fish from ; Om vissen te bewaren//To keep fish ; Om te slapen//To sleep in
+tf Een karper heeft geen tanden in zijn mond maar keeltanden. // A carp has no teeth in its mouth, but throat teeth. | W
+tf Snoek is in Vlaanderen het hele jaar vrij te bevissen. // Pike may be fished all year round in Flanders. | N
+@cat talen
+@choice frans
+mc Wat betekent 'la plage'? // What does 'la plage' mean? | Het strand//The beach ; Het plein//The square ; De plaag//The plague ; De bladzijde//The page
+mc Wat betekent 'la mer'? // What does 'la mer' mean? | De zee//The sea ; De moeder//The mother ; Het meer//The lake ; De burgemeester//The mayor
+mc Wat betekent 'le chat'? // What does 'le chat' mean? | De kat//The cat ; De hond//The dog ; Het praatje//The chat ; De hoed//The hat
+mc Wat betekent 'l'addition, s'il vous plaît'? // What does 'l'addition, s'il vous plaît' mean? | De rekening, alstublieft//The bill, please ; Een optelsom//An addition ; Nog een drankje//Another drink ; Het menu//The menu
+mc Wat betekent 'Je ne sais pas'? // What does 'Je ne sais pas' mean? | Ik weet het niet//I don't know ; Ik ben niet hier//I'm not here ; Ik heb geen tijd//I have no time ; Ik spreek geen Frans//I don't speak French
+mc Wat betekent 'à gauche'? // What does 'à gauche' mean? | Links//Left ; Rechts//Right ; Rechtdoor//Straight ahead ; Achteruit//Backwards
+mc Wat betekent 'tout droit'? // What does 'tout droit' mean? | Rechtdoor//Straight ahead ; Rechts//Right ; Helemaal recht//All right ; Links//Left
+mc Wat betekent 'enchanté'? // What does 'enchanté' mean? | Aangenaam (kennis te maken)//Nice to meet you ; Betoverd//Enchanted (only) ; Tot ziens//Goodbye ; Proficiat//Congratulations
+mc Wat betekent 'Bonne année'? // What does 'Bonne année' mean? | Gelukkig nieuwjaar//Happy New Year ; Goede reis//Have a good trip ; Gelukkige verjaardag//Happy birthday ; Fijne avond//Good evening
+@choice spaans
+mc Wat betekent '¿Cuánto cuesta?'? // What does '¿Cuánto cuesta?' mean? | Hoeveel kost het?//How much is it? ; Hoe laat is het?//What time is it? ; Waar is het?//Where is it? ; Hoe gaat het?//How are you?
+mc Wat betekent 'la playa'? // What does 'la playa' mean? | Het strand//The beach ; Het plein//The square ; Het spel//The game ; Het bord//The plate
+mc Wat betekent 'Feliz Navidad'? // What does 'Feliz Navidad' mean? | Vrolijk kerstfeest//Merry Christmas ; Gelukkig nieuwjaar//Happy New Year ; Fijne verjaardag//Happy birthday ; Goede nacht//Good night
+mc Wat betekent '¡Feliz Año Nuevo!'? // What does '¡Feliz Año Nuevo!' mean? | Gelukkig nieuwjaar!//Happy New Year! ; Vrolijk kerstfeest!//Merry Christmas! ; Proficiat!//Congratulations! ; Smakelijk!//Enjoy your meal!
+mc Wat eet men in Spanje om middernacht op oudejaarsavond? // What do Spaniards eat at midnight on New Year's Eve? | Twaalf druiven//Twelve grapes ; Oliebollen ; Linzen//Lentils ; Een taart//A cake
+mc Wat betekent 'perro'? // What does 'perro' mean? | Hond//Dog ; Kat//Cat ; Peer//Pear ; Paard//Horse
+mc Wat betekent 'agua'? // What does 'agua' mean? | Water ; Lucht//Air ; Vuur//Fire ; Aarde//Earth
+mc Wat betekent 'mañana'? // What does 'mañana' mean? | Morgen//Tomorrow ; Vandaag//Today ; Gisteren//Yesterday ; Nooit//Never
+@choice duits
+mc Wat betekent 'Frohes neues Jahr'? // What does 'Frohes neues Jahr' mean? | Gelukkig nieuwjaar//Happy New Year ; Vrolijk kerstfeest//Merry Christmas ; Goede reis//Have a good trip ; Proficiat//Congratulations
+mc Wat betekent 'Entschuldigung'? // What does 'Entschuldigung' mean? | Excuseer//Excuse me ; Dankjewel//Thank you ; Alstublieft//Please ; Tot ziens//Goodbye
+mc Wat betekent 'Wie geht's?'? // What does 'Wie geht's?' mean? | Hoe gaat het?//How are you? ; Wie is dat?//Who is that? ; Waar ga je?//Where are you going? ; Wat is dat?//What is that?
+mc Wat betekent 'Ich verstehe nicht'? // What does 'Ich verstehe nicht' mean? | Ik begrijp het niet//I don't understand ; Ik versta je goed//I hear you well ; Ik ben moe//I'm tired ; Ik heb honger//I'm hungry
+mc Wat betekent 'Brötchen'? // What does 'Brötchen' mean? | Broodje//Bread roll ; Broertje//Little brother ; Botertje//Little butter ; Brokje//Little piece
+mc Wat betekent 'Weihnachten'? // What does 'Weihnachten' mean? | Kerstmis//Christmas ; Pasen//Easter ; Nieuwjaar//New Year ; Oktoberfeest//Oktoberfest
+mc Wat betekent 'Bahnhof'? // What does 'Bahnhof' mean? | Station//Train station ; Badkamer//Bathroom ; Boerderij//Farm ; Baan//Lane
+@choice italiaans
+mc Wat betekent 'Buon anno!'? // What does 'Buon anno!' mean? | Gelukkig nieuwjaar!//Happy New Year! ; Goede reis!//Have a good trip! ; Goedendag!//Good day! ; Smakelijk!//Enjoy!
+mc Wat betekent 'Quanto costa?'? // What does 'Quanto costa?' mean? | Hoeveel kost het?//How much is it? ; Waar is de kust?//Where is the coast? ; Hoe laat is het?//What time is it? ; Hoe gaat het?//How are you?
+mc Wat betekent 'il conto, per favore'? // What does 'il conto, per favore' mean? | De rekening, alstublieft//The bill, please ; Het verhaal, alstublieft//The story, please ; Een koffie, alstublieft//A coffee, please ; Het menu//The menu
+mc Wat betekent 'bella' in het Italiaans? // What does 'bella' mean in Italian? | Mooi//Beautiful ; Bel//Bell ; Lekker//Tasty ; Snel//Fast
+mc Wat betekent 'acqua frizzante'? // What does 'acqua frizzante' mean? | Bruiswater//Sparkling water ; Koud water//Cold water ; IJs//Ice ; Kraantjeswater//Tap water
+mc Wat betekent 'pomodoro'? // What does 'pomodoro' mean? | Tomaat//Tomato ; Appel//Apple ; Aardappel//Potato ; Pompoen//Pumpkin
+@choice engels
+mc Hoe zeg je 'oudejaarsavond' in het Engels? // How do you say 'oudejaarsavond' in English? | New Year's Eve ; New Year's Day ; Old Year's Night ; Christmas Eve
+mc Wat betekent 'It's raining cats and dogs'? // What does 'It's raining cats and dogs' mean? | Het regent pijpenstelen//It's pouring ; Er vallen dieren uit de lucht//Animals fall from the sky ; Het is slecht weer voor huisdieren//Bad weather for pets ; Het onweert//It's thundering
+mc Wat betekent 'Break a leg!'? // What does 'Break a leg!' mean? | Veel succes!//Good luck! ; Pas op!//Be careful! ; Ga weg!//Go away! ; Beterschap!//Get well!
+mc Wat betekent 'a piece of cake'? // What does 'a piece of cake' mean? | Heel makkelijk//Very easy ; Een stuk taart//Just a piece of cake ; Een feestje//A party ; Een beloning//A reward
+mc Wat betekent 'Once in a blue moon'? // What does 'once in a blue moon' mean? | Zelden//Very rarely ; Elke maand//Every month ; 's Nachts//At night ; Bij volle maan//At full moon
+@choice aziatisch
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Thais? // How do you say 'Happy New Year' in Thai? | Sawasdee pee mai ; Kanpai ; Xin nian kuai le ; Akemashite omedetou
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Japans? // How do you say 'Happy New Year' in Japanese? | Akemashite omedetou ; Sawasdee pee mai ; Saehae bok mani badeuseyo ; Selamat tahun baru
+mc Hoe zeg je 'gelukkig nieuwjaar' in het Chinees (Mandarijn)? // How do you say 'Happy New Year' in Mandarin? | Xīnnián kuàilè ; Akemashite omedetou ; Sawasdee pee mai ; Chúc mừng năm mới
+mc Wat betekent 'mai phet' in het Thais? // What does 'mai phet' mean in Thai? | Niet pikant//Not spicy ; Zeer pikant//Very spicy ; Lekker//Tasty ; Geen suiker//No sugar
+mc Wat betekent 'phet mak' in het Thais? // What does 'phet mak' mean in Thai? | Heel pikant//Very spicy ; Niet pikant//Not spicy ; Te duur//Too expensive ; Heel lekker//Very tasty
+mc Wat betekent 'tao rai?' in het Thais? // What does 'tao rai?' mean in Thai? | Hoeveel (kost het)?//How much? ; Waar?//Where? ; Wie?//Who? ; Wanneer?//When?
+mc Wat betekent 'hong nam' in het Thais? // What does 'hong nam' mean in Thai? | Toilet / badkamer//Toilet / bathroom ; Water ; Kamer//Room ; Rivier//River
+mc Wat betekent 'nam' in het Thais? // What does 'nam' mean in Thai? | Water ; Rijst//Rice ; Vis//Fish ; Thee//Tea
+mc Wat betekent 'kin khao' in het Thais (letterlijk 'rijst eten')? // What does 'kin khao' mean in Thai (literally 'eat rice')? | Eten//To eat ; Slapen//To sleep ; Werken//To work ; Drinken//To drink
+mc Wat betekent 'kop khun kha' en 'kop khun krap' — het verschil? // What is the difference between 'khob khun kha' and 'khob khun krap'? | Kha zegt een vrouw, krap een man//Women say kha, men say krap ; Formeel en informeel//Formal and informal ; Noorden en zuiden//North and south ; Dag en nacht//Day and night
+@cat games
+@choice pokemon
+mc Wat is het type van Charmander? // What type is Charmander? | Vuur//Fire ; Draak//Dragon ; Normaal//Normal ; Grond//Ground
+mc Waarin evolueert Squirtle? // What does Squirtle evolve into? | Wartortle ; Blastoise ; Psyduck ; Totodile
+mc Welke Pokémon is de mascotte van de Pokémon-tv-serie samen met Ash? // Which Pokémon is Ash's partner in the TV series? | Pikachu ; Eevee ; Meowth ; Togepi
+mc Welke legendarische Pokémon is genetisch gemaakt uit Mew? // Which legendary Pokémon was genetically made from Mew? | Mewtwo ; Mew ; Ditto ; Deoxys
+mc Welke Pokémon slaapt bijna altijd en blokkeert de weg? // Which Pokémon almost always sleeps and blocks the road? | Snorlax ; Slowpoke ; Jigglypuff ; Psyduck
+mc Welke Pokémon zingt mensen in slaap en wordt dan boos? // Which Pokémon sings people to sleep and gets angry? | Jigglypuff ; Clefairy ; Chansey ; Togepi
+mc Welke drie vogels vormen het legendarische trio uit generatie 1? // Which three birds form the legendary trio of Gen 1? | Articuno, Zapdos en Moltres//Articuno, Zapdos and Moltres ; Ho-Oh, Lugia en Rayquaza//Ho-Oh, Lugia and Rayquaza ; Pidgeot, Fearow en Dodrio//Pidgeot, Fearow and Dodrio ; Entei, Raikou en Suicune//Entei, Raikou and Suicune
+mc Wat is een 'shiny' Pokémon? // What is a 'shiny' Pokémon? | Een zeldzame variant met andere kleuren//A rare variant with different colours ; Een sterkere evolutie//A stronger evolution ; Een legendarische Pokémon//A legendary ; Een glimmende kaart//A shiny card
+mc Hoe heet de Pokémon-kaart met een glimmende afbeelding (holografisch)? // What is a Pokémon card with a shiny image called? | Holo ; Promo ; Common ; Energy
+mc Uit welk jaar komt de eerste Pokémon Base Set-kaartenset (Japan)? // From which year is the first Pokémon card set (Japan)? | 1996 ; 1999 ; 1993 ; 2001
+mc Welke kaart uit de Base Set is een van de duurste en meest gewilde? // Which Base Set card is one of the most valuable? | Charizard (holo) ; Pikachu ; Bulbasaur ; Magikarp
+mc Welk bedrijf grading kaarten met een score van 1 tot 10? // Which company grades cards on a 1–10 scale? | PSA ; NASA ; ISO ; FIFA
+mc In welk Pokémon evolueert Magikarp? // What does Magikarp evolve into? | Gyarados ; Goldeen ; Seaking ; Lapras
+tf Team Rocket heet in het Nederlands ook gewoon Team Rocket. // Team Rocket is also called Team Rocket in Dutch. | W
+@cat wetenschap
+@choice uitvindingen
+mc Wie vond de eerste praktische batterij (zuil) uit rond 1800? // Who invented the first practical battery (pile) around 1800? | Alessandro Volta ; Benjamin Franklin ; Thomas Edison ; André-Marie Ampère
+mc Wie vond de bliksemafleider uit? // Who invented the lightning rod? | Benjamin Franklin ; Nikola Tesla ; Thomas Edison ; Alessandro Volta
+mc Wie maakte de eerste foto die bewaard is gebleven (1826)? // Who made the first surviving photograph (1826)? | Nicéphore Niépce ; Louis Daguerre ; George Eastman ; William Fox Talbot
+mc Welke broers vertoonden in 1895 de eerste filmvoorstelling? // Which brothers showed the first film screening in 1895? | Gebroeders Lumière//Lumière brothers ; Gebroeders Wright//Wright brothers ; Gebroeders Warner//Warner brothers ; Gebroeders Grimm//Brothers Grimm
+mc Wie bedacht het brailleschrift? // Who invented braille? | Louis Braille ; Samuel Morse ; Valentin Haüy ; Helen Keller
+mc Wie vond de morsecode uit? // Who invented Morse code? | Samuel Morse ; Alexander Graham Bell ; Guglielmo Marconi ; Louis Braille
+mc Wie stuurde als eerste radiosignalen over de Atlantische Oceaan (1901)? // Who first sent radio signals across the Atlantic (1901)? | Guglielmo Marconi ; Nikola Tesla ; Heinrich Hertz ; Thomas Edison
+mc Welke Schot vond de televisie (mechanisch) uit in de jaren '20? // Which Scot invented the (mechanical) television in the 1920s? | John Logie Baird ; Alexander Fleming ; James Watt ; Alexander Graham Bell
+mc Wie vond de dieselmotor uit? // Who invented the diesel engine? | Rudolf Diesel ; Karl Benz ; Gottlieb Daimler ; Nikolaus Otto
+mc Wie vond de vaatwasser uit (1886)? // Who invented the dishwasher (1886)? | Josephine Cochrane ; Hedy Lamarr ; Ada Lovelace ; Mary Anderson
+mc Wie bedacht de ruitenwisser (1903)? // Who invented the windscreen wiper (1903)? | Mary Anderson ; Josephine Cochrane ; Henry Ford ; Karl Benz
+mc Welke actrice hielp een techniek uitvinden die later voor wifi en bluetooth werd gebruikt? // Which actress helped invent a technique later used for Wi-Fi and Bluetooth? | Hedy Lamarr ; Marilyn Monroe ; Audrey Hepburn ; Grace Kelly
+mc Wie schreef het eerste computerprogramma (19e eeuw)? // Who wrote the first computer program (19th century)? | Ada Lovelace ; Grace Hopper ; Marie Curie ; Hedy Lamarr
+tf De post-it werd per ongeluk uitgevonden door een mislukte lijm. // The Post-it was invented by accident from a failed glue. | W
+tf De magnetron werd uitgevonden toen een chocoladereep smolt naast een radartoestel. // The microwave was invented when a chocolate bar melted near a radar set. | W

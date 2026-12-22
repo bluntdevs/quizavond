@@ -1,0 +1,142 @@
+# Batch 4f: gokronde (schattingen + wie/wat ben ik)
+@cat landen
+@choice -
+gs Hoeveel inwoners telt Antwerpen (stad, ongeveer)? // About how many people live in the city of Antwerp? | 540000 | inwoners//inhabitants
+gs Hoeveel inwoners telt Gent (stad, ongeveer)? // About how many people live in the city of Ghent? | 270000 | inwoners//inhabitants
+gs Hoeveel inwoners telt Ieper ongeveer? // About how many people live in Ypres? | 35000 | inwoners//inhabitants
+gs Hoeveel inwoners telt Nederland ongeveer (in miljoen)? // About how many people live in the Netherlands (millions)? | 18 | miljoen//million
+gs Hoeveel inwoners telt Frankrijk ongeveer (in miljoen)? // About how many people live in France (millions)? | 68 | miljoen//million
+gs Hoeveel inwoners telt Luxemburg ongeveer? // About how many people live in Luxembourg? | 670000 | inwoners//inhabitants
+gs Hoeveel inwoners telt IJsland ongeveer? // About how many people live in Iceland? | 390000 | inwoners//inhabitants
+gs Hoeveel inwoners telt Vaticaanstad ongeveer? // About how many people live in Vatican City? | 800 | inwoners//inhabitants
+gs Hoeveel km is het in vogelvlucht van Brussel naar Bangkok? // How far is it as the crow flies from Brussels to Bangkok (km)? | 9200 | km
+gs Hoeveel km is het in vogelvlucht van Brussel naar New York? // How far is it as the crow flies from Brussels to New York (km)? | 5870 | km
+gs Hoeveel uur tijdsverschil is er in de winter tussen België en Thailand? // How many hours' time difference between Belgium and Thailand in winter? | 6 | uur//hours
+gs Hoeveel keer past België ongeveer in de Sahara? // About how many times does Belgium fit into the Sahara? | 300 | keer//times
+gs Hoeveel meter hoog is het Vrijheidsbeeld (met sokkel)? // How tall is the Statue of Liberty including pedestal (m)? | 93 | meter//metres
+gs Hoeveel meter hoog is de Big Ben-toren (Elizabeth Tower)? // How tall is the Big Ben tower (Elizabeth Tower) in metres? | 96 | meter//metres
+gs Hoeveel meter hoog is de Belfort van Brugge? // How tall is the Belfry of Bruges (m)? | 83 | meter//metres
+gs Hoeveel treden heeft de Belfort van Brugge? // How many steps does the Belfry of Bruges have? | 366 | treden//steps
+gs Hoeveel landen hebben de euro als munt (2026)? // How many countries use the euro (2026)? | 21 | landen//countries
+wb Ik ben een land // I am a country ;; Ik word het land van de glimlach genoemd // I'm called the land of smiles ;; Mijn hoofdstad is Bangkok // My capital is Bangkok | Thailand ; Vietnam ; Maleisië//Malaysia ; Cambodja//Cambodia
+wb Ik ben een stad // I am a city ;; Ik heb een beroemd Lam Gods // I have a famous Ghent Altarpiece ;; Mijn rivieren zijn de Leie en de Schelde // My rivers are the Lys and Scheldt | Gent//Ghent ; Brugge//Bruges ; Kortrijk ; Antwerpen//Antwerp
+wb Ik ben een stad // I am a city ;; Ik ben bekend om mijn diamanten // I'm known for diamonds ;; Ik heb de grootste haven van België // I have Belgium's largest port | Antwerpen//Antwerp ; Gent//Ghent ; Zeebrugge ; Oostende//Ostend
+wb Ik ben een stad // I am a city ;; Ik heb een Kattenstoet // I have a Cat Parade ;; Mijn Lakenhalle is herbouwd na WO I // My Cloth Hall was rebuilt after WWI | Ieper//Ypres ; Brugge//Bruges ; Diksmuide ; Poperinge
+wb Ik ben een stad // I am a city ;; Ik ben de Belgische hoofdstad van de hop // I am Belgium's hop capital ;; Ik lig vlak bij Ieper // I lie close to Ypres | Poperinge ; Diksmuide ; Wervik ; Veurne
+wb Ik ben een stad // I am a city ;; Ik heb een universiteit uit 1425 // I have a university from 1425 ;; Mijn bier is Stella Artois // My beer is Stella Artois | Leuven ; Gent//Ghent ; Mechelen ; Hasselt
+wb Ik ben een stad // I am a city ;; Ik ben de hoofdstad van Limburg // I am the capital of Limburg ;; Ik ben bekend om jenever // I'm known for jenever | Hasselt ; Genk ; Tongeren ; Sint-Truiden
+wb Ik ben een stad // I am a city ;; Ik lig in Wallonië aan de Maas // I lie in Wallonia on the Meuse ;; Mijn citadel torent boven de stad en ik ben bekend om de saxofoon // My citadel towers over me; I'm known for the saxophone | Dinant ; Namen//Namur ; Luik//Liège ; Hoei//Huy
+wb Ik ben een stad // I am a city ;; Ik ben de hoofdstad van Thailand's noorden // I'm the capital of northern Thailand ;; Ik heb meer dan 300 tempels // I have over 300 temples | Chiang Mai ; Chiang Rai ; Pai ; Sukhothai
+wb Ik ben een eiland // I am an island ;; Ik lig in de Golf van Thailand // I lie in the Gulf of Thailand ;; Ik heb een luchthaven en het Grote Boeddha-beeld // I have an airport and the Big Buddha statue | Koh Samui ; Phuket ; Koh Lipe ; Koh Chang
+@cat sport
+@choice -
+gs Hoeveel ritten telt de Ronde van Frankrijk? // How many stages does the Tour de France have? | 21 | ritten//stages
+gs Hoeveel kasseistroken telt Parijs-Roubaix ongeveer? // About how many cobbled sectors does Paris-Roubaix have? | 30 | stroken//sectors
+gs Hoeveel toeschouwers kan het Koning Boudewijnstadion ongeveer bevatten? // About how many spectators does the King Baudouin Stadium hold? | 50000 | toeschouwers//spectators
+gs Hoeveel toeschouwers kan Camp Nou ongeveer bevatten (na renovatie)? // About how many spectators does Camp Nou hold (after renovation)? | 105000 | toeschouwers//spectators
+gs Wat is het wereldrecord marathon bij de mannen (in minuten, afgerond)? // What is the men's marathon world record (minutes, rounded)? | 121 | minuten//minutes
+gs Hoe hoog is het wereldrecord hoogspringen bij de mannen (cm)? // What is the men's high jump world record (cm)? | 245 | cm
+gs Hoe hoog is het wereldrecord polsstokspringen bij de mannen (cm, 2025)? // What is the men's pole vault world record (cm, 2025)? | 630 | cm
+gs Hoeveel kg weegt een Formule 1-auto minimaal (met coureur, 2025)? // What is the minimum weight of an F1 car incl. driver (kg, 2025)? | 800 | kg
+gs Hoeveel km/u ging de snelste tennisopslag ooit ongeveer? // About how fast was the fastest tennis serve ever (km/h)? | 263 | km/u//km/h
+gs Hoe lang is een voetbalveld ongeveer (meter, internationaal)? // About how long is a football pitch (m, international)? | 105 | meter//metres
+gs Hoeveel kg weegt een bowlingbal maximaal ongeveer? // About how heavy can a bowling ball be at most (kg)? | 7.3 | kg
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische doelman // I am a Belgian goalkeeper ;; Ik speelde bij Real Madrid // I played for Real Madrid | Thibaut Courtois ; Simon Mignolet ; Jean-Marie Pfaff ; Koen Casteels
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische spits // I am a Belgian striker ;; Ik ben topschutter aller tijden van de Rode Duivels // I'm Belgium's all-time top scorer | Romelu Lukaku ; Michy Batshuayi ; Eden Hazard ; Christian Benteke
+wb Ik ben een sporter // I am an athlete ;; Ik ben een Belgische atlete // I am a Belgian athlete ;; Ik won drie keer olympisch goud op de zevenkamp // I won heptathlon gold three times | Nafi Thiam ; Tia Hellebaut ; Kim Gevaert ; Noor Vidts
+wb Ik ben een sporter // I am an athlete ;; Ik ben Nederlandse renner met een Belgische woonplaats // I'm a Dutch rider living in Belgium ;; Mijn grootvader was Raymond Poulidor // My grandfather was Raymond Poulidor | Mathieu van der Poel ; Wout van Aert ; Dylan Groenewegen ; Tom Dumoulin
+@cat dieren
+@choice -
+gs Hoeveel tanden kan een haai in zijn leven verliezen (ongeveer)? // About how many teeth can a shark lose in its lifetime? | 30000 | tanden//teeth
+gs Hoeveel uur per dag slaapt een kat gemiddeld? // How many hours a day does a cat sleep on average? | 15 | uur//hours
+gs Hoe zwaar is een volwassen Afrikaanse olifant (mannetje, ton)? // How heavy is an adult male African elephant (tonnes)? | 6 | ton//tonnes
+gs Hoe hoog kan een vlo springen (in cm)? // How high can a flea jump (cm)? | 20 | cm
+gs Hoeveel bijen leven er ongeveer in een bijenkolonie in de zomer? // About how many bees live in a hive in summer? | 50000 | bijen//bees
+gs Hoeveel jaar kan een reuzenschildpad oud worden (record)? // How old can a giant tortoise get (record, years)? | 190 | jaar//years
+gs Hoeveel hartslagen per minuut heeft een kolibrie in rust (ongeveer)? // About how many heartbeats per minute does a hummingbird have at rest? | 500 | slagen//beats
+wb Ik ben een dier // I am an animal ;; Ik ben een vis die van zoet naar zout water trekt en terug // I'm a fish that migrates between fresh and salt water ;; Ik spring stroomopwaarts tegen watervallen // I leap upstream against waterfalls | Zalm//Salmon ; Paling//Eel ; Forel//Trout ; Karper//Carp
+wb Ik ben een dier // I am an animal ;; Ik ben een zoetwatervis met baarddraden // I'm a freshwater fish with barbels ;; Vissers vangen mij met boilies // Anglers catch me with boilies | Karper//Carp ; Snoek//Pike ; Baars//Perch ; Brasem//Bream
+wb Ik ben een dier // I am an animal ;; Ik ben een slang zonder gif // I'm a non-venomous snake ;; Ik wurg mijn prooi en ben de grootste slang qua gewicht // I constrict prey and am the heaviest snake | Anaconda ; Python ; Cobra ; Ratelslang//Rattlesnake
+wb Ik ben een dier // I am an animal ;; Ik ben een insect dat licht geeft // I'm an insect that glows ;; Je ziet mij op zomeravonden // You see me on summer nights | Glimworm (vuurvliegje)//Firefly ; Mot//Moth ; Libel//Dragonfly ; Krekel//Cricket
+@cat eten
+@choice -
+gs Hoeveel verschillende Belgische bieren zijn er ongeveer? // About how many different Belgian beers are there? | 1500 | bieren//beers
+gs Hoeveel calorieën zitten er ongeveer in een Big Mac? // About how many calories are in a Big Mac? | 560 | kcal
+gs Hoeveel suikerklontjes (van 4 g) zitten er ongeveer in een blikje cola van 33 cl? // About how many sugar cubes (4 g) are in a 33 cl can of cola? | 9 | klontjes//cubes
+gs Hoeveel graden Celsius heeft frituurolie voor de tweede bakbeurt van frieten ongeveer? // About what temperature is the oil for the second frying of fries (°C)? | 180 | °C
+gs Hoeveel kopjes koffie drinken Finnen (wereldkampioen) per persoon per dag ongeveer? // About how many cups of coffee do Finns drink per person per day? | 4 | kopjes//cups
+gs Hoeveel paprika's (Scoville) is een carolina reaper ongeveer waard (in miljoen SHU)? // About how many million Scoville units is a Carolina Reaper? | 1.6 | miljoen SHU//million SHU
+wb Ik ben eten // I am food ;; Ik kom uit Luik // I come from Liège ;; Ik ben een wafel met parelsuiker // I'm a waffle with pearl sugar | Luikse wafel//Liège waffle ; Brusselse wafel//Brussels waffle ; Stroopwafel ; Galette
+wb Ik ben eten // I am food ;; Ik ben een Brusselse groente // I'm a Brussels vegetable ;; Kinderen lusten mij vaak niet // Children often dislike me | Spruitjes//Brussels sprouts ; Witloof//Chicory ; Prei//Leek ; Broccoli
+wb Ik ben eten // I am food ;; Ik kom uit Thailand // I come from Thailand ;; Ik ben een groene, rode of gele saus met kokosmelk // I'm a green, red or yellow sauce with coconut milk | Thaise curry//Thai curry ; Pad thai ; Satésaus//Satay sauce ; Tom kha
+wb Ik ben eten // I am food ;; Ik kom uit Mexico // I come from Mexico ;; Ik ben een avocadodip // I'm an avocado dip | Guacamole ; Salsa ; Hummus ; Tzatziki
+wb Ik ben een drank // I am a drink ;; Ik ben een Belgisch bier uit een abdij in Westvleteren // I'm a Belgian beer from an abbey in Westvleteren ;; Ik word vaak 'het beste bier ter wereld' genoemd // I'm often called the best beer in the world | Westvleteren 12 ; Westmalle Tripel ; Chimay Blauw ; Orval
+wb Ik ben een drank // I am a drink ;; Ik ben Japanse rijstwijn // I'm Japanese rice wine ;; Je drinkt mij soms warm // You sometimes drink me warm | Sake ; Soju ; Mirin ; Baijiu
+@cat geschiedenis
+@choice -
+gs Hoeveel jaar duurde de bouw van de Notre-Dame van Parijs ongeveer? // About how many years did it take to build Notre-Dame de Paris? | 180 | jaar//years
+gs In welk jaar werd de Gentse universiteit opgericht? // In which year was Ghent University founded? | 1817 | jaar//year
+gs In welk jaar stierf koning Boudewijn? // In which year did King Baudouin die? | 1993 | jaar//year
+gs In welk jaar trad koning Albert II af? // In which year did King Albert II abdicate? | 2013 | jaar//year
+gs In welk jaar kregen vrouwen in België algemeen stemrecht voor het parlement? // In which year did women in Belgium get the general vote for parliament? | 1948 | jaar//year
+gs In welk jaar werd België een federale staat? // In which year did Belgium become a federal state? | 1993 | jaar//year
+gs In welk jaar werd de Lakenhalle van Ieper (na WO I) volledig heropgebouwd? // In which year was Ypres Cloth Hall fully rebuilt (after WWI)? | 1967 | jaar//year
+gs In welk jaar werd de Menenpoort ingehuldigd? // In which year was the Menin Gate inaugurated? | 1927 | jaar//year
+gs Hoeveel bollen heeft het Atomium? // How many spheres does the Atomium have? | 9 | bollen//spheres
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was koning van België // I was King of the Belgians ;; Ik regeerde van 1951 tot 1993 // I reigned from 1951 to 1993 | Boudewijn//Baudouin ; Albert II ; Leopold III ; Filip//Philippe
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Vlaamse schilder // I was a Flemish painter ;; Ik schilderde samen met mijn broer het Lam Gods // I painted the Ghent Altarpiece with my brother | Jan van Eyck ; Pieter Bruegel ; Rubens ; Hans Memling
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Antwerpse barokschilder // I was an Antwerp Baroque painter ;; Mijn huis in Antwerpen is een museum // My house in Antwerp is a museum | Peter Paul Rubens ; Antoon van Dyck ; Jacob Jordaens ; Jan van Eyck
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Belgische schilder // I was a Belgian painter ;; Ik schilderde 'Ceci n'est pas une pipe' // I painted 'Ceci n'est pas une pipe' | René Magritte ; Paul Delvaux ; James Ensor ; Salvador Dalí
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een Oostendse schilder // I was a painter from Ostend ;; Ik schilderde maskers en skeletten // I painted masks and skeletons | James Ensor ; René Magritte ; Paul Delvaux ; Constant Permeke
+wb Ik ben een historische figuur // I am a historical figure ;; Ik was een 16e-eeuwse schilder // I was a 16th-century painter ;; Ik schilderde 'De Toren van Babel' en boerenfeesten // I painted 'The Tower of Babel' and peasant feasts | Pieter Bruegel de Oude//Pieter Bruegel the Elder ; Jeroen Bosch//Hieronymus Bosch ; Rubens ; Jan van Eyck
+@cat wetenschap
+@choice -
+gs Hoeveel keer per minuut adem je ongeveer in rust? // About how many breaths per minute do you take at rest? | 15 | keer//times
+gs Hoeveel haren heeft een mens ongeveer op zijn hoofd? // About how many hairs does a person have on their head? | 100000 | haren//hairs
+gs Hoeveel liter speeksel maak je ongeveer per dag? // About how many litres of saliva do you produce per day? | 1 | liter//litres
+gs Hoeveel km bloedvaten zitten er ongeveer in het menselijk lichaam? // About how many km of blood vessels are in the human body? | 100000 | km
+gs Hoeveel graden Celsius is een bliksemschicht ongeveer? // About how hot is a lightning bolt (°C)? | 30000 | °C
+gs Hoeveel keer slaat de bliksem ongeveer per seconde in op aarde? // About how many times per second does lightning strike Earth? | 45 | keer//times
+gs Hoe oud is de aarde (in miljard jaar)? // How old is the Earth (billion years)? | 4.5 | miljard jaar//billion years
+wb Ik ben een wetenschapper // I am a scientist ;; Ik zat in een rolstoel // I used a wheelchair ;; Ik schreef 'Het heelal' over zwarte gaten // I wrote 'A Brief History of Time' about black holes | Stephen Hawking ; Albert Einstein ; Carl Sagan ; Neil deGrasse Tyson
+@cat voertuigen
+@choice -
+gs Hoeveel meter lang is het grootste cruiseschip ter wereld (Icon of the Seas)? // How long is the world's largest cruise ship (Icon of the Seas) in metres? | 365 | meter//metres
+gs Hoeveel km/u haalt de Eurostar maximaal? // What is the Eurostar's top speed (km/h)? | 300 | km/u//km/h
+gs Hoeveel km lang is de Belgische kusttram? // How long is the Belgian Coast Tram (km)? | 68 | km
+gs Hoeveel km/u ging de snelste fietser ooit (met windscherm achter een auto)? // How fast was the fastest bicycle ride ever (km/h, paced)? | 296 | km/u//km/h
+gs Hoeveel liter brandstof kan een Boeing 747 ongeveer tanken (in duizend)? // How many thousand litres of fuel can a Boeing 747 hold? | 216 | duizend liter//thousand litres
+wb Ik ben een voertuig // I am a vehicle ;; Ik rijd langs de hele Belgische kust // I run along the whole Belgian coast ;; Ik verbind De Panne en Knokke // I link De Panne and Knokke | Kusttram//Coast Tram ; Metro ; Thalys ; Belbus
+wb Ik ben een schip // I am a ship ;; Ik zonk in 1912 // I sank in 1912 ;; Ik raakte een ijsberg // I hit an iceberg | Titanic ; Lusitania ; Britannic ; Mayflower
+wb Ik ben een vliegtuig // I am an aircraft ;; Ik vloog sneller dan het geluid met passagiers // I flew passengers faster than sound ;; Ik stopte in 2003 // I stopped in 2003 | Concorde ; Boeing 747 ; Tupolev Tu-144 ; Airbus A380
+@cat films
+@choice -
+gs Hoeveel miljard dollar bracht 'Avatar' wereldwijd op (ongeveer)? // About how many billion dollars did 'Avatar' gross worldwide? | 2.9 | miljard//billion
+gs Hoeveel Smurfen wonen er traditioneel in het dorp? // How many Smurfs traditionally live in the village? | 100 | Smurfen//Smurfs
+gs Hoeveel Kuifje-albums zijn er (afgewerkt)? // How many (finished) Tintin albums are there? | 23 | albums
+gs Hoeveel Suske en Wiske-albums zijn er ongeveer (rode reeks, 2025)? // About how many Suske en Wiske albums are there (2025)? | 370 | albums
+gs Hoeveel James Bond-films zijn er officieel (EON, t.e.m. 'No Time to Die')? // How many official Bond films are there (to 'No Time to Die')? | 25 | films
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben groen en haat Kerstmis // I'm green and hate Christmas ;; Ik steel de cadeaus in Whoville // I steal presents in Whoville | Grinch ; Shrek ; Hulk ; Scrooge
+wb Ik ben een filmfiguur // I am a film character ;; Ik ben een ruimte-ranger // I am a space ranger ;; Ik zeg 'To infinity and beyond!' // I say 'To infinity and beyond!' | Buzz Lightyear ; Woody ; Zurg ; Wall-E
+@cat muziek
+@choice -
+gs Hoeveel exemplaren van 'Thriller' werden ongeveer verkocht (miljoen)? // About how many copies of 'Thriller' were sold (millions)? | 70 | miljoen//million
+gs Hoeveel bezoekers telt Tomorrowland ongeveer (over beide weekends)? // About how many visitors does Tomorrowland have (both weekends)? | 400000 | bezoekers//visitors
+gs Hoeveel nummer 1-hits hadden The Beatles in de VS? // How many US number-one hits did The Beatles have? | 20 | hits
+@cat ruimte
+@choice -
+gs Hoeveel miljard sterren telt de Melkweg ongeveer? // About how many billion stars does the Milky Way have? | 200 | miljard//billion
+gs Hoeveel jaar doet Pluto erover om één keer rond de zon te draaien? // How many years does Pluto take to orbit the Sun once? | 248 | jaar//years
+gs Hoeveel aardse jaren duurt een jaar op Saturnus ongeveer? // About how many Earth years is a year on Saturn? | 29 | jaar//years
+gs Hoeveel dagen duurde de reis van Apollo 11 (heen en terug)? // How many days did Apollo 11 take (round trip)? | 8 | dagen//days
+wb Ik ben een hemellichaam // I am a celestial body ;; Ik ben een rode reus in Orion // I'm a red giant in Orion ;; Ik zou ooit kunnen ontploffen als supernova // I might one day explode as a supernova | Betelgeuze//Betelgeuse ; Rigel ; Sirius ; Polaris
+@cat games
+@choice -
+gs Hoeveel stenen telt een standaard dominospel (dubbel-6)? // How many tiles are in a standard double-six domino set? | 28 | stenen//tiles
+gs Hoeveel letterstenen zitten er in een Nederlandstalig Scrabble-spel ongeveer? // About how many tiles are in a Dutch Scrabble set? | 102 | stenen//tiles
+wb Ik ben een spel // I am a game ;; Ik ben een Duits bordspel uit 1995 // I'm a German board game from 1995 ;; Je ruilt hout, schapen, graan, baksteen en erts // You trade wood, sheep, grain, brick and ore | Kolonisten van Catan//Catan ; Carcassonne ; Ticket to Ride ; Risk
+@cat talen
+@choice -
+gs Hoeveel woorden telt de Dikke Van Dale ongeveer (in duizend)? // About how many thousand words does the big Van Dale dictionary contain? | 270 | duizend//thousand
+gs Hoeveel tekens kent een geletterde Chinees ongeveer minimaal (in duizend)? // About how many thousand characters does a literate Chinese person know at minimum? | 3 | duizend//thousand
+gs Hoeveel letters heeft het langste Nederlandse woord in de Van Dale ongeveer? // About how many letters does the longest Dutch word in Van Dale have? | 38 | letters
