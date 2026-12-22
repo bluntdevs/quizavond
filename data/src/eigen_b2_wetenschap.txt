@@ -1,0 +1,59 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat wetenschap
+@choice -
+mc Hoeveel ribben heeft een mens normaal? // How many ribs does a human normally have? | 24 ; 20 ; 26 ; 32
+mc Wat is calciumcarbonaat in het dagelijks leven? // What is calcium carbonate in everyday life? | Krijt (kalk)//Chalk ; Keukenzout//Table salt ; Zuiveringszout//Baking soda ; Gips//Plaster
+mc Welk bot is de patella? // Which bone is the patella? | De knieschijf//The kneecap ; Het schouderblad//The shoulder blade ; Het sleutelbeen//The collarbone ; Het dijbeen//The thigh bone
+mc Welk bot is de scapula? // Which bone is the scapula? | Het schouderblad//The shoulder blade ; De knieschijf//The kneecap ; Het borstbeen//The breastbone ; Het staartbeen//The tailbone
+mc Uit welke metalen bestaat brons vooral? // Which metals is bronze mainly made of? | Koper en tin//Copper and tin ; Koper en zink//Copper and zinc ; IJzer en koolstof//Iron and carbon ; Zilver en goud//Silver and gold
+mc Uit welke metalen bestaat messing (geelkoper)? // Which metals make up brass? | Koper en zink//Copper and zinc ; Koper en tin//Copper and tin ; IJzer en nikkel//Iron and nickel ; Lood en tin//Lead and tin
+mc Wat wordt gemeten in farad? // What is measured in farads? | Capaciteit//Capacitance ; Weerstand//Resistance ; Stroom//Current ; Spanning//Voltage
+mc Wat ontbreekt er bij ongewervelde dieren? // What do invertebrates lack? | Een ruggengraat//A backbone ; Een hart//A heart ; Ogen//Eyes ; Bloed//Blood
+mc Waarmee voeden zijderupsen zich? // What do silkworms feed on? | Moerbeibladeren//Mulberry leaves ; Eikenbladeren//Oak leaves ; Gras//Grass ; Brandnetels//Nettles
+mc Wat houdt een imker (apiarist) bij? // What does an apiarist keep? | Bijen//Bees ; Vogels//Birds ; Vissen//Fish ; Mieren//Ants
+mc Wat is het chemisch symbool van tin? // What is the chemical symbol for tin? | Sn ; Ti ; Tn ; Si
+mc Wat is het chemisch symbool van zilver? // What is the chemical symbol for silver? | Ag ; Si ; Au ; Sv
+mc Wat is botanie? // What is botany the study of? | Planten//Plants ; Dieren//Animals ; Gesteenten//Rocks ; Het weer//The weather
+mc Wie ontdekte penicilline? // Who discovered penicillin? | Alexander Fleming ; Louis Pasteur ; Joseph Lister ; Robert Koch
+mc Wat is de SI-eenheid van druk? // What is the SI unit of pressure? | Pascal ; Newton ; Joule ; Watt
+mc Wat is de SI-eenheid van kracht? // What is the SI unit of force? | Newton ; Pascal ; Joule ; Watt
+mc Wat is de SI-eenheid van energie? // What is the SI unit of energy? | Joule ; Watt ; Newton ; Volt
+mc Wat is de eenheid van elektrische weerstand? // What is the unit of electrical resistance? | Ohm ; Ampère ; Volt ; Farad
+mc Wat meet een ampèremeter? // What does an ammeter measure? | Elektrische stroom//Electric current ; Spanning//Voltage ; Weerstand//Resistance ; Druk//Pressure
+mc Wat meet men in decibel? // What is measured in decibels? | Geluidssterkte//Sound intensity ; Temperatuur//Temperature ; Lichtsterkte//Light intensity ; Luchtvochtigheid//Humidity
+mc Wat voor gesteente is marmer? // What type of rock is marble? | Metamorf gesteente//Metamorphic ; Stollingsgesteente//Igneous ; Sedimentgesteente//Sedimentary ; Vulkanisch glas//Volcanic glass
+mc Welke klier maakt insuline? // Which gland produces insulin? | De alvleesklier//The pancreas ; De schildklier//The thyroid ; De lever//The liver ; De bijnier//The adrenal gland
+mc Wie paste als eerste antiseptica toe bij operaties? // Who first used antiseptics in surgery? | Joseph Lister ; Alexander Fleming ; Louis Pasteur ; Edward Jenner
+mc Welk eiwit maakt bloed rood? // Which protein makes blood red? | Hemoglobine//Haemoglobin ; Insuline//Insulin ; Keratine//Keratin ; Collageen//Collagen
+mc Wie ontdekte in 1895 de röntgenstraling? // Who discovered X-rays in 1895? | Wilhelm Röntgen ; Marie Curie ; Albert Einstein ; Nikola Tesla
+mc Wat bestudeert de genetica? // What does genetics study? | Erfelijkheid//Heredity ; Gesteenten//Rocks ; Sterren//Stars ; Klimaat//Climate
+mc Wat bestudeert de cytologie? // What does cytology study? | Cellen//Cells ; Wolken//Clouds ; Botten//Bones ; Insecten//Insects
+mc Wat is 10 in het binaire stelsel? // What is 10 in binary? | 1010 ; 1100 ; 1001 ; 1110
+mc Wat is het lichtste gas? // What is the lightest gas? | Waterstof//Hydrogen ; Helium ; Zuurstof//Oxygen ; Stikstof//Nitrogen
+mc Wat is de vierkantswortel van 144? // What is the square root of 144? | 12 ; 14 ; 11 ; 16
+mc Hoe heet de formule U = I × R? // What is V = IR better known as? | De wet van Ohm//Ohm's law ; De wet van Newton//Newton's law ; De wet van Boyle//Boyle's law ; De wet van Archimedes//Archimedes' principle
+mc Waar zitten de 'oren' van een sprinkhaan? // Where are a grasshopper's 'ears'? | Op het achterlijf of de poten//On its abdomen or legs ; Op de kop//On its head ; Op de vleugels//On its wings ; Op de voelsprieten//On its antennae
+mc Wat is een andere naam voor tetanus? // What is another name for tetanus? | Klem//Lockjaw ; Waterpokken//Chickenpox ; Mazelen//Measles ; Kinkhoest//Whooping cough
+mc Waar zit je huig (uvula)? // Where is your uvula? | Achteraan in je mond//At the back of your mouth ; In je oor//In your ear ; In je neus//In your nose ; In je knie//In your knee
+mc Wat geeft bladeren hun groene kleur? // What gives leaves their green colour? | Chlorofyl (bladgroen)//Chlorophyll ; Caroteen//Carotene ; Melanine//Melanin ; Hemoglobine//Haemoglobin
+mc Waarvan is het 'lood' in een potlood eigenlijk gemaakt? // What is pencil 'lead' actually made of? | Grafiet//Graphite ; Lood//Lead ; Steenkool//Coal ; Houtskool//Charcoal
+mc Hoeveel millimeter is één inch? // How many millimetres is one inch? | 25,4//25.4 ; 30,5//30.5 ; 20//20 ; 2,54//2.54
+mc Wat bestudeert de toxicologie? // What does toxicology study? | Gifstoffen//Poisons ; Dieren//Animals ; Tanden//Teeth ; Woestijnen//Deserts
+mc Wat bestudeert een paleontoloog? // What does a palaeontologist study? | Fossielen//Fossils ; Sterren//Stars ; Vulkanen//Volcanoes ; Oude talen//Ancient languages
+mc In welk orgaan wordt gal gemaakt? // In which organ is bile produced? | De lever//The liver ; De maag//The stomach ; De nieren//The kidneys ; De milt//The spleen
+mc Hoe heet een huidarts? // What is a skin specialist called? | Dermatoloog//Dermatologist ; Cardioloog//Cardiologist ; Neuroloog//Neurologist ; Oncoloog//Oncologist
+mc Uit welke plant wordt opium gewonnen? // Which plant is opium derived from? | Papaver (klaproos)//Poppy ; Cannabis ; Coca ; Tabak//Tobacco
+mc Wat is de hoogste grassoort ter wereld? // What is the world's tallest grass? | Bamboe//Bamboo ; Riet//Reed ; Suikerriet//Sugar cane ; Olifantsgras//Elephant grass
+mc Uit welk element bestaat steenkool vooral? // Which element is coal mainly made of? | Koolstof//Carbon ; Zwavel//Sulphur ; IJzer//Iron ; Waterstof//Hydrogen
+mc Waar staat AM voor bij de radio? // What does AM stand for on a radio? | Amplitudemodulatie//Amplitude modulation ; Automatic Music ; Aerial Modulation ; Analog Mono
+mc Welke theorie stelde Charles Darwin voor? // What theory did Darwin propose? | De evolutietheorie (natuurlijke selectie)//The theory of evolution ; De relativiteitstheorie//The theory of relativity ; De oerknaltheorie//The Big Bang theory ; De kwantumtheorie//Quantum theory
+mc Waar staat LPG voor? // What does LPG stand for? | Liquefied Petroleum Gas ; Light Petrol Gas ; Low Pressure Gas ; Liquid Power Generator
+mc Hoe heet de angst voor het donker? // What is the fear of the dark called? | Nyctofobie//Nyctophobia ; Claustrofobie//Claustrophobia ; Arachnofobie//Arachnophobia ; Agorafobie//Agoraphobia
+tf Een kameleon is een zoogdier. // A chameleon is a mammal. | N
+tf Hexadecimaal is een talstelsel met grondtal 16. // Hexadecimal is a number system with base 16. | W
+tf Sin²(x) + cos²(x) is altijd gelijk aan 1. // Sin²(x) + cos²(x) always equals 1. | W
+tf Zwavel werd vroeger ook 'brimstone' genoemd. // Sulphur used to be called 'brimstone'. | W
+tf Papier werd uitgevonden in China. // Paper was invented in China. | W
+tf Louise Brown was in 1978 de eerste 'proefbuisbaby'. // Louise Brown was the first 'test-tube baby' in 1978. | W
+tf Een anechoïsche kamer is een ruimte zonder echo. // An anechoic chamber is a room without echo. | W
+tf Astronoom Tycho Brahe had een metalen neus. // Astronomer Tycho Brahe had a metal nose. | W

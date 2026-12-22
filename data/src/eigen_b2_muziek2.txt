@@ -1,0 +1,58 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat muziek
+@choice -
+mc Welke nationaliteit had Mozart? // What nationality was Mozart? | Oostenrijks//Austrian ; Duits//German ; Italiaans//Italian ; Zwitsers//Swiss
+mc Welke gitarist van Genesis was ook medeoprichter? // Which Genesis guitarist was a founding member? | Mike Rutherford ; Steve Hackett ; Phil Collins ; Peter Gabriel
+mc Wat was de eerste grote hit van Black Sabbath? // What was Black Sabbath's first big hit? | Paranoid ; Iron Man ; War Pigs ; Crazy Train
+mc Waar staat ELO voor? // What does ELO stand for? | Electric Light Orchestra ; English Light Orchestra ; Electronic Live Orchestra ; Easy Listening Orchestra
+mc In welke band veranderden 'The New Yardbirds'? // What did The New Yardbirds become? | Led Zeppelin ; Deep Purple ; Cream ; The Who
+mc Wat was de tweede film van The Beatles? // What was The Beatles' second film? | Help! ; A Hard Day's Night ; Yellow Submarine ; Let It Be
+mc Welke Spice Girl had de bijnaam Baby Spice? // Which Spice Girl was nicknamed Baby Spice? | Emma Bunton ; Geri Halliwell ; Melanie Brown ; Victoria Adams
+mc Wat is de tweede voornaam van Elvis Presley? // What is Elvis Presley's middle name? | Aaron ; Allen ; Andrew ; Arthur
+mc Wie componeerde de 'Pastorale' (6e symfonie)? // Who composed the Pastoral Symphony (No. 6)? | Beethoven ; Mozart ; Haydn ; Schubert
+mc Wat is de echte voornaam van Paul McCartney? // What is Paul McCartney's real first name? | James ; John ; Peter ; Michael
+mc Wiens echte naam is Robert Zimmerman? // Whose real name is Robert Zimmerman? | Bob Dylan ; Bob Marley ; Bruce Springsteen ; Neil Young
+mc Welk instrument speelde Count Basie? // What instrument did Count Basie play? | Piano ; Trompet//Trumpet ; Saxofoon//Saxophone ; Contrabas//Double bass
+mc Welke band scoorde in 1984 met 'Radio Ga Ga'? // Which band had a hit with Radio Ga Ga in 1984? | Queen ; Duran Duran ; Genesis ; U2
+mc Wat was de eerste hitsingle van The Beatles? // What was The Beatles' first hit single? | Love Me Do ; She Loves You ; Help! ; Please Please Me
+mc Met wie trouwde Michael Jackson in 1994? // Whom did Michael Jackson marry in 1994? | Lisa Marie Presley ; Brooke Shields ; Debbie Rowe ; Diana Ross
+mc Wie was de 'Crazy Diamond' van Pink Floyd? // Who was Pink Floyd's 'Crazy Diamond'? | Syd Barrett ; Roger Waters ; David Gilmour ; Nick Mason
+mc In welk jaar werd John Lennon vermoord? // In which year was John Lennon murdered? | 1980 ; 1975 ; 1985 ; 1978
+mc Hoe heet de zoon van John Lennon en Yoko Ono? // What is the name of John Lennon and Yoko Ono's son? | Sean ; Julian ; Kyle ; Dhani
+mc Welke opera schreef Mozart over een prins en een betoverde fluit? // Which Mozart opera features a prince and an enchanted flute? | Die Zauberflöte (De Toverfluit)//The Magic Flute ; Don Giovanni ; Le nozze di Figaro ; Così fan tutte
+mc Van welke band was 'Come As You Are' (1992) een hit? // Which band had a hit with Come As You Are (1992)? | Nirvana ; Pearl Jam ; Soundgarden ; Alice in Chains
+mc Welk instrument bespeelde Ravi Shankar? // Which instrument did Ravi Shankar play? | Sitar ; Tabla ; Harmonium ; Veena
+mc Welk Bon Jovi-album uit 1986 heeft een 'nat' titel? // Which 1986 Bon Jovi album has a 'wet' title? | Slippery When Wet ; New Jersey ; Keep the Faith ; These Days
+mc Wie verving Syd Barrett bij Pink Floyd? // Who replaced Syd Barrett in Pink Floyd? | David Gilmour ; Roger Waters ; Richard Wright ; Eric Clapton
+mc Hoe heette het huis van Elvis Presley? // What was the name of Elvis Presley's home? | Graceland ; Neverland ; Paisley Park ; Sun Valley
+mc Welke leden van de Bee Gees waren een tweeling? // Which members of the Bee Gees were twins? | Maurice en Robin//Maurice and Robin ; Barry en Robin//Barry and Robin ; Barry en Maurice//Barry and Maurice ; Andy en Barry//Andy and Barry
+mc Welk instrument bespeelde Larry Adler? // Which instrument did Larry Adler play? | Mondharmonica//Harmonica ; Accordeon//Accordion ; Saxofoon//Saxophone ; Viool//Violin
+mc Wie was de eerste zanger van AC/DC? // Who was AC/DC's original lead singer? | Bon Scott ; Brian Johnson ; Angus Young ; Axl Rose
+mc Wiens autobiografie heette 'Moonwalk'? // Whose autobiography was called Moonwalk? | Michael Jackson ; Neil Armstrong ; Prince ; Janet Jackson
+mc Bij welk platenlabel begon Elvis zijn carrière? // On which record label did Elvis start his career? | Sun Records ; RCA ; Motown ; Columbia
+mc Hoe heette de ranch van Michael Jackson? // What was the name of Michael Jackson's ranch? | Neverland ; Graceland ; Xanadu ; Wonderland
+mc Welke reggaelegende overleed in 1981? // Which reggae legend died in 1981? | Bob Marley ; Peter Tosh ; Jimmy Cliff ; Desmond Dekker
+mc Met wie schreef Hal David veel hits? // Who was Hal David's famous songwriting partner? | Burt Bacharach ; Elton John ; Paul Simon ; Carole King
+mc In welke band speelde gitarist Slash? // In which band did guitarist Slash play? | Guns N' Roses ; Aerosmith ; Bon Jovi ; Mötley Crüe
+mc Met wie zong Paul McCartney 'Ebony and Ivory'? // With whom did Paul McCartney sing Ebony and Ivory? | Stevie Wonder ; Michael Jackson ; Lionel Richie ; Elton John
+mc Hoe oud was John Lennon toen hij werd vermoord? // How old was John Lennon when he was murdered? | 40 ; 35 ; 45 ; 50
+mc Welk instrument bespeelt Elton John? // Which instrument does Elton John play? | Piano ; Gitaar//Guitar ; Drums ; Saxofoon//Saxophone
+mc Met welk instrument wordt Les Paul geassocieerd? // With which instrument is Les Paul associated? | Elektrische gitaar//Electric guitar ; Piano ; Trompet//Trumpet ; Drums
+mc In welke band speelt Adam Clayton basgitaar? // In which band does Adam Clayton play bass? | U2 ; Coldplay ; The Cure ; Simple Minds
+mc Hoeveel vioolconcerten schreef Beethoven? // How many violin concertos did Beethoven write? | 1 ; 3 ; 5 ; 9
+mc Wie was de manager van Elvis Presley? // Who was Elvis Presley's manager? | Kolonel Tom Parker//Colonel Tom Parker ; Brian Epstein ; Sam Phillips ; Berry Gordy
+mc Hoeveel snaren heeft een sitar ongeveer (inclusief resonantiesnaren)? // About how many strings does a sitar have (including sympathetic strings)? | 19 ; 6 ; 12 ; 7
+mc Wie schreef de teksten bij veel hits van Elton John? // Who wrote the lyrics for many Elton John hits? | Bernie Taupin ; Tim Rice ; Paul McCartney ; Gary Barlow
+mc In welke punkband speelde Steve Jones gitaar? // In which punk band did Steve Jones play guitar? | Sex Pistols ; The Clash ; The Ramones ; The Damned
+mc Met welk topmodel was David Bowie getrouwd? // Which supermodel was David Bowie married to? | Iman ; Naomi Campbell ; Kate Moss ; Cindy Crawford
+mc Wat was het best verkochte album van de jaren '80? // What was the best-selling album of the 1980s? | Thriller (Michael Jackson) ; Like a Virgin (Madonna) ; Born in the U.S.A. ; Purple Rain
+mc Hoe heette de begeleidingsband van Prince in de jaren '80? // What was the name of Prince's band in the 1980s? | The Revolution ; The New Power Generation ; The Heartbreakers ; The E Street Band
+mc Met wie zong Michael Jackson 'Say Say Say'? // With whom did Michael Jackson sing Say Say Say? | Paul McCartney ; Stevie Wonder ; Lionel Richie ; Freddie Mercury
+mc Over welke componist gaat de film 'Amadeus'? // Which composer is the film Amadeus about? | Mozart ; Beethoven ; Salieri ; Haydn
+mc Wiens echte naam is Cherilyn Sarkisian? // Whose real name is Cherilyn Sarkisian? | Cher ; Madonna ; Cyndi Lauper ; Pink
+mc Welke zangeres had in 1993 een hit met 'I Have Nothing'? // Which singer had a hit with I Have Nothing in 1993? | Whitney Houston ; Mariah Carey ; Céline Dion ; Toni Braxton
+mc Uit welk land kwam de band The Bachelors? // Which country were The Bachelors from? | Ierland//Ireland ; Schotland//Scotland ; Wales ; Engeland//England
+tf Ringo Starr trouwde in 1981 met actrice Barbara Bach. // Ringo Starr married actress Barbara Bach in 1981. | W
+tf Een spinet is een soort klavecimbel. // A spinet is a type of harpsichord. | W
+tf 'In the Air Tonight' is een hit van Sting. // In the Air Tonight is a hit by Sting. | N
+tf Will Smith was als rapper bekend als 'The Fresh Prince'. // As a rapper, Will Smith was known as The Fresh Prince. | W

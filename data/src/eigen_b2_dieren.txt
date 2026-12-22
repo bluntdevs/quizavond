@@ -1,0 +1,64 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat dieren
+@choice -
+mc Wat voor dier is een penseelaapje (marmoset)? // What kind of animal is a marmoset? | Een aap//A monkey ; Een vogel//A bird ; Een knaagdier//A rodent ; Een buideldier//A marsupial
+mc Wat is een cloacadier (monotreem)? // What is a monotreme? | Een zoogdier dat eieren legt//An egg-laying mammal ; Een vis zonder kaken//A jawless fish ; Een slang zonder gif//A non-venomous snake ; Een vogel die niet vliegt//A flightless bird
+mc Wat eet een aardvarken vooral? // What does an aardvark mainly eat? | Mieren en termieten//Ants and termites ; Wortels//Roots ; Vissen//Fish ; Bessen//Berries
+mc Waarmee 'ruikt' een slang? // How does a snake smell? | Met zijn tong//With its tongue ; Met zijn ogen//With its eyes ; Met zijn staart//With its tail ; Met zijn huid//With its skin
+mc Welk kruid vinden katten heerlijk? // Which herb do cats love? | Kattenkruid//Catnip ; Peterselie//Parsley ; Basilicum//Basil ; Rozemarijn//Rosemary
+mc Wat is de snelste vis? // What is the fastest fish? | Zeilvis//Sailfish ; Zalm//Salmon ; Tonijn//Tuna ; Snoek//Pike
+mc Wat is de traagste vis? // What is the slowest fish? | Het zeepaardje//The seahorse ; De zeeduivel//The anglerfish ; De platvis//The flatfish ; De kogelvis//The pufferfish
+mc Hoe heet een mannetjeszwaan in het Engels? // What is a male swan called in English? | Cob ; Pen ; Cygnet ; Drake
+mc Wat is de zwaarste slang ter wereld? // What is the heaviest snake in the world? | De groene anaconda//The green anaconda ; De netpython//The reticulated python ; De koningscobra//The king cobra ; De boa constrictor
+mc Hoe heet een mannetjesgans? // What is a male goose called? | Gent//Gander ; Woerd//Drake ; Haan//Cock ; Ram
+mc Hoe heet een jonge zwaan? // What is a young swan called? | Zwanenkuiken (cygnet)//Cygnet ; Gosling ; Lam//Lamb ; Welp//Cub
+mc Wat voor dier is Tarka uit het bekende Engelse boek? // What kind of animal is Tarka from the famous English book? | Een otter//An otter ; Een vos//A fox ; Een das//A badger ; Een haas//A hare
+mc Hoeveel poten heeft een krab (met scharen)? // How many legs does a crab have (including claws)? | 10 ; 8 ; 6 ; 12
+mc Van welk dier is een 'jenny' het vrouwtje? // A jenny is the female of which animal? | Ezel//Donkey ; Paard//Horse ; Geit//Goat ; Hert//Deer
+mc In wat voor hol woont een konijn? // What do rabbits live in? | Een konijnenpijp (warren)//A warren ; Een burcht//A sett ; Een nest//A nest ; Een leger//A form
+mc Zijn werkmieren mannetjes of vrouwtjes? // Are worker ants male or female? | Vrouwtjes//Female ; Mannetjes//Male ; Allebei//Both ; Geen van beide//Neither
+mc Welk geluid maakt een ezel? // What sound does a donkey make? | Balken//Bray ; Hinniken//Neigh ; Blaten//Bleat ; Loeien//Moo
+mc Wat is een Portugees oorlogsschip (Portuguese man o' war)? // What is a Portuguese man o' war? | Een kwalachtig zeedier//A jellyfish-like sea creature ; Een haai//A shark ; Een krab//A crab ; Een zeevogel//A seabird
+mc Wat voor insect is een snuitkever? // What kind of insect is a weevil? | Een kever//A beetle ; Een vlieg//A fly ; Een mier//An ant ; Een wesp//A wasp
+mc Hoe heten de wilde honden van Australië? // What are the wild dogs of Australia called? | Dingo's//Dingoes ; Coyotes ; Jakhalzen//Jackals ; Hyena's//Hyenas
+mc Hoe heet een groep ganzen (op de grond) in het Engels? // What is a group of geese (on the ground) called in English? | A gaggle ; A pod ; A pride ; A murder
+mc Wat voor hond is een barzoi? // What kind of dog is a borzoi? | Een Russische windhond//A Russian wolfhound ; Een Duitse herder//A German shepherd ; Een Japanse vechthond//A Japanese fighting dog ; Een Schotse terriër//A Scottish terrier
+mc Wat is de grootste watervogel met zwemvliezen? // What is the largest web-footed bird? | De albatros//The albatross ; De pelikaan//The pelican ; De zwaan//The swan ; De keizerspinguïn//The emperor penguin
+mc Hoe heet een groep walvissen? // What is a group of whales called? | Een school (pod)//A pod ; Een kudde//A herd ; Een roedel//A pack ; Een zwerm//A swarm
+mc Welk kattenras heeft altijd blauwe ogen? // Which cat breed always has blue eyes? | Siamees//Siamese ; Pers//Persian ; Maine Coon ; Brits korthaar//British Shorthair
+mc Waarmee maakt een giraf zijn oren schoon? // How does a giraffe clean its ears? | Met zijn tong//With its tongue ; Met zijn hoeven//With its hooves ; Met takjes//With twigs ; Door te baden//By bathing
+mc Hoeveel magen (maagcompartimenten) heeft een koe? // How many stomach compartments does a cow have? | 4 ; 2 ; 3 ; 1
+mc Waaruit bestaat het skelet van een haai? // What is a shark's skeleton made of? | Kraakbeen//Cartilage ; Bot//Bone ; Keratine//Keratin ; Kalk//Chalk
+mc Wat is het snelste hondenras? // What is the fastest dog breed? | Greyhound (windhond)//Greyhound ; Duitse herder//German shepherd ; Dobermann//Dobermann ; Husky
+mc Hoe heet een mannetjesbij? // What is a male bee called? | Dar//Drone ; Werkbij//Worker ; Koningin//Queen ; Hommel//Bumblebee
+mc Hoe heet een mannetjeseend? // What is a male duck called? | Woerd//Drake ; Gent//Gander ; Haan//Cock ; Bok//Buck
+mc Welk dier heeft de grootste ogen? // Which animal has the largest eyes? | De reuzeninktvis//The giant squid ; De blauwe vinvis//The blue whale ; De olifant//The elephant ; De struisvogel//The ostrich
+mc Wat is de kleinste vogel ter wereld? // What is the smallest bird in the world? | De bijkolibrie//The bee hummingbird ; Het goudhaantje//The goldcrest ; De winterkoning//The wren ; De mus//The sparrow
+mc Welke kleur heeft de Australische zwaan? // What colour is the Australian swan? | Zwart//Black ; Wit//White ; Grijs//Grey ; Roze//Pink
+mc Wat is het grootste insect (qua gewicht)? // What is the largest insect by weight? | De goliathkever (of de reuzenweta)//The Goliath beetle (or giant weta) ; De bidsprinkhaan//The praying mantis ; De libel//The dragonfly ; De wandelende tak//The stick insect
+mc Hoe heet een vrouwtjesvos? // What is a female fox called? | Moer//Vixen ; Teef//Bitch ; Ooi//Ewe ; Hinde//Doe
+mc Welk zoogdier is het traagste op het land? // Which land mammal is the slowest? | De luiaard//The sloth ; De koala ; De schildpad//The tortoise ; De egel//The hedgehog
+mc Wat bewaart een kameel in zijn bult? // What does a camel store in its hump? | Vet//Fat ; Water ; Voedsel in een maag//Food in a stomach ; Lucht//Air
+mc Wat is de grootste hertensoort? // What is the largest species of deer? | De eland//The moose ; Het edelhert//The red deer ; Het rendier//The reindeer ; De wapiti//The elk (wapiti)
+mc Hoe heet een jonge kikker? // What is a young frog called? | Een kikkervisje//A tadpole ; Een larve//A larva ; Een rups//A caterpillar ; Een pop//A pupa
+mc Van welk dier zijn glasaaltjes (elvers) de jongen? // Glass eels (elvers) are the young of which animal? | De paling//The eel ; De zalm//The salmon ; De haring//The herring ; De forel//The trout
+mc Wat is de grootste mensapensoort? // What is the largest species of ape? | De gorilla ; De orang-oetan//The orangutan ; De chimpansee//The chimpanzee ; De bonobo
+mc Van welk dier is een 'boomer' het mannetje? // A 'boomer' is the male of which animal? | De kangoeroe//The kangaroo ; De koala ; De wombat ; De emoe//The emu
+mc Slangen zijn reptielen. Wat zijn kikkers? // Snakes are reptiles. What are frogs? | Amfibieën//Amphibians ; Reptielen//Reptiles ; Vissen//Fish ; Zoogdieren//Mammals
+mc Hoe kan je de leeftijd van een paard schatten? // How can you estimate a horse's age? | Aan zijn tanden//By its teeth ; Aan zijn hoeven//By its hooves ; Aan zijn manen//By its mane ; Aan zijn ogen//By its eyes
+mc Wat voor dier is een 'sidewinder'? // What kind of animal is a sidewinder? | Een slang (ratelslang)//A snake (rattlesnake) ; Een hagedis//A lizard ; Een schorpioen//A scorpion ; Een spin//A spider
+mc Welke dieren behoren tot de walvisachtigen? // Which animals are cetaceans? | Walvissen, dolfijnen en bruinvissen//Whales, dolphins and porpoises ; Zeehonden en walrussen//Seals and walruses ; Haaien en roggen//Sharks and rays ; Zeekoeien en otters//Manatees and otters
+mc Hoe heet een vrouwtjesschaap? // What is a female sheep called? | Ooi//Ewe ; Geit//Goat ; Hinde//Doe ; Zeug//Sow
+mc Waar komen paradijsvogels vandaan? // Where do birds of paradise come from? | Nieuw-Guinea//New Guinea ; Madagaskar//Madagascar ; Brazilië//Brazil ; India
+mc Wat is de grootste vlinder ter wereld? // What is the largest butterfly in the world? | Koningin Alexandra's vogelvlinder//Queen Alexandra's birdwing ; De monarchvlinder//The monarch ; De atlasvlinder//The atlas moth ; De koninginnenpage//The swallowtail
+mc Hoe heet een groep uilen in het Engels? // What is a group of owls called in English? | A parliament ; A murder ; A gaggle ; A pride
+mc Wat is het kleinste zoogdier van Europa? // What is the smallest mammal in Europe? | De Etruskische spitsmuis//The Etruscan shrew ; De dwergmuis//The harvest mouse ; De vleermuis//The bat ; De mol//The mole
+mc Welke dieren vliegen echt, als enige zoogdieren? // Which mammals can truly fly? | Vleermuizen//Bats ; Vliegende eekhoorns//Flying squirrels ; Colugo's//Colugos ; Vliegende vissen//Flying fish
+tf Herten hebben geen galblaas. // Deer have no gall bladder. | W
+tf Een paard kan staand slapen. // A horse can sleep standing up. | W
+tf Een regenworm heeft vijf 'harten' (paar aortabogen). // An earthworm has five 'hearts'. | W
+tf De geep heeft groene graten. // The garfish has green bones. | W
+tf Een haai is een zoogdier. // A shark is a mammal. | N
+tf Een zeepaardjesmannetje draagt de jongen uit. // A male seahorse carries the young. | W
+tf Een inktvis (pijlinktvis) heeft tien armen. // A squid has ten arms. | W
+tf Een kat heeft in elk oor ongeveer 32 spiertjes. // A cat has about 32 muscles in each ear. | W
