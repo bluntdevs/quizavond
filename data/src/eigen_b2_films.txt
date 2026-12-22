@@ -1,0 +1,41 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat films
+@choice -
+mc Wie is het neefje van Scooby-Doo? // Who is Scooby-Doo's nephew? | Scrappy-Doo ; Scooby-Dum ; Yabba-Doo ; Shaggy
+mc Op welke planeet werd Superman geboren? // On which planet was Superman born? | Krypton ; Thanagar ; Oa ; Apokolips
+mc Waar woont Yogi Beer? // Where does Yogi Bear live? | Jellystone Park ; Yellowstone ; Sherwood Forest ; Bedrock
+mc Wie regisseerde 'Citizen Kane' (1941)? // Who directed Citizen Kane (1941)? | Orson Welles ; Alfred Hitchcock ; John Ford ; Frank Capra
+mc Hoe heet de rijke oom van Donald Duck? // What is the name of Donald Duck's rich uncle? | Dagobert Duck//Scrooge McDuck ; Guus Geluk//Gladstone Gander ; Willie Wortel//Gyro Gearloose ; Opa Duck//Grandpa Duck
+mc Tegen wie vecht Snoopy in zijn fantasie met zijn hondenhok-vliegtuig? // Who does Snoopy fight in his doghouse 'aeroplane' fantasies? | De Rode Baron//The Red Baron ; Charlie Brown ; Woodstock ; Lucy
+mc Hoe heet de hond van Dick Dastardly die altijd grinnikt? // What is the name of Dick Dastardly's sniggering dog? | Muttley ; Scooby ; Droopy ; Odie
+mc Hoe heet de vriendin van Donald Duck? // What is the name of Donald Duck's girlfriend? | Katrien Duck//Daisy Duck ; Minnie ; Clarabel//Clarabelle ; Juultje//April
+mc Wat voor hond is Scooby-Doo? // What breed of dog is Scooby-Doo? | Duitse dog//Great Dane ; Sint-Bernard//St. Bernard ; Bloedhond//Bloodhound ; Labrador
+mc Wie sprak de stem van Darth Vader in? // Who voiced Darth Vader? | James Earl Jones ; Morgan Freeman ; David Prowse ; Christopher Lee
+mc Hoeveel Oscars won 'Ben-Hur' (1959)? // How many Oscars did Ben-Hur (1959) win? | 11 ; 7 ; 9 ; 14
+mc Wat was de echte naam van John Wayne? // What was John Wayne's real name? | Marion Morrison ; John Morrison ; Wayne Johnson ; Robert Wayne
+mc Wat is het laatste woord van 'Citizen Kane'? // What is Citizen Kane's dying word? | Rosebud ; Mother ; Xanadu ; Goodbye
+mc Wat was de eerste James Bond-film? // What was the first James Bond film? | Dr. No ; Goldfinger ; From Russia with Love ; Thunderball
+mc Wie is de beste vriend van Barney Rubble? // Who is Barney Rubble's best friend? | Fred Flintstone ; George Jetson ; Yogi Beer//Yogi Bear ; Dino
+mc Wat is het vervolg op de eerste 'Star Wars' (1977)? // What is the sequel to the first Star Wars (1977)? | The Empire Strikes Back ; Return of the Jedi ; The Phantom Menace ; A New Hope
+mc Wie is de vaste aartsvijand van James Bond, met witte kat? // Who is James Bond's recurring arch-enemy with a white cat? | Ernst Stavro Blofeld ; Goldfinger ; Dr. No ; Jaws
+mc Wie was de grote liefde van Dokter Zjivago? // Who was Doctor Zhivago's great love? | Lara ; Tonya ; Natasha ; Anna
+mc Welke acteur speelde Garth in 'Wayne's World'? // Who played Garth in Wayne's World? | Dana Carvey ; Mike Myers ; Adam Sandler ; Chris Farley
+mc Welke acteur speelde 'Johnny Mnemonic' (1995)? // Who played Johnny Mnemonic (1995)? | Keanu Reeves ; Tom Cruise ; Brad Pitt ; Johnny Depp
+mc Waar werkt George Jetson? // Where does George Jetson work? | Spacely Sprockets ; Slate Rock and Gravel ; Cogswell Cogs ; Krusty Krab
+mc Wie was de eerste James Bond in een officiële film? // Who was the first actor to play James Bond in an official film? | Sean Connery ; Roger Moore ; George Lazenby ; David Niven
+mc Hoe heette de eerste lange 3D-film in kleur (1952)? // What was the first full-length colour 3D film (1952)? | Bwana Devil ; House of Wax ; It Came from Outer Space ; Creature from the Black Lagoon
+mc Wie maakte de bekende stomme film 'City Lights' (1931)? // Who made the famous silent film City Lights (1931)? | Charlie Chaplin ; Buster Keaton ; Harold Lloyd ; Laurel en Hardy//Laurel and Hardy
+mc Hoe wordt Joseph Merrick, onderwerp van een bekende film van David Lynch, genoemd? // What nickname did Joseph Merrick, subject of a David Lynch film, have? | The Elephant Man ; The Hunchback ; The Wolf Man ; The Invisible Man
+mc Welke acteur speelde in 'Universal Soldier' (1992) met Dolph Lundgren? // Who starred with Dolph Lundgren in Universal Soldier (1992)? | Jean-Claude Van Damme ; Steven Seagal ; Chuck Norris ; Sylvester Stallone
+mc Wat is de echte naam van Batman? // What is Batman's real name? | Bruce Wayne ; Clark Kent ; Peter Parker ; Tony Stark
+mc Wie is Aquaman in het dagelijks leven? // What is Aquaman's real name? | Arthur Curry ; Barry Allen ; Hal Jordan ; Oliver Queen
+mc Wie is Green Lantern (de bekendste versie) in het dagelijks leven? // Who is Green Lantern (the best-known version)? | Hal Jordan ; Barry Allen ; Bruce Wayne ; Billy Batson
+mc Hoe heet de fotograaf van de Daily Planet, vriend van Superman? // Who is the Daily Planet photographer and Superman's pal? | Jimmy Olsen ; Perry White ; Lex Luthor ; Peter Parker
+mc Welk monster doodde Superman in de bekende strip uit 1992? // Which monster killed Superman in the famous 1992 comic? | Doomsday ; Darkseid ; Brainiac ; Bizarro
+tf In 'Forrest Gump' begint Forrest een garnalenbedrijf. // In Forrest Gump, Forrest starts a shrimp business. | W
+tf Steven Spielberg regisseerde 'E.T. the Extra-Terrestrial'. // Steven Spielberg directed E.T. the Extra-Terrestrial. | W
+tf Rocky's achternaam is Balboa. // Rocky's surname is Balboa. | W
+tf 'Jurassic Park III' werd ook door Steven Spielberg geregisseerd. // Jurassic Park III was also directed by Steven Spielberg. | N
+tf Melanie Griffith is de dochter van actrice Tippi Hedren uit 'The Birds'. // Melanie Griffith is the daughter of Tippi Hedren from The Birds. | W
+tf Shirley MacLaine is de zus van Warren Beatty. // Shirley MacLaine is Warren Beatty's sister. | W
+tf In 'Bullitt' rijdt Steve McQueen in een groene Ford Mustang. // In Bullitt, Steve McQueen drives a green Ford Mustang. | W

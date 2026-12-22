@@ -1,0 +1,70 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat eten
+@choice -
+mc Waarvan wordt mede gemaakt? // What is mead made from? | Honing//Honey ; Appels//Apples ; Gerst//Barley ; Druiven//Grapes
+mc Waar staat IPA voor bij bier? // What does IPA stand for in beer? | India Pale Ale ; International Pale Ale ; Irish Porter Ale ; Imperial Pils Ale
+mc Wat is saffraan eigenlijk? // What exactly is saffron? | Stempels van een krokus//Crocus stigmas ; Gedroogde wortel//Dried root ; Gemalen schors//Ground bark ; Zaadjes van een lelie//Lily seeds
+mc Welke Britse kok staat bekend als 'The Naked Chef'? // Which British chef is known as The Naked Chef? | Jamie Oliver ; Gordon Ramsay ; Nigella Lawson ; Heston Blumenthal
+mc Hoe noem je gedroogde pruimen? // What are dried plums called? | Pruimedanten (pruneaux)//Prunes ; Rozijnen//Raisins ; Dadels//Dates ; Vijgen//Figs
+mc Waarvan wordt rum gemaakt? // What is rum made from? | Suikerriet//Sugar cane ; Aardappelen//Potatoes ; Gerst//Barley ; Agave
+mc Hoe wordt steak tartaar geserveerd? // How is steak tartare served? | Rauw//Raw ; Goed doorbakken//Well done ; Gerookt//Smoked ; Gegrild//Grilled
+mc Wat betekent het woord 'vodka' letterlijk? // What does the word 'vodka' literally mean? | Watertje//Little water ; Vuurwater//Firewater ; Graandrank//Grain drink ; Levenswater//Water of life
+mc Welke drank wordt verkocht in flessen genaamd 'jeroboam' en 'magnum'? // Which drink comes in bottles called jeroboam and magnum? | Champagne ; Whisky ; Bier//Beer ; Cognac
+mc Wie was de Romeinse god van de wijn? // Who was the Roman god of wine? | Bacchus ; Mars ; Neptunus//Neptune ; Mercurius//Mercury
+mc Hoe worden tandoorigerechten bereid? // How are tandoori dishes cooked? | In een kleioven//In a clay oven ; In een wok//In a wok ; Gestoomd//Steamed ; Op een barbecue//On a barbecue
+mc Wat voor vis is een kipper (Britse gerookte vis)? // What kind of fish is a kipper? | Haring//Herring ; Makreel//Mackerel ; Zalm//Salmon ; Kabeljauw//Cod
+mc In welk land drink je traditioneel ouzo? // In which country is ouzo traditionally drunk? | Griekenland//Greece ; Turkije//Turkey ; Italië//Italy ; Spanje//Spain
+mc Welke kleur heeft crème de menthe meestal? // What colour is crème de menthe usually? | Groen//Green ; Rood//Red ; Blauw//Blue ; Geel//Yellow
+mc Wat betekent 'vol-au-vent' letterlijk in het Frans? // What does 'vol-au-vent' literally mean in French? | Vlucht in de wind//Flight in the wind ; Vol van wind//Full of wind ; Vleugel van een vogel//Wing of a bird ; Feestbakje//Party dish
+mc Hoe heet het Duitse gerecht van gefermenteerde gesneden kool? // What is the German dish of fermented shredded cabbage? | Zuurkool//Sauerkraut ; Rodekool//Red cabbage ; Stamppot ; Koolsla//Coleslaw
+mc Wat is ghee in de Indiase keuken? // What is ghee in Indian cooking? | Geklaarde boter//Clarified butter ; Kruidenmix//Spice mix ; Kikkererwtenmeel//Chickpea flour ; Yoghurtsaus//Yoghurt sauce
+mc Uit welk land komt Rioja-wijn? // Which country does Rioja wine come from? | Spanje//Spain ; Italië//Italy ; Portugal ; Frankrijk//France
+mc Wat noem je de witte vetdraadjes in vlees? // What is the white fat running through meat called? | Marmering//Marbling ; Zwoerd//Rind ; Pees//Sinew ; Spek//Bacon
+mc Waar werden cornflakes uitgevonden? // Where were cornflakes invented? | In een sanatorium in Battle Creek (VS)//A sanatorium in Battle Creek, USA ; In een bakkerij in Londen//A bakery in London ; In een Zwitserse fabriek//A Swiss factory ; Op een boerderij in Canada//A farm in Canada
+mc Naar wie is de sandwich vernoemd? // Who is the sandwich named after? | De graaf van Sandwich//The Earl of Sandwich ; Een Amerikaanse bakker//An American baker ; Koning Hendrik VIII//King Henry VIII ; Een Belgische kok//A Belgian chef
+mc Waarvan wordt Japanse sake gemaakt? // What is Japanese sake made from? | Rijst//Rice ; Gerst//Barley ; Soja//Soy ; Pruimen//Plums
+mc Van welke vis komt echte kaviaar? // Which fish does real caviar come from? | Steur//Sturgeon ; Zalm//Salmon ; Haring//Herring ; Kabeljauw//Cod
+mc Hoe wordt gazpacho geserveerd? // How is gazpacho served? | Koud//Cold ; Gloeiend heet//Piping hot ; Lauw met brood//Lukewarm with bread ; Bevroren//Frozen
+mc In welk land werd jenever (gin) uitgevonden? // In which country was gin (jenever) invented? | Nederland (Lage Landen)//The Netherlands (Low Countries) ; Engeland//England ; Duitsland//Germany ; Schotland//Scotland
+mc Welke bessen geven gin zijn smaak? // Which berries give gin its flavour? | Jeneverbessen//Juniper berries ; Bosbessen//Blueberries ; Vlierbessen//Elderberries ; Veenbessen//Cranberries
+mc Naar welke smaak smaakt Kahlúa? // What flavour is Kahlúa? | Koffie//Coffee ; Chocolade//Chocolate ; Kokos//Coconut ; Sinaasappel//Orange
+mc Van welk dier komt hertenvlees (venison)? // What animal does venison come from? | Hert//Deer ; Everzwijn//Wild boar ; Haas//Hare ; Fazant//Pheasant
+mc Van welke vrucht wordt grenadine gemaakt? // Which fruit is grenadine made from? | Granaatappel//Pomegranate ; Framboos//Raspberry ; Kers//Cherry ; Rode bes//Redcurrant
+mc Van welke noot wordt marsepein gemaakt? // Which nut is marzipan made from? | Amandel//Almond ; Hazelnoot//Hazelnut ; Walnoot//Walnut ; Pistache//Pistachio
+mc Hoe heet de Indiase driehoekige gefrituurde pastei? // What is the Indian deep-fried triangular pastry called? | Samosa ; Pakora ; Naan ; Chapati
+mc In welk land wordt het bier Sapporo gebrouwen? // In which country is Sapporo beer brewed? | Japan ; China ; Zuid-Korea//South Korea ; Thailand
+mc Wat geeft groene pasta zijn kleur? // What gives green pasta its colour? | Spinazie//Spinach ; Basilicum//Basil ; Kleurstof//Food colouring ; Erwten//Peas
+mc Welke groente is een nationaal symbool van Wales? // Which vegetable is a national emblem of Wales? | Prei//Leek ; Ui//Onion ; Wortel//Carrot ; Kool//Cabbage
+mc Een calzone is een dichtgevouwen ...? // A calzone is a folded ...? | Pizza ; Pannenkoek//Pancake ; Omelet//Omelette ; Taco
+mc Uit welk land komt Bacardi oorspronkelijk? // Where does Bacardi originally come from? | Cuba ; Puerto Rico ; Jamaica ; Mexico
+mc Hoe heet een teentje van een knoflookbol in het Engels? // What is a segment of garlic called in English? | Clove ; Bulb ; Seed ; Leaf
+mc Van welke plant wordt tequila gemaakt? // Which plant is tequila made from? | Blauwe agave//Blue agave ; Cactus ; Suikerriet//Sugar cane ; Maïs//Corn
+mc Wat is albumine (albumen) in een ei? // What is the albumen of an egg? | Het eiwit//The egg white ; De dooier//The yolk ; De schaal//The shell ; Het vliesje//The membrane
+mc Uit welke vrucht wordt kirsch gemaakt? // Which fruit is kirsch made from? | Kersen//Cherries ; Pruimen//Plums ; Peren//Pears ; Appels//Apples
+mc Van welk vlees wordt scaloppine traditioneel gemaakt? // Which meat is traditionally used for scaloppine? | Kalfsvlees//Veal ; Lamsvlees//Lamb ; Varkensvlees//Pork ; Kip//Chicken
+mc Welke vrucht wordt gebruikt voor calvados? // Which fruit is used for calvados? | Appels//Apples ; Peren//Pears ; Druiven//Grapes ; Pruimen//Plums
+mc Welk kruid geeft Pernod zijn smaak? // Which herb flavours Pernod? | Anijs//Anise ; Munt//Mint ; Tijm//Thyme ; Rozemarijn//Rosemary
+mc Welke Amerikaanse staat produceert de meeste wijn? // Which US state produces the most wine? | Californië//California ; Texas ; Florida ; New York
+mc Wat betekent 'vermicelli' letterlijk? // What does 'vermicelli' literally mean? | Wormpjes//Little worms ; Draadjes//Little threads ; Haartjes//Little hairs ; Lintjes//Little ribbons
+mc Naar wie is de cappuccino vernoemd? // What is the cappuccino named after? | Kapucijnermonniken//Capuchin monks ; Een Italiaanse stad//An Italian city ; Een koffieplantage//A coffee plantation ; Een opera//An opera
+mc Wat gebeurt er als je water bij Pernod of pastis doet? // What happens when you add water to Pernod or pastis? | Het wordt troebel//It turns cloudy ; Het wordt blauw//It turns blue ; Het gaat bruisen//It fizzes ; Er gebeurt niets//Nothing
+mc Wat is natriumchloride beter bekend als? // What is sodium chloride better known as? | Keukenzout//Table salt ; Suiker//Sugar ; Bakpoeder//Baking powder ; Azijn//Vinegar
+mc Wat is de hoofdsmaak van Cointreau? // What is the main flavour of Cointreau? | Sinaasappel//Orange ; Citroen//Lemon ; Kers//Cherry ; Perzik//Peach
+mc Wat is het hoofdingrediënt van advocaat? // What is the main ingredient of advocaat? | Eierdooiers//Egg yolks ; Avocado ; Room//Cream ; Amandelen//Almonds
+mc Welk stout-bier maakte Dublin wereldberoemd? // Which stout made Dublin world-famous? | Guinness ; Murphy's ; Beamish ; Kilkenny
+mc Welke cocktail maak je met rum, limoen en suiker? // Which cocktail is made with rum, lime and sugar? | Daiquiri ; Margarita ; Martini ; Cosmopolitan
+mc Hoe heet een Franse banketbakkerij? // What is a French cake shop called? | Pâtisserie ; Boulangerie ; Fromagerie ; Charcuterie
+mc Wat is het hoofdingrediënt van tapenade? // What is the main ingredient of tapenade? | Olijven//Olives ; Tomaten//Tomatoes ; Aubergine ; Paprika//Peppers
+mc Wat betekent 'julienne' snijden? // What does it mean to cut 'julienne'? | In fijne reepjes//Into thin strips ; In blokjes//Into cubes ; In plakjes//Into slices ; Fijnhakken//Finely chop
+mc Uit welk deeg worden profiteroles gemaakt? // Which pastry is used for profiteroles? | Soezendeeg//Choux pastry ; Bladerdeeg//Puff pastry ; Zanddeeg//Shortcrust pastry ; Filodeeg//Filo pastry
+mc Welk dier staat in het logo van Bacardi? // Which animal is in the Bacardi logo? | Een vleermuis//A bat ; Een papegaai//A parrot ; Een leeuw//A lion ; Een slang//A snake
+mc Waar komt sangria oorspronkelijk vandaan? // Where does sangria originally come from? | Spanje//Spain ; Mexico ; Portugal ; Italië//Italy
+mc Hoe noemen Amerikanen een aubergine? // What do Americans call an aubergine? | Eggplant ; Zucchini ; Squash ; Okra
+tf Kaviaar komt van de steur. // Caviar comes from the sturgeon. | W
+tf Dom Pérignon was een monnik die met champagne in verband wordt gebracht. // Dom Pérignon was a monk associated with champagne. | W
+tf De 'punt' van een wijnfles is de deuk in de bodem. // The 'punt' of a wine bottle is the dent in the base. | W
+tf Volkorenbrood is wit van kleur. // Wholemeal bread is white. | N
+tf Een Bombay duck is eigenlijk een vis. // A Bombay duck is actually a fish. | W
+tf Taramasalata wordt gemaakt van viseitjes. // Taramasalata is made from fish roe. | W
+tf Een rolmops is opgerolde gemarineerde haring. // A rollmop is rolled pickled herring. | W
+tf Meringue wordt gemaakt van eigeel. // Meringue is made from egg yolks. | N

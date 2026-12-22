@@ -1,0 +1,99 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat games
+@choice -
+mc Wat voor dier is een Koopa in de Mario-games? // What kind of animal is a Koopa in the Mario games? | Een schildpad//A turtle ; Een paddenstoel//A mushroom ; Een draak//A dragon ; Een kikker//A frog
+mc Waar staat de afkorting D&D voor? // What does D&D stand for? | Dungeons & Dragons ; Dice & Daggers ; Dragons & Dwarves ; Dark & Dangerous
+mc Wie vond Tetris uit? // Who invented Tetris? | Aleksej Pajitnov//Alexey Pajitnov ; Shigeru Miyamoto ; Hideo Kojima ; Nolan Bushnell
+mc Wie is de zus van Mega Man? // Who is Mega Man's sister? | Roll ; Rush ; Proto ; Zero
+mc Welk beroep heeft Mario? // What is Mario's profession? | Loodgieter//Plumber ; Timmerman//Carpenter ; Kok//Chef ; Elektricien//Electrician
+mc Welk getal is groen bij roulette? // Which number is green in roulette? | 0 ; 13 ; 36 ; 7
+mc Hoe heet de schaakregel waarbij een pion 'in het voorbijgaan' wordt geslagen? // What is the chess rule meaning 'in passing'? | En passant ; Rokade//Castling ; Promotie//Promotion ; Gambiet//Gambit
+mc Welk bordspel heeft 361 snijpunten op het bord? // Which board game has 361 intersections on its board? | Go ; Schaken//Chess ; Dammen//Draughts ; Othello
+mc Hoeveel bits zitten er in een 'nibble'? // How many bits are in a nibble? | 4 ; 2 ; 8 ; 16
+mc Welke kleur heeft de 8-bal bij pool? // What colour is the 8-ball in pool? | Zwart//Black ; Rood//Red ; Geel//Yellow ; Wit//White
+mc In welke gameserie komen de Hylians voor? // In which game series do the Hylians appear? | The Legend of Zelda ; Final Fantasy ; Pokémon ; Metroid
+mc Hoe noemt men een pokerhand met twee azen en twee achten? // What is a poker hand of two aces and two eights called? | Dead man's hand ; Full house ; Royal flush ; Big slick
+mc Welk continent is in Risk het makkelijkst te verdedigen? // Which continent is easiest to defend in Risk? | Australië (Oceanië)//Australia ; Azië//Asia ; Europa//Europe ; Afrika//Africa
+mc Hoeveel ogen staan er samen op twee dobbelstenen? // How many pips are there in total on two dice? | 42 ; 36 ; 21 ; 48
+mc Hoe heet het ratingsysteem voor schakers? // What is the chess rating system called? | Elo ; Glicko ; FIDE-score//FIDE score ; Kasparov-index//Kasparov index
+mc Hoeveel stukken zitten er in een schaakspel (beide kleuren samen)? // How many pieces are in a chess set (both colours)? | 32 ; 16 ; 24 ; 36
+mc Welk schaakstuk is het hoogste? // Which chess piece is the tallest? | De koning//The king ; De dame//The queen ; De loper//The bishop ; De toren//The rook
+mc Met welk spel wordt Bobby Fischer geassocieerd? // Which game is Bobby Fischer associated with? | Schaken//Chess ; Poker ; Go ; Bridge
+mc Welk getal staat bovenaan (op 12 uur) op een dartbord? // Which number is at the top (12 o'clock) of a dartboard? | 20 ; 1 ; 12 ; 6
+mc Wat was het allereerste commerciële arcadespel? // What was the very first commercial arcade game? | Computer Space ; Pong ; Space Invaders ; Pac-Man
+mc Welk spel 'knoopt je in de knoop' met gekleurde stippen op een mat? // Which game ties you in knots with coloured dots on a mat? | Twister ; Jenga ; Hoela Hoep//Hula Hoop ; Simon
+mc Wat is de sterkste hand bij poker? // What is the strongest hand in poker? | Royal flush ; Full house ; Four of a kind//Carré ; Straight flush
+mc Hoe heten de verticale rijen op een schaakbord? // What are the vertical columns on a chessboard called? | Lijnen//Files ; Rijen//Ranks ; Diagonalen//Diagonals ; Velden//Squares
+mc Wat is de best mogelijke score bij blackjack? // What is the best possible score in blackjack? | 21 ; 20 ; 22 ; 17
+mc Welk bedrijf maakte de originele 'Donkey Kong'? // Which company made the original Donkey Kong? | Nintendo ; Sega ; Atari ; Namco
+mc Naar wie is het besturingssysteem Linux genoemd? // Who is the Linux operating system named after? | Linus Torvalds ; Bill Gates ; Steve Jobs ; Linus van Pelt
+mc Klondike is de bekendste vorm van welk kaartspel? // Klondike is the best-known form of which card game? | Patience (solitaire)//Solitaire ; Poker ; Bridge ; Rummy
+mc Hoe heten de horizontale rijen op een schaakbord? // What are the horizontal rows on a chessboard called? | Rijen//Ranks ; Lijnen//Files ; Diagonalen//Diagonals ; Kolommen//Columns
+mc Hoe noem je drie strikes na elkaar bij bowling? // What is three strikes in a row called in bowling? | Turkey ; Hat-trick ; Triple ; Spare
+mc Hoeveel punten is een toren meestal waard in schaken? // How many points is a rook usually worth in chess? | 5 ; 3 ; 9 ; 1
+mc In welk spel kan je een 'full house' hebben? // In which game can you have a full house? | Poker ; Schaken//Chess ; Bingo ; Monopoly
+mc Welke kubus werd in de jaren 70 en 80 een wereldwijde rage? // Which cube became a worldwide craze in the 70s and 80s? | De Rubiks kubus//Rubik's Cube ; De Tetris-kubus//The Tetris cube ; De Soma-kubus//Soma cube ; De Lego-kubus//Lego cube
+mc Hoe heette het eerste vliegtuig dat ooit vloog (gebroeders Wright)? // What was the first aeroplane ever to fly (Wright brothers)? | Flyer ; Spirit ; Eagle ; Kitty
+mc Welk kansspel heette oorspronkelijk 'Beano'? // Which game of chance was originally called 'Beano'? | Bingo ; Lotto ; Roulette ; Keno
+mc Hoeveel is de som van twee tegenoverliggende zijden van een dobbelsteen altijd? // What do opposite faces of a die always add up to? | 7 ; 6 ; 8 ; 12
+mc Welk Brits spel heet in de VS 'checkers'? // Which British game is called 'checkers' in the USA? | Dammen (draughts)//Draughts ; Schaken//Chess ; Backgammon ; Ludo
+mc Welke kleur heeft een 'zwarte doos' in een vliegtuig echt? // What colour is an aeroplane's 'black box' really? | Oranje//Orange ; Zwart//Black ; Geel//Yellow ; Rood//Red
+mc Welke schrijver bedacht de drie wetten van de robotica? // Which writer devised the three laws of robotics? | Isaac Asimov ; Arthur C. Clarke ; Jules Verne ; Philip K. Dick
+mc Bij welke sport gebruik je de termen 'spare' en 'gutter'? // In which sport are 'spare' and 'gutter' used? | Bowling ; Golf ; Biljart//Billiards ; Curling
+mc Waar wordt elk jaar de World Series of Poker gehouden? // Where is the World Series of Poker held each year? | Las Vegas ; Monaco ; Atlantic City ; Macau
+mc Welke kleur heeft de 1-up-paddenstoel in Super Mario Bros.? // What colour is the 1-up mushroom in Super Mario Bros.? | Groen//Green ; Rood//Red ; Blauw//Blue ; Geel//Yellow
+mc Hoeveel speelbare vechters had het originele 'Street Fighter II'? // How many playable fighters did the original Street Fighter II have? | 8 ; 4 ; 12 ; 16
+mc Welk vijandje versla je door erop te springen in Super Mario Bros.? // Which enemy do you defeat by jumping on it in Super Mario Bros.? | Goomba ; Creeper ; Ganon ; Metroid
+mc Hoe heet de hoofdpersoon van 'Earthbound' (Nintendo)? // Who is the main character of Nintendo's Earthbound? | Ness ; Lucas ; Ninten ; Link
+mc Samus Aran is de heldin van welke gameserie? // Samus Aran is the heroine of which game series? | Metroid ; Zelda ; Castlevania ; Star Fox
+mc In welk land werd Linux ontwikkeld (door Linus Torvalds)? // In which country was Linux created (by Linus Torvalds)? | Finland ; Zweden//Sweden ; Verenigde Staten//United States ; Duitsland//Germany
+mc Wat was de eerste thuisconsole van Sega die buiten Japan groot werd? // What was Sega's first home console to be big outside Japan? | Sega Master System ; Sega Mega Drive ; Sega Saturn ; Dreamcast
+mc Op welk eiland speelt 'Link's Awakening' zich af? // On which island is Link's Awakening set? | Koholint ; Hyrule ; Termina ; Tingle Island
+mc Welke vijand houdt prinses Peach in de meeste Mario-games gevangen? // Which villain holds Princess Peach captive in most Mario games? | Bowser ; Wario ; Donkey Kong ; Kamek
+mc Hoe heet de vleugelman van Fox in 'Star Fox' (een havik)? // Who is Fox's cocky wingman in Star Fox (a falcon)? | Falco Lombardi ; Peppy Hare ; Slippy Toad ; Wolf O'Donnell
+mc Welk 'telspel met kaartjes en een pin-bord' gebruikt de term 'peg out'? // Which card game played with a pegboard uses the term 'peg out'? | Cribbage ; Bridge ; Poker ; Canasta
+tf In het originele Monopoly kost Park Lane (Park Place) 350 dollar. // In the original Monopoly, Park Place costs 350 dollars. | W
+tf De koning kan in schaken één vakje per keer zetten, behalve bij de rokade. // In chess, the king moves one square at a time, except when castling. | W
+tf Het spel UNO heet zo omdat het 'één' betekent in het Spaans. // UNO is named after the Spanish word for 'one'. | W
+tf De eerste Final Fantasy verscheen in 1987. // The first Final Fantasy came out in 1987. | W
+tf Pong was het eerste videospel dat ooit gemaakt werd. // Pong was the first video game ever made. | N
+tf Bij roulette zijn er 36 genummerde vakjes plus de nul (Europese versie). // European roulette has 36 numbered pockets plus zero. | W
+tf Hungry Hungry Hippos is een spel met nijlpaarden die knikkers opeten. // Hungry Hungry Hippos is a game with hippos that eat marbles. | W
+gs Hoeveel snijpunten heeft een standaard Go-bord (19x19)? // How many intersections does a standard 19x19 Go board have? | 361 | snijpunten//intersections
+gs In welk jaar verscheen het eerste Final Fantasy-spel? // In what year was the first Final Fantasy released? | 1987 | jaar//year
+gs Hoeveel kost het om in Monopoly uit de gevangenis te komen (in dollar/euro)? // How much does it cost to get out of jail in Monopoly? | 50 | euro//dollars
+gs Hoeveel getallen staan er op een Europees roulettewiel (met de nul)? // How many numbers are on a European roulette wheel (including zero)? | 37 | getallen//numbers
+mc Wie was de hoofdpersoon in het originele 'Street Fighter'? // Who was the main character in the original Street Fighter? | Ryu ; Ken ; Chun-Li ; Guile
+mc Wat verzamel je in Sonic the Hedgehog als bescherming en levens? // What do you collect in Sonic the Hedgehog for protection and lives? | Ringen//Rings ; Munten//Coins ; Sterren//Stars ; Diamanten//Diamonds
+mc Wat is het enige buigzame moordwapen in Cluedo? // What is the only flexible murder weapon in Cluedo? | Het touw//The rope ; De sleutel//The wrench ; De kandelaar//The candlestick ; Het mes//The knife
+mc Welke diersoort is Knuckles in Sonic the Hedgehog? // What species is Knuckles in Sonic the Hedgehog? | Een mierenegel//An echidna ; Een egel//A hedgehog ; Een vos//A fox ; Een gordeldier//An armadillo
+mc Wie is de aartsvijand van Mega Man? // Who is Mega Man's arch-enemy? | Dr. Wily ; Dr. Robotnik ; Bowser ; Ganon
+mc Hoe heten de twee broers in 'Double Dragon'? // What are the names of the two brothers in Double Dragon? | Billy en Jimmy//Billy and Jimmy ; Mario en Luigi//Mario and Luigi ; Ryu en Ken//Ryu and Ken ; Bill en Lance//Bill and Lance
+mc Welk spel speel je met zwart-witte schijven op een 8x8-bord die je omdraait? // Which game is played with black-and-white discs on an 8x8 board that you flip? | Othello (Reversi) ; Go ; Dammen//Draughts ; Vier op een rij//Connect Four
+mc Hoe noem je bij poker vijf kaarten van dezelfde kleur? // In poker, what are five cards of the same suit called? | Flush ; Straat//Straight ; Full house ; Carré//Four of a kind
+mc Welk schaakstuk heeft de meeste bewegingsvrijheid? // Which chess piece has the most freedom of movement? | De dame//The queen ; De toren//The rook ; Het paard//The knight ; De koning//The king
+mc Welk spel werd geïnspireerd door 'The Landlord's Game' uit 1904? // Which game was based on 'The Landlord's Game' from 1904? | Monopoly ; Cluedo ; Risk ; Kolonisten van Catan//Catan
+mc Bij welk kaartspel spelen teams als Noord-Zuid en Oost-West? // In which card game do teams play as North-South and East-West? | Bridge ; Poker ; Klaverjassen//Klaverjas ; Canasta
+mc Welke sport heette bij de introductie in 1874 'sphairistike'? // Which sport was called 'sphairistike' when introduced in 1874? | Tennis ; Badminton ; Squash ; Volleybal//Volleyball
+mc Uit welk land kwam de uitvinder van de Rubiks kubus? // Which country was the inventor of the Rubik's Cube from? | Hongarije//Hungary ; Tsjechië//Czech Republic ; Oostenrijk//Austria ; Polen//Poland
+mc Wie componeerde de muziek van de bekende Final Fantasy-games? // Who composed the music for the classic Final Fantasy games? | Nobuo Uematsu ; Koji Kondo ; Hans Zimmer ; Yoko Kanno
+mc In welke wereld belandt Link in 'Majora's Mask'? // In which world does Link end up in Majora's Mask? | Termina ; Hyrule ; Koholint ; Lorule
+mc Wie is de eerste gymleider in de originele Pokémon-games? // Who is the first gym leader in the original Pokémon games? | Brock ; Misty ; Lt. Surge ; Erika
+mc Van welk Perzisch/Arabisch begrip komt het woord 'schaakmat'? // Which Persian expression does 'checkmate' come from? | Shah mat (de koning is verslagen)//Shah mat (the king is defeated) ; Sha'ir mat ; Shatranj ; Shah nama
+mc Met hoeveel stenen begint elke speler bij het Amerikaanse dammen (checkers, 8x8)? // How many pieces does each player start with in checkers (8x8)? | 12 ; 10 ; 16 ; 20
+mc Welk bordspel geldt als een van de oudste die nog gespeeld worden? // Which board game is one of the oldest still played? | Backgammon ; Schaken//Chess ; Monopoly ; Mens-erger-je-niet//Ludo
+mc Hoeveel munten moet je in Super Mario Bros. verzamelen voor een extra leven? // How many coins do you need for an extra life in Super Mario Bros.? | 100 ; 50 ; 99 ; 1000
+mc Hoe heet de schaakzet waarbij koning en toren samen bewegen? // What is the chess move where king and rook move together? | Rokade//Castling ; En passant ; Promotie//Promotion ; Gambiet//Gambit
+mc Hoe heet de PlayStation-controller met twee analoge sticks? // What is the PlayStation controller with two analogue sticks called? | DualShock ; Joy-Con ; Wavebird ; Power Glove
+mc Wat maakte Nintendo voordat het videogames ging maken? // What did Nintendo make before it entered video games? | Speelkaarten//Playing cards ; Fietsen//Bicycles ; Radio's//Radios ; Horloges//Watches
+mc In welk spel verzamel je Jiggies en Jinjos? // In which game do you collect Jiggies and Jinjos? | Banjo-Kazooie ; Spyro ; Crash Bandicoot ; Rayman
+mc Hoe heet de koopa op een wolkje met een bril in de Mario-games? // What is the name of the cloud-riding koopa with glasses in the Mario games? | Lakitu ; Kamek ; Boo ; Toad
+mc Wie bedacht Super Mario? // Who created Super Mario? | Shigeru Miyamoto ; Satoru Iwata ; Hideo Kojima ; Gunpei Yokoi
+mc Welk spel begint vaak met de vraag 'Is het een dier, plant of mineraal?' // Which game often begins with 'Is it animal, vegetable or mineral?' | Twintig vragen//20 Questions ; Pictionary ; Wie is het?//Guess Who? ; Charades
+mc Welke Scrabble-letters zijn het meest waard (Engelse versie)? // Which Scrabble letters are worth the most (English version)? | Q en Z//Q and Z ; X en J//X and J ; K en Y//K and Y ; W en V//W and V
+mc Welk kaartspel draait om het vormen van groepen of reeksen van drie of meer kaarten? // Which card game is about forming groups or runs of three or more cards? | Rummy (jokeren)//Rummy ; Poker ; Pesten ; Blackjack
+tf Hoelahoeps werden ooit in Indonesië verboden. // Hula hoops were once banned in Indonesia. | W
+tf In Cluedo is Miss Scarlett een van de verdachten. // Miss Scarlett is one of the suspects in Cluedo. | W
+tf Ballonnen werden vroeger gemaakt van dierenblazen. // Balloons used to be made from animal bladders. | W
+gs Hoeveel stenen bevat een traditioneel mahjongspel ongeveer? // About how many tiles are in a traditional mahjong set? | 144 | stenen//tiles
+gs Hoeveel knoppen (zonder het kruis) had de originele NES-controller? // How many buttons (excluding the D-pad) did the original NES controller have? | 4 | knoppen//buttons

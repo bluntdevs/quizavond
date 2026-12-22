@@ -1,0 +1,35 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat muziek
+@choice -
+mc Wat is de echte naam van Tina Turner? // What was Tina Turner's real name? | Anna Mae Bullock ; Tina Mae Johnson ; Annie Turner ; Martha Ann Bell
+mc Wie is de zanger van U2? // Who is the lead singer of U2? | Bono ; The Edge ; Sting ; Adam Clayton
+mc Wie zong 'In the Air Tonight' (1981)? // Who sang In the Air Tonight (1981)? | Phil Collins ; Peter Gabriel ; Sting ; Bryan Adams
+mc Wie zong 'You Can Call Me Al'? // Who sang You Can Call Me Al? | Paul Simon ; Art Garfunkel ; Billy Joel ; Elton John
+mc Welke band zong 'Sweet Home Alabama'? // Which band sang Sweet Home Alabama? | Lynyrd Skynyrd ; The Eagles ; ZZ Top ; Creedence Clearwater Revival
+mc Wie nam 'A Boy Named Sue' op? // Who recorded A Boy Named Sue? | Johnny Cash ; Elvis Presley ; Willie Nelson ; Kenny Rogers
+mc Wie schreef 'Roll Over Beethoven'? // Who wrote Roll Over Beethoven? | Chuck Berry ; Little Richard ; Jerry Lee Lewis ; Buddy Holly
+mc Wie componeerde 'De Notenkraker'? // Who composed The Nutcracker? | Tsjaikovski//Tchaikovsky ; Prokofjev//Prokofiev ; Stravinsky ; Rachmaninov
+mc Wie componeerde de opera 'Tosca'? // Who composed the opera Tosca? | Giacomo Puccini ; Giuseppe Verdi ; Gioachino Rossini ; Richard Wagner
+mc Wie componeerde de opera 'La Traviata'? // Who composed the opera La Traviata? | Giuseppe Verdi ; Giacomo Puccini ; Vincenzo Bellini ; Gaetano Donizetti
+mc Wie componeerde de opera 'Norma'? // Who composed the opera Norma? | Vincenzo Bellini ; Giuseppe Verdi ; Mozart ; Puccini
+mc Wie was de eerste zanger van Genesis? // Who was the first lead singer of Genesis? | Peter Gabriel ; Phil Collins ; Mike Rutherford ; Sting
+mc Wie vond de elektrische basgitaar (Precision Bass) uit? // Who invented the electric bass (Precision Bass)? | Leo Fender ; Les Paul ; Bob Moog ; Adolph Rickenbacker
+mc Wie gaf zijn naam aan de bekende synthesizer? // Which inventor gave his name to a famous synthesizer? | Robert Moog ; Leo Fender ; Thomas Edison ; Laurens Hammond
+mc Wie maakte het album 'Tubular Bells' (1973)? // Who made the album Tubular Bells (1973)? | Mike Oldfield ; Jean-Michel Jarre ; Vangelis ; Pink Floyd
+mc In welke band zingt Eddie Vedder? // Which band does Eddie Vedder sing in? | Pearl Jam ; Nirvana ; Soundgarden ; Foo Fighters
+mc Wat betekent 'legato' in muziek? // What does 'legato' mean in music? | Vloeiend, gebonden spelen//Play smoothly, connected ; Heel stil spelen//Play very softly ; Snel spelen//Play fast ; Kort en afgebroken spelen//Play short and detached
+mc Wat betekent 'decrescendo'? // What does 'decrescendo' mean? | Geleidelijk zachter//Gradually softer ; Geleidelijk luider//Gradually louder ; Geleidelijk sneller//Gradually faster ; Herhalen//Repeat
+mc Wat is de volledige naam van de cello? // What is the full name of the cello? | Violoncello ; Contracello ; Cellobasso ; Viola da gamba
+mc Hoeveel kruisen heeft de toonsoort A-groot? // How many sharps does A major have? | 3 ; 1 ; 2 ; 4
+mc Wie zong 'Oh, Pretty Woman' (1964)? // Who sang Oh, Pretty Woman (1964)? | Roy Orbison ; Elvis Presley ; Buddy Holly ; Ricky Nelson
+mc Welke Russische componist schreef 'Le Sacre du printemps'? // Which Russian composer wrote The Rite of Spring? | Igor Stravinsky ; Tsjaikovski//Tchaikovsky ; Rachmaninov ; Sjostakovitsj//Shostakovich
+mc Wie zong 'Beauty and the Beast' samen met Peabo Bryson (1991)? // Who sang Beauty and the Beast with Peabo Bryson (1991)? | Céline Dion ; Whitney Houston ; Mariah Carey ; Barbra Streisand
+mc Wie zong 'Imitation of Life' (2001)? // Who sang Imitation of Life (2001)? | R.E.M. ; U2 ; Coldplay ; Radiohead
+mc Welke band zong 'I'm a Believer' (1966)? // Which band sang I'm a Believer (1966)? | The Monkees ; The Beatles ; The Byrds ; The Beach Boys
+mc Welke zangeres was getrouwd met producer Robert 'Mutt' Lange? // Which singer was married to producer Robert 'Mutt' Lange? | Shania Twain ; Dolly Parton ; Faith Hill ; Céline Dion
+mc Wat is de echte naam van Vanilla Ice? // What is Vanilla Ice's real name? | Robert Van Winkle ; Marshall Mathers ; Shawn Carter ; Robert Smith
+mc Welke groep zong 'Mull of Kintyre' (1977)? // Which band sang Mull of Kintyre? | Wings ; The Beatles ; Queen ; The Who
+tf Een concertharp heeft ongeveer 47 snaren. // A concert harp has about 47 strings. | W
+tf Kurt Cobain was de frontman van Nirvana. // Kurt Cobain was the frontman of Nirvana. | W
+tf De afkorting DJ staat voor 'disc jockey'. // DJ stands for 'disc jockey'. | W
+tf Een 'baby grand' is de grootste soort vleugelpiano. // A 'baby grand' is the largest type of grand piano. | N
