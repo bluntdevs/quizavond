@@ -1,0 +1,57 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat sport
+@choice -
+mc Waar staat 'TKO' voor bij boksen? // What does TKO stand for in boxing? | Technische knock-out//Technical knock-out ; Totale knock-out//Total knock-out ; Time Keeper Out ; Three Knockdowns Out
+mc Welke sport heet ook 'toxofilie'? // Which sport is also called toxophily? | Boogschieten//Archery ; Schermen//Fencing ; Kogelstoten//Shot put ; Duivensport//Pigeon racing
+mc Welke tennisser had de bijnaam 'Pistol Pete'? // Which tennis player was nicknamed 'Pistol Pete'? | Pete Sampras ; Pete Townshend ; Peter Forsberg ; Pete Rose
+mc In welke sport sla je ballen door poortjes (hoepels) in het gras? // In which sport do you hit balls through hoops on the grass? | Croquet ; Golf ; Cricket ; Polo
+mc In welke sport wint men de Davis Cup? // In which sport is the Davis Cup contested? | Tennis ; Golf ; Zeilen//Sailing ; Wielrennen//Cycling
+mc Welke speler gebruikt een 'penhoudergreep'? // Who might use a penholder grip? | Een tafeltennisser//A table tennis player ; Een golfer//A golfer ; Een schermer//A fencer ; Een boogschutter//An archer
+mc Hoeveel mijl is een marathon ongeveer? // About how many miles is a marathon? | 26 ; 20 ; 30 ; 42
+mc Welke bijnaam had golfer Jack Nicklaus? // What was golfer Jack Nicklaus's nickname? | The Golden Bear ; The Tiger ; The Shark ; The King
+mc In welke sport strijdt men om de America's Cup? // In which sport is the America's Cup contested? | Zeilen//Sailing ; Golf ; Paardenrennen//Horse racing ; Roeien//Rowing
+mc Hoe heet petanque ook? // What is pétanque also called? | Jeu de boules ; Bowling ; Curling ; Kegelen//Skittles
+mc Welke sport speel je met stenen en bezems? // Which sport is played with stones and brooms? | Curling ; Bowls ; IJshockey//Ice hockey ; Biljart//Billiards
+mc Welk land won het WK voetbal in 1982? // Which country won the 1982 football World Cup? | Italië//Italy ; West-Duitsland//West Germany ; Brazilië//Brazil ; Argentinië//Argentina
+mc Wat is de snelste zwemslag? // What is the fastest swimming stroke? | Borstcrawl (vrije slag)//Front crawl ; Schoolslag//Breaststroke ; Rugslag//Backstroke ; Vlinderslag//Butterfly
+mc Waar werden de Olympische Zomerspelen van 1912 gehouden? // Where were the 1912 Summer Olympics held? | Stockholm ; Amsterdam ; Oslo ; Helsinki
+mc Waar werden de Olympische Zomerspelen van 1956 gehouden? // Where were the 1956 Summer Olympics held? | Melbourne ; Sydney ; Rome ; Tokio//Tokyo
+mc Waar werden de Olympische Zomerspelen van 1968 gehouden? // Where were the 1968 Summer Olympics held? | Mexico-Stad//Mexico City ; München//Munich ; Montreal ; Tokio//Tokyo
+mc Waar werden de Olympische Zomerspelen van 1972 gehouden? // Where were the 1972 Summer Olympics held? | München//Munich ; Montreal ; Moskou//Moscow ; Mexico-Stad//Mexico City
+mc Waar werden de Olympische Zomerspelen van 1980 gehouden? // Where were the 1980 Summer Olympics held? | Moskou//Moscow ; Los Angeles ; Montreal ; Seoul
+mc Waar werden de Olympische Zomerspelen van 1988 gehouden? // Where were the 1988 Summer Olympics held? | Seoul ; Tokio//Tokyo ; Barcelona ; Peking//Beijing
+mc Waar werden de Olympische Zomerspelen van 1992 gehouden? // Where were the 1992 Summer Olympics held? | Barcelona ; Atlanta ; Seoul ; Madrid
+mc Welke sport gebruikt de lichtste bal? // Which sport uses the lightest ball? | Tafeltennis//Table tennis ; Squash ; Golf ; Tennis
+mc Hoeveel spelers telt een poloteam (te paard)? // How many players are in a polo team (on horseback)? | 4 ; 5 ; 6 ; 7
+mc In welk land werd judo ontwikkeld? // In which country was judo developed? | Japan ; China ; Korea ; Thailand
+mc Wat is het eerste onderdeel van de tienkamp? // What is the first event of the decathlon? | 100 meter//100 metres ; Verspringen//Long jump ; Kogelstoten//Shot put ; 1500 meter//1500 metres
+mc Wat is het laatste onderdeel van de tienkamp? // What is the final event of the decathlon? | 1500 meter//1500 metres ; 400 meter//400 metres ; Speerwerpen//Javelin ; Polsstokspringen//Pole vault
+mc Wie vond basketbal uit? // Who invented basketball? | James Naismith ; Walter Camp ; Abner Doubleday ; William Morgan
+mc Hoe heet het witte doelballetje bij bowls (en het 'butske' bij petanque)? // What is the small white target ball in bowls called? | Jack ; Pin ; Spot ; Cue
+mc Wat is de nationaliteit van tennisster Gabriela Sabatini? // What nationality is tennis player Gabriela Sabatini? | Argentijns//Argentinian ; Spaans//Spanish ; Italiaans//Italian ; Braziliaans//Brazilian
+mc Hoe heette Muhammad Ali oorspronkelijk? // What was Muhammad Ali's original name? | Cassius Clay ; Joe Frazier ; Sonny Liston ; George Foreman
+mc Hoeveel horden staan er in een 400 meter horden? // How many hurdles are there in the 400 m hurdles? | 10 ; 8 ; 12 ; 6
+mc Hoe heten de speelperiodes bij polo? // What are the periods of play in polo called? | Chukkers ; Innings ; Quarters ; Rounds
+mc Was tennisser Jimmy Connors links- of rechtshandig? // Was tennis player Jimmy Connors left- or right-handed? | Linkshandig//Left-handed ; Rechtshandig//Right-handed ; Beide//Both ; Hij speelde met twee handen//Two-handed only
+mc Welke sport wordt beoefend in een velodroom? // Which sport takes place in a velodrome? | Baanwielrennen//Track cycling ; Paardenrennen//Horse racing ; Schaatsen//Speed skating ; Motorcross
+mc Bij welke sport gebruik je een 'flick serve'? // In which sport do you use a flick serve? | Badminton ; Tennis ; Volleybal//Volleyball ; Squash
+mc Waar werden Torvill en Dean beroemd mee? // What did Torvill and Dean become famous for? | IJsdansen//Ice dancing ; Tennis ; Synchroonzwemmen//Synchronised swimming ; Dansen op tv//TV dancing
+mc Hoeveel dominostenen zitten er in een volledig standaardspel (dubbel-zes)? // How many dominoes are in a standard double-six set? | 28 ; 24 ; 36 ; 32
+mc Over welke afstand rijden dragracers meestal? // Over what distance do drag racers usually race? | Een kwart mijl//A quarter mile ; Een halve mijl//Half a mile ; 100 meter//100 metres ; Een mijl//One mile
+mc Welke grote wielerwedstrijd werd in 1903 voor het eerst gereden? // Which major cycle race was first held in 1903? | De Tour de France ; De Giro d'Italia ; De Ronde van Vlaanderen//Tour of Flanders ; De Vuelta
+mc Welke kleur band volgt bij judo na de gele? // In judo, which belt colour follows yellow? | Oranje//Orange ; Groen//Green ; Blauw//Blue ; Bruin//Brown
+mc In welke sport zie je een 'dubbele axel'? // In which sport might you see a double axel? | Kunstschaatsen//Figure skating ; Turnen//Gymnastics ; Schoonspringen//Diving ; Skateboarden//Skateboarding
+mc Over welke afstand wordt de steeplechase in de atletiek gelopen? // Over what distance is the athletics steeplechase run? | 3000 meter ; 1500 meter ; 5000 meter ; 2000 meter
+mc Welke kleur badmuts draagt de keeper bij waterpolo? // What colour cap does the goalkeeper wear in water polo? | Rood//Red ; Wit//White ; Blauw//Blue ; Geel//Yellow
+mc In welke sport wint men de Lonsdale Belt? // In which sport is the Lonsdale Belt awarded? | Boksen//Boxing ; Worstelen//Wrestling ; Judo ; Paardenrennen//Horse racing
+mc Welke sport spelen de Harlem Globetrotters? // What sport do the Harlem Globetrotters play? | Basketbal//Basketball ; Volleybal//Volleyball ; Honkbal//Baseball ; American football
+mc Met welke sport wordt Björn Borg geassocieerd? // With which sport is Björn Borg associated? | Tennis ; IJshockey//Ice hockey ; Skiën//Skiing ; Golf
+mc Hoeveel spelers staan er per team op het veld bij korfbal? // How many players per team are on the court in korfball? | 8 ; 6 ; 7 ; 10
+mc In welk land werd korfbal uitgevonden? // In which country was korfball invented? | Nederland//Netherlands ; België//Belgium ; Duitsland//Germany ; Denemarken//Denmark
+tf Shergar was een beroemd renpaard dat in 1983 werd ontvoerd. // Shergar was a famous racehorse kidnapped in 1983. | W
+tf Bij een voetbalwedstrijd staat er officieel één hoofdscheidsrechter op het veld. // A football match has one main referee on the field. | W
+tf Een touwtrekteam bestaat uit acht personen. // A tug-of-war team has eight people. | W
+tf De paarden in de Epsom Derby zijn vijf jaar oud. // The horses in the Epsom Derby are five years old. | N
+tf Het WK voetbal van 1994 werd in de Verenigde Staten gespeeld. // The 1994 World Cup was played in the United States. | W
+gs Hoeveel ogen staan er samen op een volledig dominospel (dubbel-zes)? // How many pips are there in total on a double-six domino set? | 168 | ogen//pips
+gs Hoeveel furlongs zitten er in een mijl? // How many furlongs are there in a mile? | 8 | furlongs//furlongs

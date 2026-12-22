@@ -1,0 +1,62 @@
+# Vragen gebaseerd op Open-trivia-database (el-cms, github) — aangevuld en vertaald
+@cat geschiedenis
+@choice -
+mc Wie schoot Lee Harvey Oswald dood? // Who shot Lee Harvey Oswald? | Jack Ruby ; John Hinckley ; Sirhan Sirhan ; James Earl Ray
+mc Wat noemde men het 'Eerste Rijk'? // What was the 'First Reich'? | Het Heilige Roomse Rijk//The Holy Roman Empire ; Het Romeinse Rijk//The Roman Empire ; Het Pruisische Rijk//The Prussian Empire ; Het Frankische Rijk//The Frankish Empire
+mc Wie schoot Abraham Lincoln neer? // Who shot Abraham Lincoln? | John Wilkes Booth ; Lee Harvey Oswald ; Charles Guiteau ; Leon Czolgosz
+mc Welke bijnaam had de Engelse koning Richard I? // What was the nickname of King Richard I of England? | Leeuwenhart//The Lionheart ; De Grote//The Great ; De Veroveraar//The Conqueror ; Zonder Land//Lackland
+mc Wie schreef 'Dracula'? // Who wrote Dracula? | Bram Stoker ; Mary Shelley ; Edgar Allan Poe ; Oscar Wilde
+mc In welk jaar werd NASA opgericht? // In what year was NASA founded? | 1958 ; 1945 ; 1961 ; 1969
+mc Wat vond Eli Whitney uit? // What did Eli Whitney invent? | De katoenzuiveringsmachine (cotton gin)//The cotton gin ; De naaimachine//The sewing machine ; De telegraaf//The telegraph ; De stoommachine//The steam engine
+mc Wie verbood Kerstmis in Engeland in 1647? // Who banned Christmas in England in 1647? | Oliver Cromwell ; Hendrik VIII//Henry VIII ; Koningin Victoria//Queen Victoria ; Karel I//Charles I
+mc Wie had Alexander de Grote als leraar? // Who was Alexander the Great's teacher? | Aristoteles//Aristotle ; Plato ; Socrates ; Pythagoras
+mc Welke periode ging vooraf aan de IJzertijd? // Which age came before the Iron Age? | De Bronstijd//The Bronze Age ; De Steentijd//The Stone Age ; De Koperen Eeuw//The Copper Age ; De Middeleeuwen//The Middle Ages
+mc Welke nationaliteit had veldheer Hannibal? // What nationality was the general Hannibal? | Carthaags//Carthaginian ; Romeins//Roman ; Grieks//Greek ; Egyptisch//Egyptian
+mc Welke Romeinse keizer zou volgens de legende viool hebben gespeeld terwijl Rome brandde? // Which Roman emperor supposedly fiddled while Rome burned? | Nero ; Caligula ; Augustus ; Tiberius
+mc Wie zou gezegd hebben 'Laat ze dan cake eten'? // Who supposedly said 'Let them eat cake'? | Marie Antoinette ; Catharina de Grote//Catherine the Great ; Koningin Victoria//Queen Victoria ; Joséphine de Beauharnais
+mc Wie volgde Hitler in 1945 op als staatshoofd? // Who succeeded Hitler as head of state in 1945? | Karl Dönitz ; Hermann Göring ; Heinrich Himmler ; Joseph Goebbels
+mc Welke Spanjaard veroverde het Azteekse rijk (Mexico)? // Which Spaniard conquered the Aztec Empire (Mexico)? | Hernán Cortés ; Francisco Pizarro ; Vasco da Gama ; Ferdinand Magellaan//Ferdinand Magellan
+mc Wie schreef 'Frankenstein'? // Who wrote Frankenstein? | Mary Shelley ; Bram Stoker ; Jane Austen ; Charlotte Brontë
+mc Uit welke stad kwam Marco Polo? // Which city was Marco Polo from? | Venetië//Venice ; Genua//Genoa ; Florence ; Rome
+mc Waar lagen de Hangende Tuinen? // Where were the Hanging Gardens? | Babylon ; Alexandrië//Alexandria ; Athene//Athens ; Rhodos//Rhodes
+mc Wie was de laatste vrouw van Hendrik VIII? // Who was Henry VIII's last wife? | Catharina Parr//Catherine Parr ; Anna Boleyn//Anne Boleyn ; Jane Seymour ; Anna van Kleef//Anne of Cleves
+mc Met wie trouwde Pocahontas in 1614? // Whom did Pocahontas marry in 1614? | John Rolfe ; John Smith ; Walter Raleigh ; Francis Drake
+mc Wie was de moeder van koningin Elizabeth I? // Who was Queen Elizabeth I's mother? | Anna Boleyn//Anne Boleyn ; Catharina van Aragon//Catherine of Aragon ; Jane Seymour ; Maria Stuart//Mary Stuart
+mc Welke oorlog begon op 25 juni 1950? // Which war began on 25 June 1950? | De Koreaanse Oorlog//The Korean War ; De Vietnamoorlog//The Vietnam War ; De Suezcrisis//The Suez Crisis ; De Zesdaagse Oorlog//The Six-Day War
+mc Op welk eiland botsten in 1977 twee Boeing 747's (de zwaarste vliegramp ooit)? // On which island did two Boeing 747s collide in 1977 (the deadliest air disaster)? | Tenerife ; Gran Canaria ; Mallorca ; Madeira
+mc Welke beroemde muiterij vond plaats in 1789? // Which famous mutiny took place in 1789? | De muiterij op de Bounty//Mutiny on the Bounty ; De muiterij op de Potemkin//Battleship Potemkin mutiny ; De muiterij op de Batavia//Batavia mutiny ; De muiterij op de Amistad//Amistad mutiny
+mc Wie was de derde vrouw van Hendrik VIII? // Who was Henry VIII's third wife? | Jane Seymour ; Catharina Howard//Catherine Howard ; Anna Boleyn//Anne Boleyn ; Catharina Parr//Catherine Parr
+mc Wie richtte Live Aid op (1985)? // Who founded Live Aid (1985)? | Bob Geldof ; Bono ; Sting ; Freddie Mercury
+mc Welke stad werd volgens de legende in 753 v.Chr. gesticht? // Which city was founded, according to legend, in 753 BC? | Rome ; Athene//Athens ; Carthago//Carthage ; Alexandrië//Alexandria
+mc Waar werd Thomas Becket vermoord? // Where was Thomas Becket murdered? | In de kathedraal van Canterbury//Canterbury Cathedral ; In de Tower van Londen//The Tower of London ; In Westminster Abbey ; In York
+mc Hoe heette Taiwan vroeger? // What was Taiwan formerly known as? | Formosa ; Ceylon ; Siam ; Cathay
+mc Wat was de eerste postzegel ter wereld (1840)? // What was the world's first postage stamp (1840)? | De Penny Black ; De Blue Mauritius ; De Inverted Jenny ; De Basel Dove
+mc Welke Olympische Spelen werden door de VS geboycot? // Which Olympic Games did the USA boycott? | Moskou 1980//Moscow 1980 ; Los Angeles 1984 ; Seoul 1988 ; München 1972//Munich 1972
+mc Hoe heette de eerste vrouw van Hendrik VIII? // Who was Henry VIII's first wife? | Catharina van Aragon//Catherine of Aragon ; Anna Boleyn//Anne Boleyn ; Jane Seymour ; Catharina Parr//Catherine Parr
+mc Welke keizer regeerde over Rome toen Jezus geboren werd? // Which emperor ruled Rome when Jesus was born? | Augustus ; Nero ; Julius Caesar ; Tiberius
+mc Wat kocht Peter Minuit in 1626 van de inheemse bevolking? // What did Peter Minuit buy from the natives in 1626? | Manhattan ; Long Island ; Staten Island ; Brooklyn
+mc Hoe heette Alaska vóór 1867? // What was Alaska called before 1867? | Russisch-Amerika//Russian America ; Nieuw-Siberië//New Siberia ; Noord-Canada//North Canada ; Beringland//Beringia
+mc Wat was de koloniale naam van Ghana? // What was Ghana's colonial name? | Goudkust//Gold Coast ; Ivoorkust//Ivory Coast ; Slavenkust//Slave Coast ; Peperkust//Pepper Coast
+mc Hoe heette de school van Plato? // What was Plato's school called? | De Academie//The Academy ; Het Lyceum//The Lyceum ; De Stoa ; Het Gymnasium
+mc Op welk eiland zat Nelson Mandela gevangen? // On which island was Nelson Mandela imprisoned? | Robbeneiland//Robben Island ; Sint-Helena//Saint Helena ; Alcatraz ; Elba
+mc Wie was de echtgenoot van Marie Antoinette? // Who was Marie Antoinette's husband? | Lodewijk XVI//Louis XVI ; Lodewijk XIV//Louis XIV ; Napoleon ; Lodewijk XV//Louis XV
+mc Van welke stam was Boudicca de koningin? // Which tribe was Boudicca queen of? | De Iceni//The Iceni ; De Picten//The Picts ; De Kelten van Gallië//The Gauls ; De Saksen//The Saxons
+mc Wat was Operatie Zeeleeuw in de Tweede Wereldoorlog? // What was Operation Sea Lion in WWII? | De geplande Duitse invasie van Groot-Brittannië//The planned German invasion of Britain ; De landing in Normandië//The Normandy landings ; De aanval op Pearl Harbor//The attack on Pearl Harbor ; De Duitse inval in Rusland//The invasion of Russia
+mc Wie werd in 1959 de leider van Cuba? // Who became leader of Cuba in 1959? | Fidel Castro ; Che Guevara ; Fulgencio Batista ; Raúl Castro
+mc Hoe noemde men Jeanne d'Arc ook? // What was Joan of Arc also called? | De Maagd van Orléans//The Maid of Orléans ; De IJzeren Dame//The Iron Lady ; De Witte Koningin//The White Queen ; De Heilige van Parijs//The Saint of Paris
+mc Welke naam nam Temüjin later aan? // What name did Temüjin later take? | Dzjengis Khan//Genghis Khan ; Koeblai Khan//Kublai Khan ; Attila ; Tamerlan//Tamerlane
+mc Wat was de hoofdstad van Oost-Duitsland? // What was the capital of East Germany? | Oost-Berlijn//East Berlin ; Leipzig ; Dresden ; Bonn
+mc Wat is de oudste universiteit van de Verenigde Staten? // What is the oldest university in the United States? | Harvard ; Yale ; Princeton ; Columbia
+mc Welke pionier sneuvelde bij de Alamo? // Which frontiersman died at the Alamo? | Davy Crockett ; Daniel Boone ; Buffalo Bill ; Kit Carson
+mc Wie leidde het proces tegen Jezus? // Who presided over the trial of Jesus? | Pontius Pilatus//Pontius Pilate ; Herodes//Herod ; Kajafas//Caiaphas ; Augustus
+mc Waar leefde de echte Sint-Nicolaas (Nicolaas van Myra)? // Where did the real Saint Nicholas (of Myra) live? | In het huidige Turkije//In present-day Turkey ; In Spanje//In Spain ; In Lapland ; In Nederland//In the Netherlands
+tf De Eerste Wereldoorlog begon in 1914. // The First World War began in 1914. | W
+tf Charles Darwin was de kapitein van de HMS Beagle. // Charles Darwin was the captain of HMS Beagle. | N
+tf De eerste boeken werden gedrukt in China. // The first books were printed in China. | W
+tf Hiroshima werd getroffen door de atoombom 'Little Boy'. // Hiroshima was hit by the atomic bomb 'Little Boy'. | W
+tf De Steen van Rosetta werd in Caïro gevonden. // The Rosetta Stone was found in Cairo. | N
+tf De Mayflower bracht in 1620 de 'Pilgrim Fathers' naar Amerika. // The Mayflower brought the Pilgrim Fathers to America in 1620. | W
+tf De bajonet is genoemd naar de Franse stad Bayonne. // The bayonet is named after the French city of Bayonne. | W
+tf De Shang-dynastie wordt vaak de eerste historisch bewezen Chinese dynastie genoemd. // The Shang dynasty is often called the first historically confirmed Chinese dynasty. | W
+tf Anna Boleyn was de tweede vrouw van Hendrik VIII. // Anne Boleyn was Henry VIII's second wife. | W
+tf Galileo Galilei maakte een vroege thermometer (thermoscoop). // Galileo Galilei made an early thermometer (thermoscope). | W

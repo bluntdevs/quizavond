@@ -14,7 +14,6 @@ mc Wie sprak de stem van Darth Vader in? // Who voiced Darth Vader? | James Earl
 mc Hoeveel Oscars won 'Ben-Hur' (1959)? // How many Oscars did Ben-Hur (1959) win? | 11 ; 7 ; 9 ; 14
 mc Wat was de echte naam van John Wayne? // What was John Wayne's real name? | Marion Morrison ; John Morrison ; Wayne Johnson ; Robert Wayne
 mc Wat is het laatste woord van 'Citizen Kane'? // What is Citizen Kane's dying word? | Rosebud ; Mother ; Xanadu ; Goodbye
-mc Wat was de eerste James Bond-film? // What was the first James Bond film? | Dr. No ; Goldfinger ; From Russia with Love ; Thunderball
 mc Wie is de beste vriend van Barney Rubble? // Who is Barney Rubble's best friend? | Fred Flintstone ; George Jetson ; Yogi Beer//Yogi Bear ; Dino
 mc Wat is het vervolg op de eerste 'Star Wars' (1977)? // What is the sequel to the first Star Wars (1977)? | The Empire Strikes Back ; Return of the Jedi ; The Phantom Menace ; A New Hope
 mc Wie is de vaste aartsvijand van James Bond, met witte kat? // Who is James Bond's recurring arch-enemy with a white cat? | Ernst Stavro Blofeld ; Goldfinger ; Dr. No ; Jaws

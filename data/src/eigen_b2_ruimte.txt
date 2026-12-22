@@ -14,27 +14,22 @@ mc Welke planeet heeft ongeveer dezelfde diameter als de aarde? // Which planet 
 mc Wie stelde voor dat de aarde rond de zon draait in plaats van andersom? // Who proposed that the Earth goes around the Sun instead of the other way round? | Nicolaus Copernicus ; Ptolemaeus//Ptolemy ; Aristoteles//Aristotle ; Tycho Brahe
 mc Welke planeet draait als enige 'achterstevoren' rond haar as (op Uranus na)? // Which planet rotates backwards on its axis (apart from Uranus)? | Venus ; Mars ; Jupiter ; Mercurius//Mercury
 mc Welke maan van Jupiter heeft het meeste kraters? // Which moon of Jupiter is the most heavily cratered? | Callisto ; Io ; Europa ; Ganymedes//Ganymede
-mc Welke van deze is GEEN Galileïsche maan van Jupiter? // Which of these is NOT a Galilean moon of Jupiter? | Titan ; Io ; Europa ; Callisto
 mc Welke planeet heeft dikke wolken van zwavelzuur? // Which planet is covered in thick clouds of sulphuric acid? | Venus ; Mars ; Jupiter ; Mercurius//Mercury
 mc Wat is een 'zwart gat'? // What is a black hole? | Een ingestorte zware ster//A collapsed massive star ; Een gat in de ozonlaag//A hole in the ozone layer ; Een donkere planeet//A dark planet ; Een uitgedoofde komeet//A burnt-out comet
 mc Wat is het zwaarste element dat in de kern van een ster door gewone kernfusie kan ontstaan? // What is the heaviest element made by normal fusion in a star's core? | IJzer//Iron ; Goud//Gold ; Uranium ; Lood//Lead
 mc Welk sterrenbeeld stelt een jager met een knots voor? // Which constellation represents a hunter with a club? | Orion ; Hercules ; Perseus ; Boötes
 mc Wat veroorzaakt eb en vloed op aarde vooral? // What mainly causes the tides on Earth? | De zwaartekracht van de maan//The Moon's gravity ; De wind//The wind ; De draaiing van de aarde//Earth's rotation ; Zonnevlekken//Sunspots
-mc Hoe heette het eerste levende dier dat in een baan om de aarde draaide? // What was the first animal to orbit the Earth? | Laika (een hond)//Laika (a dog) ; Ham (een chimpansee)//Ham (a chimp) ; Félicette (een kat)//Félicette (a cat) ; Albert (een aap)//Albert (a monkey)
 mc Welke astronaut bleef in de Apollo 11-capsule terwijl Armstrong en Aldrin op de maan liepen? // Which astronaut stayed in orbit while Armstrong and Aldrin walked on the Moon? | Michael Collins ; John Glenn ; Jim Lovell ; Alan Shepard
 mc Wat is de tweede grootste maan van ons zonnestelsel? // What is the second largest moon in our solar system? | Titan ; Ganymedes//Ganymede ; Callisto ; Io
 mc Hoe heette de tweede spaceshuttle van NASA (vernietigd in 1986)? // What was NASA's second space shuttle (destroyed in 1986)? | Challenger ; Columbia ; Discovery ; Atlantis
-mc Welk Italiaans astronoom beschreef 'kanalen' op Mars? // Which Italian astronomer described 'canals' on Mars? | Giovanni Schiaparelli ; Galileo Galilei ; Giovanni Cassini ; Enrico Fermi
 mc Hoeveel dagen doet Mercurius over één rondje rond de zon? // How many days does Mercury take to orbit the Sun? | 88 ; 30 ; 225 ; 365
 tf Een 'blauwe maan' is de tweede volle maan in één kalendermaand. // A 'blue moon' is the second full moon in one calendar month. | W
 tf Mercurius en Venus hebben geen manen. // Mercury and Venus have no moons. | W
 tf Een volle maan komt ongeveer op als de zon ondergaat. // A full moon rises at about sunset. | W
-tf Galileo Galilei ontdekte de vier grootste manen van Jupiter. // Galileo Galilei discovered Jupiter's four largest moons. | W
 tf Pluto werd ontdekt in 1930. // Pluto was discovered in 1930. | W
 tf Zaterdag is (in het Engels) genoemd naar de planeet Saturnus. // Saturday is named after the planet Saturn. | W
 tf Galileo Galilei vond de telescoop uit. // Galileo Galilei invented the telescope. | N
 tf Ook Uranus heeft poollicht. // Uranus also has auroras. | W
 tf De Andromedanevel is het dichtstbijzijnde grote spiraalvormige sterrenstelsel. // The Andromeda Galaxy is the nearest large spiral galaxy. | W
-gs In welk jaar werd de Hubble-ruimtetelescoop gelanceerd? // In what year was the Hubble Space Telescope launched? | 1990 | jaar//year
 gs Om de hoeveel jaar komt de komeet van Halley ongeveer langs? // About every how many years does Halley's Comet return? | 76 | jaar//years
 gs Hoeveel sterren telt het Zuiderkruis (de heldere hoofdsterren)? // How many bright main stars make up the Southern Cross? | 5 | sterren//stars

@@ -1,0 +1,79 @@
+# Hoofdsteden (aangevuld met hulp van Open-trivia-database)
+@cat landen
+@choice -
+mc Wat is de hoofdstad van Italië? // What is the capital of Italy? | Rome ; Milaan//Milan ; Napels//Naples ; Florence
+mc Wat is de hoofdstad van Oekraïne? // What is the capital of Ukraine? | Kyiv (Kiev) ; Odesa ; Lviv ; Charkiv//Kharkiv
+mc Wat is de hoofdstad van Litouwen? // What is the capital of Lithuania? | Vilnius ; Kaunas ; Riga ; Tallinn
+mc Wat is de hoofdstad van Estland? // What is the capital of Estonia? | Tallinn ; Tartu ; Riga ; Helsinki
+mc Wat is de hoofdstad van Finland? // What is the capital of Finland? | Helsinki ; Turku ; Tampere ; Oulu
+mc Wat is de hoofdstad van Zweden? // What is the capital of Sweden? | Stockholm ; Göteborg//Gothenburg ; Malmö ; Uppsala
+mc Wat is de hoofdstad van Oostenrijk? // What is the capital of Austria? | Wenen//Vienna ; Salzburg ; Innsbruck ; Graz
+mc Wat is de hoofdstad van Hongarije? // What is the capital of Hungary? | Boedapest//Budapest ; Debrecen ; Szeged ; Pécs
+mc Wat is de hoofdstad van Tsjechië? // What is the capital of the Czech Republic? | Praag//Prague ; Brno ; Ostrava ; Pilsen
+mc Wat is de hoofdstad van Griekenland? // What is the capital of Greece? | Athene//Athens ; Thessaloniki ; Patras ; Heraklion
+mc Wat is de hoofdstad van Turkije? // What is the capital of Turkey? | Ankara ; Istanbul ; Izmir ; Antalya
+mc Wat is de hoofdstad van Kroatië? // What is the capital of Croatia? | Zagreb ; Split ; Dubrovnik ; Rijeka
+mc Wat is de hoofdstad van Servië? // What is the capital of Serbia? | Belgrado//Belgrade ; Novi Sad ; Niš ; Sarajevo
+mc Wat is de hoofdstad van Bulgarije? // What is the capital of Bulgaria? | Sofia ; Plovdiv ; Varna ; Boekarest//Bucharest
+mc Wat is de hoofdstad van Albanië? // What is the capital of Albania? | Tirana ; Durrës ; Skopje ; Podgorica
+mc Wat is de hoofdstad van Wit-Rusland (Belarus)? // What is the capital of Belarus? | Minsk ; Gomel ; Brest ; Vilnius
+mc Wat is de hoofdstad van Ierland? // What is the capital of Ireland? | Dublin ; Cork ; Galway ; Belfast
+mc Wat is de hoofdstad van Malta? // What is the capital of Malta? | Valletta ; Mdina ; Sliema ; Gozo
+mc Wat is de hoofdstad van Cyprus? // What is the capital of Cyprus? | Nicosia ; Limassol ; Larnaca ; Paphos
+mc Wat is de hoofdstad van Liechtenstein? // What is the capital of Liechtenstein? | Vaduz ; Schaan ; Andorra la Vella ; San Marino
+mc Wat is de hoofdstad van Andorra? // What is the capital of Andorra? | Andorra la Vella ; Vaduz ; Escaldes ; La Seu d'Urgell
+mc Wat is de hoofdstad van Armenië? // What is the capital of Armenia? | Jerevan//Yerevan ; Tbilisi ; Bakoe//Baku ; Gjoemri//Gyumri
+mc Wat is de hoofdstad van Georgië (het land)? // What is the capital of Georgia (the country)? | Tbilisi ; Batoemi//Batumi ; Jerevan//Yerevan ; Koetaisi//Kutaisi
+mc Wat is de hoofdstad van Egypte? // What is the capital of Egypt? | Caïro//Cairo ; Alexandrië//Alexandria ; Luxor ; Gizeh//Giza
+mc Wat is de hoofdstad van Kenia? // What is the capital of Kenya? | Nairobi ; Mombasa ; Kampala ; Dar es Salaam
+mc Wat is de hoofdstad van Nigeria? // What is the capital of Nigeria? | Abuja ; Lagos ; Kano ; Ibadan
+mc Wat is de hoofdstad van Ghana? // What is the capital of Ghana? | Accra ; Kumasi ; Lomé ; Abuja
+mc Wat is de hoofdstad van Senegal? // What is the capital of Senegal? | Dakar ; Saint-Louis ; Bamako ; Banjul
+mc Wat is de hoofdstad van Marokko? // What is the capital of Morocco? | Rabat ; Casablanca ; Marrakesh ; Fez
+mc Wat is de hoofdstad van Tunesië? // What is the capital of Tunisia? | Tunis ; Sfax ; Sousse ; Tripoli
+mc Wat is de hoofdstad van Libië? // What is the capital of Libya? | Tripoli ; Benghazi ; Tunis ; Tobroek//Tobruk
+mc Wat is de hoofdstad van Ethiopië? // What is the capital of Ethiopia? | Addis Abeba//Addis Ababa ; Asmara ; Nairobi ; Mogadishu
+mc Wat is de hoofdstad van Rwanda? // What is the capital of Rwanda? | Kigali ; Bujumbura ; Kampala ; Goma
+mc Wat is de hoofdstad van Zimbabwe? // What is the capital of Zimbabwe? | Harare ; Bulawayo ; Lusaka ; Gaborone
+mc Wat is de hoofdstad van Zambia? // What is the capital of Zambia? | Lusaka ; Ndola ; Harare ; Lilongwe
+mc Wat is de hoofdstad van Mali? // What is the capital of Mali? | Bamako ; Timboektoe//Timbuktu ; Niamey ; Dakar
+mc Wat is de hoofdstad van Tanzania (officieel)? // What is the official capital of Tanzania? | Dodoma ; Dar es Salaam ; Arusha ; Zanzibar-stad//Zanzibar City
+mc Wat is de hoofdstad van Iran? // What is the capital of Iran? | Teheran//Tehran ; Isfahan ; Shiraz ; Bagdad//Baghdad
+mc Wat is de hoofdstad van Syrië? // What is the capital of Syria? | Damascus ; Aleppo ; Homs ; Beiroet//Beirut
+mc Wat is de hoofdstad van Jordanië? // What is the capital of Jordan? | Amman ; Petra ; Aqaba ; Damascus
+mc Wat is de hoofdstad van Libanon? // What is the capital of Lebanon? | Beiroet//Beirut ; Tripoli ; Sidon ; Damascus
+mc Wat is de hoofdstad van Qatar? // What is the capital of Qatar? | Doha ; Dubai ; Manama ; Abu Dhabi
+mc Wat is de hoofdstad van de Verenigde Arabische Emiraten? // What is the capital of the United Arab Emirates? | Abu Dhabi ; Dubai ; Sharjah ; Doha
+mc Wat is de hoofdstad van Oman? // What is the capital of Oman? | Muscat ; Salalah ; Doha ; Sanaa
+mc Wat is de hoofdstad van Nepal? // What is the capital of Nepal? | Kathmandu ; Pokhara ; Thimphu ; Lhasa
+mc Wat is de hoofdstad van Bangladesh? // What is the capital of Bangladesh? | Dhaka ; Chittagong ; Kolkata ; Karachi
+mc Wat is de hoofdstad van Pakistan? // What is the capital of Pakistan? | Islamabad ; Karachi ; Lahore ; Peshawar
+mc Wat is de hoofdstad van Myanmar? // What is the capital of Myanmar? | Naypyidaw ; Yangon (Rangoon) ; Mandalay ; Bagan
+mc Wat is de hoofdstad van Cambodja? // What is the capital of Cambodia? | Phnom Penh ; Siem Reap ; Battambang ; Vientiane
+mc Wat is de hoofdstad van Laos? // What is the capital of Laos? | Vientiane ; Luang Prabang ; Phnom Penh ; Pakse
+mc Wat is de hoofdstad van Maleisië? // What is the capital of Malaysia? | Kuala Lumpur ; Penang ; Kota Kinabalu ; Singapore
+mc Wat is de hoofdstad van Zuid-Korea? // What is the capital of South Korea? | Seoul ; Busan ; Incheon ; Pyongyang
+mc Wat is de hoofdstad van Noord-Korea? // What is the capital of North Korea? | Pyongyang ; Seoul ; Kaesong ; Wonsan
+mc Wat is de hoofdstad van Mongolië? // What is the capital of Mongolia? | Ulaanbaatar ; Astana ; Bisjkek//Bishkek ; Hohhot
+mc Wat is de hoofdstad van Kazachstan? // What is the capital of Kazakhstan? | Astana ; Almaty ; Tasjkent//Tashkent ; Bisjkek//Bishkek
+mc Wat is de hoofdstad van Nieuw-Zeeland? // What is the capital of New Zealand? | Wellington ; Auckland ; Christchurch ; Queenstown
+mc Wat is de hoofdstad van Fiji? // What is the capital of Fiji? | Suva ; Nadi ; Apia ; Port Vila
+mc Wat is de hoofdstad van Canada? // What is the capital of Canada? | Ottawa ; Toronto ; Montreal ; Vancouver
+mc Wat is de hoofdstad van Mexico? // What is the capital of Mexico? | Mexico-Stad//Mexico City ; Guadalajara ; Monterrey ; Cancún
+mc Wat is de hoofdstad van Colombia? // What is the capital of Colombia? | Bogotá ; Medellín ; Cali ; Cartagena
+mc Wat is de hoofdstad van Peru? // What is the capital of Peru? | Lima ; Cusco ; Arequipa ; Quito
+mc Wat is de hoofdstad van Ecuador? // What is the capital of Ecuador? | Quito ; Guayaquil ; Cuenca ; Lima
+mc Wat is de hoofdstad van Uruguay? // What is the capital of Uruguay? | Montevideo ; Punta del Este ; Asunción ; Buenos Aires
+mc Wat is de hoofdstad van Paraguay? // What is the capital of Paraguay? | Asunción ; Ciudad del Este ; Montevideo ; La Paz
+mc Wat is de hoofdstad van Panama? // What is the capital of Panama? | Panama-Stad//Panama City ; Colón ; San José ; Managua
+mc Wat is de hoofdstad van Costa Rica? // What is the capital of Costa Rica? | San José ; Limón ; Managua ; Tegucigalpa
+mc Wat is de hoofdstad van Haïti? // What is the capital of Haiti? | Port-au-Prince ; Cap-Haïtien ; Santo Domingo ; Kingston
+mc Wat is de hoofdstad van Belize? // What is the capital of Belize? | Belmopan ; Belize City ; Guatemala-Stad//Guatemala City ; San Salvador
+mc Wat is de hoofdstad van Bhutan? // What is the capital of Bhutan? | Thimphu ; Paro ; Kathmandu ; Dhaka
+mc Wat is de grootste stad en commerciële hoofdstad van Sri Lanka? // What is Sri Lanka's largest city and commercial capital? | Colombo ; Kandy ; Galle ; Jaffna
+tf Washington D.C. is de hoofdstad van de Verenigde Staten. // Washington D.C. is the capital of the United States. | W
+tf Lagos is de hoofdstad van Nigeria. // Lagos is the capital of Nigeria. | N
+tf Toronto is de grootste stad van Canada. // Toronto is the largest city in Canada. | W
+tf Zürich is de hoofdstad van Zwitserland. // Zurich is the capital of Switzerland. | N
+tf Brazilië heeft Brasília als hoofdstad. // Brazil's capital is Brasília. | W
+tf Casablanca is de hoofdstad van Marokko. // Casablanca is the capital of Morocco. | N

@@ -5,7 +5,6 @@ mc Wat voor dier is een Koopa in de Mario-games? // What kind of animal is a Koo
 mc Waar staat de afkorting D&D voor? // What does D&D stand for? | Dungeons & Dragons ; Dice & Daggers ; Dragons & Dwarves ; Dark & Dangerous
 mc Wie vond Tetris uit? // Who invented Tetris? | Aleksej Pajitnov//Alexey Pajitnov ; Shigeru Miyamoto ; Hideo Kojima ; Nolan Bushnell
 mc Wie is de zus van Mega Man? // Who is Mega Man's sister? | Roll ; Rush ; Proto ; Zero
-mc Welk beroep heeft Mario? // What is Mario's profession? | Loodgieter//Plumber ; Timmerman//Carpenter ; Kok//Chef ; Elektricien//Electrician
 mc Welk getal is groen bij roulette? // Which number is green in roulette? | 0 ; 13 ; 36 ; 7
 mc Hoe heet de schaakregel waarbij een pion 'in het voorbijgaan' wordt geslagen? // What is the chess rule meaning 'in passing'? | En passant ; Rokade//Castling ; Promotie//Promotion ; Gambiet//Gambit
 mc Welk bordspel heeft 361 snijpunten op het bord? // Which board game has 361 intersections on its board? | Go ; Schaken//Chess ; Dammen//Draughts ; Othello
@@ -33,7 +32,6 @@ mc Hoe noem je drie strikes na elkaar bij bowling? // What is three strikes in a
 mc Hoeveel punten is een toren meestal waard in schaken? // How many points is a rook usually worth in chess? | 5 ; 3 ; 9 ; 1
 mc In welk spel kan je een 'full house' hebben? // In which game can you have a full house? | Poker ; Schaken//Chess ; Bingo ; Monopoly
 mc Welke kubus werd in de jaren 70 en 80 een wereldwijde rage? // Which cube became a worldwide craze in the 70s and 80s? | De Rubiks kubus//Rubik's Cube ; De Tetris-kubus//The Tetris cube ; De Soma-kubus//Soma cube ; De Lego-kubus//Lego cube
-mc Hoe heette het eerste vliegtuig dat ooit vloog (gebroeders Wright)? // What was the first aeroplane ever to fly (Wright brothers)? | Flyer ; Spirit ; Eagle ; Kitty
 mc Welk kansspel heette oorspronkelijk 'Beano'? // Which game of chance was originally called 'Beano'? | Bingo ; Lotto ; Roulette ; Keno
 mc Hoeveel is de som van twee tegenoverliggende zijden van een dobbelsteen altijd? // What do opposite faces of a die always add up to? | 7 ; 6 ; 8 ; 12
 mc Welk Brits spel heet in de VS 'checkers'? // Which British game is called 'checkers' in the USA? | Dammen (draughts)//Draughts ; Schaken//Chess ; Backgammon ; Ludo
@@ -55,12 +53,10 @@ mc Welk 'telspel met kaartjes en een pin-bord' gebruikt de term 'peg out'? // Wh
 tf In het originele Monopoly kost Park Lane (Park Place) 350 dollar. // In the original Monopoly, Park Place costs 350 dollars. | W
 tf De koning kan in schaken één vakje per keer zetten, behalve bij de rokade. // In chess, the king moves one square at a time, except when castling. | W
 tf Het spel UNO heet zo omdat het 'één' betekent in het Spaans. // UNO is named after the Spanish word for 'one'. | W
-tf De eerste Final Fantasy verscheen in 1987. // The first Final Fantasy came out in 1987. | W
 tf Pong was het eerste videospel dat ooit gemaakt werd. // Pong was the first video game ever made. | N
 tf Bij roulette zijn er 36 genummerde vakjes plus de nul (Europese versie). // European roulette has 36 numbered pockets plus zero. | W
 tf Hungry Hungry Hippos is een spel met nijlpaarden die knikkers opeten. // Hungry Hungry Hippos is a game with hippos that eat marbles. | W
 gs Hoeveel snijpunten heeft een standaard Go-bord (19x19)? // How many intersections does a standard 19x19 Go board have? | 361 | snijpunten//intersections
-gs In welk jaar verscheen het eerste Final Fantasy-spel? // In what year was the first Final Fantasy released? | 1987 | jaar//year
 gs Hoeveel kost het om in Monopoly uit de gevangenis te komen (in dollar/euro)? // How much does it cost to get out of jail in Monopoly? | 50 | euro//dollars
 gs Hoeveel getallen staan er op een Europees roulettewiel (met de nul)? // How many numbers are on a European roulette wheel (including zero)? | 37 | getallen//numbers
 mc Wie was de hoofdpersoon in het originele 'Street Fighter'? // Who was the main character in the original Street Fighter? | Ryu ; Ken ; Chun-Li ; Guile
