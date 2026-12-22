@@ -1,0 +1,116 @@
+# Batch 4i: gemengd (moeilijker), alle onderwerpen
+@cat wetenschap
+@choice computers
+mc Wat betekent 'AI'? // What does 'AI' stand for? | Artificiële intelligentie//Artificial intelligence ; Automatische invoer//Automatic input ; Analoge interface//Analogue interface ; Actief internet//Active internet
+mc Hoe heet de kleinste eenheid van digitale informatie? // What is the smallest unit of digital information? | Bit ; Byte ; Pixel ; Hertz
+mc Hoe heet een beeldpunt op een scherm? // What is a dot on a screen called? | Pixel ; Bit ; Voxel ; Font
+mc Waar staat 'PDF' voor? // What does 'PDF' stand for? | Portable Document Format ; Printed Data File ; Personal Document Folder ; Public Digital Form
+mc Waar staat 'URL' voor? // What does 'URL' stand for? | Uniform Resource Locator ; Universal Real Link ; United Remote Line ; User Reference Language
+mc Wat is 'de cloud' in de informatica? // What is 'the cloud' in computing? | Opslag en diensten op servers via internet//Storage and services on servers via the internet ; Een weerapp//A weather app ; Een soort wifi//A type of Wi-Fi ; Een virus
+mc Welke programmeertaal is vernoemd naar een Britse comedygroep? // Which programming language is named after a British comedy group? | Python ; Java ; Ruby ; C++
+mc Wat doet een 'firewall'? // What does a firewall do? | Ongewenst netwerkverkeer tegenhouden//Block unwanted network traffic ; Brand blussen//Put out fires ; De pc koelen//Cool the PC ; Bestanden comprimeren//Compress files
+mc Wat is 'tweestapsverificatie'? // What is two-factor authentication? | Aanmelden met een tweede bevestiging zoals een code//Logging in with a second confirmation like a code ; Twee wachtwoorden//Two passwords ; Twee computers//Two computers ; Twee schermen//Two screens
+mc Welke toetsencombinatie opent in Windows Taakbeheer direct? // Which key combination opens Task Manager directly in Windows? | Ctrl + Shift + Esc ; Ctrl + Alt + T ; Alt + F4 ; Win + D
+mc Wat doet Alt + F4 in Windows? // What does Alt + F4 do in Windows? | Het actieve venster sluiten//Close the active window ; Kopiëren//Copy ; Afdrukken//Print ; Zoeken//Search
+mc Wat doet Win + L in Windows? // What does Win + L do in Windows? | Het scherm vergrendelen//Lock the screen ; Een link openen//Open a link ; Lettertype wijzigen//Change font ; Afsluiten//Shut down
+mc Welk bedrijf maakt het besturingssysteem Windows? // Which company makes Windows? | Microsoft ; Apple ; Google ; IBM
+mc Hoe heet de assistent van Apple die je met je stem bedient? // What is Apple's voice assistant called? | Siri ; Alexa ; Cortana ; Bixby
+mc Hoe heet de slimme assistent van Amazon? // What is Amazon's smart assistant called? | Alexa ; Siri ; Google Assistant ; Cortana
+mc Wat betekent 'IP' in IP-adres? // What does 'IP' mean in IP address? | Internet Protocol ; Internal Port ; Intelligent Processor ; Internet Provider
+tf Het eerste YouTube-filmpje (2005) speelde zich af in een dierentuin. // The first YouTube video (2005) was filmed at a zoo. | W
+tf De eerste sms werd in 1992 verstuurd en zei 'Merry Christmas'. // The first SMS was sent in 1992 and said 'Merry Christmas'. | W
+gs In welk jaar werd Google opgericht? // In which year was Google founded? | 1998 | jaar//year
+gs In welk jaar werd YouTube opgericht? // In which year was YouTube founded? | 2005 | jaar//year
+@choice natuurkunde
+mc Wat meet een barometer? // What does a barometer measure? | Luchtdruk//Air pressure ; Temperatuur//Temperature ; Vochtigheid//Humidity ; Windsnelheid//Wind speed
+mc Wat meet een seismograaf? // What does a seismograph measure? | Aardbevingen//Earthquakes ; Wind ; Regen//Rain ; Straling//Radiation
+mc Wat meet een anemometer? // What does an anemometer measure? | Windsnelheid//Wind speed ; Luchtdruk//Air pressure ; Neerslag//Rainfall ; Geluid//Sound
+mc Op welke schaal meet men de kracht van aardbevingen (oud en bekend)? // On which well-known scale is earthquake strength measured? | Schaal van Richter//Richter scale ; Schaal van Beaufort//Beaufort scale ; Schaal van Mohs//Mohs scale ; Kelvinschaal//Kelvin scale
+mc Op welke schaal meet men windkracht? // On which scale is wind force measured? | Schaal van Beaufort//Beaufort scale ; Schaal van Richter//Richter scale ; Schaal van Mohs//Mohs scale ; Fujitaschaal//Fujita scale
+mc Welke kracht houdt ons op de grond? // Which force keeps us on the ground? | Zwaartekracht//Gravity ; Magnetisme//Magnetism ; Wrijving//Friction ; Middelpuntvliedende kracht//Centrifugal force
+mc Wat zet een zonnepaneel om in elektriciteit? // What does a solar panel convert into electricity? | Zonlicht//Sunlight ; Wind ; Warmte van de grond//Ground heat ; Regen//Rain
+mc Wat gebeurt er met de meeste stoffen als ze opwarmen? // What happens to most substances when they heat up? | Ze zetten uit//They expand ; Ze krimpen//They shrink ; Ze worden zwaarder//They get heavier ; Niets//Nothing
+mc Welk deel van een atoom heeft een negatieve lading? // Which part of an atom has a negative charge? | Elektron//Electron ; Proton ; Neutron ; Kern//Nucleus
+tf Een veer en een hamer vallen in een vacuüm even snel. // A feather and a hammer fall equally fast in a vacuum. | W
+gs Wat is windkracht 12 op de schaal van Beaufort? Hoeveel km/u minstens (ongeveer)? // Beaufort 12 (hurricane force) starts at about how many km/h? | 118 | km/u//km/h
+@cat ruimte
+@choice -
+mc Welke raket bracht de Apollo-astronauten naar de maan? // Which rocket took the Apollo astronauts to the Moon? | Saturn V ; Falcon 9 ; Ariane 5 ; Soyuz
+mc Wat is de naam van de Europese ruimtevaartorganisatie? // What is the name of the European space agency? | ESA ; NASA ; Roscosmos ; JAXA
+mc Waar staat het Russische lanceerplatform Bajkonoer? // Where is the Russian launch site Baikonur? | Kazachstan//Kazakhstan ; Siberië//Siberia ; Oekraïne//Ukraine ; Mongolië//Mongolia
+mc Wat is de 'Kármánlijn'? // What is the 'Kármán line'? | De grens van de ruimte, ±100 km hoog//The edge of space, ~100 km up ; Een sterrenbeeld//A constellation ; Een baan van de maan//A lunar orbit ; Een raketmotor//A rocket engine
+mc Wat is de 'Oortwolk'? // What is the 'Oort cloud'? | Een verre wolk van ijzige objecten rond het zonnestelsel//A distant cloud of icy objects around the Solar System ; Een nevel in Orion//A nebula in Orion ; Een wolk op Jupiter//A cloud on Jupiter ; De Melkweg//The Milky Way
+mc Wat is de asteroïdengordel? // What is the asteroid belt? | Een zone met rotsblokken tussen Mars en Jupiter//A zone of rocks between Mars and Jupiter ; Een ring rond Saturnus//A ring around Saturn ; Een sterrenbeeld//A constellation ; Een baan van satellieten//A satellite orbit
+mc Welk gas is het meest aanwezig in de zon? // Which gas is most abundant in the Sun? | Waterstof//Hydrogen ; Helium ; Zuurstof//Oxygen ; Stikstof//Nitrogen
+mc Hoe heet het verschijnsel van gekleurd licht aan de hemel bij de polen? // What is the coloured light in the sky near the poles called? | Poollicht (aurora)//Aurora ; Regenboog//Rainbow ; Halo ; Zodiakaal licht//Zodiacal light
+tf De zon is ongeveer 4,6 miljard jaar oud. // The Sun is about 4.6 billion years old. | W
+tf Er staat een Belgische satelliet, PROBA, in de ruimte. // There is a Belgian-built satellite, PROBA, in space. | W
+gs Hoeveel aardes passen er ongeveer in de zon (in duizend)? // About how many thousand Earths fit inside the Sun? | 1300 | duizend//thousand
+@cat geschiedenis
+@choice egypte
+mc Welke farao liet de grootste piramide van Gizeh bouwen? // Which pharaoh built the Great Pyramid of Giza? | Cheops (Choefoe)//Khufu (Cheops) ; Chefren//Khafre ; Toetanchamon//Tutankhamun ; Ramses II
+mc Wat bewaakt de Sfinx van Gizeh volgens de traditie? // What does the Sphinx of Giza traditionally guard? | De piramides van Gizeh//The pyramids of Giza ; De Nijl//The Nile ; De tempel van Karnak//Karnak Temple ; Alexandrië//Alexandria
+mc In welke stad stond de beroemde vuurtoren, een van de zeven wereldwonderen? // In which city stood the famous lighthouse, a Wonder of the World? | Alexandrië//Alexandria ; Caïro//Cairo ; Luxor ; Gizeh//Giza
+mc Wat deden de Egyptenaren met de organen van een mummie? // What did Egyptians do with a mummy's organs? | Ze in kanopenkruiken bewaren//Keep them in canopic jars ; Ze weggooien//Throw them away ; Ze opeten//Eat them ; Ze verbranden//Burn them
+mc Welk orgaan lieten de Egyptenaren meestal in het lichaam omdat het de zetel van het denken was? // Which organ was usually left in the body as the seat of thought? | Hart//Heart ; Hersenen//Brain ; Lever//Liver ; Maag//Stomach
+mc Welke farao wordt vaak de grootste genoemd en regeerde 66 jaar? // Which pharaoh is often called the greatest and reigned 66 years? | Ramses II ; Cheops//Khufu ; Toetanchamon//Tutankhamun ; Achnaton//Akhenaten
+mc Wie ontcijferde de hiërogliefen (1822)? // Who deciphered hieroglyphs (1822)? | Jean-François Champollion ; Howard Carter ; Napoleon ; Thomas Young alleen//Thomas Young alone
+mc In welke vallei werden veel farao's begraven? // In which valley were many pharaohs buried? | Vallei der Koningen//Valley of the Kings ; Vallei van de Nijl//Nile Valley ; Doodsvallei//Death Valley ; Vallei der Goden//Valley of the Gods
+@choice ontdekkers
+mc Welke Noorse ontdekkingsreiziger dreef met het vlot Kon-Tiki over de Stille Oceaan? // Which Norwegian explorer crossed the Pacific on the raft Kon-Tiki? | Thor Heyerdahl ; Roald Amundsen ; Fridtjof Nansen ; Leif Erikson
+mc Welk schip van Shackleton raakte vast in het ijs van Antarctica? // Which Shackleton ship got stuck in Antarctic ice? | Endurance ; Belgica ; Fram ; Terra Nova
+mc Welke Britse ontdekkingsreiziger zocht de bron van de Nijl en werd gevonden met 'Dr. Livingstone, I presume?'? // Which explorer was greeted with 'Dr. Livingstone, I presume?'? | David Livingstone ; Henry Stanley ; Richard Burton ; John Speke
+mc Wie zei 'Dr. Livingstone, I presume?'? // Who said 'Dr. Livingstone, I presume?'? | Henry Morton Stanley ; David Livingstone ; Richard Burton ; James Cook
+mc Welke Spanjaard veroverde het Incarijk? // Which Spaniard conquered the Inca Empire? | Francisco Pizarro ; Hernán Cortés ; Diego de Almagro ; Hernando de Soto
+mc Welke Chinese admiraal leidde rond 1400 grote vlootexpedities? // Which Chinese admiral led great fleet expeditions around 1400? | Zheng He ; Marco Polo ; Kublai Khan ; Sun Tzu
+mc Welke Marokkaanse reiziger uit de 14e eeuw reisde meer dan 100.000 km? // Which 14th-century Moroccan traveller covered over 100,000 km? | Ibn Battuta ; Ibn Sina ; Saladin ; Sinbad
+mc Welke Belgische ontdekkingsreiziger leidde de Belgica-expeditie? // Which Belgian explorer led the Belgica expedition? | Adrien de Gerlache ; Dixie Dansercoer ; Alain Hubert ; Henry Morton Stanley
+mc Welke Belgische poolreiziger trok met Alain Hubert te voet dwars over Antarctica (1997-98)? // Which Belgian crossed Antarctica on foot with Alain Hubert (1997-98)? | Dixie Dansercoer ; Adrien de Gerlache ; Frank De Winne ; Dirk Frimout
+mc Hoe heet het Belgische poolstation op Antarctica (2009)? // What is the Belgian Antarctic research station (2009) called? | Princess Elisabeth ; Koning Boudewijn//King Baudouin ; Belgica Station ; Amundsen-Scott
+tf Magellaan gaf de Stille Oceaan zijn naam omdat het water er rustig was. // Magellan named the Pacific because the water was calm. | W
+@cat voertuigen
+@choice treinen
+mc Hoe heet de Italiaanse hogesnelheidstrein ('rode pijl')? // What is Italy's high-speed train ('red arrow')? | Frecciarossa ; AVE ; ICE ; Thalys
+mc Hoe heet de metro in New York? // What is the New York metro called? | Subway ; Tube ; U-Bahn ; Métro
+mc Welke Belgische steden hebben een metro? // Which Belgian cities have a metro? | Brussel (en premetro in Antwerpen en Charleroi)//Brussels (and premetro in Antwerp and Charleroi) ; Gent en Brugge//Ghent and Bruges ; Luik en Namen//Liège and Namur ; Geen enkele//None
+mc Wat is het drukste station van België? // Which is Belgium's busiest station? | Brussel-Zuid//Brussels-South ; Antwerpen-Centraal//Antwerp Central ; Gent-Sint-Pieters ; Brussel-Centraal//Brussels Central
+mc Welke Belgische stad heeft het nieuwe station van architect Calatrava? // Which Belgian city has the station designed by Calatrava? | Luik (Guillemins)//Liège (Guillemins) ; Gent//Ghent ; Leuven ; Mons//Bergen
+mc Welke trein rijdt dwars door de Alpen en heet 'de traagste sneltrein ter wereld'? // Which Alpine train is called 'the slowest express train in the world'? | Glacier Express ; Orient Express ; Bernina Express ; TGV Lyria
+tf In Japan krijgen reizigers een excuus als de trein enkele minuten te laat is. // In Japan travellers get an apology when a train is a few minutes late. | W
+gs In welk jaar reed de eerste trein in België (Brussel-Mechelen)? // In which year did Belgium's first train run (Brussels-Mechelen)? | 1835 | jaar//year
+@choice vliegtuigen
+mc Welke luchtvaartmaatschappij is de nationale van België nu? // Which is Belgium's national airline now? | Brussels Airlines ; Sabena ; KLM ; Ryanair
+mc Uit welk land komt de vliegtuigbouwer Airbus (hoofdkantoor)? // Where is Airbus headquartered? | Frankrijk (Toulouse/Leiden)//France (Toulouse/Leiden) ; VS//USA ; Duitsland alleen//Germany only ; VK//UK
+mc Welke luchthaven is de drukste van Europa? // Which is Europe's busiest airport? | Londen Heathrow//London Heathrow ; Parijs CDG//Paris CDG ; Amsterdam Schiphol ; Frankfurt
+mc Wat doet een piloot als hij 'Mayday' roept? // What does a pilot do by calling 'Mayday'? | Een noodgeval melden//Declare an emergency ; Landen aanvragen//Request landing ; Weer opvragen//Ask for weather ; Groeten//Greet
+mc Waar komt 'Mayday' vandaan? // Where does 'Mayday' come from? | Het Franse 'm'aidez' (help me)//French 'm'aidez' (help me) ; 1 mei//1 May ; Een piloot genaamd May//A pilot named May ; Het Engelse 'may I'//English 'may I'
+mc Wat is een 'jetlag'? // What is jet lag? | Vermoeidheid door tijdsverschil//Tiredness from time difference ; Vertraging van een vlucht//Flight delay ; Turbulentie//Turbulence ; Lawaai van straalmotoren//Jet noise
+mc Wat is turbulentie? // What is turbulence? | Onregelmatige luchtstromingen//Irregular air currents ; Motorpech//Engine failure ; Een storm op zee//A storm at sea ; Een landingstechniek//A landing technique
+mc Hoe heet de beroemde Amerikaanse stuntvliegeniersgroep van de luchtmacht? // What is the famous US Air Force display team called? | Thunderbirds ; Red Arrows ; Blue Angels (marine)//Blue Angels (navy) ; Red Devils
+tf Een vliegtuig vliegt sneller met rugwind. // A plane flies faster over the ground with a tailwind. | W
+gs Hoeveel km/u vliegt een passagiersvliegtuig ongeveer op kruishoogte? // About how fast does an airliner fly at cruising altitude (km/h)? | 900 | km/u//km/h
+gs Op hoeveel meter hoogte vliegt een passagiersvliegtuig ongeveer? // At about what altitude does an airliner fly (m)? | 11000 | meter//metres
+@cat games
+@choice retro
+mc Welke handheld van Nintendo had een klapdeksel en twee schermen (2004)? // Which Nintendo handheld had a clamshell and two screens (2004)? | Nintendo DS ; Game Boy Advance ; PSP ; Game Gear
+mc Welk spel met een hoed-dragende archeologe verscheen in 1996 op PlayStation? // Which game with a female archaeologist appeared in 1996? | Tomb Raider ; Uncharted ; Prince of Persia ; Crash Bandicoot
+mc In welk spel race je met karts op 'Rainbow Road'? // In which game do you race karts on 'Rainbow Road'? | Mario Kart ; Crash Team Racing ; F-Zero ; Diddy Kong Racing
+mc Welke Nintendo 64-game met een geheim agent (1997) was een klassieker? // Which 1997 N64 spy game was a classic? | GoldenEye 007 ; Perfect Dark ; Metal Gear Solid ; Splinter Cell
+mc Welk spel speel je met een Sega-mascotte die ringen verzamelt? // In which game does a Sega mascot collect rings? | Sonic the Hedgehog ; Crash Bandicoot ; Super Mario ; Spyro
+mc Welke spelcomputer van Nintendo had bewegingscontrollers (2006)? // Which Nintendo console had motion controllers (2006)? | Wii ; GameCube ; Switch ; Wii U
+mc Welke game laat je een stad bouwen en besturen (1989, Maxis)? // Which 1989 Maxis game lets you build and run a city? | SimCity ; The Sims ; Civilization ; Age of Empires
+mc In welk spel ben je een kleine Italiaanse loodgieter die door buizen springt? // In which game are you a small Italian plumber jumping through pipes? | Super Mario Bros. ; Donkey Kong Country ; Sonic ; Bomberman
+mc Welke game met een vogel die tussen buizen door fladdert werd in 2014 viraal? // Which game with a bird flapping between pipes went viral in 2014? | Flappy Bird ; Angry Birds ; Doodle Jump ; Crossy Road
+mc Welk spel speelde je op een Nokia-gsm met een groeiend beestje? // Which game did you play on a Nokia phone with a growing creature? | Snake ; Tetris ; Pong ; Space Impact
+tf De Game Boy werd zo stevig gebouwd dat er een exemplaar een bombardement overleefde. // A Game Boy famously survived a bombing. | W
+@cat talen
+@choice -
+mc In welke taal is 'Merci' ook in Vlaanderen in de omgangstaal gebruikelijk? // In Flanders, which French word is commonly used for 'thanks'? | Merci ; Danke ; Gracias ; Grazie
+mc Wat betekent het Vlaamse woord 'goesting'? // What does the Flemish word 'goesting' mean? | Zin (in iets)//Desire ; Geest//Ghost ; Smaak van bier//Beer taste ; Wind
+mc Wat betekent het Vlaamse 'ambetant'? // What does Flemish 'ambetant' mean? | Vervelend//Annoying ; Ambitieus//Ambitious ; Prachtig//Beautiful ; Snel//Fast
+mc Wat is een 'frietkot' in Vlaanderen? // In Flemish, what is a 'frietkot'? | Een frituur//A chip shop ; Een kast//A cupboard ; Een fietsenstalling//A bike shed ; Een café//A pub
+mc Wat betekent 'een pintje' in Vlaanderen? // What is 'een pintje' in Flanders? | Een glas pils//A glass of lager ; Een kleine pint melk//A small pint of milk ; Een pint ijs//A pint of ice cream ; Een cocktail
+mc Wat is 'een kot' voor een Vlaamse student? // What is 'een kot' for a Flemish student? | Een studentenkamer//A student room ; Een kaartje//A ticket ; Een fiets//A bike ; Een examen//An exam
+mc Wat betekent 'de gazet' in Vlaanderen? // What is 'de gazet' in Flanders? | De krant//The newspaper ; De gazon//The lawn ; Het gas//The gas ; De kassa//The till
+mc Wat betekent 'allez' in de Vlaamse spreektaal? // What does 'allez' mean in Flemish colloquial speech? | Kom op / wel / nu ja//Come on / well ; Allemaal//All ; Alleen//Alone ; Altijd//Always
+tf Het Nederlands in Vlaanderen en Nederland is officieel dezelfde taal. // Dutch in Flanders and the Netherlands is officially the same language. | W

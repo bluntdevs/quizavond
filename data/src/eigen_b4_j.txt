@@ -1,0 +1,117 @@
+# Batch 4j: specifiekere vragen films/sport/dieren/eten
+@cat films
+@choice harrypotter
+mc Hoe heet het hoofd van Zweinstein in de eerste boeken? // Who is the headmaster of Hogwarts in the first books? | Albus Perkamentus//Albus Dumbledore ; Severus Sneep//Severus Snape ; Minerva Anderling//Minerva McGonagall ; Rubeus Hagrid
+mc Hoe heet de halfreus die Harry naar Zweinstein haalt? // What is the half-giant who brings Harry to Hogwarts called? | Rubeus Hagrid ; Argus Vilder//Argus Filch ; Dobby ; Sirius Zwarts//Sirius Black
+mc Hoe heet de grote boosdoener die 'Hij-Die-Niet-Genoemd-Mag-Worden' heet? // Who is 'He-Who-Must-Not-Be-Named'? | Voldemort ; Grindelwald ; Draco Malfidus//Draco Malfoy ; Bellatrix
+mc Hoe heet de vijand van Harry uit Zwadderich met blond haar? // What is Harry's blond rival from Slytherin called? | Draco Malfidus//Draco Malfoy ; Marcel Lubbermans//Neville Longbottom ; Carlo Kannewasser//Cedric Diggory ; Vincent Korzel//Vincent Crabbe
+mc Welke spreuk doodt meteen en is onvergeeflijk? // Which spell kills instantly and is unforgivable? | Avada Kedavra ; Crucio ; Imperio ; Stupefy
+mc Welke spreuk laat dingen zweven? // Which spell makes things levitate? | Wingardium Leviosa ; Lumos ; Accio ; Alohomora
+mc Wat roep je om een Patronus op te roepen? // What do you say to summon a Patronus? | Expecto Patronum ; Expelliarmus ; Riddikulus ; Accio
+mc Welk balletje moet de Zoeker vangen bij Zwerkbal? // Which ball must the Seeker catch in Quidditch? | De Gouden Snaai//The Golden Snitch ; De Slurk//The Quaffle ; De Beuker//The Bludger ; De Schijnbal//The Fakeball
+mc Hoe heet het dorpje bij Zweinstein waar leerlingen boterbier drinken? // What is the village near Hogwarts where students drink butterbeer? | Zweinsveld//Hogsmeade ; Godrics Eind//Godric's Hollow ; Wegisweg//Diagon Alley ; Ligusterlaan//Privet Drive
+mc In welke straat woont Harry bij de Duffelingen? // On which street does Harry live with the Dursleys? | Ligusterlaan 4//4 Privet Drive ; Grimboudplein 12//12 Grimmauld Place ; Wegisweg//Diagon Alley ; Spinnersend//Spinner's End
+mc Hoe heet de tovenaarsbank geleid door kobolden? // What is the wizarding bank run by goblins? | Goudgrijp//Gringotts ; Ollivander ; Zonko ; Borgin & Burkes
+mc Welke schrijfster schreef de Harry Potter-boeken? // Who wrote the Harry Potter books? | J.K. Rowling ; Roald Dahl ; Cornelia Funke ; Suzanne Collins
+gs Hoeveel Horcruxen maakte Voldemort bewust (zonder Harry)? // How many Horcruxes did Voldemort make intentionally? | 6 | Horcruxen//Horcruxes
+@choice starwars
+mc Hoe heet de planeet met twee zonnen waar Luke opgroeit? // What is the planet with two suns where Luke grows up? | Tatooine ; Naboo ; Hoth ; Endor
+mc Op welke ijsplaneet speelt het begin van 'The Empire Strikes Back'? // On which ice planet does 'The Empire Strikes Back' begin? | Hoth ; Tatooine ; Dagobah ; Jakku
+mc Hoe heten de kleine harige wezens op de bosmaan Endor? // What are the small furry beings on the forest moon Endor? | Ewoks ; Jawa's//Jawas ; Wookiees ; Porgs
+mc Hoe heet de dikke slakachtige gangster op Tatooine? // What is the fat slug-like gangster on Tatooine? | Jabba the Hutt ; Boba Fett ; Watto ; Greedo
+mc Welke prinses stuurt een hologram 'Help me, Obi-Wan Kenobi'? // Which princess sends the hologram 'Help me, Obi-Wan Kenobi'? | Prinses Leia//Princess Leia ; Padmé ; Rey ; Jyn Erso
+mc Welke premiejager draagt een groen-grijs harnas en jaagt op Han Solo? // Which bounty hunter in green armour hunts Han Solo? | Boba Fett ; Jango Fett ; Din Djarin ; Bossk
+mc Hoe heet de Sith-meester die keizer van het Keizerrijk wordt? // What is the Sith master who becomes Emperor? | Palpatine (Darth Sidious) ; Darth Maul ; Count Dooku ; Snoke
+mc Welke kleur heeft het lichtzwaard van Darth Vader? // What colour is Darth Vader's lightsaber? | Rood//Red ; Blauw//Blue ; Groen//Green ; Paars//Purple
+mc Welke Jedi heeft een paars lichtzwaard (Samuel L. Jackson)? // Which Jedi has a purple lightsaber (Samuel L. Jackson)? | Mace Windu ; Qui-Gon Jinn ; Kit Fisto ; Plo Koon
+mc Welke componist schreef de muziek van Star Wars? // Which composer wrote the Star Wars music? | John Williams ; Hans Zimmer ; Danny Elfman ; Ennio Morricone
+gs In welk jaar kwam de eerste Star Wars-film uit? // In which year was the first Star Wars film released? | 1977 | jaar//year
+@choice marvel
+mc Wat is de echte naam van Black Widow? // What is Black Widow's real name? | Natasha Romanoff ; Wanda Maximoff ; Carol Danvers ; Peggy Carter
+mc Welke superheld krimpt met een speciaal pak? // Which superhero shrinks with a special suit? | Ant-Man ; The Wasp ; Hawkeye ; Falcon
+mc Welke superheldin heeft de naam 'Captain Marvel'? // Who is the superheroine 'Captain Marvel'? | Carol Danvers ; Natasha Romanoff ; Wanda Maximoff ; Jean Grey
+mc Welke Avenger is een tovenaar met de Eye of Agamotto? // Which Avenger is a sorcerer with the Eye of Agamotto? | Doctor Strange ; Scarlet Witch ; Loki ; Vision
+mc Hoe heet de pratende wasbeer uit 'Guardians of the Galaxy'? // What is the talking raccoon in 'Guardians of the Galaxy'? | Rocket ; Groot ; Drax ; Yondu
+mc Wie speelde Iron Man in het MCU? // Who played Iron Man in the MCU? | Robert Downey Jr. ; Chris Evans ; Chris Hemsworth ; Mark Ruffalo
+mc Welke film was in 2019 de hoogste opbrengst ooit (tijdelijk) en sloot de Infinity Saga af? // Which 2019 film ended the Infinity Saga? | Avengers: Endgame ; Infinity War ; Age of Ultron ; Civil War
+mc Wat is S.H.I.E.L.D. in Marvel? // What is S.H.I.E.L.D. in Marvel? | Een geheime inlichtingendienst//A secret intelligence agency ; Een superheldenteam//A superhero team ; Een ruimteschip//A spaceship ; Een wapen//A weapon
+@cat sport
+@choice wielrennen
+mc Welke Belgische renner won de Ronde van Vlaanderen drie keer (o.a. 2005, 2006, 2012)? // Which Belgian rider won the Tour of Flanders three times (2005, 2006, 2012)? | Tom Boonen ; Fabian Cancellara ; Johan Museeuw ; Peter Van Petegem
+mc Welke Belg kreeg de bijnaam 'De Leeuw van Vlaanderen'? // Which Belgian was nicknamed 'The Lion of Flanders'? | Johan Museeuw ; Tom Boonen ; Eddy Merckx ; Rik Van Looy
+mc Welke Belgische renner werd 'De Kannibaal' genoemd? // Which Belgian rider was called 'The Cannibal'? | Eddy Merckx ; Rik Van Steenbergen ; Roger De Vlaeminck ; Freddy Maertens
+mc Welke Belgische renner won olympisch goud op de weg in Rio 2016? // Which Belgian rider won Olympic road gold in Rio 2016? | Greg Van Avermaet ; Philippe Gilbert ; Tom Boonen ; Wout van Aert
+mc Welke Sloveen won meermaals de Tour (2020, 2021, 2024, 2025)? // Which Slovenian won the Tour several times (2020, 2021, 2024, 2025)? | Tadej Pogačar ; Primož Roglič ; Jonas Vingegaard ; Matej Mohorič
+mc Welke Deen won de Tour in 2022 en 2023? // Which Dane won the Tour in 2022 and 2023? | Jonas Vingegaard ; Mads Pedersen ; Bjarne Riis ; Kasper Asgreen
+mc Waar eindigt de Tour de France traditioneel? // Where does the Tour de France traditionally finish? | Champs-Élysées (Parijs)//Champs-Élysées (Paris) ; Nice ; Lyon ; Alpe d'Huez
+mc Welke bijnaam heeft Remco Evenepoel bij fans? // Which nickname does Remco Evenepoel have among fans? | 'De Kannibaal van Schepdaal'//'The Cannibal of Schepdaal' ; 'Panda' ; 'De Leeuw'//'The Lion' ; 'Mister Paris-Roubaix'
+mc Wat is veldrijden? // What is cyclo-cross? | Fietsen door modder, zand en over hindernissen//Cycling through mud, sand and obstacles ; Baanwielrennen//Track cycling ; Wegwielrennen//Road racing ; BMX
+mc Welke Nederlander won zeven wereldtitels veldrijden en ook de Ronde van Vlaanderen? // Which Dutchman won seven cyclo-cross world titles and the Tour of Flanders? | Mathieu van der Poel ; Lars van der Haar ; Tom Dumoulin ; Wout van Aert
+mc In welke Vlaamse stad start de Ronde van Vlaanderen tegenwoordig? // In which Flemish city does the Tour of Flanders start nowadays? | Brugge (afwisselend met Antwerpen)//Bruges (alternating with Antwerp) ; Oudenaarde ; Gent//Ghent ; Kortrijk
+mc In welke stad finisht de Ronde van Vlaanderen tegenwoordig? // In which town does the Tour of Flanders finish nowadays? | Oudenaarde ; Meerbeke ; Gent//Ghent ; Geraardsbergen
+mc Welke beroemde helling in Geraardsbergen heeft een kapelletje bovenaan? // Which famous climb in Geraardsbergen has a chapel at the top? | De Muur (Kapelmuur)//The Wall (Kapelmuur) ; Koppenberg ; Paterberg ; Kemmelberg
+tf De Kemmelberg ligt in West-Vlaanderen bij Heuvelland. // The Kemmelberg is in West Flanders near Heuvelland. | W
+@choice tennis
+mc Welke Spaanse tennisser won Wimbledon in 2023 en 2024? // Which Spanish player won Wimbledon in 2023 and 2024? | Carlos Alcaraz ; Rafael Nadal ; David Ferrer ; Pablo Carreño Busta
+mc Welke Italiaan won de Australian Open in 2024 en 2025? // Which Italian won the Australian Open in 2024 and 2025? | Jannik Sinner ; Matteo Berrettini ; Lorenzo Musetti ; Fabio Fognini
+mc Welke Amerikaanse zussen domineerden het vrouwentennis? // Which American sisters dominated women's tennis? | Venus en Serena Williams//Venus and Serena Williams ; De zussen Bryan//The Bryan sisters ; De zussen Evert//The Evert sisters ; De zussen Hilton//The Hilton sisters
+mc Hoeveel Grand Slams won Serena Williams in het enkelspel? // How many Grand Slam singles titles did Serena Williams win? | 23 ; 18 ; 20 ; 24
+mc Welke Belgische tennisser haalde in 2017 de finale van de ATP Finals? // Which Belgian player reached the 2017 ATP Finals final? | David Goffin ; Xavier Malisse ; Olivier Rochus ; Steve Darcis
+mc Wat is een 'ace' in tennis? // What is an 'ace' in tennis? | Een opslag die de tegenstander niet raakt//A serve the opponent doesn't touch ; Een dubbele fout//A double fault ; Een smash ; Een lob
+mc Wat is een 'tiebreak'? // What is a 'tiebreak'? | Een beslissende game bij 6-6//A deciding game at 6-6 ; Een pauze//A break ; Een blessure//An injury ; Een dubbelspel//A doubles match
+mc Hoe heet het landenteamtoernooi voor mannen in tennis? // What is the men's national team tennis competition? | Davis Cup ; Fed Cup ; Laver Cup ; Ryder Cup
+@cat dieren
+@choice insecten
+mc Is een spin een insect? // Is a spider an insect? | Nee, een spinachtige//No, an arachnid ; Ja//Yes ; Nee, een schaaldier//No, a crustacean ; Nee, een weekdier//No, a mollusc
+mc Hoe heet de jonge vorm van een vlinder? // What is the young form of a butterfly? | Rups//Caterpillar ; Larve van de mug//Mosquito larva ; Pop//Pupa ; Made//Maggot
+mc Welke bij legt alle eieren in een bijenkorf? // Which bee lays all the eggs in a hive? | De koningin//The queen ; De werkster//The worker ; De dar//The drone ; De wachter//The guard
+mc Welk insect kan het zwaarste gewicht dragen in verhouding tot zijn lichaam? // Which insect can carry the most relative to its body weight? | Mestkever//Dung beetle ; Mier//Ant ; Sprinkhaan//Grasshopper ; Bij//Bee
+mc Welk insect maakt geluid door zijn poten tegen zijn vleugels te wrijven? // Which insect makes sound by rubbing legs against wings? | Sprinkhaan//Grasshopper ; Bij//Bee ; Vlinder//Butterfly ; Mier//Ant
+mc Welke vlinder trekt elk jaar duizenden kilometers van Canada naar Mexico? // Which butterfly migrates thousands of km from Canada to Mexico? | Monarchvlinder//Monarch butterfly ; Dagpauwoog//Peacock butterfly ; Koolwitje//Cabbage white ; Atalanta//Red admiral
+mc Welk insect bidt volgens zijn naam? // Which insect 'prays' according to its name? | Bidsprinkhaan//Praying mantis ; Wandelende tak//Stick insect ; Libel//Dragonfly ; Kakkerlak//Cockroach
+tf Libellen bestonden al vóór de dinosauriërs. // Dragonflies existed before the dinosaurs. | W
+tf Mieren slapen nooit. // Ants never sleep. | N
+gs Hoeveel ogen heeft een bij (incl. kleine ocelli)? // How many eyes does a bee have (incl. small ocelli)? | 5 | ogen//eyes
+gs Hoeveel bloemen moet een bij ongeveer bezoeken voor 1 kg honing (in miljoen)? // About how many million flowers must bees visit for 1 kg of honey? | 4 | miljoen//million
+@choice zeedieren
+mc Welk zeedier heeft geen hersenen, hart of bloed? // Which sea creature has no brain, heart or blood? | Kwal//Jellyfish ; Octopus ; Zeepaardje//Seahorse ; Dolfijn//Dolphin
+mc Welke kwal is (biologisch gezien) 'onsterfelijk'? // Which jellyfish is biologically 'immortal'? | Turritopsis dohrnii ; Portugees oorlogsschip//Portuguese man o' war ; Zeewesp//Box jellyfish ; Kompaskwal//Compass jellyfish
+mc Welke haai heeft een kop in de vorm van een hamer? // Which shark has a hammer-shaped head? | Hamerhaai//Hammerhead ; Tijgerhaai//Tiger shark ; Witte haai//Great white ; Walvishaai//Whale shark
+mc Welke 'walvis' is eigenlijk de grootste dolfijn? // Which 'whale' is actually the largest dolphin? | Orka//Orca ; Potvis//Sperm whale ; Bultrug//Humpback ; Narwal//Narwhal
+mc Welk zoogdier leeft in de Noordzee en zie je soms op Belgische stranden? // Which mammal lives in the North Sea and is sometimes seen on Belgian beaches? | Zeehond (en bruinvis)//Seal (and porpoise) ; Ijsbeer//Polar bear ; Walrus ; Orka//Orca
+mc Welke vis zwemt duizenden km om in de Sargassozee te paaien? // Which fish swims thousands of km to spawn in the Sargasso Sea? | Paling (aal)//Eel ; Zalm//Salmon ; Kabeljauw//Cod ; Haring//Herring
+mc Welk schaaldier wordt rood als je het kookt? // Which crustacean turns red when cooked? | Kreeft//Lobster ; Mossel//Mussel ; Oester//Oyster ; Inktvis//Squid
+mc Welk dier kan inkt spuiten om te ontsnappen? // Which animal can squirt ink to escape? | Inktvis/octopus//Squid/octopus ; Kwal//Jellyfish ; Krab//Crab ; Zeester//Starfish
+tf Een zeester heeft geen hersenen. // A starfish has no brain. | W
+gs Hoeveel tentakels heeft een octopus? // How many arms does an octopus have? | 8 | armen//arms
+@cat eten
+@choice belgisch
+mc Wat is 'stoemp'? // What is 'stoemp'? | Aardappelpuree met groenten//Mashed potatoes with vegetables ; Soep//Soup ; Worst//Sausage ; Taart//Tart
+mc Wat is 'vol-au-vent' in België? // What is 'vol-au-vent' in Belgium? | Kippenragout in een bladerdeegbakje (of met frieten)//Chicken ragout in puff pastry (or with fries) ; Visgerecht//Fish dish ; Soep//Soup ; Dessert
+mc Wat is 'balletjes in tomatensaus' in Vlaanderen? // What are 'balletjes in tomatensaus'? | Gehaktballen in tomatensaus//Meatballs in tomato sauce ; Kaasballetjes//Cheese balls ; Snoepjes//Sweets ; Aardappelballetjes//Potato balls
+mc Wat is 'paling in 't groen'? // What is 'paling in 't groen'? | Paling in groene kruidensaus//Eel in green herb sauce ; Groene pasta//Green pasta ; Spinaziesoep//Spinach soup ; Groene curry//Green curry
+mc Wat is 'garnaalkroket'? // What is a 'garnaalkroket'? | Kroket gevuld met grijze garnalen//Croquette filled with brown shrimps ; Garnalensoep//Shrimp soup ; Visstick//Fish finger ; Garnalensalade//Shrimp salad
+mc Wat is 'tomaat-garnaal'? // What is 'tomaat-garnaal'? | Tomaat gevuld met garnalen en mayonaise//Tomato stuffed with shrimp and mayo ; Garnalensoep met tomaat//Shrimp-tomato soup ; Pasta met garnalen//Shrimp pasta ; Pizza
+mc Welk Belgisch dessert is ijs met warme chocoladesaus? // Which Belgian dessert is ice cream with hot chocolate sauce? | Dame blanche ; Sabayon ; Merveilleux ; Mattentaart
+mc Wat is een 'merveilleux'? // What is a 'merveilleux'? | Meringue met slagroom en chocoladeschilfers//Meringue with cream and chocolate shavings ; Pannenkoek//Pancake ; Wafel//Waffle ; Praline
+mc Wat is 'boterhammen met choco' in België? // What is 'choco' on bread in Belgium? | Chocoladepasta//Chocolate spread ; Hagelslag//Sprinkles ; Kaas//Cheese ; Confituur//Jam
+mc Hoe heet de Belgische hamburger-snack met een donkere, zoete saus? // What is the Belgian burger snack with dark sauce called? | Bicky Burger ; Big Mac ; Whopper ; Boulet
+mc Welke Belgische mosterd uit Gent is beroemd? // Which Belgian mustard from Ghent is famous? | Tierenteyn ; Bister ; Amora ; Maille
+mc Welke Belgische jenever- en likeursoort uit Limburg heet 'Hasseltse'? // Which Limburg spirit is 'Hasseltse'? | Jenever ; Advocaat ; Elixir d'Anvers ; Kriek
+mc Welke Antwerpse kruidenlikeur heet naar de stad? // Which Antwerp herbal liqueur is named after the city? | Elixir d'Anvers ; Chartreuse ; Jägermeister ; Bénédictine
+mc Welk bier is een Belgisch fruitbier met kersen? // Which Belgian beer is a cherry fruit beer? | Kriek ; Duvel ; Westmalle ; Stella
+mc Welk bier ontstaat door spontane gisting in de streek rond Brussel? // Which beer is made by spontaneous fermentation around Brussels? | Lambiek (geuze)//Lambic (gueuze) ; Pils ; Tripel ; Stout
+tf Grijze garnalen worden vooral gevangen in de Noordzee. // Brown shrimps are mainly caught in the North Sea. | W
+@choice italiaans
+mc Wat is 'ossobuco'? // What is 'ossobuco'? | Gestoofde kalfsschenkel//Braised veal shank ; Pasta ; Risotto ; Soep//Soup
+mc Uit welke stad komt de 'saltimbocca'? // Which city does saltimbocca come from? | Rome ; Napels//Naples ; Milaan//Milan ; Florence
+mc Wat is 'bruschetta'? // What is bruschetta? | Geroosterd brood met tomaat en knoflook//Toasted bread with tomato and garlic ; Pizza ; Pasta ; Soep//Soup
+mc Wat is 'pesto alla genovese' van oorsprong? // Where is pesto alla genovese from? | Genua//Genoa ; Napels//Naples ; Rome ; Venetië//Venice
+mc Welke Italiaanse kaas is wit, zacht en gaat op pizza? // Which white soft Italian cheese goes on pizza? | Mozzarella ; Parmezaan//Parmesan ; Gorgonzola ; Pecorino
+mc Welke Italiaanse blauwschimmelkaas is bekend? // Which Italian blue cheese is well known? | Gorgonzola ; Mozzarella ; Ricotta ; Taleggio
+mc Wat is 'limoncello'? // What is limoncello? | Citroenlikeur//Lemon liqueur ; Citroensorbet//Lemon sorbet ; Citroentaart//Lemon tart ; Limonade//Lemonade
+mc Wat is 'panna cotta'? // What is panna cotta? | Opgestijfde room (dessert)//Set cream dessert ; Pasta met room//Pasta with cream ; Broodje//Bread roll ; Soep//Soup
+mc Wat is 'focaccia'? // What is focaccia? | Plat Italiaans brood met olijfolie//Flat Italian bread with olive oil ; Pasta ; Kaas//Cheese ; Ijs//Ice cream
+mc Welke pastavorm lijkt op schuin gesneden buisjes? // Which pasta shape looks like diagonally cut tubes? | Penne ; Farfalle ; Orecchiette ; Linguine
+mc Welke pastavorm heet letterlijk 'oortjes'? // Which pasta shape is literally 'little ears'? | Orecchiette ; Ravioli ; Tortellini ; Conchiglie
+tf Op een echte Napolitaanse pizza hoort ananas. // Pineapple belongs on a real Neapolitan pizza. | N
