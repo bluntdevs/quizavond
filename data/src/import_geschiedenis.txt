@@ -31,7 +31,6 @@ tf De Slag om Stalingrad eindigde in februari 1943. // The Battle of Stalingrad 
 mc In welk jaar begon de Cubacrisis? // In what year did the Cuban Missile Crisis start? | 1962 ; 1964 ; 1958 ; 1960
 tf Japan viel Pearl Harbor aan op 7 december 1942. // On December 7, 1942 the Japanese attacked Pearl Harbor. | N
 tf ANZAC staat voor Australian and New Zealand Army Corps. // The acronym ANZAC means Australian New Zealand Army Corps. | W
-mc In welk jaar begon de Franse Revolutie? // In what year did the French Revolution begin? | 1789 ; 1693 ; 1724 ; 1637
 tf Het woord 'holocaust' komt uit het Grieks en betekende oorspronkelijk 'offer door vuur'. // Holocaust is a Greek word, originally meaning sacrifice by fire. | W
 tf Anna van Oostenrijk was de moeder van de Franse Zonnekoning Lodewijk XIV. // Anne of Austria was the mother of Louis XIV of France (the Sun King). | W
 mc In welk jaar werd de Nederlandse SDAP (voorloper van de PvdA) opgericht? // In what year was the Dutch Labour Party (SDAP) founded? | 1894 ; 1850 ; 1928 ; 1872

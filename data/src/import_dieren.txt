@@ -52,7 +52,6 @@ tf De grizzlybeer is een ondersoort van de bruine beer. // The grizzly bear is a
 mc Hoe heet een groep hyena's in het Engels? // What is a group of hyenas called? | Clan ; Pack ; Posse ; Giggle
 mc Welke kleur heeft de huid van een ijsbeer? // What colour is a polar bear's skin? | Zwart//Black ; Wit//White ; Roze//Pink ; Geel//Yellow
 mc Rond welk jaar stierf de dodo uit? // Around what year did the dodo become extinct? | 1681 ; 1705 ; 1789 ; 1803
-mc Hoe noem je een vrouwelijk schaap? // What is a female sheep called? | Ooi//Ewe ; Veulen//Colt ; Vacht//Fleece ; Ram
 tf Er bestaan kikkers die kunnen zweven van boom tot boom. // There are frogs that can glide from tree to tree. | W
 mc Welke kleur hebben wilde goudvissen? // What color are wild goldfish? | Groenachtig//Greenish ; Zilver//Silver ; Oranje//Orange ; Geel//Yellow
 tf Alle dinosaurussen stierven uit door de inslag van een meteoriet. // All dinosaurs died out due to a meteor hitting the Earth. | N

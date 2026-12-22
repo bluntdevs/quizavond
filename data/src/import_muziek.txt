@@ -7,7 +7,6 @@ mc Welke band bracht in 1997 'Bitter Sweet Symphony' uit? // What band released 
 mc 'Finlandia' is ook een bekende wodka. Welke Finse componist schreef het symfonische gedicht 'Finlandia'? // Also the name of a famous vodka, Finlandia was a symphonic poem first written in 1899 by what Finnish composer? | Jean Sibelius ; Frederic Chopin ; Edvard Grieg ; Magnus Lindberg
 mc Hoe vaak trouwde Ludwig van Beethoven? // How many times was Ludwig van Beethoven married? | 0 keer//0 ; 1 keer//1 ; 3 keer//3 ; 2 keer//2
 tf De Beatles hadden een nummer dat eerst 'Scrambled Eggs' heette. // The Beatles had a song originally called Scrambled Eggs. | W
-mc In welk jaar overleed Freddie Mercury? // What year did Freddie Mercury die? | 1991 ; 1994 ; 1989 ; 1988
 mc Hoeveel accordeons telt een standaard symfonieorkest? // How many accordions are in the standard symphony orchestra? | 0 ; 2 ; 1 ; 4
 tf Beyoncé was een van de oorspronkelijke leden van Destiny's Child. // Beyonce is one of the original members of  Destinys Child. | W
 tf Elvis nam zijn eerste plaatje op als verrassingscadeau voor zijn moeder. // Elvis made his first record as a surprise gift for his mom. | W
