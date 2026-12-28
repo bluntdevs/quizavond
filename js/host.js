@@ -35,7 +35,8 @@ const H = {
 const app = document.getElementById('app');
 const T = (k, v) => tr(H.lang, k, v);
 const L = (obj) => obj[H.lang] || obj.nl;
-const IN_GAME = ['rules', 'countdown', 'question', 'review', 'standings'];
+const IN_GAME = ['rules', 'countdown', 'question', 'review', 'standings', 'boardroll'];
+function isBoard() { return H.game === 'board'; }
 
 /* ---------- opstart ---------- */
 async function loadBank(fresh) {
@@ -69,7 +70,7 @@ function addSoundButton() {
 }
 
 /* Terugknop linksboven: past zich aan het huidige scherm aan */
-const IN_PLAY = ['countdown', 'question', 'review', 'standings'];
+const IN_PLAY = ['countdown', 'question', 'review', 'standings', 'boardroll'];
 function backTarget() {
   if (H.phase === 'lobby') return () => renderSettings();
   if (H.phase === 'rules') return () => { H.plan = null; renderLobby(); };
@@ -88,7 +89,7 @@ function stopGame() {
   clearTimers();
   H.paused = null;
   const ov = document.querySelector('.pauseov'); if (ov) ov.remove();
-  H.cd = null; H.cur = null; readyBox = null;
+  H.cd = null; H.cur = null; readyBox = null; H.board = null;
   for (const p of H.players.values()) { p.score = 0; p.roundStart = 0; p.skipped = false; }
   H.plan = null;
   renderLobby();
@@ -110,7 +111,7 @@ function renderSetup(msg) {
   const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
     onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
   const allN = H.bank.questions.length;
-  const ready = (g) => g === 'quiz';
+  const ready = (g) => g === 'quiz' || g === 'board';
   const modeCard = (g, title, desc, extra) => el('button', { class: 'modecard' + (H.game === g ? ' on' : '') + (ready(g) ? '' : ' soon'),
     onclick: () => { H.game = g; storeSet('nyq_game', g); renderSetup(); } },
   el('div', { class: 'mtitle' }, title), el('div', { class: 'mdesc' }, desc), extra ? el('div', { class: 'mextra' }, extra) : null);
@@ -120,7 +121,7 @@ function renderSetup(msg) {
     el('h3', { class: 'muted' }, T('modeTitle')),
     el('div', { class: 'modes' },
       modeCard('quiz', '🧠 ' + T('gameQuiz'), T('gameQuizDesc'), T('questionsInBank', { n: allN })),
-      modeCard('board', '🎲 ' + T('gameBoard'), T('gameBoardDesc'), T('comingSoon')),
+      modeCard('board', '🎲 ' + T('gameBoard'), T('gameBoardDesc'), T('boardSquares')),
       modeCard('boarddrink', '🍻 ' + T('gameBoardDrink'), T('gameBoardDrinkDesc'), T('comingSoon'))),
     msg ? el('p', { class: 'muted small' }, msg) : null,
     el('p', { class: 'muted small' }, 'v' + APP_VERSION),
@@ -138,12 +139,13 @@ function renderSettings(msg) {
       e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
     } }, '🔄 ' + T('checkUpdates'))));
   app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
-    el('h1', null, '🧠 ' + T('gameQuiz')),
+    el('h1', null, isBoard() ? '🎲 ' + T('gameBoard') : '🧠 ' + T('gameQuiz')),
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
-      toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
+      isBoard() ? null : toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
       toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
-      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
+      isBoard() ? null : toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
+    isBoard() ? el('p', { class: 'muted small' }, T('boardSettingsInfo')) : null,
     msg ? el('p', { class: 'muted small' }, msg) : null,
     repN ? el('p', { class: 'muted small' }, T('reportedCount', { n: repN }), ' · ',
       el('a', { href: '#', onclick: (e) => { e.preventDefault(); downloadReported(); } }, T('downloadReported'))) : null,
@@ -285,7 +287,7 @@ function onMessage(conn, m) {
     }
     p.lastSeen = Date.now();
     send(p, { t: 'welcome', pid, name: p.name, code: H.code, categories: H.bank.categories,
-      available: availableChoices(), cats: availableCats(), topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn, randomTopics: isRandom() });
+      available: availableChoices(), cats: availableCats(), topics: p.topics, joker: p.joker, mode: isBoard() ? 'board' : H.mode, jokerOn: H.jokerOn && !isBoard(), randomTopics: isRandom() && !isBoard() });
     sendView(p);
     if (H.paused && H.paused.drops.has(pid)) {
       H.paused.drops.delete(pid);
@@ -303,6 +305,7 @@ function onMessage(conn, m) {
     const v = validateTopics(isRandom() ? p.topics : m.topics, m.joker);
     if (v) { p.topics = v.topics; p.joker = v.joker; sendView(p); refreshLive(); }
   } else if (m.t === 'answer') onAnswer(p, m);
+  else if (m.t === 'roll') boardRoll(p);
   else if (m.t === 'ready' && (H.phase === 'rules' || H.phase === 'standings')) {
     H.ready.add(p.pid); sendView(p); refreshLive(); checkAllReady();
   }
@@ -357,6 +360,7 @@ function validateTopics(list, joker) {
 }
 
 function playerReady(p) {
+  if (isBoard()) return true;
   if (H.mode === 'year') return !H.jokerOn || !!p.joker;
   return !!(p.topics && p.topics.length === TOPIC_COUNT) && (!H.jokerOn || !!p.joker);
 }
@@ -371,9 +375,11 @@ function viewFor(p) {
   const lang = p.lang;
   const hide = H.phase === 'question' || H.phase === 'countdown' || H.phase === 'review';
   const base = { phase: H.phase, score: hide ? p.roundStart : p.score, name: p.name };
+  if (isBoard() && H.board) base.bpos = H.board.pos[p.pid] || 0;
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
-  if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn, randomTopics: isRandom(), cats: availableCats(), available: availableChoices() });
+  if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: isBoard() ? 'board' : H.mode, jokerOn: H.jokerOn && !isBoard(), randomTopics: isRandom() && !isBoard(), cats: availableCats(), available: availableChoices() });
   if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid), rules: H.phoneQ ? rulesKeys() : null });
+  if (H.phase === 'boardroll') return Object.assign(base, boardViewFor(p, lang));
   if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang), wait: cdWaitText(H.cdOpts, lang), sub: H.cdOpts.phoneSub ? H.cdOpts.phoneSub(lang) : null });
   if (H.phase === 'question' && H.cur) {
     const c = H.cur;
@@ -381,12 +387,12 @@ function viewFor(p) {
     return Object.assign(base, {
       key: c.key, kind: c.kind, opts: c.optsFor(lang), unit: c.unitFor(lang),
       elapsed: Date.now() - H.qStart, dur: H.qDur,
-      answered: a ? a.val : null, qn: H.qi + 1, qTotal: H.plan[H.r].slots.length,
+      answered: a ? a.val : null, qn: H.qi + 1, qTotal: isBoard() ? null : H.plan[H.r].slots.length,
     }, phoneQuestion(c, lang));
   }
   if (H.phase === 'review') return base;
   if (H.phase === 'standings' || H.phase === 'final') {
-    return Object.assign(base, { rank: rankOf(p), total: H.players.size, nextRound: H.r + 2, ready: H.ready.has(p.pid) });
+    return Object.assign(base, { rank: rankOf(p), total: H.players.size, nextRound: H.r + 2, ready: H.ready.has(p.pid), board: isBoard() });
   }
   return base;
 }
@@ -398,7 +404,7 @@ function renderLobby() {
   const list = el('div', { class: 'plist' });
   const perSel = el('select', { class: 'sel', onchange: (e) => { H.perRoundK = Number(e.target.value); refreshLive(); } });
   const perHint = el('span', { class: 'muted small' });
-  const setSummary = [H.jokerOn ? '🃏 ' + T('jokerSetting') + ': ' + T('on') : '🃏 ' + T('jokerSetting') + ': ' + T('off'),
+  const setSummary = isBoard() ? '🎲 ' + T('gameBoard') + ' · ' + T('boardSquares') : [H.jokerOn ? '🃏 ' + T('jokerSetting') + ': ' + T('on') : '🃏 ' + T('jokerSetting') + ': ' + T('off'),
     H.mode === 'all' ? '🎲 ' + T('randomSetting') + ': ' + (H.randomTopics ? T('yes') : T('no')) : null].filter(Boolean).join(' · ');
   const startBtn = el('button', { class: 'btn primary big', onclick: startGame }, T('start'));
   const reason = el('p', { class: 'muted' });
@@ -413,7 +419,7 @@ function renderLobby() {
       el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code))),
     el('div', { class: 'lobby-right' },
       el('h2', null, T('players'), ' ', el('span', { class: 'pcount' })), list,
-      el('div', { class: 'settings' },
+      isBoard() ? null : el('div', { class: 'settings' },
         el('label', null, T('perRound'), perSel, perHint)),
       startBtn, reason)));
   lobbyEls = { list, perSel, perHint, startBtn, reason, count: app.querySelector('.pcount') };
@@ -442,16 +448,18 @@ function refreshLive() {
         ...[1, 2, 3, 4, 5, 6, 7, 8].map((k) => el('option', { value: k, selected: k === prev }, String(k * n))));
       lobbyEls.perHint.textContent = prev ? T('totalQ', { n: prev * n * roundsFor(H.mode).length }) : '';
     }
-    const ready = ps.length >= MIN_PLAYERS && ps.every(playerReady) && H.perRoundK > 0;
+    const ready = ps.length >= MIN_PLAYERS && ps.every(playerReady) && (H.perRoundK > 0 || isBoard());
     lobbyEls.startBtn.style.display = ready ? '' : 'none';
     lobbyEls.reason.textContent = ps.length < MIN_PLAYERS ? T('needPlayers', { n: MIN_PLAYERS })
-      : !ps.every(playerReady) ? T('waitTopics') : !H.perRoundK ? T('chooseCount') : '';
+      : !ps.every(playerReady) ? T('waitTopics') : !H.perRoundK && !isBoard() ? T('chooseCount') : '';
   } else if (H.phase === 'setup') {
     const c = document.querySelector('.setup-qr .muted.small'); if (c) c.textContent = T('playersJoined', { n: H.players.size });
 } else if (H.phase === 'question') {
     updateAnsweredCount();
   } else if (H.phase === 'rules' || H.phase === 'standings') {
     renderReadyList();
+  } else if (H.phase === 'boardroll') {
+    updateBoardPanel();
   }
   if (H.paused) renderPauseOverlay();
 }
@@ -605,7 +613,8 @@ function makeInstance(slot) {
 /* ---------- spelverloop ---------- */
 function startGame() {
   const ps = [...H.players.values()];
-  if (ps.length < MIN_PLAYERS || !ps.every(playerReady) || !H.perRoundK) return;
+  if (ps.length < MIN_PLAYERS || !ps.every(playerReady) || (!H.perRoundK && !isBoard())) return;
+  if (isBoard()) { startBoard(); return; }
   keepAwake();
   for (const p of ps) { p.score = 0; p.roundStart = 0; p.skipped = false; }
   H.plan = buildPlan();
@@ -628,6 +637,7 @@ function renderRules() {
 }
 
 function rulesKeys() {
+  if (isBoard()) return [H.phoneQ ? 'brules1phone' : 'brules1', 'brules2', 'brules3', 'brules4', 'brules5', 'brules6', 'brules7'];
   return ['rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
 }
 
@@ -653,6 +663,7 @@ function afterAllReady() {
   if (H.phase !== 'rules' && H.phase !== 'standings') return;
   if (H.phase === 'standings') H.r++;
   readyBox = null;
+  if (isBoard()) { boardNext(); return; }
   startRound();
 }
 
@@ -771,7 +782,8 @@ function showQuestion() {
   H.phase = 'question';
   H.lastUrgent = null;
   const def = roundsFor(H.mode)[H.r];
-  H.qDur = (H.roundSecs[def.id] || DEFAULT_ROUND_SECS[def.id] || 15) * 1000;
+  H.qDur = (isBoard() ? (['gs', 'wb'].includes(slot.q.type) ? DEFAULT_ROUND_SECS.gok : DEFAULT_ROUND_SECS.kennis)
+    : (H.roundSecs[def.id] || DEFAULT_ROUND_SECS[def.id] || 15)) * 1000;
   H.qStart = Date.now();
   H.usedEver.add(slot.q.id);
   storeSet('nyq_used', [...H.usedEver].slice(-5000));
@@ -836,7 +848,7 @@ function renderQuestion() {
   const timerNum = el('div', { class: 'tnum' });
   const ansCount = el('div', { class: 'acount' });
   const head = el('div', { class: 'qhead' },
-    el('span', null, `${def.icon} ${L(def)} · ${T('question')} ${H.qi + 1}/${H.plan[H.r].slots.length}`), topicTag(c.slot, false));
+    el('span', null, isBoard() ? `🎲 ${T('question')} ${H.qi + 1}` : `${def.icon} ${L(def)} · ${T('question')} ${H.qi + 1}/${H.plan[H.r].slots.length}`), topicTag(c.slot, false));
   const footer = el('div', { class: 'qfoot' },
     el('div', { class: 'tline' }, timerNum, timerBar),
     el('div', { class: 'row' }, ansCount,
@@ -899,6 +911,7 @@ function clearTimers() {
   clearTimeout(H.qTimeout);
   clearTimeout(H.cdTimer);
   clearTimeout(H.reviewTimer);
+  clearTimeout(H.boardTimer);
   cancelAnimationFrame(H.timerRaf);
 }
 
@@ -932,6 +945,7 @@ function endQuestion() {
 }
 
 function afterQuestion() {
+  if (isBoard()) { boardResult(); return; }
   if (H.qi + 1 < H.plan[H.r].slots.length) {
     H.qi++;
     const next = H.qi;
@@ -987,6 +1001,8 @@ function resumeGame() {
   } else if (H.phase === 'review') {
     H.reviewStart += dt;
     scheduleReview();
+  } else if (H.phase === 'boardroll') {
+    boardResume();
   }
   broadcastViews();
   refreshLive();
@@ -1100,7 +1116,7 @@ function renderStandings(final) {
       if (!p) return el('div', { class: 'pod empty' });
       const medal = ['🥇', '🥈', '🥉'][rank(p) - 1] || '';
       return el('div', { class: 'pod pos' + i }, el('div', { class: 'medal' }, medal), el('div', { class: 'pname' }, p.name),
-        el('div', { class: 'pscore' }, p.score + ' ' + T('points')), el('div', { class: 'block' }, rank(p)));
+        el('div', { class: 'pscore' }, isBoard() ? T('squareN', { n: p.score }) : p.score + ' ' + T('points')), el('div', { class: 'block' }, rank(p)));
     }));
     content = [el('h1', null, '🎉 ' + T('finalStandings')), podium, standingsTable(ps, rank, true),
       el('div', { class: 'row center-row' },
@@ -1152,3 +1168,298 @@ document.addEventListener('keydown', (e) => {
   }
 });
 window.addEventListener('beforeunload', (e) => { if (H.phase !== 'setup' && H.players.size) { e.preventDefault(); e.returnValue = ''; } });
+
+/* ======================================================================
+   Bordspelquiz (ganzenbord): vraag → wie juist is gooit (snelste: 2 dobbelstenen)
+   ====================================================================== */
+const BOARD_END = 63;
+const BOARD_GEESE = [5, 9, 14, 18, 23, 27, 32, 36, 41, 45, 50, 54, 59];
+const BOARD_SPECIAL = {
+  6: { t: 'bridge', to: 12, icon: '🌉' },
+  19: { t: 'inn', skip: 1, icon: '🍺' },
+  31: { t: 'well', skip: 2, icon: '🕳️' },
+  42: { t: 'maze', to: 30, icon: '🌀' },
+  52: { t: 'prison', skip: 3, icon: '⛓️' },
+  58: { t: 'death', to: 0, icon: '💀' },
+};
+const GOOSE_ICON = '🦢';
+const BOARD_DEF = { id: 'board', icon: '🎲', nl: 'Bordspelquiz', en: 'Board quiz', types: ['mc', 'mc', 'tf', 'rb', 'ph', 'gs', 'wb'] };
+const PAWN_COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#8b5a2b', '#14b8a6'];
+const ROLL_WAIT_MS = 20000;
+
+function boardIcon(i) {
+  if (i === 0) return '🏁';
+  if (i === BOARD_END) return '🏆';
+  if (BOARD_GEESE.includes(i)) return GOOSE_ICON;
+  return BOARD_SPECIAL[i] ? BOARD_SPECIAL[i].icon : '';
+}
+function boardCell(i) { const row = Math.floor(i / 8), c = i % 8; return { row, col: row % 2 ? 7 - c : c }; }
+
+function startBoard() {
+  keepAwake();
+  const ps = [...H.players.values()];
+  H.usedThisGame = new Set();
+  H.board = { pos: {}, skip: {}, color: {}, st: {}, queue: [], busy: false, winner: null, anim: {} };
+  ps.forEach((p, i) => { p.score = 0; p.roundStart = 0; p.skipped = false; H.board.pos[p.pid] = 0; H.board.skip[p.pid] = 0; H.board.color[p.pid] = PAWN_COLORS[i % PAWN_COLORS.length]; });
+  H.plan = [{ def: BOARD_DEF, slots: [] }];
+  H.r = 0; H.qi = -1;
+  renderRules();
+}
+
+function boardNext() {
+  if (!H.board || H.board.winner) return;
+  if (H.paused) { H.board.pendingNext = true; return; }
+  clearTimers();
+  H.qi++;
+  const slot = { pid: null, owner: '', cat: null, joker: null, types: BOARD_DEF.types };
+  fillSlot(slot);
+  H.plan[0].slots.push(slot);
+  const pre = slot.q && slot.q.type === 'ph' ? preloadImages([slot]) : Promise.resolve();
+  const n = H.qi + 1;
+  countdown({ labelFor: (l) => `🎲 ${tr(l, 'question')} ${n}`, then: () => pre.then(showQuestion) });
+}
+
+function boardResult() {
+  clearTimers();
+  const b = H.board, c = H.cur, res = c.slot.done ? c.slot.done.results : new Map();
+  H.phase = 'boardroll';
+  b.queue = []; b.busy = false; b.st = {};
+  for (const p of H.players.values()) {
+    const r = res.get(p.pid) || {};
+    if (b.skip[p.pid] > 0) { b.st[p.pid] = { k: 'skip', left: b.skip[p.pid], why: b.skipWhy && b.skipWhy[p.pid] }; b.skip[p.pid]--; }
+    else if (r.correct && p.connected && !p.skipped) b.st[p.pid] = { k: 'can', dice: r.fastest ? 2 : 1 };
+    else b.st[p.pid] = { k: c.slot.done && c.slot.done.answers.has(p.pid) ? 'wrong' : 'none' };
+  }
+  renderBoardScreen();
+  broadcastViews();
+  if (Object.values(b.st).some((x) => x.k === 'can')) scheduleAutoRoll(ROLL_WAIT_MS);
+  else H.boardTimer = setTimeout(boardMaybeNext, 4500);
+}
+
+function scheduleAutoRoll(ms) {
+  clearTimeout(H.boardTimer);
+  H.board.autoAt = Date.now() + ms;
+  H.boardTimer = setTimeout(() => rollForAll(), ms);
+}
+function rollForAll() {
+  if (H.phase !== 'boardroll' || H.paused) return;
+  for (const p of H.players.values()) if (H.board.st[p.pid] && H.board.st[p.pid].k === 'can') boardRoll(p, true);
+}
+
+function boardRoll(p, auto) {
+  if (H.phase !== 'boardroll' || H.paused || !H.board) return;
+  const st = H.board.st[p.pid];
+  if (!st || st.k !== 'can') return;
+  const vals = Array.from({ length: st.dice }, () => 1 + Math.floor(Math.random() * 6));
+  H.board.st[p.pid] = { k: 'rolling', dice: st.dice, vals, auto: !!auto };
+  H.board.queue.push(p.pid);
+  sendView(p);
+  updateBoardPanel();
+  processRollQueue();
+}
+
+const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
+async function processRollQueue() {
+  const b = H.board;
+  if (!b || b.busy) return;
+  b.busy = true;
+  while (b.queue.length && H.board === b) {
+    const pid = b.queue.shift();
+    const p = H.players.get(pid);
+    const st = b.st[pid];
+    if (!p || !st) continue;
+    await animateDice(p, st.vals);
+    const sum = st.vals.reduce((a, x) => a + x, 0);
+    const from = b.pos[pid];
+    let to = Math.min(BOARD_END, from + sum);
+    await movePawn(pid, from, to);
+    const effects = [];
+    // speciale vakjes (gans kan meerdere keren na elkaar)
+    for (let guard = 0; guard < 10 && to < BOARD_END; guard++) {
+      if (BOARD_GEESE.includes(to)) {
+        effects.push({ key: 'effGoose', n: sum });
+        updateBoardPanel(pid, effects);
+        Sound.tick();
+        await sleep(700);
+        const nxt = Math.min(BOARD_END, to + sum);
+        await movePawn(pid, to, nxt);
+        to = nxt;
+        continue;
+      }
+      const sp = BOARD_SPECIAL[to];
+      if (sp) {
+        effects.push({ key: 'eff_' + sp.t });
+        updateBoardPanel(pid, effects);
+        if (sp.to !== undefined) { await sleep(700); Sound.end(); await jumpPawn(pid, sp.to); to = sp.to; }
+        if (sp.skip) { b.skip[pid] = sp.skip; b.skipWhy = b.skipWhy || {}; b.skipWhy[pid] = sp.t; }
+      }
+      break;
+    }
+    b.pos[pid] = to;
+    if (to >= BOARD_END) { effects.push({ key: 'effWin' }); if (!b.winner) b.winner = pid; }
+    b.st[pid] = { k: 'done', vals: st.vals, sum, to, effects, auto: st.auto };
+    updateBoardPanel();
+    sendView(p);
+    if (b.winner) break;
+    await sleep(400);
+  }
+  b.busy = false;
+  if (H.board !== b) return;
+  if (b.winner) { clearTimeout(H.boardTimer); Sound.go(); setTimeout(() => { if (H.board === b) boardFinish(); }, 2500); return; }
+  boardCheckDone();
+}
+
+function boardCheckDone() {
+  const b = H.board;
+  if (!b || H.phase !== 'boardroll' || b.busy || b.winner) return;
+  const open = Object.values(b.st).some((x) => x.k === 'can' || x.k === 'rolling');
+  if (!open) { clearTimeout(H.boardTimer); H.boardTimer = setTimeout(boardMaybeNext, 3000); updateBoardPanel(); }
+}
+function boardMaybeNext() { if (H.phase === 'boardroll' && !H.paused) boardNext(); }
+function boardResume() {
+  const b = H.board;
+  if (!b) return;
+  if (b.pendingNext) { b.pendingNext = false; boardNext(); return; }
+  if (Object.values(b.st).some((x) => x.k === 'can')) scheduleAutoRoll(10000);
+  else if (!b.busy && !b.winner) { clearTimeout(H.boardTimer); H.boardTimer = setTimeout(boardMaybeNext, 3000); }
+  updateBoardPanel();
+}
+
+function boardFinish() {
+  for (const p of H.players.values()) p.score = H.board.pos[p.pid] || 0;
+  renderStandings(true);
+}
+
+/* ---------- tekenen ---------- */
+let boardEls = null;
+function renderBoardScreen() {
+  const b = H.board;
+  const grid = el('div', { class: 'bgrid' });
+  for (let i = 0; i <= BOARD_END; i++) {
+    const { row, col } = boardCell(i);
+    const kind = i === 0 ? 'start' : i === BOARD_END ? 'end' : BOARD_GEESE.includes(i) ? 'goose' : BOARD_SPECIAL[i] ? 'sp ' + BOARD_SPECIAL[i].t : '';
+    grid.append(el('div', { class: 'bcell ' + kind + ((row + col) % 2 ? ' alt' : ''), style: `grid-row:${8 - row};grid-column:${col + 1}` },
+      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' }, boardIcon(i))));
+  }
+  const pawns = el('div', { class: 'bpawns' });
+  const board = el('div', { class: 'board' }, grid, pawns);
+  const panel = el('div', { class: 'bpanel' });
+  app.replaceChildren(el('div', { class: 'bscreen' }, board, panel));
+  boardEls = { pawns, panel, pawnEl: {} };
+  for (const p of H.players.values()) {
+    const pe = el('div', { class: 'pawn', style: `background:${b.color[p.pid]}`, title: p.name }, p.name.slice(0, 1).toUpperCase());
+    boardEls.pawnEl[p.pid] = pe;
+    pawns.append(pe);
+  }
+  placePawns();
+  updateBoardPanel();
+}
+
+function placePawns(only) {
+  if (!boardEls) return;
+  const b = H.board;
+  const shown = (pid) => (b.anim[pid] !== undefined ? b.anim[pid] : b.pos[pid]);
+  const byCell = {};
+  for (const p of H.players.values()) (byCell[shown(p.pid)] = byCell[shown(p.pid)] || []).push(p.pid);
+  const OFF = [[0, 0], [-22, -18], [22, -18], [-22, 18], [22, 18], [0, -26], [0, 26], [-28, 0], [28, 0], [-14, 0], [14, 0], [0, 0]];
+  for (const [cell, pids] of Object.entries(byCell)) {
+    const { row, col } = boardCell(Number(cell));
+    pids.forEach((pid, k) => {
+      const pe = boardEls.pawnEl[pid];
+      if (!pe) return;
+      const o = pids.length > 1 ? OFF[(k + 1) % OFF.length] : [0, 0];
+      pe.style.left = `calc(${(col + 0.5) * 12.5}% + ${o[0] * 0.13}%)`;
+      pe.style.top = `calc(${(7 - row + 0.5) * 12.5}% + ${o[1] * 0.13}%)`;
+      pe.classList.toggle('moving', only === pid);
+    });
+  }
+}
+
+async function movePawn(pid, from, to) {
+  const b = H.board;
+  for (let i = from + 1; i <= to; i++) {
+    if (H.board !== b) return;
+    b.anim[pid] = i; placePawns(pid); Sound.urgent();
+    await sleep(230);
+  }
+  delete b.anim[pid]; b.pos[pid] = to; placePawns();
+}
+async function jumpPawn(pid, to) {
+  const b = H.board;
+  b.anim[pid] = to; placePawns(pid);
+  await sleep(600);
+  delete b.anim[pid]; b.pos[pid] = to; placePawns();
+}
+
+function dieEl(n) {
+  const on = { 1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 2, 3, 5, 6, 8] }[n] || [];
+  return el('div', { class: 'die' }, [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => el('span', { class: on.includes(i) ? 'pip' : '' })));
+}
+
+async function animateDice(p, vals) {
+  if (!boardEls) return;
+  const box = boardEls.panel.querySelector('.bdicebox');
+  if (!box) return;
+  const head = el('div', { class: 'bdname', style: `color:${H.board.color[p.pid]}` }, '🎲 ' + p.name);
+  const row = el('div', { class: 'bdice rolling' });
+  box.replaceChildren(head, row);
+  for (let t = 0; t < 10; t++) {
+    row.replaceChildren(...vals.map(() => dieEl(1 + Math.floor(Math.random() * 6))));
+    Sound.tick();
+    await sleep(85);
+  }
+  row.classList.remove('rolling');
+  row.replaceChildren(...vals.map((v) => dieEl(v)), vals.length > 1 ? el('span', { class: 'bdsum' }, '= ' + vals.reduce((a, x) => a + x, 0)) : null);
+  await sleep(550);
+}
+
+function effText(e, l) { return tr(l, e.key, { n: e.n }); }
+
+function boardStatusText(st, l, pos) {
+  if (!st) return '';
+  if (st.k === 'skip') return tr(l, st.left > 1 ? 'bSkipMore' : 'bSkip', { n: st.left - 1, why: st.why ? tr(l, 'place_' + st.why) : '' });
+  if (st.k === 'can') return st.dice === 2 ? tr(l, 'bCan2') : tr(l, 'bCan1');
+  if (st.k === 'rolling') return '🎲 …';
+  if (st.k === 'wrong') return tr(l, 'bWrong');
+  if (st.k === 'none') return tr(l, 'bNone');
+  if (st.k === 'done') return `🎲 ${st.vals.join(' + ')}${st.vals.length > 1 ? ' = ' + st.sum : ''} → ${tr(l, 'squareN', { n: st.to })}` +
+    (st.effects && st.effects.length ? ' · ' + st.effects.map((e) => effText(e, l)).join(' ') : '');
+  return '';
+}
+
+function updateBoardPanel(livePid, liveEffects) {
+  if (!boardEls || H.phase !== 'boardroll') return;
+  const b = H.board, c = H.cur;
+  let box = boardEls.panel.querySelector('.bdicebox');
+  const keepDice = box && box.childNodes.length ? [...box.childNodes] : null;
+  const ps = [...H.players.values()].sort((x, y) => (b.pos[y.pid] || 0) - (b.pos[x.pid] || 0));
+  const anyCan = Object.values(b.st).some((x) => x.k === 'can');
+  const anyOpen = anyCan || Object.values(b.st).some((x) => x.k === 'rolling') || b.busy;
+  box = el('div', { class: 'bdicebox' }, ...(keepDice || [el('div', { class: 'muted' }, anyCan ? '📱 ' + T('bRollOnPhone') : '')]));
+  if (livePid && liveEffects && liveEffects.length) box.append(el('div', { class: 'bdeff' }, effText(liveEffects[liveEffects.length - 1], H.lang)));
+  boardEls.panel.replaceChildren(
+    el('div', { class: 'bq' }, el('div', { class: 'muted small' }, `🎲 ${T('question')} ${H.qi + 1}`),
+      el('div', { class: 'bqtext' }, c ? c.textFor(H.lang) : ''),
+      c ? el('div', { class: 'banswer' }, '✅ ' + c.correctTextFor(H.lang)) : null),
+    box,
+    el('div', { class: 'bplayers' }, ps.map((p) => {
+      const st = b.st[p.pid];
+      return el('div', { class: 'bprow ' + (st ? 'k-' + st.k : '') + (b.winner === p.pid ? ' win' : '') },
+        el('span', { class: 'pawn mini', style: `background:${b.color[p.pid]}` }, p.name.slice(0, 1).toUpperCase()),
+        el('span', { class: 'bpname' }, p.name + (p.connected ? '' : ' 💤')),
+        el('span', { class: 'bppos' }, String(b.pos[p.pid] || 0)),
+        el('div', { class: 'bpst' }, boardStatusText(st, H.lang)));
+    })),
+    el('div', { class: 'row bbtns' },
+      el('button', { class: 'btn ghost', onclick: () => pauseGame('manual') }, '⏸ ' + T('pause')),
+      anyCan ? el('button', { class: 'btn ghost', onclick: rollForAll }, '🎲 ' + T('bRollAll')) : null,
+      !anyOpen && !b.winner ? el('button', { class: 'btn primary', onclick: () => { clearTimeout(H.boardTimer); boardNext(); } }, T('bNextQ') + ' →') : null));
+  const nb = boardEls.panel.querySelector('.bbtns .btn.primary');
+  if (nb) setPrimary(nb);
+}
+
+function boardViewFor(p, lang) {
+  const b = H.board, st = b.st[p.pid] || {};
+  return { bst: st, bpos: b.pos[p.pid] || 0, bcolor: b.color[p.pid], btext: boardStatusText(st, lang),
+    correct: H.cur ? H.cur.correctTextFor(lang) : '', won: b.winner === p.pid };
+}

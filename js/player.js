@@ -154,7 +154,7 @@ function topBar() {
     el('button', { class: 'langsw', onclick: () => {
       P.lang = P.lang === 'nl' ? 'en' : 'nl'; storeSet('nyq_lang', P.lang); sendHost({ t: 'lang', lang: P.lang }); renderView();
     } }, P.lang === 'nl' ? '🇧🇪 NL' : '🇬🇧 EN'),
-    el('span', { class: 'pscore' }, '⭐ ' + (v.score || 0)));
+    el('span', { class: 'pscore' }, v.bpos !== undefined ? '📍 ' + v.bpos : '⭐ ' + (v.score || 0)));
 }
 
 function screen(...kids) { papp.replaceChildren(topBar(), el('div', { class: 'center pwait' }, ...kids)); }
@@ -174,7 +174,7 @@ function renderView() {
     }
     const canEdit = ownTopics || P.jokerOn;
     return screen(el('div', { class: 'big-emoji' }, '⏳'), el('p', { class: 'lead' }, PT('waitHost')),
-      P.mode === 'all' ? el('div', { class: 'mytopics' }, el('h3', null, P.randomTopics ? '🎲 ' + PT('randomTopics') : PT('yourTopics')), (P.topics || []).map((id) => topicLine(id)),
+      P.mode === 'board' ? el('p', { class: 'muted' }, '🎲 ' + PT('boardWait')) : P.mode === 'all' ? el('div', { class: 'mytopics' }, el('h3', null, P.randomTopics ? '🎲 ' + PT('randomTopics') : PT('yourTopics')), (P.topics || []).map((id) => topicLine(id)),
         P.randomTopics ? el('p', { class: 'muted small' }, PT('randomTopicsInfo')) : null) : el('p', { class: 'muted' }, PT('yearNoTopics')),
       P.jokerOn && P.joker ? el('div', { class: 'mytopics' }, el('h3', null, '🃏 ' + PT('yourJoker')), jokerLine()) : null,
       canEdit ? el('button', { class: 'btn ghost', onclick: () => { P.editing = true; P.draft = null; P.step = ownTopics ? 1 : 2; renderTopics(); } },
@@ -196,6 +196,7 @@ function renderView() {
   }
   if (v.phase === 'paused') return screen(el('div', { class: 'big-emoji' }, '⏸'), el('p', { class: 'lead' }, PT('pausedPhone')));
   if (v.phase === 'question') return renderPQuestion(v);
+  if (v.phase === 'boardroll') return renderBoardRoll(v);
   if (v.phase === 'review') return screen(el('div', { class: 'big-emoji' }, '🔎'), el('p', { class: 'lead' }, PT('reviewing')), el('p', { class: 'muted' }, PT('lookScreen')));
   if (v.phase === 'standings') {
     return screen(el('div', { class: 'big-emoji' }, '📊'), el('h1', null, PT('place', { r: v.rank, n: v.total })),
@@ -204,7 +205,7 @@ function renderView() {
   if (v.phase === 'final') {
     const medal = ['🥇', '🥈', '🥉'][v.rank - 1] || '🎉';
     return screen(el('div', { class: 'big-emoji' }, medal), el('h1', null, PT('place', { r: v.rank, n: v.total })),
-      el('p', { class: 'lead' }, PT('youScore', { n: v.score })), el('p', null, PT('thanks')));
+      el('p', { class: 'lead' }, v.board ? PT('youSquare', { n: v.score }) : PT('youScore', { n: v.score })), el('p', null, PT('thanks')));
   }
 }
 
@@ -322,7 +323,7 @@ function renderPQuestion(v) {
   const startLocal = (v._recv || Date.now()) - v.elapsed;
   const tbar = el('div', { class: 'tbar small' }, el('div', { class: 'tfill' }));
   const wrap = el('div', { class: 'pq' });
-  wrap.append(el('div', { class: 'pqhead muted' }, `${PT('question')} ${v.qn}/${v.qTotal}` + (v.qtext ? '' : ` · 👀 ${PT('lookScreen')}`)), tbar);
+  wrap.append(el('div', { class: 'pqhead muted' }, `${PT('question')} ${v.qn}${v.qTotal ? '/' + v.qTotal : ''}` + (v.qtext ? '' : ` · 👀 ${PT('lookScreen')}`)), tbar);
   let hintEls = [];
   if (v.qtext) {
     const box = el('div', { class: 'pqbox' });
@@ -375,4 +376,27 @@ function answer(v, val) {
   sendHost({ t: 'answer', key: v.key, val });
   P.view = Object.assign({}, v, { answered: val });
   renderPQuestion(P.view);
+}
+
+/* ---------- bordspelquiz: gooien ---------- */
+function renderBoardRoll(v) {
+  const st = v.bst || {};
+  const kids = [el('div', { class: 'bpawnbig', style: `background:${v.bcolor || '#888'}` }, (P.name || '?').slice(0, 1).toUpperCase())];
+  if (v.won) kids.push(el('div', { class: 'big-emoji' }, '🏆'), el('h1', null, PT('effWin')));
+  if (st.k === 'can') {
+    kids.push(el('p', { class: 'lead' }, v.btext),
+      el('button', { class: 'btn primary big rollbtn', onclick: (e) => {
+        e.target.disabled = true; e.target.textContent = '🎲 …';
+        if (navigator.vibrate) navigator.vibrate([40, 30, 40]);
+        sendHost({ t: 'roll' });
+      } }, PT('bRollBtn') + (st.dice === 2 ? ' 🎲🎲' : '')));
+  } else if (st.k === 'rolling') {
+    kids.push(el('div', { class: 'big-emoji spin-dice' }, '🎲'), el('p', { class: 'muted' }, PT('lookScreen')));
+  } else {
+    kids.push(el('p', { class: 'lead' }, v.btext || ''));
+    if (st.k === 'done' || st.k === 'skip' || st.k === 'wrong' || st.k === 'none') kids.push(el('p', { class: 'muted small' }, PT('bWaitOthers')));
+  }
+  if (v.correct) kids.push(el('p', { class: 'muted small' }, PT('bCorrectWas', { a: v.correct })));
+  kids.push(el('p', { class: 'muted' }, PT('bYourPos', { n: v.bpos || 0 })));
+  return screen(...kids);
 }
