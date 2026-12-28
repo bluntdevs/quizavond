@@ -3,7 +3,7 @@
 
 const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
-  roundSecs: (() => { const s = Object.assign({}, DEFAULT_ROUND_SECS, storeGet('nyq_rsecs', {})); for (const k in s) s[k] = Math.min(30, Math.max(10, Number(s[k]) || 15)); return s; })(),
+  roundSecs: Object.assign({}, DEFAULT_ROUND_SECS), // vaste standaardtijden, niet meer instelbaar
   mode: 'all', // This Year-modus verwijderd
   game: storeGet('nyq_game', 'quiz'), // 'quiz' | 'board' | 'boarddrink'
   jokerOn: storeGet('nyq_joker', true),
@@ -54,6 +54,7 @@ async function hostInit() {
   document.body.classList.add('host');
   await loadBank(false);
   addSoundButton();
+  addBackButton();
   computePool();
   renderSetup();
   startPeer();
@@ -65,6 +66,32 @@ function addSoundButton() {
   b.addEventListener('click', () => { Sound.toggle(); upd(); });
   upd();
   document.body.append(b);
+}
+
+/* Terugknop linksboven: past zich aan het huidige scherm aan */
+const IN_PLAY = ['countdown', 'question', 'review', 'standings'];
+function backTarget() {
+  if (H.phase === 'lobby') return () => renderSettings();
+  if (H.phase === 'rules') return () => { H.plan = null; renderLobby(); };
+  if (H.phase === 'final') return () => playAgain();
+  if (IN_PLAY.includes(H.phase)) return () => { if (confirm(T('confirmStop'))) stopGame(); };
+  return null;
+}
+function addBackButton() {
+  const b = el('button', { class: 'backbtn', onclick: () => { const f = backTarget(); if (f) f(); } });
+  document.body.append(b);
+  const upd = () => { const on = !!backTarget(); b.style.display = on ? '' : 'none'; b.textContent = '← ' + T('back'); };
+  new MutationObserver(upd).observe(app, { childList: true });
+  upd();
+}
+function stopGame() {
+  clearTimers();
+  H.paused = null;
+  const ov = document.querySelector('.pauseov'); if (ov) ov.remove();
+  H.cd = null; H.cur = null; readyBox = null;
+  for (const p of H.players.values()) { p.score = 0; p.roundStart = 0; p.skipped = false; }
+  H.plan = null;
+  renderLobby();
 }
 
 function setupQr(btnLabel, onBtn, btnDisabled, btnOnTop) {
@@ -104,9 +131,6 @@ function renderSetup(msg) {
 function renderSettings(msg) {
   H.phase = 'setup'; H.setupStep = 2;
   const repN = H.reported.length;
-  const timerSels = roundsFor(H.mode).map((def) => el('label', { class: 'tsel' }, el('span', { class: 'tname' }, def.icon + ' ' + def[H.lang]),
-    el('select', { class: 'sel', onchange: (e) => { H.roundSecs[def.id] = Number(e.target.value); storeSet('nyq_rsecs', H.roundSecs); } },
-      SECS_OPTIONS.map((x) => el('option', { value: x, selected: x === H.roundSecs[def.id] }, x + ' s')))));
   const side = setupQr(T('toPlayers'), goLobby, false, true);
   side.append(el('div', { class: 'row side-btns' },
     el('button', { class: 'btn ghost small-btn', onclick: () => renderSetup() }, '← ' + T('back')),
@@ -119,8 +143,7 @@ function renderSettings(msg) {
     el('div', { class: 'setopts' },
       toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
       toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
-      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc')),
-      el('div', { class: 'setrow timers' }, el('div', { class: 'setlabel' }, '⏱️ ' + T('timerTitle')), el('div', { class: 'tgrid2' }, timerSels))),
+      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
     msg ? el('p', { class: 'muted small' }, msg) : null,
     repN ? el('p', { class: 'muted small' }, T('reportedCount', { n: repN }), ' · ',
       el('a', { href: '#', onclick: (e) => { e.preventDefault(); downloadReported(); } }, T('downloadReported'))) : null,

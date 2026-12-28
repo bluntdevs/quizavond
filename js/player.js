@@ -259,8 +259,12 @@ function renderTopics() {
     if (P.draftJoker && !P.draft.includes(P.draftJoker.cat)) P.draftJoker = null;
     if (P.jokerOn) { P.step = 2; renderTopics(); } else finishTopics();
   } }, (P.jokerOn ? PT('nextStep') : PT('done')) + ' (' + PT('chosen', { n: P.draft.length }) + ')');
+  const canCancel = P.topics && P.topics.length && (!P.jokerOn || P.joker);
   papp.replaceChildren(topBar(), el('div', { class: 'ptopics' }, el('h2', null, PT('chooseTopics')),
-    el('p', { class: 'muted' }, PT('chosen', { n: P.draft.length })), grid, next));
+    el('p', { class: 'muted' }, PT('chosen', { n: P.draft.length })), grid,
+    canCancel ? el('div', { class: 'row center-row', style: 'margin-top:14px' },
+      el('button', { class: 'btn ghost', onclick: () => { P.editing = false; P.draft = null; P.step = 1; renderView(); } }, '← ' + PT('back'))) : null,
+    next));
 }
 
 function jokerChoicesFor(catId) {

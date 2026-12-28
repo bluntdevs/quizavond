@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.7.1';
+const APP_VERSION = '0.7.2';
 
 const I18N = {
   nl: {
@@ -156,7 +156,7 @@ const I18N = {
     monthQ: 'In welke maand van {y}?',
     randomSetting: 'Willekeurige onderwerpen', yes: 'Ja', no: 'Nee',
     phoneQ: 'Vraag ook op de gsm tonen', phoneQDesc: 'Foto’s staan altijd ook op de gsm, zodat niemand voordeel heeft van dicht bij het scherm te zitten.',
-    toPlayers: 'Naar de deelnemers', playersJoined: '{n} speler(s) binnen', settingsTitle: 'Instellingen', choose: 'Kies…', timerTitle: 'Tijd per vraag', chooseCount: 'Kies eerst het aantal vragen per ronde.',
+    toPlayers: 'Naar de deelnemers', playersJoined: '{n} speler(s) binnen', settingsTitle: 'Instellingen', choose: 'Kies…', timerTitle: 'Tijd per vraag', confirmStop: 'Het spel stoppen en terug naar de deelnemers? De scores worden gewist.', chooseCount: 'Kies eerst het aantal vragen per ronde.',
     randomDesc: 'Iedere speler krijgt 5 willekeurige onderwerpen die niet te wijzigen zijn.',
     randomTopics: 'Je willekeurige onderwerpen', randomTopicsInfo: 'De host heeft willekeurige onderwerpen gekozen. Die liggen vast.',
     rules1year: 'De quiz heeft 4 rondes: algemene kennis, fun facts, raadsels en een gokronde.',
@@ -312,7 +312,7 @@ const I18N = {
     monthQ: 'In which month of {y}?',
     randomSetting: 'Random topics', yes: 'Yes', no: 'No',
     phoneQ: 'Also show the question on phones', phoneQDesc: 'Photos are always shown on phones too, so nobody benefits from sitting close to the screen.',
-    toPlayers: 'To the players', playersJoined: '{n} player(s) joined', settingsTitle: 'Settings', choose: 'Choose…', timerTitle: 'Time per question', chooseCount: 'First choose the number of questions per round.',
+    toPlayers: 'To the players', playersJoined: '{n} player(s) joined', settingsTitle: 'Settings', choose: 'Choose…', timerTitle: 'Time per question', confirmStop: 'Stop the game and go back to the players? Scores will be cleared.', chooseCount: 'First choose the number of questions per round.',
     randomDesc: 'Every player gets 5 random topics that cannot be changed.',
     randomTopics: 'Your random topics', randomTopicsInfo: 'The host chose random topics. They are fixed.',
     rules1year: 'The quiz has 4 rounds: general knowledge, fun facts, riddles and a guessing round.',
