@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.8.1';
+const APP_VERSION = '0.8.2';
 
 const I18N = {
   nl: {
@@ -128,7 +128,7 @@ const I18N = {
     continueWithout: 'Verder zonder {name}',
     rejoinHint: 'Terug in het spel: de pagina op de gsm herladen of de QR-code opnieuw scannen. De punten blijven behouden.',
     modeTitle: 'Spelmodus',
-    gameQuiz: 'Quiz', gameQuizDesc: 'Vragen over van alles en nog wat.', gameBoard: 'Bordspelquiz', gameBoardDesc: 'Ganzenbord: antwoord juist en gooi je naar vakje 63.', gameBoardDrink: 'Bordspelquiz (drankeditie)', gameBoardDrinkDesc: 'Het bordspel, met drankopdrachten.', comingSoon: 'Binnenkort', next: 'Verder', back: 'Terug',
+    gameQuiz: 'Quiz', gameQuizDesc: 'Vragen over van alles en nog wat.', gameBoard: 'Bordspelquiz', gameBoardDesc: 'Bordspel: antwoord juist en gooi je naar vakje 63.', gameBoardDrink: 'Bordspelquiz (drankeditie)', gameBoardDrinkDesc: 'Het bordspel, met drankopdrachten.', comingSoon: 'Binnenkort', next: 'Verder', back: 'Terug',
     modeAll: 'All Time Quiz',
     modeAllDesc: 'Vragen over van alles en nog wat.',
     modeYear: 'This Year Quiz {y}',
@@ -159,12 +159,12 @@ const I18N = {
     brules2: 'Juist? Dan mag je gooien met 1 dobbelsteen. De snelste juiste speler gooit met 2 dobbelstenen.',
     brules3: 'Fout of geen antwoord: deze beurt gooi je niet. Bij een schatvraag is wie het dichtst zit juist.',
     brules4: 'Er wordt één voor één gegooid, de snelste eerst. Je gooit met de knop op je gsm; na 15 seconden gooit het spel voor je.',
-    brules5: '✈️ Vliegtuig: je vliegt een heel stuk vooruit. ⏩ 3 vakjes vooruit. ⏪ 3 vakjes achteruit. 🦢 Gans: je worp nog eens vooruit. 🎲 Je mag nog eens gooien.',
-    brules6: '🍺 Herberg (19): 1 beurt wachten. 🌀 Doolhof (42): terug naar 30. ⛓️ Gevangenis (52): 2 beurten wachten. 💀 Dood (58): terug naar de start.',
+    brules5: '✈️ Vliegtuig (6, 39): je vliegt 10 vakjes vooruit. ✈️ Vliegtuig terug (33, 56): je vliegt achteruit. ⏩ 3 vakjes vooruit. ⏪ 3 vakjes achteruit. 🎲 (31, 53): je mag nog eens gooien.',
+    brules6: '🍺 Herberg (19): 1 beurt wachten. 🌀 Doolhof (42): terug naar 30. ⛓️ Gevangenis (52): 3 beurten wachten. 💀 Dood (58): terug naar de start.',
     brules7: 'Wie als eerste vakje 63 haalt of voorbijgaat, wint!',
     squareN: 'vakje {n}', bStart: 'Start',
-    eff_goose: '🦢 Gans! Nog eens {n} vooruit.', eff_plane: '✈️ Vliegtuig! Je vliegt naar vakje {n}.', eff_fwd: '⏩ {n} vakjes vooruit!', eff_back: '⏪ {n} vakjes achteruit.',
-    eff_again: '🎲 Nog eens gooien!', eff_inn: '🍺 Herberg: 1 beurt wachten.', eff_maze: '🌀 Doolhof: terug naar vakje {n}.', eff_prison: '⛓️ Gevangenis: 2 beurten wachten.',
+    eff_plane: '✈️ Vliegtuig! Je vliegt vooruit naar vakje {n}.', eff_planeback: '✈️ Pech! Het vliegtuig brengt je terug naar vakje {n}.', eff_fwd: '⏩ {n} vakjes vooruit!', eff_back: '⏪ {n} vakjes achteruit.',
+    eff_again: '🎲 Nog eens gooien!', eff_inn: '🍺 Herberg: 1 beurt wachten.', eff_maze: '🌀 Doolhof: terug naar vakje {n}.', eff_prison: '⛓️ Gevangenis: 3 beurten wachten.',
     eff_death: '💀 Dood: terug naar de start!', effWin: '🏆 Gewonnen!',
     bSkip: '⏸ {why} — deze beurt niet gooien', bSkipMore: '⏸ {why} — deze beurt niet gooien (daarna nog {n})', place_inn: '🍺 Herberg', place_prison: '⛓️ Gevangenis',
     bDice1: '1 dobbelsteen', bDice2: '2 dobbelstenen ⚡', bWaitTurn: '✅ Juist — {n}e aan de beurt', bYourTurnShort: '👉 Aan de beurt', bAgainTurn: '🎲 Nog eens gooien',
@@ -306,7 +306,7 @@ const I18N = {
     continueWithout: 'Continue without {name}',
     rejoinHint: 'To rejoin: reload the page on the phone or scan the QR code again. Points are kept.',
     modeTitle: 'Game mode',
-    gameQuiz: 'Quiz', gameQuizDesc: 'Questions about anything and everything.', gameBoard: 'Board game quiz', gameBoardDesc: 'Game of the goose: answer right and roll to square 63.', gameBoardDrink: 'Board game quiz (drinking edition)', gameBoardDrinkDesc: 'The board game, with drinking challenges.', comingSoon: 'Coming soon', next: 'Next', back: 'Back',
+    gameQuiz: 'Quiz', gameQuizDesc: 'Questions about anything and everything.', gameBoard: 'Board game quiz', gameBoardDesc: 'Board game: answer right and roll to square 63.', gameBoardDrink: 'Board game quiz (drinking edition)', gameBoardDrinkDesc: 'The board game, with drinking challenges.', comingSoon: 'Coming soon', next: 'Next', back: 'Back',
     modeAll: 'All Time Quiz',
     modeAllDesc: 'Questions about anything and everything.',
     modeYear: 'This Year Quiz {y}',
@@ -337,12 +337,12 @@ const I18N = {
     brules2: 'Correct? Then you roll 1 die. The fastest correct player rolls 2 dice.',
     brules3: 'Wrong or no answer: you don\'t roll this turn. For an estimate question, the closest guess counts as correct.',
     brules4: 'Players roll one by one, fastest first. Roll with the button on your phone; after 15 seconds the game rolls for you.',
-    brules5: '✈️ Plane: fly a long way forward. ⏩ 3 squares forward. ⏪ 3 squares back. 🦢 Goose: move your roll forward again. 🎲 Roll again.',
-    brules6: '🍺 Inn (19): wait 1 turn. 🌀 Maze (42): back to 30. ⛓️ Prison (52): wait 2 turns. 💀 Death (58): back to start.',
+    brules5: '✈️ Plane (6, 39): fly 10 squares forward. ✈️ Plane back (33, 56): fly backwards. ⏩ 3 squares forward. ⏪ 3 squares back. 🎲 (31, 53): roll again.',
+    brules6: '🍺 Inn (19): wait 1 turn. 🌀 Maze (42): back to 30. ⛓️ Prison (52): wait 3 turns. 💀 Death (58): back to start.',
     brules7: 'The first to reach or pass square 63 wins!',
     squareN: 'square {n}', bStart: 'Start',
-    eff_goose: '🦢 Goose! {n} more forward.', eff_plane: '✈️ Plane! You fly to square {n}.', eff_fwd: '⏩ {n} squares forward!', eff_back: '⏪ {n} squares back.',
-    eff_again: '🎲 Roll again!', eff_inn: '🍺 Inn: wait 1 turn.', eff_maze: '🌀 Maze: back to square {n}.', eff_prison: '⛓️ Prison: wait 2 turns.',
+    eff_plane: '✈️ Plane! You fly forward to square {n}.', eff_planeback: '✈️ Bad luck! The plane takes you back to square {n}.', eff_fwd: '⏩ {n} squares forward!', eff_back: '⏪ {n} squares back.',
+    eff_again: '🎲 Roll again!', eff_inn: '🍺 Inn: wait 1 turn.', eff_maze: '🌀 Maze: back to square {n}.', eff_prison: '⛓️ Prison: wait 3 turns.',
     eff_death: '💀 Death: back to the start!', effWin: '🏆 Winner!',
     bSkip: '⏸ {why} — no roll this turn', bSkipMore: '⏸ {why} — no roll this turn ({n} more after this)', place_inn: '🍺 Inn', place_prison: '⛓️ Prison',
     bDice1: '1 die', bDice2: '2 dice ⚡', bWaitTurn: '✅ Correct — turn {n}', bYourTurnShort: '👉 Rolling now', bAgainTurn: '🎲 Roll again',

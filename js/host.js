@@ -1180,14 +1180,14 @@ window.addEventListener('beforeunload', (e) => { if (H.phase !== 'setup' && H.pl
 const BOARD_END = 63;
 // t: soort, to: vast doelvakje, step: vooruit/achteruit, skip: beurten wachten
 const BOARD_SQ = {};
-[5, 20, 35, 50].forEach((i) => { BOARD_SQ[i] = { t: 'goose', icon: '🦢' }; });
-[[6, 16], [22, 34], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'plane', icon: '✈️', to }; });
+[[6, 16], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'plane', icon: '✈️', to }; });
+[[33, 20], [56, 40]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'planeback', icon: '✈️', to, back: true }; });
 [11, 25, 43, 51].forEach((i) => { BOARD_SQ[i] = { t: 'fwd', icon: '⏩', step: 3 }; });
 [13, 29, 47, 60].forEach((i) => { BOARD_SQ[i] = { t: 'back', icon: '⏪', step: -3 }; });
-[8, 31, 37, 53].forEach((i) => { BOARD_SQ[i] = { t: 'again', icon: '🎲' }; });
+[31, 53].forEach((i) => { BOARD_SQ[i] = { t: 'again', icon: '🎲' }; });
 BOARD_SQ[19] = { t: 'inn', icon: '🍺', skip: 1 };
 BOARD_SQ[42] = { t: 'maze', icon: '🌀', to: 30 };
-BOARD_SQ[52] = { t: 'prison', icon: '⛓️', skip: 2 };
+BOARD_SQ[52] = { t: 'prison', icon: '⛓️', skip: 3 };
 BOARD_SQ[58] = { t: 'death', icon: '💀', to: 0 };
 const BOARD_DEF = { id: 'board', icon: '🎲', nl: 'Bordspelquiz', en: 'Board quiz', types: ['mc', 'mc', 'tf', 'rb', 'ph', 'gs', 'wb'] };
 const PAWN_COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#c08457', '#14b8a6'];
@@ -1308,13 +1308,12 @@ async function playTurn(p, vals) {
   for (let guard = 0; guard < 12 && to < BOARD_END && H.board === b; guard++) {
     const sq = BOARD_SQ[to];
     if (!sq) break;
-    const e = { key: 'eff_' + sq.t, n: sq.t === 'goose' ? sum : sq.step ? Math.abs(sq.step) : sq.to };
+    const e = { key: 'eff_' + sq.t, n: sq.step ? Math.abs(sq.step) : sq.to };
     effects.push(e);
     await squareFx(to, e);
     if (H.board !== b) return;
-    if (sq.t === 'goose') { const nx = Math.min(BOARD_END, to + sum); await movePawn(pid, to, nx); to = nx; continue; }
     if (sq.step) { const nx = Math.max(0, Math.min(BOARD_END, to + sq.step)); await movePawn(pid, to, nx); to = nx; continue; }
-    if (sq.t === 'plane') { await flyPawn(pid, sq.to); to = sq.to; continue; }
+    if (sq.t === 'plane' || sq.t === 'planeback') { await flyPawn(pid, sq.to); to = sq.to; continue; }
     if (sq.to !== undefined) { await jumpPawn(pid, sq.to); to = sq.to; break; }
     if (sq.skip) { b.skip[pid] = sq.skip; b.skipWhy[pid] = sq.t; }
     if (sq.t === 'again') again = true;
@@ -1448,7 +1447,7 @@ async function squareFx(i, e) {
   if (!boardEls) return;
   const cell = boardEls.cellEl[i];
   if (cell) { cell.classList.remove('fx'); void cell.offsetWidth; cell.classList.add('fx'); }
-  const good = ['eff_goose', 'eff_plane', 'eff_fwd', 'eff_again', 'effWin'].includes(e.key);
+  const good = ['eff_plane', 'eff_fwd', 'eff_again', 'effWin'].includes(e.key);
   boardEls.banner.className = 'bbanner show ' + (good ? 'good' : 'bad');
   boardEls.banner.textContent = effText(e, H.lang);
   if (good) Sound.go(); else Sound.end();
