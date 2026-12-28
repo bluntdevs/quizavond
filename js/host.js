@@ -4,7 +4,7 @@
 const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
   roundSecs: (() => { const s = Object.assign({}, DEFAULT_ROUND_SECS, storeGet('nyq_rsecs', {})); for (const k in s) s[k] = Math.min(30, Math.max(10, Number(s[k]) || 15)); return s; })(),
-  mode: storeGet('nyq_mode', 'all'), // 'all' | 'year'
+  mode: 'all', // This Year-modus verwijderd
   jokerOn: storeGet('nyq_joker', true),
   randomTopics: storeGet('nyq_random', false),
   phoneQ: storeGet('nyq_phoneq', false),
@@ -83,14 +83,11 @@ function renderSetup(msg) {
     H.peer && H.peer.open ? qrBox() : el('p', { class: 'muted' }, T('connecting')),
     H.code ? el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code)) : null,
     el('p', { class: 'muted small' }, T('playersJoined', { n: H.players.size })),
-    el('button', { class: 'btn primary big', disabled: H.mode === 'year' && yearN === 0, onclick: goLobby }, T('toPlayers') + ' →'));
+    el('button', { class: 'btn primary big', onclick: goLobby }, T('toPlayers') + ' →'));
   app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
     el('h1', null, '🎉 ' + T('title')),
     el('div', { class: 'row' }, el('span', null, T('screenLang') + ':'), langBtn('nl', '🇧🇪 Nederlands'), langBtn('en', '🇬🇧 English')),
-    el('h3', { class: 'muted' }, T('modeTitle')),
-    el('div', { class: 'modes' },
-      modeCard('all', '🌍 ' + T('modeAll'), T('modeAllDesc'), T('questionsInBank', { n: allN })),
-      modeCard('year', '📅 ' + T('modeYear', { y: H.year }), T('modeYearDesc', { y: H.year }), T('yearCount', { n: yearN, y: H.year }))),
+    el('p', { class: 'muted' }, T('questionsInBank', { n: allN })),
     warn ? el('p', { class: 'warn' }, '⚠️ ' + warn) : null,
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
@@ -366,7 +363,7 @@ function renderLobby() {
   app.replaceChildren(el('div', { class: 'lobby' },
     el('div', { class: 'lobby-left' },
       el('h1', null, '🎉 ' + T('title')),
-      el('p', { class: 'modetag' }, modeLabel),
+
       el('p', { class: 'muted small' }, setSummary),
       el('h2', null, T('scanToJoin')), qrBox(),
       el('p', { class: 'muted small' }, T('orGoTo'), ' ', el('span', { class: 'mono' }, joinUrl())),
