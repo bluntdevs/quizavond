@@ -389,3 +389,4 @@ body.player { font-size: 17px; }
 .bprow.turn{box-shadow:0 0 0 2px var(--gold);border-color:var(--gold)}
 .bprow.k-wait .bpst{color:var(--good)}
 .yourturn{color:var(--gold);animation:pop .4s}
+.bcell.sq-planeback{background:#ffd0c4}
