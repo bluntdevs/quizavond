@@ -316,3 +316,52 @@ body.player { font-size: 17px; }
 @media (min-width:1600px) and (min-height:900px){.setup-wrap{zoom:1.15;min-height:calc(100vh / 1.15)}}
 @media (min-width:2200px) and (min-height:1200px){.setup-wrap{zoom:1.3;min-height:calc(100vh / 1.3)}}
 .setup-wrap{box-sizing:border-box}
+/* ---------- bordspelquiz ---------- */
+.bscreen{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2.2vw;align-items:center;min-height:100vh;box-sizing:border-box;padding:64px 2.5vw 2vh}
+.board{--bs:min(calc(100vh - 90px),58vw);position:relative;width:var(--bs);height:var(--bs);background:linear-gradient(145deg,#1d6b3a,#14502b);border-radius:18px;padding:0;box-shadow:0 10px 40px rgba(0,0,0,.45),inset 0 0 0 4px rgba(255,255,255,.08)}
+.bgrid{position:absolute;inset:8px;display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);gap:4px}
+.bcell{position:relative;border-radius:10px;background:#f3e6c4;color:#4a3a1e;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.bcell.alt{background:#ead7a8}
+.bcell .bnum{position:absolute;top:3px;left:6px;font-size:calc(var(--bs) / 8 * .18);font-weight:700;opacity:.7}
+.bcell .bico{font-size:calc(var(--bs) / 8 * .46);line-height:1}
+.bcell.goose{background:#cfe9ff}
+.bcell.sp{background:#ffd9a8}
+.bcell.sp.death{background:#3a3a46;color:#eee}
+.bcell.sp.maze,.bcell.sp.well,.bcell.sp.prison{background:#f7c1b8}
+.bcell.sp.bridge{background:#c9f2c7}
+.bcell.start{background:#ffe27a}
+.bcell.end{background:linear-gradient(135deg,#ffd23f,#ff9f1c);box-shadow:0 0 0 3px #fff6 inset}
+.bpawns{position:absolute;inset:8px;pointer-events:none}
+.pawn{position:absolute;width:calc(var(--bs) / 8 * .42);height:calc(var(--bs) / 8 * .42);transform:translate(-50%,-50%);border-radius:50%;border:3px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;font-weight:800;color:#111;font-size:calc(var(--bs) / 8 * .2);transition:left .2s ease,top .2s ease;z-index:2}
+.pawn.moving{z-index:5;transform:translate(-50%,-62%) scale(1.15)}
+.pawn.mini{position:static;transform:none;width:30px;height:30px;font-size:14px;border-width:2px;flex:none}
+.bpanel{display:flex;flex-direction:column;gap:14px;min-width:0;max-height:calc(100vh - 90px)}
+.bq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.bqtext{font-weight:700;font-size:1.05em;margin:4px 0}
+.banswer{color:var(--good);font-weight:700}
+.bdicebox{min-height:118px;background:rgba(255,255,255,.05);border:1px dashed var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px;text-align:center}
+.bdname{font-weight:800}
+.bdice{display:flex;gap:14px;align-items:center}
+.bdice.rolling .die{animation:shake .17s infinite}
+.bdsum{font-size:1.6em;font-weight:800;color:var(--gold)}
+.bdeff{font-weight:700;color:var(--gold)}
+.die{width:62px;height:62px;background:#fff;border-radius:12px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);padding:8px;box-sizing:border-box;box-shadow:0 4px 10px rgba(0,0,0,.4)}
+.die span{display:block}
+.die .pip{background:#1a1a2e;border-radius:50%;margin:3px}
+@keyframes shake{0%{transform:rotate(-12deg)}50%{transform:rotate(12deg) translateY(-4px)}100%{transform:rotate(-12deg)}}
+.bplayers{display:flex;flex-direction:column;gap:6px;overflow:auto;min-height:0}
+.bprow{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 12px}
+.bprow .pawn.mini{grid-row:1 / 3}
+.bpname{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bppos{font-weight:800;color:var(--gold);font-size:1.1em}
+.bpst{grid-column:2 / 4;font-size:.8em;color:var(--muted)}
+.bprow.k-can{border-color:var(--good)}
+.bprow.k-can .bpst{color:var(--good)}
+.bprow.k-wrong .bpst,.bprow.k-none .bpst{color:var(--bad)}
+.bprow.win{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.bbtns{justify-content:flex-end}
+@media (max-width:900px){.bscreen{grid-template-columns:1fr}.board{--bs:min(92vw,60vh);margin:0 auto}}
+/* gsm */
+.bpawnbig{width:64px;height:64px;border-radius:50%;border:4px solid #fff;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#111;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.rollbtn{font-size:1.6em;padding:22px 40px;margin:10px auto}
+.spin-dice{animation:shake .25s infinite}
