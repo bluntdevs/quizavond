@@ -1295,10 +1295,17 @@ function boardRoll(p, auto) {
   playTurn(p, vals);
 }
 
+// een animatiefout mag het spel nooit blokkeren
+async function safeFx(f) { try { await f(); } catch (e) { console.warn('animatie', e); } }
+function resetFx() {
+  if (!boardEls) return;
+  stageOff(); boardEls.stage.replaceChildren(); boardEls.fx.replaceChildren(); boardEls.zoom.style.transform = '';
+  for (const pe of Object.values(boardEls.pawnEl)) pe.style.opacity = '';
+}
 async function playTurn(p, vals) {
   const b = H.board, pid = p.pid;
   b.busy = true;
-  await animateDice(p, vals);
+  await safeFx(() => rollDiceFx(p, vals));
   if (H.board !== b) return;
   const sum = vals.reduce((a, x) => a + x, 0);
   const effects = [];
@@ -1310,26 +1317,42 @@ async function playTurn(p, vals) {
     if (!sq) break;
     const e = { key: 'eff_' + sq.t, n: sq.step ? Math.abs(sq.step) : sq.to };
     effects.push(e);
-    await squareFx(to, e);
-    if (H.board !== b) return;
-    if (sq.step) { const nx = Math.max(0, Math.min(BOARD_END, to + sq.step)); await movePawn(pid, to, nx); to = nx; continue; }
-    if (sq.t === 'plane' || sq.t === 'planeback') { await flyPawn(pid, sq.to); to = sq.to; continue; }
-    if (sq.to !== undefined) { await jumpPawn(pid, sq.to); to = sq.to; break; }
+    updateBoardPanel();
+    if (sq.step) {
+      const nx = Math.max(0, Math.min(BOARD_END, to + sq.step));
+      await safeFx(() => stepFx(pid, to, nx, e, sq.step > 0));
+      to = nx;
+      if (H.board !== b) return;
+      continue;
+    }
+    if (sq.t === 'plane' || sq.t === 'planeback') { await safeFx(() => planeFx(pid, to, sq.to, e)); to = sq.to; if (H.board !== b) return; continue; }
+    if (sq.t === 'maze') { await safeFx(() => mazeFx(pid, to, sq.to, e)); to = sq.to; break; }
+    if (sq.t === 'death') { await safeFx(() => deathFx(pid, to, sq.to, e)); to = sq.to; break; }
+    if (sq.t === 'prison') await safeFx(() => prisonFx(pid, to, e));
+    if (sq.t === 'inn') await safeFx(() => innFx(pid, to, e));
     if (sq.skip) { b.skip[pid] = sq.skip; b.skipWhy[pid] = sq.t; }
-    if (sq.t === 'again') again = true;
+    if (sq.t === 'again') { await safeFx(() => againFx(pid, to, e)); again = true; }
     break;
   }
   if (H.board !== b) return;
-  b.pos[pid] = to;
-  if (to >= BOARD_END) { effects.push({ key: 'effWin' }); b.winner = pid; await squareFx(BOARD_END, { key: 'effWin' }); }
+  resetFx();
+  b.pos[pid] = to; delete b.anim[pid]; placePawns();
+  if (to >= BOARD_END) { effects.push({ key: 'effWin' }); b.winner = pid; }
   const prev = b.st[pid];
   b.st[pid] = { k: 'done', dice: prev.dice, vals, sum, to, effects, auto: prev.auto, rolls: (prev.rolls || []).concat([vals]) };
-  b.busy = false;
   updateBoardPanel(); broadcastViews();
-  if (b.winner) { clearTimeout(H.boardTimer); Sound.go(); setTimeout(() => { if (H.board === b) boardFinish(); }, 2500); return; }
+  if (b.winner) {
+    clearTimeout(H.boardTimer);
+    await safeFx(() => winFx(pid));
+    b.busy = false;
+    if (H.board === b) boardFinish();
+    return;
+  }
+  b.busy = false;
+  updateBoardPanel();
   if (again) {
     // nog eens gooien: dezelfde speler is meteen opnieuw aan de beurt
-    await sleep(600);
+    await sleep(400);
     if (H.board !== b) return;
     b.st[pid] = { k: 'can', dice: prev.dice, again: true, rolls: b.st[pid].rolls, effects };
     if (H.paused) { b.pending = 'again'; return; }
@@ -1369,18 +1392,22 @@ function renderBoardScreen() {
     const { row, col } = boardCell(i);
     const sq = BOARD_SQ[i];
     const kind = i === 0 ? 'start' : i === BOARD_END ? 'end' : sq ? 'sq-' + sq.t : '';
-    const extra = sq && sq.to !== undefined ? '→' + sq.to : sq && sq.step ? (sq.step > 0 ? '+' : '') + sq.step : sq && sq.skip ? '⏸' + sq.skip : '';
+    const extra = sq && sq.to !== undefined ? '→' + sq.to : sq && sq.step ? (sq.step > 0 ? '+' : '−') + Math.abs(sq.step) : sq && sq.skip ? '⏸' + sq.skip : '';
+    // pijlen wijzen in de looprichting: op oneven rijen loopt het bord van rechts naar links
+    const flip = sq && sq.step && row % 2 === 1;
     cellEl[i] = el('div', { class: 'bcell ' + kind + ((row + col) % 2 ? ' alt' : ''), style: `grid-row:${8 - row};grid-column:${col + 1}` },
-      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' }, boardIcon(i)),
+      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' + (flip ? ' flip' : '') }, boardIcon(i)),
       extra ? el('span', { class: 'bextra' }, extra) : null);
     grid.append(cellEl[i]);
   }
   const pawns = el('div', { class: 'bpawns' });
-  const banner = el('div', { class: 'bbanner' });
-  const board = el('div', { class: 'board' }, grid, pawns, banner);
+  const zoom = el('div', { class: 'bzoom' }, grid, pawns);
+  const fx = el('div', { class: 'bfx' });
+  const board = el('div', { class: 'board' }, zoom, fx);
   const panel = el('div', { class: 'bpanel' });
-  app.replaceChildren(el('div', { class: 'bscreen' }, board, panel));
-  boardEls = { pawns, panel, banner, cellEl, pawnEl: {} };
+  const stage = el('div', { class: 'bstage' });
+  app.replaceChildren(el('div', { class: 'bscreen' }, panel, board), stage);
+  boardEls = { board, zoom, fx, stage, pawns, panel, cellEl, pawnEl: {} };
   for (const p of H.players.values()) {
     const pe = el('div', { class: 'pawn', style: `background:${b.color[p.pid]}`, title: p.name }, p.name.slice(0, 1).toUpperCase());
     boardEls.pawnEl[p.pid] = pe;
@@ -1410,74 +1437,350 @@ function placePawns(only) {
   }
 }
 
-async function movePawn(pid, from, to) {
+async function movePawn(pid, from, to, stepMs) {
   const b = H.board, dir = to >= from ? 1 : -1;
   if (!b) return;
   for (let i = from + dir; dir > 0 ? i <= to : i >= to; i += dir) {
     if (H.board !== b) return;
     b.anim[pid] = i; placePawns(pid); Sound.urgent();
-    await sleep(260);
+    await sleep(stepMs || 260);
   }
   delete b.anim[pid]; b.pos[pid] = to; placePawns();
   await sleep(250);
 }
-async function jumpPawn(pid, to) {
-  const b = H.board, pe = boardEls && boardEls.pawnEl[pid];
-  if (!b) return;
-  if (pe) pe.classList.add('jumping');
-  b.anim[pid] = to; placePawns(pid);
-  await sleep(900);
-  if (pe) pe.classList.remove('jumping');
-  delete b.anim[pid]; b.pos[pid] = to; placePawns();
-  await sleep(300);
-}
-async function flyPawn(pid, to) {
-  const b = H.board, pe = boardEls && boardEls.pawnEl[pid];
-  if (!b) return;
-  if (pe) pe.classList.add('flying');
-  b.anim[pid] = to; placePawns(pid);
-  Sound.go();
-  await sleep(1500);
-  if (pe) pe.classList.remove('flying');
-  delete b.anim[pid]; b.pos[pid] = to; placePawns();
-  await sleep(300);
-}
-// animatie van het vakje + grote melding op het bord
-async function squareFx(i, e) {
-  if (!boardEls) return;
-  const cell = boardEls.cellEl[i];
-  if (cell) { cell.classList.remove('fx'); void cell.offsetWidth; cell.classList.add('fx'); }
-  const good = ['eff_plane', 'eff_fwd', 'eff_again', 'effWin'].includes(e.key);
-  boardEls.banner.className = 'bbanner show ' + (good ? 'good' : 'bad');
-  boardEls.banner.textContent = effText(e, H.lang);
-  if (good) Sound.go(); else Sound.end();
-  updateBoardPanel();
-  await sleep(1700);
-  boardEls.banner.className = 'bbanner';
-  if (cell) cell.classList.remove('fx');
-  await sleep(200);
-}
 
-function dieEl(n) {
-  const on = { 1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 2, 3, 5, 6, 8] }[n] || [];
-  return el('div', { class: 'die' }, [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => el('span', { class: on.includes(i) ? 'pip' : '' })));
+/* ---------- animatie-hulpjes ---------- */
+// wacht op een Web Animation, met een vangnet als de animatie niet afloopt (bv. element verwijderd)
+function anim(node, kf, o) {
+  const opts = Object.assign({ fill: 'both' }, o);
+  let fin;
+  try { fin = node.animate(kf, opts).finished.catch(() => {}); } catch (e) { fin = Promise.resolve(); }
+  return Promise.race([fin, sleep((opts.duration || 0) + (opts.delay || 0) + 400)]);
 }
-
-async function animateDice(p, vals) {
-  if (!boardEls || !H.board) return;
-  const box = boardEls.panel.querySelector('.bdicebox');
-  if (!box) return;
-  const head = el('div', { class: 'bdname', style: `color:${H.board.color[p.pid]}` }, '🎲 ' + p.name);
-  const row = el('div', { class: 'bdice rolling' });
-  box.replaceChildren(head, row);
-  for (let t = 0; t < 12; t++) {
-    row.replaceChildren(...vals.map(() => dieEl(1 + Math.floor(Math.random() * 6))));
-    Sound.tick();
-    await sleep(80);
+function cellCenter(i) {
+  const r = boardEls.cellEl[i].getBoundingClientRect();
+  return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width };
+}
+function bigPawn(pid, size) {
+  const p = H.players.get(pid);
+  return el('div', { class: 'pawn fxpawn', style: `background:${H.board.color[pid]};width:${size}px;height:${size}px;font-size:${Math.round(size * 0.45)}px` },
+    p ? p.name.slice(0, 1).toUpperCase() : '?');
+}
+function hidePawn(pid, hide) { const pe = boardEls.pawnEl[pid]; if (pe) pe.style.opacity = hide ? '0' : ''; }
+function setPawnInstant(pid, to) {
+  const pe = boardEls.pawnEl[pid];
+  if (pe) pe.classList.add('notrans');
+  H.board.pos[pid] = to; delete H.board.anim[pid]; placePawns();
+  if (pe) { void pe.offsetWidth; pe.classList.remove('notrans'); }
+}
+const TR = (x, y, rest) => `translate(${x}px,${y}px) translate(-50%,-50%) ${rest || ''}`;
+function pulseCell(i) { const c = boardEls.cellEl[i]; if (c) { c.classList.remove('fx'); void c.offsetWidth; c.classList.add('fx'); } }
+// melding groot op het scherm; onderaan als de betrokken vakjes bovenaan liggen (zodat ze niet bedekt worden)
+function showCaption(text, good, cells) {
+  let low = false;
+  if (cells && cells.length && boardEls) {
+    const ys = cells.map((i) => cellCenter(i).y);
+    low = ys.reduce((a, y) => a + y, 0) / ys.length < innerHeight / 2;
   }
-  row.classList.remove('rolling');
-  row.replaceChildren(...vals.map((v) => dieEl(v)), vals.length > 1 ? el('span', { class: 'bdsum' }, '= ' + vals.reduce((a, x) => a + x, 0)) : null);
+  const cap = el('div', { class: 'bcap ' + (good ? 'good' : 'bad') + (low ? ' low' : '') }, text);
+  boardEls.stage.append(cap);
+  anim(cap, [{ transform: 'translate(-50%,-40px) scale(.6)', opacity: 0 }, { transform: 'translate(-50%,0) scale(1.08)', opacity: 1, offset: 0.7 }, { transform: 'translate(-50%,0) scale(1)', opacity: 1 }], { duration: 450, easing: 'ease-out' });
+  return cap;
+}
+async function hideCaption(cap) { if (!cap) return; await anim(cap, [{ opacity: 1 }, { opacity: 0 }], { duration: 300 }); cap.remove(); }
+function stageOn(cls) { boardEls.stage.className = 'bstage on ' + (cls || ''); }
+function stageOff() { boardEls.stage.className = 'bstage'; }
+function vmin(f) { return Math.min(innerWidth, innerHeight) * f; }
+// boog van a naar b (voor pion die door de lucht gaat)
+function arcFrames(a, b2, lift, rest) {
+  const mx = (a.x + b2.x) / 2, my = Math.min(a.y, b2.y) - lift;
+  return [{ transform: TR(a.x, a.y, rest) }, { transform: TR(mx, my, rest) }, { transform: TR(b2.x, b2.y, rest) }];
+}
+
+/* ---------- dobbelstenen over het bord ---------- */
+function fillDie(d, n) {
+  const on = { 1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 2, 3, 5, 6, 8] }[n] || [];
+  d.replaceChildren(...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => el('span', { class: on.includes(i) ? 'pip' : '' })));
+}
+async function rollDiceFx(p, vals) {
+  if (!boardEls || !H.board) return;
+  const fx = boardEls.fx, bs = boardEls.board.clientWidth, size = Math.round(bs * 0.16), n = vals.length;
+  const name = el('div', { class: 'bdroller', style: `color:${H.board.color[p.pid]}` }, '🎲 ' + p.name);
+  const dice = vals.map(() => el('div', { class: 'die bigdie', style: `width:${size}px;height:${size}px;margin:${-size / 2}px 0 0 ${-size / 2}px;padding:${Math.round(size * 0.12)}px` }));
+  dice.forEach((d) => fillDie(d, 1 + Math.floor(Math.random() * 6)));
+  fx.replaceChildren(name, ...dice);
+  anim(name, [{ opacity: 0, transform: 'translate(-50%,-10px)' }, { opacity: 1, transform: 'translate(-50%,0)' }], { duration: 300 });
+  const tumble = setInterval(() => { dice.forEach((d) => fillDie(d, 1 + Math.floor(Math.random() * 6))); Sound.tick(); }, 110);
+  const runs = dice.map((d, k) => {
+    const sx = bs + size, sy = bs * (0.78 + k * 0.12);
+    const ex = bs / 2 + (n === 2 ? (k === 0 ? -0.62 : 0.62) * size : 0), ey = bs / 2;
+    const rot = 700 + k * 140;
+    return anim(d, [
+      { transform: `translate(${sx}px,${sy}px) rotate(0deg)` },
+      { transform: `translate(${ex + bs * 0.22}px,${ey + bs * 0.1}px) rotate(${rot * 0.55}deg)`, offset: 0.5 },
+      { transform: `translate(${ex + bs * 0.07}px,${ey - bs * 0.07}px) rotate(${rot * 0.85}deg)`, offset: 0.75 },
+      { transform: `translate(${ex + bs * 0.015}px,${ey + bs * 0.012}px) rotate(${rot * 0.97}deg)`, offset: 0.9 },
+      { transform: `translate(${ex}px,${ey}px) rotate(${rot}deg)` }],
+    { duration: 1500 + k * 180, easing: 'cubic-bezier(.25,.8,.35,1)' });
+  });
+  await Promise.all(runs);
+  clearInterval(tumble);
+  dice.forEach((d, k) => fillDie(d, vals[k]));
+  Sound.go();
+  dice.forEach((d) => d.classList.add('landed'));
+  if (n > 1) {
+    const sum = el('div', { class: 'bdsumbig' }, '= ' + vals.reduce((a, x) => a + x, 0));
+    fx.append(sum);
+    anim(sum, [{ transform: 'translate(-50%,0) scale(.3)', opacity: 0 }, { transform: 'translate(-50%,0) scale(1)', opacity: 1 }], { duration: 350, easing: 'ease-out' });
+  }
+  await sleep(1300);
+  await Promise.all([...fx.children].map((c) => anim(c, [{ opacity: 1 }, { opacity: 0 }], { duration: 350 })));
+  fx.replaceChildren();
+}
+
+/* ---------- inzoomen op een stuk van het bord (⏩ / ⏪) ---------- */
+async function zoomTo(cells) {
+  const z = boardEls.zoom;
+  z.style.transform = '';
+  const zr = z.getBoundingClientRect(), W = zr.width;
+  let cx = 0, cy = 0;
+  for (const i of cells) { const r = boardEls.cellEl[i].getBoundingClientRect(); cx += r.left + r.width / 2 - zr.left; cy += r.top + r.height / 2 - zr.top; }
+  cx /= cells.length; cy /= cells.length;
+  // zo ver inzoomen dat alle vakjes (met wat marge) nog in beeld blijven
+  let span = 0;
+  for (const i of cells) for (const j of cells) {
+    const p1 = boardCell(i), p2 = boardCell(j);
+    span = Math.max(span, Math.abs(p1.col - p2.col), Math.abs(p1.row - p2.row));
+  }
+  const S = Math.max(1.3, Math.min(2.3, 8 / (span + 2.2)));
+  const tx = Math.min(0, Math.max(W - S * W, W / 2 - S * cx)), ty = Math.min(0, Math.max(W - S * W, W / 2 - S * cy));
+  z.style.transform = `translate(${tx}px,${ty}px) scale(${S})`;
+  await sleep(800);
+}
+async function zoomOut() { if (boardEls) boardEls.zoom.style.transform = ''; await sleep(750); }
+
+async function stepFx(pid, from, to, e, good) {
+  await zoomTo([from, to]);
+  pulseCell(from);
+  const cap = showCaption(effText(e, H.lang), good, [from, to]);
+  if (good) Sound.go(); else Sound.end();
+  await sleep(1000);
+  await movePawn(pid, from, to, 480);
+  pulseCell(to);
+  await sleep(500);
+  await hideCaption(cap);
+  await zoomOut();
+}
+
+/* ---------- vliegtuig over het scherm ---------- */
+async function planeFx(pid, from, to, e) {
+  const good = to > from;
+  const a = cellCenter(from), b2 = cellCenter(to), size = vmin(0.26);
+  pulseCell(from);
+  stageOn('dim');
+  const cap = showCaption(effText(e, H.lang), good, [from, to]);
+  const plane = el('div', { class: 'bplane', style: `font-size:${size}px` }, '✈️');
+  boardEls.stage.append(plane);
+  // de emoji wijst naar rechtsboven (-45°); naar links vliegen = gespiegeld
+  const rot = (x1, y1, x2, y2) => {
+    const t = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+    return x2 >= x1 ? `rotate(${t + 45}deg)` : `rotate(${t + 135}deg) scaleX(-1)`;
+  };
+  const hold = size * 0.42;                   // vliegtuig hangt boven de pion
+  const sx = good ? -size : innerWidth + size, sy = a.y - innerHeight * 0.35;
+  Sound.go();
+  await anim(plane, [{ transform: TR(sx, sy, rot(sx, sy, a.x, a.y - hold)) }, { transform: TR(a.x, a.y - hold, rot(sx, sy, a.x, a.y - hold)) }], { duration: 1200, easing: 'ease-out' });
+  // pion oppikken
+  hidePawn(pid, true);
+  const pw = bigPawn(pid, a.w * 0.62);
+  boardEls.stage.append(pw);
+  await anim(pw, [{ transform: TR(a.x, a.y, 'scale(1)') }, { transform: TR(a.x, a.y - hold * 0.45, 'scale(1.5)') }], { duration: 450, easing: 'ease-out' });
+  // meevliegen in een boog
+  const lift = innerHeight * 0.22, mx = (a.x + b2.x) / 2, my = Math.min(a.y, b2.y) - lift;
+  const r1 = rot(a.x, a.y, mx, my), r2 = rot(mx, my, b2.x, b2.y);
+  await Promise.all([
+    anim(plane, [{ transform: TR(a.x, a.y - hold, r1) }, { transform: TR(mx, my - hold, r1) }, { transform: TR(b2.x, b2.y - hold, r2) }], { duration: 2000, easing: 'ease-in-out' }),
+    anim(pw, [{ transform: TR(a.x, a.y - hold * 0.45, 'scale(1.5)') }, { transform: TR(mx, my - hold * 0.45, 'scale(1.5)') }, { transform: TR(b2.x, b2.y - hold * 0.45, 'scale(1.5)') }], { duration: 2000, easing: 'ease-in-out' }),
+  ]);
+  // neerzetten
+  await anim(pw, [{ transform: TR(b2.x, b2.y - hold * 0.45, 'scale(1.5)') }, { transform: TR(b2.x, b2.y, 'scale(1)') }], { duration: 450, easing: 'ease-in' });
+  setPawnInstant(pid, to); hidePawn(pid, false); pw.remove();
+  pulseCell(to); Sound.urgent();
+  const ex = good ? innerWidth + size : -size, ey = b2.y - innerHeight * 0.5;
+  await anim(plane, [{ transform: TR(b2.x, b2.y - hold, rot(b2.x, b2.y, ex, ey)) }, { transform: TR(ex, ey, rot(b2.x, b2.y, ex, ey)) }], { duration: 1000, easing: 'ease-in' });
+  plane.remove();
+  await hideCaption(cap);
+  stageOff();
+}
+
+/* ---------- gevangenis: pion wordt de cel in gesleept ---------- */
+async function prisonFx(pid, at, e) {
+  const a = cellCenter(at), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.42);
+  pulseCell(at);
+  stageOn('dark');
+  Sound.end();
+  const cap = showCaption(effText(e, H.lang), false, [at]);
+  const cell = el('div', { class: 'bjail', style: `width:${big}px;height:${big}px` }, el('div', { class: 'bjail-bars' }));
+  const bars = cell.firstChild;
+  boardEls.stage.append(cell);
+  await anim(cell, [{ transform: TR(cx, cy, 'scale(.3)'), opacity: 0 }, { transform: TR(cx, cy, 'scale(1)'), opacity: 1 }], { duration: 500, easing: 'ease-out' });
+  hidePawn(pid, true);
+  const pw = bigPawn(pid, a.w * 0.62);
+  const hand = el('div', { class: 'bhand', style: `font-size:${big * 0.3}px` }, '✊');
+  boardEls.stage.append(pw, hand);
+  const ps = big * 0.38 / (a.w * 0.62);
+  // hand pakt de pion en sleept hem naar de cel
+  await anim(hand, [{ transform: TR(a.x + 60, a.y - 120), opacity: 0 }, { transform: TR(a.x, a.y - a.w * 0.45), opacity: 1 }], { duration: 450 });
+  await Promise.all([
+    anim(pw, [{ transform: TR(a.x, a.y, 'scale(1) rotate(0deg)') }, { transform: TR((a.x + cx) / 2, (a.y + cy) / 2 - 40, `scale(${ps * 0.7}) rotate(-12deg)`) }, { transform: TR(cx, cy, `scale(${ps}) rotate(8deg)`) }], { duration: 1300, easing: 'ease-in-out' }),
+    anim(hand, [{ transform: TR(a.x, a.y - a.w * 0.45) }, { transform: TR((a.x + cx) / 2, (a.y + cy) / 2 - 40 - big * 0.25) }, { transform: TR(cx, cy - big * 0.3) }], { duration: 1300, easing: 'ease-in-out' }),
+  ]);
+  anim(hand, [{ opacity: 1 }, { opacity: 0, transform: TR(cx + 80, cy - big * 0.6) }], { duration: 350 });
+  // tralies vallen dicht
+  await anim(bars, [{ transform: 'translateY(-105%)' }, { transform: 'translateY(0)' }], { duration: 380, easing: 'cubic-bezier(.6,0,1,1)' });
+  Sound.end();
+  await anim(cell, [{ transform: TR(cx, cy, 'translateX(0)') }, { transform: TR(cx, cy, 'translateX(-8px)') }, { transform: TR(cx, cy, 'translateX(8px)') }, { transform: TR(cx, cy, 'translateX(0)') }], { duration: 300 });
+  await sleep(1500);
+  await Promise.all([anim(cell, [{ opacity: 1 }, { opacity: 0 }], { duration: 400 }), anim(pw, [{ opacity: 1 }, { opacity: 0 }], { duration: 400 })]);
+  cell.remove(); pw.remove(); hand.remove();
+  hidePawn(pid, false);
+  await hideCaption(cap);
+  stageOff();
+}
+
+/* ---------- herberg: pion naast een grote pint, zzz ---------- */
+async function innFx(pid, at, e) {
+  const a = cellCenter(at), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.34);
+  pulseCell(at);
+  stageOn('dark');
+  Sound.end();
+  const cap = showCaption(effText(e, H.lang), false, [at]);
+  const mug = el('div', { class: 'bbig', style: `font-size:${big}px` }, '🍺');
+  boardEls.stage.append(mug);
+  await anim(mug, [{ transform: TR(cx - big * 0.35, cy, 'scale(.2) rotate(-30deg)'), opacity: 0 }, { transform: TR(cx - big * 0.35, cy, 'scale(1.1) rotate(8deg)'), opacity: 1, offset: 0.7 }, { transform: TR(cx - big * 0.35, cy, 'scale(1) rotate(0deg)'), opacity: 1 }], { duration: 600 });
+  hidePawn(pid, true);
+  const pw = bigPawn(pid, a.w * 0.62);
+  boardEls.stage.append(pw);
+  const ps = big * 0.45 / (a.w * 0.62);
+  await anim(pw, arcFrames(a, { x: cx + big * 0.45, y: cy + big * 0.15 }, 120, '').map((f, k) => ({ transform: f.transform + ` scale(${1 + (ps - 1) * k / 2})` })), { duration: 1100, easing: 'ease-in-out' });
+  // zzz
+  const zs = [0, 1, 2].map((k) => el('div', { class: 'bzzz', style: `font-size:${big * (0.16 + k * 0.05)}px` }, 'z'));
+  boardEls.stage.append(...zs);
+  zs.forEach((z, k) => anim(z, [{ transform: TR(cx + big * 0.55, cy - big * 0.1), opacity: 0 }, { transform: TR(cx + big * (0.65 + k * 0.12), cy - big * (0.35 + k * 0.18)), opacity: 1 }, { transform: TR(cx + big * (0.75 + k * 0.12), cy - big * (0.55 + k * 0.2)), opacity: 0 }], { duration: 1500, delay: k * 350, iterations: 2 }));
+  anim(mug, [{ transform: TR(cx - big * 0.35, cy, 'rotate(0deg)') }, { transform: TR(cx - big * 0.35, cy, 'rotate(-14deg)') }, { transform: TR(cx - big * 0.35, cy, 'rotate(0deg)') }], { duration: 700, iterations: 3 });
+  await sleep(2400);
+  await Promise.all([mug, pw, ...zs].map((n) => anim(n, [{ opacity: 1 }, { opacity: 0 }], { duration: 400 })));
+  [mug, pw, ...zs].forEach((n) => n.remove());
+  hidePawn(pid, false);
+  await hideCaption(cap);
+  stageOff();
+}
+
+/* ---------- doolhof: spiraal zuigt de pion op en slingert hem terug ---------- */
+async function mazeFx(pid, from, to, e) {
+  const a = cellCenter(from), b2 = cellCenter(to), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.5);
+  pulseCell(from);
+  stageOn('dark');
+  Sound.end();
+  const cap = showCaption(effText(e, H.lang), false, [from]);
+  const sp = el('div', { class: 'bbig', style: `font-size:${big}px` }, '🌀');
+  boardEls.stage.append(sp);
+  anim(sp, [{ transform: TR(cx, cy, 'scale(.2) rotate(0deg)'), opacity: 0 }, { transform: TR(cx, cy, 'scale(1) rotate(-1080deg)'), opacity: 1, offset: 0.25 }, { transform: TR(cx, cy, 'scale(1) rotate(-3240deg)'), opacity: 1 }], { duration: 4200, easing: 'linear' });
   await sleep(700);
+  hidePawn(pid, true);
+  const pw = bigPawn(pid, a.w * 0.62);
+  boardEls.stage.append(pw);
+  // in de spiraal gezogen
+  const spiral = [];
+  for (let k = 0; k <= 12; k++) {
+    const t = k / 12, ang = t * Math.PI * 4, r = (1 - t) * big * 0.45;
+    const x = cx + Math.cos(ang) * r + (a.x - cx) * (1 - t) * (1 - t), y = cy + Math.sin(ang) * r + (a.y - cy) * (1 - t) * (1 - t);
+    spiral.push({ transform: TR(x, y, `scale(${1 + t * 0.8}) rotate(${t * 720}deg)`) });
+  }
+  await anim(pw, spiral, { duration: 1600, easing: 'ease-in' });
+  await sleep(300);
+  // eruit geslingerd naar het doelvakje
+  Sound.urgent();
+  await anim(pw, arcFrames({ x: cx, y: cy }, b2, innerHeight * 0.25, '').map((f, k) => ({ transform: f.transform + ` scale(${1.8 - k * 0.4}) rotate(${720 + k * 360}deg)` })), { duration: 1300, easing: 'ease-in-out' });
+  setPawnInstant(pid, to); hidePawn(pid, false); pw.remove();
+  pulseCell(to);
+  await anim(sp, [{ opacity: 1 }, { opacity: 0 }], { duration: 400 });
+  sp.remove();
+  await hideCaption(cap);
+  stageOff();
+}
+
+/* ---------- dood: doodskop, pion trilt en vliegt terug naar start ---------- */
+async function deathFx(pid, from, to, e) {
+  const a = cellCenter(from), b2 = cellCenter(to), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.45);
+  pulseCell(from);
+  stageOn('red');
+  Sound.end();
+  const cap = showCaption(effText(e, H.lang), false, [from]);
+  const sk = el('div', { class: 'bbig', style: `font-size:${big}px` }, '💀');
+  boardEls.stage.append(sk);
+  await anim(sk, [{ transform: TR(cx, cy, 'scale(.1)'), opacity: 0 }, { transform: TR(cx, cy, 'scale(1.15)'), opacity: 1, offset: 0.7 }, { transform: TR(cx, cy, 'scale(1)'), opacity: 1 }], { duration: 700, easing: 'ease-out' });
+  hidePawn(pid, true);
+  const pw = bigPawn(pid, a.w * 0.62);
+  boardEls.stage.append(pw);
+  const shake = [];
+  for (let k = 0; k <= 10; k++) shake.push({ transform: TR(a.x + (k % 2 ? 7 : -7) * (k < 10 ? 1 : 0), a.y, 'scale(1.3)') });
+  await anim(pw, shake, { duration: 900 });
+  Sound.end();
+  await anim(pw, arcFrames({ x: a.x, y: a.y }, b2, innerHeight * 0.3, 'scale(1.3)'), { duration: 1500, easing: 'ease-in-out' });
+  setPawnInstant(pid, to); hidePawn(pid, false); pw.remove();
+  pulseCell(to);
+  await anim(sk, [{ opacity: 1 }, { opacity: 0 }], { duration: 400 });
+  sk.remove();
+  await hideCaption(cap);
+  stageOff();
+}
+
+/* ---------- nog eens gooien: grote springende dobbelsteen op het bord ---------- */
+async function againFx(pid, at, e) {
+  pulseCell(at);
+  const fx = boardEls.fx, bs = boardEls.board.clientWidth, size = Math.round(bs * 0.26);
+  const cap = showCaption(effText(e, H.lang), true, [at]);
+  Sound.go();
+  const d = el('div', { class: 'die bigdie', style: `width:${size}px;height:${size}px;margin:${-size / 2}px 0 0 ${-size / 2}px;padding:${Math.round(size * 0.12)}px` });
+  fillDie(d, 6);
+  fx.replaceChildren(d);
+  const c = bs / 2;
+  await anim(d, [
+    { transform: `translate(${c}px,${c + bs * 0.3}px) scale(.3) rotate(0deg)`, opacity: 0 },
+    { transform: `translate(${c}px,${c - bs * 0.12}px) scale(1.1) rotate(200deg)`, opacity: 1, offset: 0.35 },
+    { transform: `translate(${c}px,${c}px) scale(1) rotate(360deg)`, offset: 0.55 },
+    { transform: `translate(${c}px,${c - bs * 0.06}px) scale(1.05) rotate(380deg)`, offset: 0.75 },
+    { transform: `translate(${c}px,${c}px) scale(1) rotate(360deg)` }], { duration: 1400, easing: 'ease-out' });
+  const tumble = setInterval(() => fillDie(d, 1 + Math.floor(Math.random() * 6)), 120);
+  await sleep(1000);
+  clearInterval(tumble);
+  await anim(d, [{ opacity: 1 }, { opacity: 0 }], { duration: 350 });
+  fx.replaceChildren();
+  await hideCaption(cap);
+}
+
+/* ---------- gewonnen: beker + confetti ---------- */
+async function winFx(pid) {
+  const cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.4);
+  pulseCell(BOARD_END);
+  stageOn('dim');
+  Sound.go();
+  const p = H.players.get(pid);
+  const cap = showCaption('🏆 ' + T('bWinnerIs', { name: p ? p.name : '' }), true, [BOARD_END]);
+  const cup = el('div', { class: 'bbig', style: `font-size:${big}px` }, '🏆');
+  boardEls.stage.append(cup);
+  anim(cup, [{ transform: TR(cx, cy, 'scale(.1) rotate(-20deg)'), opacity: 0 }, { transform: TR(cx, cy, 'scale(1.15) rotate(6deg)'), opacity: 1, offset: 0.6 }, { transform: TR(cx, cy, 'scale(1) rotate(0deg)'), opacity: 1 }], { duration: 800, easing: 'ease-out' });
+  const bits = ['🎉', '🎊', '✨', '⭐', '🥳'];
+  const conf = [];
+  for (let k = 0; k < 36; k++) {
+    const c = el('div', { class: 'bconf', style: `font-size:${vmin(0.04 + Math.random() * 0.04)}px` }, bits[k % bits.length]);
+    conf.push(c);
+    const x0 = cx + (Math.random() - 0.5) * 100, x1 = Math.random() * innerWidth, y1 = innerHeight + 60;
+    anim(c, [{ transform: TR(x0, cy, 'rotate(0deg)'), opacity: 1 }, { transform: TR((x0 + x1) / 2, cy - innerHeight * (0.3 + Math.random() * 0.3), `rotate(${Math.random() * 360}deg)`), opacity: 1, offset: 0.35 }, { transform: TR(x1, y1, `rotate(${Math.random() * 720}deg)`), opacity: 0.9 }], { duration: 2200 + Math.random() * 900, delay: Math.random() * 300, easing: 'cubic-bezier(.2,.6,.4,1)' });
+  }
+  boardEls.stage.append(...conf);
+  await sleep(3000);
 }
 
 function effText(e, l) { return tr(l, e.key, { n: e.n }); }
@@ -1499,17 +1802,17 @@ function boardStatusText(st, l) {
 function updateBoardPanel() {
   if (!boardEls || H.phase !== 'boardroll') return;
   const b = H.board, c = H.cur;
-  const oldBox = boardEls.panel.querySelector('.bdicebox');
   const tp = b.turn && H.players.get(b.turn);
   const tst = tp && b.st[tp.pid];
-  let box;
+  let box = null;
   if (tp && tst && tst.k === 'can') {
-    box = el('div', { class: 'bdicebox turn', style: `border-color:${b.color[tp.pid]}` },
+    box = el('div', { class: 'bturn', style: `border-color:${b.color[tp.pid]}` },
       el('div', { class: 'bdname', style: `color:${b.color[tp.pid]}` }, (tst.again ? '🎲 ' + T('bAgainTitle', { name: tp.name }) : '👉 ' + T('bTurnOf', { name: tp.name }))),
-      el('div', { class: 'muted' }, '📱 ' + T('bRollOnPhone') + ' · ' + (tst.dice === 2 ? T('bDice2') : T('bDice1'))),
+      el('div', { class: 'muted small' }, '📱 ' + T('bRollOnPhone') + ' · ' + (tst.dice === 2 ? T('bDice2') : T('bDice1'))),
       el('div', { class: 'broll' }, el('div', { class: 'broll-fill' })));
-  } else if (oldBox && oldBox.querySelector('.bdice')) box = oldBox;
-  else box = el('div', { class: 'bdicebox' }, el('div', { class: 'muted' }, b.order.length || b.turn ? '' : T('bNobody')));
+  } else if (!b.turn && !b.order.length && !b.busy && !Object.values(b.st).some((x) => x.k === 'done')) {
+    box = el('div', { class: 'bturn muted' }, T('bNobody'));
+  }
   // volgorde: eerst wie nog moet gooien (in volgorde), dan de rest volgens positie
   const ps = [...H.players.values()];
   const rank = (p) => { const st = b.st[p.pid] || {}; return st.k === 'can' || st.k === 'rolling' ? 0 : st.k === 'wait' ? st.place : 100; };
@@ -1519,7 +1822,7 @@ function updateBoardPanel() {
     el('div', { class: 'bq' }, el('div', { class: 'muted small' }, `🎲 ${T('question')} ${H.qi + 1}`),
       el('div', { class: 'bqtext' }, c ? c.textFor(H.lang) : ''),
       c ? el('div', { class: 'banswer' }, '✅ ' + c.correctTextFor(H.lang)) : null),
-    box,
+    ...(box ? [box] : []),
     el('div', { class: 'bplayers' }, ps.map((p) => {
       const st = b.st[p.pid];
       return el('div', { class: 'bprow ' + (st ? 'k-' + st.k : '') + (b.winner === p.pid ? ' win' : '') + (b.turn === p.pid ? ' turn' : '') },
