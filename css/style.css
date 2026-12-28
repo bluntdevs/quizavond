@@ -286,3 +286,7 @@ body.player { font-size: 17px; }
 .pqimg{max-height:24vh}
 .pq .pbtns{flex:1 1 auto;min-height:0}
 .pq .pbtn{min-height:44px;padding:10px 14px}
+
+.modecard.soon{opacity:.75}
+.modecard.soon .mextra{color:var(--muted)}
+.setup-wrap .modes{flex-wrap:nowrap}.setup-wrap .modecard{min-width:0;flex:1 1 0;max-width:290px}
