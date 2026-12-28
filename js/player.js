@@ -378,23 +378,29 @@ function answer(v, val) {
   renderPQuestion(P.view);
 }
 
-/* ---------- bordspelquiz: gooien ---------- */
+/* ---------- bordspelquiz: gooien (één voor één) ---------- */
 function renderBoardRoll(v) {
   const st = v.bst || {};
   const kids = [el('div', { class: 'bpawnbig', style: `background:${v.bcolor || '#888'}` }, (P.name || '?').slice(0, 1).toUpperCase())];
   if (v.won) kids.push(el('div', { class: 'big-emoji' }, '🏆'), el('h1', null, PT('effWin')));
+  else if (v.winnerName) kids.push(el('h2', null, '🏆 ' + PT('bWinnerIs', { name: v.winnerName })));
   if (st.k === 'can') {
-    kids.push(el('p', { class: 'lead' }, v.btext),
+    kids.push(el('h2', { class: 'yourturn' }, st.again ? PT('bAgainPhone') : PT('bYourTurn')),
+      el('p', { class: 'muted' }, st.dice === 2 ? PT('bDice2') : PT('bDice1')),
       el('button', { class: 'btn primary big rollbtn', onclick: (e) => {
         e.target.disabled = true; e.target.textContent = '🎲 …';
         if (navigator.vibrate) navigator.vibrate([40, 30, 40]);
         sendHost({ t: 'roll' });
       } }, PT('bRollBtn') + (st.dice === 2 ? ' 🎲🎲' : '')));
   } else if (st.k === 'rolling') {
-    kids.push(el('div', { class: 'big-emoji spin-dice' }, '🎲'), el('p', { class: 'muted' }, PT('lookScreen')));
+    kids.push(el('div', { class: 'big-emoji spin-dice' }, '🎲'), el('p', { class: 'lead' }, PT('lookScreen')));
+  } else if (st.k === 'wait') {
+    kids.push(el('p', { class: 'lead' }, '✅ ' + PT('bYouAreN', { n: st.place })), el('p', { class: 'muted' }, st.dice === 2 ? PT('bDice2') : PT('bDice1')));
+    if (v.turnName) kids.push(el('p', { class: 'muted' }, '🎲 ' + PT('bTurnNow', { name: v.turnName })));
   } else {
     kids.push(el('p', { class: 'lead' }, v.btext || ''));
-    if (st.k === 'done' || st.k === 'skip' || st.k === 'wrong' || st.k === 'none') kids.push(el('p', { class: 'muted small' }, PT('bWaitOthers')));
+    if (v.turnName) kids.push(el('p', { class: 'muted' }, '🎲 ' + PT('bTurnNow', { name: v.turnName })));
+    else kids.push(el('p', { class: 'muted small' }, PT('bWaitOthers')));
   }
   if (v.correct) kids.push(el('p', { class: 'muted small' }, PT('bCorrectWas', { a: v.correct })));
   kids.push(el('p', { class: 'muted' }, PT('bYourPos', { n: v.bpos || 0 })));

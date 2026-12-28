@@ -37,6 +37,7 @@ const T = (k, v) => tr(H.lang, k, v);
 const L = (obj) => obj[H.lang] || obj.nl;
 const IN_GAME = ['rules', 'countdown', 'question', 'review', 'standings', 'boardroll'];
 function isBoard() { return H.game === 'board'; }
+function phoneQOn() { return isBoard() || H.phoneQ; }
 
 /* ---------- opstart ---------- */
 async function loadBank(fresh) {
@@ -143,7 +144,7 @@ function renderSettings(msg) {
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
       isBoard() ? null : toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
-      toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
+      isBoard() ? null : toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
       isBoard() ? null : toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
     isBoard() ? el('p', { class: 'muted small' }, T('boardSettingsInfo')) : null,
     msg ? el('p', { class: 'muted small' }, msg) : null,
@@ -378,7 +379,7 @@ function viewFor(p) {
   if (isBoard() && H.board) base.bpos = H.board.pos[p.pid] || 0;
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
   if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: isBoard() ? 'board' : H.mode, jokerOn: H.jokerOn && !isBoard(), randomTopics: isRandom() && !isBoard(), cats: availableCats(), available: availableChoices() });
-  if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid), rules: H.phoneQ ? rulesKeys() : null });
+  if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid), rules: phoneQOn() ? rulesKeys() : null });
   if (H.phase === 'boardroll') return Object.assign(base, boardViewFor(p, lang));
   if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang), wait: cdWaitText(H.cdOpts, lang), sub: H.cdOpts.phoneSub ? H.cdOpts.phoneSub(lang) : null });
   if (H.phase === 'question' && H.cur) {
@@ -469,6 +470,10 @@ function kick(p) {
   send(p, { t: 'reject', reason: 'kicked' });
   H.players.delete(p.pid);
   setTimeout(() => { try { p.conn && p.conn.close(); } catch (e) { /* */ } }, 300);
+  if (H.board) {
+    H.board.order = H.board.order.filter((x) => x !== p.pid);
+    if (H.phase === 'boardroll' && H.board.turn === p.pid && !H.board.busy) { clearTimeout(H.boardTimer); boardTurn(); }
+  }
   refreshLive();
 }
 
@@ -637,7 +642,7 @@ function renderRules() {
 }
 
 function rulesKeys() {
-  if (isBoard()) return [H.phoneQ ? 'brules1phone' : 'brules1', 'brules2', 'brules3', 'brules4', 'brules5', 'brules6', 'brules7'];
+  if (isBoard()) return ['brules1phone', 'brules2', 'brules3', 'brules4', 'brules5', 'brules6', 'brules7'];
   return ['rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
 }
 
@@ -763,7 +768,7 @@ async function preloadImages(slots) {
 // Vraag (en foto) ook naar de gsm: foto's altijd, de rest als de host dat aanzet
 function phoneQuestion(c, lang) {
   const q = c.q;
-  if (!(H.phoneQ || q.type === 'ph')) return {};
+  if (!(phoneQOn() || q.type === 'ph')) return {};
   const out = { qtext: c.textFor(lang), qsub: c.subFor ? c.subFor(lang) : null };
   if (q.type === 'ph' && c.slot.img) out.img = c.slot.img;
   if (q.type === 'rb') out.emoji = q.emoji;
@@ -1170,45 +1175,49 @@ document.addEventListener('keydown', (e) => {
 window.addEventListener('beforeunload', (e) => { if (H.phase !== 'setup' && H.players.size) { e.preventDefault(); e.returnValue = ''; } });
 
 /* ======================================================================
-   Bordspelquiz (ganzenbord): vraag → wie juist is gooit (snelste: 2 dobbelstenen)
+   Bordspelquiz: vraag → wie juist is gooit, één voor één (snelste eerst, die met 2 dobbelstenen)
    ====================================================================== */
 const BOARD_END = 63;
-const BOARD_GEESE = [5, 9, 14, 18, 23, 27, 32, 36, 41, 45, 50, 54, 59];
-const BOARD_SPECIAL = {
-  6: { t: 'bridge', to: 12, icon: '🌉' },
-  19: { t: 'inn', skip: 1, icon: '🍺' },
-  31: { t: 'well', skip: 2, icon: '🕳️' },
-  42: { t: 'maze', to: 30, icon: '🌀' },
-  52: { t: 'prison', skip: 3, icon: '⛓️' },
-  58: { t: 'death', to: 0, icon: '💀' },
-};
-const GOOSE_ICON = '🦢';
+// t: soort, to: vast doelvakje, step: vooruit/achteruit, skip: beurten wachten
+const BOARD_SQ = {};
+[5, 20, 35, 50].forEach((i) => { BOARD_SQ[i] = { t: 'goose', icon: '🦢' }; });
+[[6, 16], [22, 34], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'plane', icon: '✈️', to }; });
+[11, 25, 43, 51].forEach((i) => { BOARD_SQ[i] = { t: 'fwd', icon: '⏩', step: 3 }; });
+[13, 29, 47, 60].forEach((i) => { BOARD_SQ[i] = { t: 'back', icon: '⏪', step: -3 }; });
+[8, 31, 37, 53].forEach((i) => { BOARD_SQ[i] = { t: 'again', icon: '🎲' }; });
+BOARD_SQ[19] = { t: 'inn', icon: '🍺', skip: 1 };
+BOARD_SQ[42] = { t: 'maze', icon: '🌀', to: 30 };
+BOARD_SQ[52] = { t: 'prison', icon: '⛓️', skip: 2 };
+BOARD_SQ[58] = { t: 'death', icon: '💀', to: 0 };
 const BOARD_DEF = { id: 'board', icon: '🎲', nl: 'Bordspelquiz', en: 'Board quiz', types: ['mc', 'mc', 'tf', 'rb', 'ph', 'gs', 'wb'] };
-const PAWN_COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#8b5a2b', '#14b8a6'];
-const ROLL_WAIT_MS = 20000;
+const PAWN_COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#c08457', '#14b8a6'];
+const ROLL_WAIT_MS = 15000;
+const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
 function boardIcon(i) {
   if (i === 0) return '🏁';
   if (i === BOARD_END) return '🏆';
-  if (BOARD_GEESE.includes(i)) return GOOSE_ICON;
-  return BOARD_SPECIAL[i] ? BOARD_SPECIAL[i].icon : '';
+  return BOARD_SQ[i] ? BOARD_SQ[i].icon : '';
 }
 function boardCell(i) { const row = Math.floor(i / 8), c = i % 8; return { row, col: row % 2 ? 7 - c : c }; }
 
 function startBoard() {
   keepAwake();
-  const ps = [...H.players.values()];
   H.usedThisGame = new Set();
-  H.board = { pos: {}, skip: {}, color: {}, st: {}, queue: [], busy: false, winner: null, anim: {} };
-  ps.forEach((p, i) => { p.score = 0; p.roundStart = 0; p.skipped = false; H.board.pos[p.pid] = 0; H.board.skip[p.pid] = 0; H.board.color[p.pid] = PAWN_COLORS[i % PAWN_COLORS.length]; });
+  H.board = { pos: {}, skip: {}, skipWhy: {}, color: {}, st: {}, order: [], turn: null, busy: false, winner: null, anim: {} };
+  [...H.players.values()].forEach((p, i) => {
+    p.score = 0; p.roundStart = 0; p.skipped = false;
+    H.board.pos[p.pid] = 0; H.board.skip[p.pid] = 0; H.board.color[p.pid] = PAWN_COLORS[i % PAWN_COLORS.length];
+  });
   H.plan = [{ def: BOARD_DEF, slots: [] }];
   H.r = 0; H.qi = -1;
   renderRules();
 }
 
 function boardNext() {
-  if (!H.board || H.board.winner) return;
-  if (H.paused) { H.board.pendingNext = true; return; }
+  const b = H.board;
+  if (!b || b.winner) return;
+  if (H.paused) { b.pending = 'next'; return; }
   clearTimers();
   H.qi++;
   const slot = { pid: null, owner: '', cat: null, joker: null, types: BOARD_DEF.types };
@@ -1219,110 +1228,131 @@ function boardNext() {
   countdown({ labelFor: (l) => `🎲 ${tr(l, 'question')} ${n}`, then: () => pre.then(showQuestion) });
 }
 
+// Na de vraag: volgorde bepalen (snelste juiste eerst) en beurt per beurt gooien
 function boardResult() {
   clearTimers();
-  const b = H.board, c = H.cur, res = c.slot.done ? c.slot.done.results : new Map();
+  const b = H.board, c = H.cur, done = c.slot.done || { results: new Map(), answers: new Map() };
   H.phase = 'boardroll';
-  b.queue = []; b.busy = false; b.st = {};
+  b.st = {}; b.order = []; b.turn = null; b.busy = false;
+  const correct = [];
   for (const p of H.players.values()) {
-    const r = res.get(p.pid) || {};
-    if (b.skip[p.pid] > 0) { b.st[p.pid] = { k: 'skip', left: b.skip[p.pid], why: b.skipWhy && b.skipWhy[p.pid] }; b.skip[p.pid]--; }
-    else if (r.correct && p.connected && !p.skipped) b.st[p.pid] = { k: 'can', dice: r.fastest ? 2 : 1 };
-    else b.st[p.pid] = { k: c.slot.done && c.slot.done.answers.has(p.pid) ? 'wrong' : 'none' };
+    const r = done.results.get(p.pid) || {};
+    if (b.skip[p.pid] > 0) { b.st[p.pid] = { k: 'skip', left: b.skip[p.pid], why: b.skipWhy[p.pid] }; b.skip[p.pid]--; }
+    else if (r.correct && p.connected && !p.skipped) correct.push({ pid: p.pid, t: done.answers.get(p.pid).t, dice: r.fastest ? 2 : 1 });
+    else b.st[p.pid] = { k: done.answers.has(p.pid) ? 'wrong' : 'none' };
   }
+  correct.sort((x, y) => x.t - y.t);
+  correct.forEach((x, i) => { b.st[x.pid] = { k: 'wait', dice: x.dice, place: i + 1 }; b.order.push(x.pid); });
   renderBoardScreen();
   broadcastViews();
-  if (Object.values(b.st).some((x) => x.k === 'can')) scheduleAutoRoll(ROLL_WAIT_MS);
+  if (b.order.length) H.boardTimer = setTimeout(boardTurn, 1500);
   else H.boardTimer = setTimeout(boardMaybeNext, 4500);
+}
+
+function boardTurn() {
+  const b = H.board;
+  if (!b || H.phase !== 'boardroll' || b.winner) return;
+  if (H.paused) { b.pending = 'turn'; return; }
+  const pid = b.order.shift();
+  if (!pid) { b.turn = null; updateBoardPanel(); broadcastViews(); H.boardTimer = setTimeout(boardMaybeNext, 2500); return; }
+  const p = H.players.get(pid);
+  if (!p) { boardTurn(); return; }
+  b.turn = pid;
+  b.st[pid].k = 'can';
+  Sound.tick();
+  updateBoardPanel(); broadcastViews();
+  scheduleAutoRoll(ROLL_WAIT_MS);
 }
 
 function scheduleAutoRoll(ms) {
   clearTimeout(H.boardTimer);
   H.board.autoAt = Date.now() + ms;
-  H.boardTimer = setTimeout(() => rollForAll(), ms);
+  H.boardTimer = setTimeout(() => { if (!H.board) return; const p = H.players.get(H.board.turn); if (p) boardRoll(p, true); else boardTurn(); }, ms);
+  startRollClock();
 }
-function rollForAll() {
-  if (H.phase !== 'boardroll' || H.paused) return;
-  for (const p of H.players.values()) if (H.board.st[p.pid] && H.board.st[p.pid].k === 'can') boardRoll(p, true);
+function startRollClock() {
+  cancelAnimationFrame(H.timerRaf);
+  const step = () => {
+    const b = H.board, bar = boardEls && boardEls.panel.querySelector('.broll-fill');
+    if (!b || !bar || H.phase !== 'boardroll' || H.paused) return;
+    const st = b.st[b.turn];
+    if (!st || st.k !== 'can') { bar.style.width = '0%'; return; }
+    bar.style.width = Math.max(0, 100 * (b.autoAt - Date.now()) / ROLL_WAIT_MS) + '%';
+    H.timerRaf = requestAnimationFrame(step);
+  };
+  step();
 }
 
 function boardRoll(p, auto) {
-  if (H.phase !== 'boardroll' || H.paused || !H.board) return;
-  const st = H.board.st[p.pid];
+  const b = H.board;
+  if (H.phase !== 'boardroll' || H.paused || !b || b.turn !== p.pid || b.busy) return;
+  const st = b.st[p.pid];
   if (!st || st.k !== 'can') return;
+  clearTimeout(H.boardTimer);
   const vals = Array.from({ length: st.dice }, () => 1 + Math.floor(Math.random() * 6));
-  H.board.st[p.pid] = { k: 'rolling', dice: st.dice, vals, auto: !!auto };
-  H.board.queue.push(p.pid);
-  sendView(p);
-  updateBoardPanel();
-  processRollQueue();
+  b.st[p.pid] = Object.assign({}, st, { k: 'rolling', vals, auto: !!auto });
+  broadcastViews(); updateBoardPanel();
+  playTurn(p, vals);
 }
 
-const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
-async function processRollQueue() {
-  const b = H.board;
-  if (!b || b.busy) return;
+async function playTurn(p, vals) {
+  const b = H.board, pid = p.pid;
   b.busy = true;
-  while (b.queue.length && H.board === b) {
-    const pid = b.queue.shift();
-    const p = H.players.get(pid);
-    const st = b.st[pid];
-    if (!p || !st) continue;
-    await animateDice(p, st.vals);
-    const sum = st.vals.reduce((a, x) => a + x, 0);
-    const from = b.pos[pid];
-    let to = Math.min(BOARD_END, from + sum);
-    await movePawn(pid, from, to);
-    const effects = [];
-    // speciale vakjes (gans kan meerdere keren na elkaar)
-    for (let guard = 0; guard < 10 && to < BOARD_END; guard++) {
-      if (BOARD_GEESE.includes(to)) {
-        effects.push({ key: 'effGoose', n: sum });
-        updateBoardPanel(pid, effects);
-        Sound.tick();
-        await sleep(700);
-        const nxt = Math.min(BOARD_END, to + sum);
-        await movePawn(pid, to, nxt);
-        to = nxt;
-        continue;
-      }
-      const sp = BOARD_SPECIAL[to];
-      if (sp) {
-        effects.push({ key: 'eff_' + sp.t });
-        updateBoardPanel(pid, effects);
-        if (sp.to !== undefined) { await sleep(700); Sound.end(); await jumpPawn(pid, sp.to); to = sp.to; }
-        if (sp.skip) { b.skip[pid] = sp.skip; b.skipWhy = b.skipWhy || {}; b.skipWhy[pid] = sp.t; }
-      }
-      break;
-    }
-    b.pos[pid] = to;
-    if (to >= BOARD_END) { effects.push({ key: 'effWin' }); if (!b.winner) b.winner = pid; }
-    b.st[pid] = { k: 'done', vals: st.vals, sum, to, effects, auto: st.auto };
-    updateBoardPanel();
-    sendView(p);
-    if (b.winner) break;
-    await sleep(400);
-  }
-  b.busy = false;
+  await animateDice(p, vals);
   if (H.board !== b) return;
+  const sum = vals.reduce((a, x) => a + x, 0);
+  const effects = [];
+  let to = Math.min(BOARD_END, b.pos[pid] + sum), again = false;
+  await movePawn(pid, b.pos[pid], to);
+  if (H.board !== b) return;
+  for (let guard = 0; guard < 12 && to < BOARD_END && H.board === b; guard++) {
+    const sq = BOARD_SQ[to];
+    if (!sq) break;
+    const e = { key: 'eff_' + sq.t, n: sq.t === 'goose' ? sum : sq.step ? Math.abs(sq.step) : sq.to };
+    effects.push(e);
+    await squareFx(to, e);
+    if (H.board !== b) return;
+    if (sq.t === 'goose') { const nx = Math.min(BOARD_END, to + sum); await movePawn(pid, to, nx); to = nx; continue; }
+    if (sq.step) { const nx = Math.max(0, Math.min(BOARD_END, to + sq.step)); await movePawn(pid, to, nx); to = nx; continue; }
+    if (sq.t === 'plane') { await flyPawn(pid, sq.to); to = sq.to; continue; }
+    if (sq.to !== undefined) { await jumpPawn(pid, sq.to); to = sq.to; break; }
+    if (sq.skip) { b.skip[pid] = sq.skip; b.skipWhy[pid] = sq.t; }
+    if (sq.t === 'again') again = true;
+    break;
+  }
+  if (H.board !== b) return;
+  b.pos[pid] = to;
+  if (to >= BOARD_END) { effects.push({ key: 'effWin' }); b.winner = pid; await squareFx(BOARD_END, { key: 'effWin' }); }
+  const prev = b.st[pid];
+  b.st[pid] = { k: 'done', dice: prev.dice, vals, sum, to, effects, auto: prev.auto, rolls: (prev.rolls || []).concat([vals]) };
+  b.busy = false;
+  updateBoardPanel(); broadcastViews();
   if (b.winner) { clearTimeout(H.boardTimer); Sound.go(); setTimeout(() => { if (H.board === b) boardFinish(); }, 2500); return; }
-  boardCheckDone();
+  if (again) {
+    // nog eens gooien: dezelfde speler is meteen opnieuw aan de beurt
+    await sleep(600);
+    if (H.board !== b) return;
+    b.st[pid] = { k: 'can', dice: prev.dice, again: true, rolls: b.st[pid].rolls, effects };
+    if (H.paused) { b.pending = 'again'; return; }
+    updateBoardPanel(); broadcastViews();
+    scheduleAutoRoll(ROLL_WAIT_MS);
+    return;
+  }
+  H.boardTimer = setTimeout(boardTurn, 1200);
 }
 
-function boardCheckDone() {
-  const b = H.board;
-  if (!b || H.phase !== 'boardroll' || b.busy || b.winner) return;
-  const open = Object.values(b.st).some((x) => x.k === 'can' || x.k === 'rolling');
-  if (!open) { clearTimeout(H.boardTimer); H.boardTimer = setTimeout(boardMaybeNext, 3000); updateBoardPanel(); }
-}
 function boardMaybeNext() { if (H.phase === 'boardroll' && !H.paused) boardNext(); }
 function boardResume() {
   const b = H.board;
   if (!b) return;
-  if (b.pendingNext) { b.pendingNext = false; boardNext(); return; }
-  if (Object.values(b.st).some((x) => x.k === 'can')) scheduleAutoRoll(10000);
-  else if (!b.busy && !b.winner) { clearTimeout(H.boardTimer); H.boardTimer = setTimeout(boardMaybeNext, 3000); }
-  updateBoardPanel();
+  const pend = b.pending; b.pending = null;
+  if (pend === 'next') { boardNext(); return; }
+  if (pend === 'turn') { boardTurn(); return; }
+  if (b.busy) return;
+  const st = b.turn && b.st[b.turn];
+  if (st && st.k === 'can') { updateBoardPanel(); broadcastViews(); scheduleAutoRoll(Math.max(8000, b.autoLeft || ROLL_WAIT_MS)); return; }
+  clearTimeout(H.boardTimer);
+  H.boardTimer = setTimeout(b.order.length ? boardTurn : boardMaybeNext, 1500);
 }
 
 function boardFinish() {
@@ -1335,17 +1365,23 @@ let boardEls = null;
 function renderBoardScreen() {
   const b = H.board;
   const grid = el('div', { class: 'bgrid' });
+  const cellEl = {};
   for (let i = 0; i <= BOARD_END; i++) {
     const { row, col } = boardCell(i);
-    const kind = i === 0 ? 'start' : i === BOARD_END ? 'end' : BOARD_GEESE.includes(i) ? 'goose' : BOARD_SPECIAL[i] ? 'sp ' + BOARD_SPECIAL[i].t : '';
-    grid.append(el('div', { class: 'bcell ' + kind + ((row + col) % 2 ? ' alt' : ''), style: `grid-row:${8 - row};grid-column:${col + 1}` },
-      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' }, boardIcon(i))));
+    const sq = BOARD_SQ[i];
+    const kind = i === 0 ? 'start' : i === BOARD_END ? 'end' : sq ? 'sq-' + sq.t : '';
+    const extra = sq && sq.to !== undefined ? '→' + sq.to : sq && sq.step ? (sq.step > 0 ? '+' : '') + sq.step : sq && sq.skip ? '⏸' + sq.skip : '';
+    cellEl[i] = el('div', { class: 'bcell ' + kind + ((row + col) % 2 ? ' alt' : ''), style: `grid-row:${8 - row};grid-column:${col + 1}` },
+      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' }, boardIcon(i)),
+      extra ? el('span', { class: 'bextra' }, extra) : null);
+    grid.append(cellEl[i]);
   }
   const pawns = el('div', { class: 'bpawns' });
-  const board = el('div', { class: 'board' }, grid, pawns);
+  const banner = el('div', { class: 'bbanner' });
+  const board = el('div', { class: 'board' }, grid, pawns, banner);
   const panel = el('div', { class: 'bpanel' });
   app.replaceChildren(el('div', { class: 'bscreen' }, board, panel));
-  boardEls = { pawns, panel, pawnEl: {} };
+  boardEls = { pawns, panel, banner, cellEl, pawnEl: {} };
   for (const p of H.players.values()) {
     const pe = el('div', { class: 'pawn', style: `background:${b.color[p.pid]}`, title: p.name }, p.name.slice(0, 1).toUpperCase());
     boardEls.pawnEl[p.pid] = pe;
@@ -1356,39 +1392,71 @@ function renderBoardScreen() {
 }
 
 function placePawns(only) {
-  if (!boardEls) return;
+  if (!boardEls || !H.board) return;
   const b = H.board;
   const shown = (pid) => (b.anim[pid] !== undefined ? b.anim[pid] : b.pos[pid]);
   const byCell = {};
   for (const p of H.players.values()) (byCell[shown(p.pid)] = byCell[shown(p.pid)] || []).push(p.pid);
-  const OFF = [[0, 0], [-22, -18], [22, -18], [-22, 18], [22, 18], [0, -26], [0, 26], [-28, 0], [28, 0], [-14, 0], [14, 0], [0, 0]];
+  const OFF = [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, -1.3], [0, 1.3], [-1.4, 0], [1.4, 0], [0, 0], [-0.6, 0], [0.6, 0], [0, 0.5]];
   for (const [cell, pids] of Object.entries(byCell)) {
     const { row, col } = boardCell(Number(cell));
     pids.forEach((pid, k) => {
       const pe = boardEls.pawnEl[pid];
       if (!pe) return;
-      const o = pids.length > 1 ? OFF[(k + 1) % OFF.length] : [0, 0];
-      pe.style.left = `calc(${(col + 0.5) * 12.5}% + ${o[0] * 0.13}%)`;
-      pe.style.top = `calc(${(7 - row + 0.5) * 12.5}% + ${o[1] * 0.13}%)`;
+      const o = pids.length > 1 && pid !== only ? OFF[k % OFF.length] : [0, 0];
+      pe.style.left = `calc(${(col + 0.5) * 12.5}% + ${o[0] * 2.6}%)`;
+      pe.style.top = `calc(${(7 - row + 0.5) * 12.5}% + ${o[1] * 2.6}%)`;
       pe.classList.toggle('moving', only === pid);
     });
   }
 }
 
 async function movePawn(pid, from, to) {
-  const b = H.board;
-  for (let i = from + 1; i <= to; i++) {
+  const b = H.board, dir = to >= from ? 1 : -1;
+  if (!b) return;
+  for (let i = from + dir; dir > 0 ? i <= to : i >= to; i += dir) {
     if (H.board !== b) return;
     b.anim[pid] = i; placePawns(pid); Sound.urgent();
-    await sleep(230);
+    await sleep(260);
   }
   delete b.anim[pid]; b.pos[pid] = to; placePawns();
+  await sleep(250);
 }
 async function jumpPawn(pid, to) {
-  const b = H.board;
+  const b = H.board, pe = boardEls && boardEls.pawnEl[pid];
+  if (!b) return;
+  if (pe) pe.classList.add('jumping');
   b.anim[pid] = to; placePawns(pid);
-  await sleep(600);
+  await sleep(900);
+  if (pe) pe.classList.remove('jumping');
   delete b.anim[pid]; b.pos[pid] = to; placePawns();
+  await sleep(300);
+}
+async function flyPawn(pid, to) {
+  const b = H.board, pe = boardEls && boardEls.pawnEl[pid];
+  if (!b) return;
+  if (pe) pe.classList.add('flying');
+  b.anim[pid] = to; placePawns(pid);
+  Sound.go();
+  await sleep(1500);
+  if (pe) pe.classList.remove('flying');
+  delete b.anim[pid]; b.pos[pid] = to; placePawns();
+  await sleep(300);
+}
+// animatie van het vakje + grote melding op het bord
+async function squareFx(i, e) {
+  if (!boardEls) return;
+  const cell = boardEls.cellEl[i];
+  if (cell) { cell.classList.remove('fx'); void cell.offsetWidth; cell.classList.add('fx'); }
+  const good = ['eff_goose', 'eff_plane', 'eff_fwd', 'eff_again', 'effWin'].includes(e.key);
+  boardEls.banner.className = 'bbanner show ' + (good ? 'good' : 'bad');
+  boardEls.banner.textContent = effText(e, H.lang);
+  if (good) Sound.go(); else Sound.end();
+  updateBoardPanel();
+  await sleep(1700);
+  boardEls.banner.className = 'bbanner';
+  if (cell) cell.classList.remove('fx');
+  await sleep(200);
 }
 
 function dieEl(n) {
@@ -1397,46 +1465,57 @@ function dieEl(n) {
 }
 
 async function animateDice(p, vals) {
-  if (!boardEls) return;
+  if (!boardEls || !H.board) return;
   const box = boardEls.panel.querySelector('.bdicebox');
   if (!box) return;
   const head = el('div', { class: 'bdname', style: `color:${H.board.color[p.pid]}` }, '🎲 ' + p.name);
   const row = el('div', { class: 'bdice rolling' });
   box.replaceChildren(head, row);
-  for (let t = 0; t < 10; t++) {
+  for (let t = 0; t < 12; t++) {
     row.replaceChildren(...vals.map(() => dieEl(1 + Math.floor(Math.random() * 6))));
     Sound.tick();
-    await sleep(85);
+    await sleep(80);
   }
   row.classList.remove('rolling');
   row.replaceChildren(...vals.map((v) => dieEl(v)), vals.length > 1 ? el('span', { class: 'bdsum' }, '= ' + vals.reduce((a, x) => a + x, 0)) : null);
-  await sleep(550);
+  await sleep(700);
 }
 
 function effText(e, l) { return tr(l, e.key, { n: e.n }); }
 
-function boardStatusText(st, l, pos) {
+function boardStatusText(st, l) {
   if (!st) return '';
+  const dice = st.dice === 2 ? tr(l, 'bDice2') : tr(l, 'bDice1');
   if (st.k === 'skip') return tr(l, st.left > 1 ? 'bSkipMore' : 'bSkip', { n: st.left - 1, why: st.why ? tr(l, 'place_' + st.why) : '' });
-  if (st.k === 'can') return st.dice === 2 ? tr(l, 'bCan2') : tr(l, 'bCan1');
+  if (st.k === 'wait') return tr(l, 'bWaitTurn', { n: st.place }) + ' · ' + dice;
+  if (st.k === 'can') return (st.again ? tr(l, 'bAgainTurn') : tr(l, 'bYourTurnShort')) + ' · ' + dice;
   if (st.k === 'rolling') return '🎲 …';
   if (st.k === 'wrong') return tr(l, 'bWrong');
   if (st.k === 'none') return tr(l, 'bNone');
-  if (st.k === 'done') return `🎲 ${st.vals.join(' + ')}${st.vals.length > 1 ? ' = ' + st.sum : ''} → ${tr(l, 'squareN', { n: st.to })}` +
+  if (st.k === 'done') return (st.rolls || [st.vals]).map((v) => '🎲 ' + v.join(' + ')).join(' · ') + ` → ${tr(l, 'squareN', { n: st.to })}` +
     (st.effects && st.effects.length ? ' · ' + st.effects.map((e) => effText(e, l)).join(' ') : '');
   return '';
 }
 
-function updateBoardPanel(livePid, liveEffects) {
+function updateBoardPanel() {
   if (!boardEls || H.phase !== 'boardroll') return;
   const b = H.board, c = H.cur;
-  let box = boardEls.panel.querySelector('.bdicebox');
-  const keepDice = box && box.childNodes.length ? [...box.childNodes] : null;
-  const ps = [...H.players.values()].sort((x, y) => (b.pos[y.pid] || 0) - (b.pos[x.pid] || 0));
-  const anyCan = Object.values(b.st).some((x) => x.k === 'can');
-  const anyOpen = anyCan || Object.values(b.st).some((x) => x.k === 'rolling') || b.busy;
-  box = el('div', { class: 'bdicebox' }, ...(keepDice || [el('div', { class: 'muted' }, anyCan ? '📱 ' + T('bRollOnPhone') : '')]));
-  if (livePid && liveEffects && liveEffects.length) box.append(el('div', { class: 'bdeff' }, effText(liveEffects[liveEffects.length - 1], H.lang)));
+  const oldBox = boardEls.panel.querySelector('.bdicebox');
+  const tp = b.turn && H.players.get(b.turn);
+  const tst = tp && b.st[tp.pid];
+  let box;
+  if (tp && tst && tst.k === 'can') {
+    box = el('div', { class: 'bdicebox turn', style: `border-color:${b.color[tp.pid]}` },
+      el('div', { class: 'bdname', style: `color:${b.color[tp.pid]}` }, (tst.again ? '🎲 ' + T('bAgainTitle', { name: tp.name }) : '👉 ' + T('bTurnOf', { name: tp.name }))),
+      el('div', { class: 'muted' }, '📱 ' + T('bRollOnPhone') + ' · ' + (tst.dice === 2 ? T('bDice2') : T('bDice1'))),
+      el('div', { class: 'broll' }, el('div', { class: 'broll-fill' })));
+  } else if (oldBox && oldBox.querySelector('.bdice')) box = oldBox;
+  else box = el('div', { class: 'bdicebox' }, el('div', { class: 'muted' }, b.order.length || b.turn ? '' : T('bNobody')));
+  // volgorde: eerst wie nog moet gooien (in volgorde), dan de rest volgens positie
+  const ps = [...H.players.values()];
+  const rank = (p) => { const st = b.st[p.pid] || {}; return st.k === 'can' || st.k === 'rolling' ? 0 : st.k === 'wait' ? st.place : 100; };
+  ps.sort((x, y) => rank(x) - rank(y) || (b.pos[y.pid] || 0) - (b.pos[x.pid] || 0));
+  const allDone = !b.turn && !b.order.length && !b.busy;
   boardEls.panel.replaceChildren(
     el('div', { class: 'bq' }, el('div', { class: 'muted small' }, `🎲 ${T('question')} ${H.qi + 1}`),
       el('div', { class: 'bqtext' }, c ? c.textFor(H.lang) : ''),
@@ -1444,7 +1523,7 @@ function updateBoardPanel(livePid, liveEffects) {
     box,
     el('div', { class: 'bplayers' }, ps.map((p) => {
       const st = b.st[p.pid];
-      return el('div', { class: 'bprow ' + (st ? 'k-' + st.k : '') + (b.winner === p.pid ? ' win' : '') },
+      return el('div', { class: 'bprow ' + (st ? 'k-' + st.k : '') + (b.winner === p.pid ? ' win' : '') + (b.turn === p.pid ? ' turn' : '') },
         el('span', { class: 'pawn mini', style: `background:${b.color[p.pid]}` }, p.name.slice(0, 1).toUpperCase()),
         el('span', { class: 'bpname' }, p.name + (p.connected ? '' : ' 💤')),
         el('span', { class: 'bppos' }, String(b.pos[p.pid] || 0)),
@@ -1452,14 +1531,17 @@ function updateBoardPanel(livePid, liveEffects) {
     })),
     el('div', { class: 'row bbtns' },
       el('button', { class: 'btn ghost', onclick: () => pauseGame('manual') }, '⏸ ' + T('pause')),
-      anyCan ? el('button', { class: 'btn ghost', onclick: rollForAll }, '🎲 ' + T('bRollAll')) : null,
-      !anyOpen && !b.winner ? el('button', { class: 'btn primary', onclick: () => { clearTimeout(H.boardTimer); boardNext(); } }, T('bNextQ') + ' →') : null));
+      tst && tst.k === 'can' ? el('button', { class: 'btn ghost', onclick: () => boardRoll(tp, true) }, '🎲 ' + T('bRollFor', { name: tp.name })) : null,
+      allDone && !b.winner ? el('button', { class: 'btn primary', onclick: () => { clearTimeout(H.boardTimer); boardNext(); } }, T('bNextQ') + ' →') : null));
   const nb = boardEls.panel.querySelector('.bbtns .btn.primary');
   if (nb) setPrimary(nb);
+  if (tst && tst.k === 'can') startRollClock();
 }
 
 function boardViewFor(p, lang) {
   const b = H.board, st = b.st[p.pid] || {};
+  const tp = b.turn && H.players.get(b.turn);
   return { bst: st, bpos: b.pos[p.pid] || 0, bcolor: b.color[p.pid], btext: boardStatusText(st, lang),
-    correct: H.cur ? H.cur.correctTextFor(lang) : '', won: b.winner === p.pid };
+    correct: H.cur ? H.cur.correctTextFor(lang) : '', won: b.winner === p.pid,
+    turnName: tp && tp.pid !== p.pid ? tp.name : null, winnerName: b.winner && H.players.get(b.winner) ? H.players.get(b.winner).name : null };
 }
