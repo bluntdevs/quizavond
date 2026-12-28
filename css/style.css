@@ -301,3 +301,18 @@ body.player { font-size: 17px; }
 .setopts .tgrid2{grid-template-columns:repeat(3,minmax(0,1fr))}.setopts .tsel{font-size:.85em;white-space:nowrap;gap:6px}.setopts .tsel .sel{padding:4px 6px;min-width:0}
 .setopts .tname{overflow:hidden;text-overflow:ellipsis;min-width:0}.setopts .tsel .sel{flex:none;width:auto}
 .setopts .tgrid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.backbtn{position:fixed;top:12px;left:14px;z-index:50;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;height:44px;padding:0 16px;font-size:.95rem;font-weight:600;cursor:pointer}
+.backbtn:hover{border-color:var(--accent,#ffc83d)}
+.lobby-right{text-align:center}
+.lobby-right .pitem{text-align:left}
+.lobby-right>.btn.big{display:block;margin:14px auto 0;min-width:260px}
+.lobby-right .settings{align-items:center}
+.host .qhead{padding-left:118px;min-height:44px;align-items:center}
+.side-btns{flex-wrap:nowrap;justify-content:space-between}
+.side-btns>.btn{flex:1 1 auto;justify-content:center;text-align:center}
+.side-btns>.btn:first-child{flex:0 0 auto}
+.rules .rlist-rules{font-size:clamp(1rem,2.5vh,1.35em);max-width:min(1100px,88vw);margin:6px auto 14px}
+.rules h1{margin:.3em 0 .2em}
+@media (min-width:1600px) and (min-height:900px){.setup-wrap{zoom:1.15;min-height:calc(100vh / 1.15)}}
+@media (min-width:2200px) and (min-height:1200px){.setup-wrap{zoom:1.3;min-height:calc(100vh / 1.3)}}
+.setup-wrap{box-sizing:border-box}
