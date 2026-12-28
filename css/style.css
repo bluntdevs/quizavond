@@ -290,3 +290,14 @@ body.player { font-size: 17px; }
 .modecard.soon{opacity:.75}
 .modecard.soon .mextra{color:var(--muted)}
 .setup-wrap .modes{flex-wrap:nowrap}.setup-wrap .modecard{min-width:0;flex:1 1 0;max-width:290px}
+
+.setup-side{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.setup-side>.btn{width:100%}
+.side-btns{justify-content:center;gap:10px;flex-wrap:wrap}
+.setopts .timers{display:block}
+.setopts .timers .tgrid2{margin-top:8px}
+.setopts .tsel{background:rgba(255,255,255,.05);border-radius:10px;padding:6px 10px}.setopts .tsel .sel{margin:0}
+.phone-rules{text-align:left;font-size:.85em;line-height:1.3;padding-left:1.2em;margin:4px 0 10px}.phone-rules li{margin:4px 0}
+.setopts .tgrid2{grid-template-columns:repeat(3,minmax(0,1fr))}.setopts .tsel{font-size:.85em;white-space:nowrap;gap:6px}.setopts .tsel .sel{padding:4px 6px;min-width:0}
+.setopts .tname{overflow:hidden;text-overflow:ellipsis;min-width:0}.setopts .tsel .sel{flex:none;width:auto}
+.setopts .tgrid2{grid-template-columns:repeat(2,minmax(0,1fr))}
