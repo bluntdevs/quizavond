@@ -181,6 +181,10 @@ function renderView() {
         ownTopics ? PT('editTopics') : PT('editJoker')) : null);
   }
   if (v.phase === 'rules') {
+    if (v.rules && v.rules.length) {
+      return screen(el('h2', null, '📜 ' + PT('rulesTitle')),
+        el('ol', { class: 'rlist-rules phone-rules' }, v.rules.map((k) => el('li', null, PT(k)))), readyButton(v, PT('imReady')));
+    }
     return screen(el('div', { class: 'big-emoji' }, '📜'), el('p', { class: 'lead' }, PT('readRules')), readyButton(v, PT('imReady')));
   }
   if (v.phase === 'countdown') {

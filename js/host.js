@@ -67,12 +67,14 @@ function addSoundButton() {
   document.body.append(b);
 }
 
-function setupQr(btnLabel, onBtn, btnDisabled) {
-  return el('div', { class: 'setup-qr' }, el('h2', null, T('scanToJoin')),
+function setupQr(btnLabel, onBtn, btnDisabled, btnOnTop) {
+  const btn = el('button', { class: 'btn primary big', disabled: !!btnDisabled, onclick: () => onBtn() }, btnLabel + ' →');
+  const card = el('div', { class: 'setup-qr' }, el('h2', null, T('scanToJoin')),
     H.peer && H.peer.open ? qrBox() : el('p', { class: 'muted' }, T('connecting')),
     H.code ? el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code)) : null,
     el('p', { class: 'muted small' }, T('playersJoined', { n: H.players.size })),
-    el('button', { class: 'btn primary big', disabled: !!btnDisabled, onclick: () => onBtn() }, btnLabel + ' →'));
+    btnOnTop ? null : btn);
+  return btnOnTop ? el('div', { class: 'setup-side' }, btn, card) : card;
 }
 
 // Startscherm: enkel taal, spelmodus en QR-code
@@ -95,29 +97,34 @@ function renderSetup(msg) {
       modeCard('boarddrink', '🍻 ' + T('gameBoardDrink'), T('gameBoardDrinkDesc'), T('comingSoon'))),
     msg ? el('p', { class: 'muted small' }, msg) : null,
     el('p', { class: 'muted small' }, 'v' + APP_VERSION),
-  ), setupQr(T('next'), renderSettings, !ready(H.game))));
+  ), setupQr(T('next'), renderSettings, !ready(H.game), true)));
 }
 
 // Tweede scherm: instellingen van de gekozen spelmodus
 function renderSettings(msg) {
   H.phase = 'setup'; H.setupStep = 2;
   const repN = H.reported.length;
+  const timerSels = roundsFor(H.mode).map((def) => el('label', { class: 'tsel' }, el('span', { class: 'tname' }, def.icon + ' ' + def[H.lang]),
+    el('select', { class: 'sel', onchange: (e) => { H.roundSecs[def.id] = Number(e.target.value); storeSet('nyq_rsecs', H.roundSecs); } },
+      SECS_OPTIONS.map((x) => el('option', { value: x, selected: x === H.roundSecs[def.id] }, x + ' s')))));
+  const side = setupQr(T('toPlayers'), goLobby, false, true);
+  side.append(el('div', { class: 'row side-btns' },
+    el('button', { class: 'btn ghost small-btn', onclick: () => renderSetup() }, '← ' + T('back')),
+    el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
+      e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
+    } }, '🔄 ' + T('checkUpdates'))));
   app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
     el('h1', null, '🧠 ' + T('gameQuiz')),
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
       toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
       toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
-      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
-    el('div', { class: 'row' },
-      el('button', { class: 'btn ghost small-btn', onclick: () => renderSetup() }, '← ' + T('back')),
-      el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
-        e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
-      } }, '🔄 ' + T('checkUpdates'))),
+      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc')),
+      el('div', { class: 'setrow timers' }, el('div', { class: 'setlabel' }, '⏱️ ' + T('timerTitle')), el('div', { class: 'tgrid2' }, timerSels))),
     msg ? el('p', { class: 'muted small' }, msg) : null,
     repN ? el('p', { class: 'muted small' }, T('reportedCount', { n: repN }), ' · ',
       el('a', { href: '#', onclick: (e) => { e.preventDefault(); downloadReported(); } }, T('downloadReported'))) : null,
-  ), setupQr(T('toPlayers'), goLobby)));
+  ), side));
 }
 
 // Instellingen gewijzigd op het startscherm: spelers die al binnen zijn mee aanpassen
@@ -343,7 +350,7 @@ function viewFor(p) {
   const base = { phase: H.phase, score: hide ? p.roundStart : p.score, name: p.name };
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
   if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: H.mode, jokerOn: H.jokerOn, randomTopics: isRandom(), cats: availableCats(), available: availableChoices() });
-  if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid) });
+  if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid), rules: H.phoneQ ? rulesKeys() : null });
   if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang), wait: cdWaitText(H.cdOpts, lang), sub: H.cdOpts.phoneSub ? H.cdOpts.phoneSub(lang) : null });
   if (H.phase === 'question' && H.cur) {
     const c = H.cur;
@@ -368,9 +375,6 @@ function renderLobby() {
   const list = el('div', { class: 'plist' });
   const perSel = el('select', { class: 'sel', onchange: (e) => { H.perRoundK = Number(e.target.value); refreshLive(); } });
   const perHint = el('span', { class: 'muted small' });
-  const timerSels = roundsFor(H.mode).map((def) => el('label', { class: 'tsel' }, def.icon + ' ' + def[H.lang],
-    el('select', { class: 'sel', onchange: (e) => { H.roundSecs[def.id] = Number(e.target.value); storeSet('nyq_rsecs', H.roundSecs); } },
-      SECS_OPTIONS.map((s) => el('option', { value: s, selected: s === H.roundSecs[def.id] }, s + ' s')))));
   const setSummary = [H.jokerOn ? '🃏 ' + T('jokerSetting') + ': ' + T('on') : '🃏 ' + T('jokerSetting') + ': ' + T('off'),
     H.mode === 'all' ? '🎲 ' + T('randomSetting') + ': ' + (H.randomTopics ? T('yes') : T('no')) : null].filter(Boolean).join(' · ');
   const startBtn = el('button', { class: 'btn primary big', onclick: startGame }, T('start'));
@@ -387,8 +391,7 @@ function renderLobby() {
     el('div', { class: 'lobby-right' },
       el('h2', null, T('players'), ' ', el('span', { class: 'pcount' })), list,
       el('div', { class: 'settings' },
-        el('label', null, T('perRound'), perSel, perHint),
-        el('div', { class: 'timers' }, el('div', { class: 'setlabel' }, '⏱️ ' + T('timerTitle')), el('div', { class: 'tgrid2' }, timerSels))),
+        el('label', null, T('perRound'), perSel, perHint)),
       startBtn, reason)));
   lobbyEls = { list, perSel, perHint, startBtn, reason, count: app.querySelector('.pcount') };
   refreshLive();
@@ -592,13 +595,17 @@ function renderRules() {
   H.phase = 'rules';
   H.ready = new Set();
   readyBox = el('div', { class: 'readybox' });
-  const rules = [H.mode === 'year' ? 'rules1year' : 'rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
+  const rules = rulesKeys();
   app.replaceChildren(el('div', { class: 'center rules' },
     el('h1', null, '📜 ' + T('rulesTitle')),
     el('ol', { class: 'rlist-rules' }, rules.map((k) => el('li', null, T(k)))),
     readyBox));
   renderReadyList();
   broadcastViews();
+}
+
+function rulesKeys() {
+  return ['rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
 }
 
 function renderReadyList() {
