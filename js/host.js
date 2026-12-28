@@ -5,6 +5,7 @@ const H = {
   lang: storeGet('nyq_host_lang', 'nl'),
   roundSecs: (() => { const s = Object.assign({}, DEFAULT_ROUND_SECS, storeGet('nyq_rsecs', {})); for (const k in s) s[k] = Math.min(30, Math.max(10, Number(s[k]) || 15)); return s; })(),
   mode: 'all', // This Year-modus verwijderd
+  game: storeGet('nyq_game', 'quiz'), // 'quiz' | 'board' | 'boarddrink'
   jokerOn: storeGet('nyq_joker', true),
   randomTopics: storeGet('nyq_random', false),
   phoneQ: storeGet('nyq_phoneq', false),
@@ -66,42 +67,57 @@ function addSoundButton() {
   document.body.append(b);
 }
 
-function renderSetup(msg) {
-  H.phase = 'setup';
-  const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
-    onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
-  const yearN = H.bank.questions.filter((q) => q.year === H.year && q.type !== 'mo').length;
-  const allN = H.bank.questions.length;
-  const modeCard = (m, title, desc, extra) => el('button', { class: 'modecard' + (H.mode === m ? ' on' : ''),
-    onclick: () => { H.mode = m; storeSet('nyq_mode', m); applySettings(); } },
-  el('div', { class: 'mtitle' }, title), el('div', { class: 'mdesc' }, desc), extra ? el('div', { class: 'mextra' }, extra) : null);
-  let warn = null;
-  if (H.mode === 'year' && yearN === 0) warn = T('noYearQ', { y: H.year });
-  else if (H.mode === 'year' && yearN < 40) warn = T('fewYearQ', { y: H.year });
-  const repN = H.reported.length;
-  const qrSide = el('div', { class: 'setup-qr' }, el('h2', null, T('scanToJoin')),
+function setupQr(btnLabel, onBtn, btnDisabled) {
+  return el('div', { class: 'setup-qr' }, el('h2', null, T('scanToJoin')),
     H.peer && H.peer.open ? qrBox() : el('p', { class: 'muted' }, T('connecting')),
     H.code ? el('p', null, T('gameCode') + ': ', el('b', { class: 'mono big-code' }, H.code)) : null,
     el('p', { class: 'muted small' }, T('playersJoined', { n: H.players.size })),
-    el('button', { class: 'btn primary big', onclick: goLobby }, T('toPlayers') + ' →'));
+    el('button', { class: 'btn primary big', disabled: !!btnDisabled, onclick: () => onBtn() }, btnLabel + ' →'));
+}
+
+// Startscherm: enkel taal, spelmodus en QR-code
+function renderSetup(msg) {
+  H.phase = 'setup'; H.setupStep = 1;
+  const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
+    onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
+  const allN = H.bank.questions.length;
+  const ready = (g) => g === 'quiz';
+  const modeCard = (g, title, desc, extra) => el('button', { class: 'modecard' + (H.game === g ? ' on' : '') + (ready(g) ? '' : ' soon'),
+    onclick: () => { H.game = g; storeSet('nyq_game', g); renderSetup(); } },
+  el('div', { class: 'mtitle' }, title), el('div', { class: 'mdesc' }, desc), extra ? el('div', { class: 'mextra' }, extra) : null);
   app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
     el('h1', null, '🎉 ' + T('title')),
     el('div', { class: 'row' }, el('span', null, T('screenLang') + ':'), langBtn('nl', '🇧🇪 Nederlands'), langBtn('en', '🇬🇧 English')),
-    el('p', { class: 'muted' }, T('questionsInBank', { n: allN })),
-    warn ? el('p', { class: 'warn' }, '⚠️ ' + warn) : null,
+    el('h3', { class: 'muted' }, T('modeTitle')),
+    el('div', { class: 'modes' },
+      modeCard('quiz', '🧠 ' + T('gameQuiz'), T('gameQuizDesc'), T('questionsInBank', { n: allN })),
+      modeCard('board', '🎲 ' + T('gameBoard'), T('gameBoardDesc'), T('comingSoon')),
+      modeCard('boarddrink', '🍻 ' + T('gameBoardDrink'), T('gameBoardDrinkDesc'), T('comingSoon'))),
+    msg ? el('p', { class: 'muted small' }, msg) : null,
+    el('p', { class: 'muted small' }, 'v' + APP_VERSION),
+  ), setupQr(T('next'), renderSettings, !ready(H.game))));
+}
+
+// Tweede scherm: instellingen van de gekozen spelmodus
+function renderSettings(msg) {
+  H.phase = 'setup'; H.setupStep = 2;
+  const repN = H.reported.length;
+  app.replaceChildren(el('div', { class: 'setup-wrap' }, el('div', { class: 'setup center' },
+    el('h1', null, '🧠 ' + T('gameQuiz')),
     el('h3', { class: 'muted' }, T('settingsTitle')),
     el('div', { class: 'setopts' },
       toggleRow('🃏 ' + T('jokerSetting'), H.jokerOn, (v) => { H.jokerOn = v; storeSet('nyq_joker', v); applySettings(); }, T('on'), T('off')),
-      toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSetup(); }, T('on'), T('off'), T('phoneQDesc')),
-      H.mode === 'all' ? toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc')) : null),
-    el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
-      e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
-    } }, '🔄 ' + T('checkUpdates')),
+      toggleRow('📱 ' + T('phoneQ'), H.phoneQ, (v) => { H.phoneQ = v; storeSet('nyq_phoneq', v); renderSettings(); }, T('on'), T('off'), T('phoneQDesc')),
+      toggleRow('🎲 ' + T('randomSetting'), H.randomTopics, (v) => { H.randomTopics = v; storeSet('nyq_random', v); applySettings(); }, T('yes'), T('no'), T('randomDesc'))),
+    el('div', { class: 'row' },
+      el('button', { class: 'btn ghost small-btn', onclick: () => renderSetup() }, '← ' + T('back')),
+      el('button', { class: 'btn ghost small-btn', onclick: async (e) => {
+        e.target.disabled = true; await loadBank(true); applySettings(T('updated'));
+      } }, '🔄 ' + T('checkUpdates'))),
     msg ? el('p', { class: 'muted small' }, msg) : null,
     repN ? el('p', { class: 'muted small' }, T('reportedCount', { n: repN }), ' · ',
       el('a', { href: '#', onclick: (e) => { e.preventDefault(); downloadReported(); } }, T('downloadReported'))) : null,
-    el('p', { class: 'muted small' }, 'v' + APP_VERSION),
-  ), qrSide));
+  ), setupQr(T('toPlayers'), goLobby)));
 }
 
 // Instellingen gewijzigd op het startscherm: spelers die al binnen zijn mee aanpassen
@@ -116,7 +132,7 @@ function applySettings(msg) {
     if (!H.jokerOn || (p.joker && !(allowed.includes(p.joker.cat) && (ch[p.joker.cat] || []).includes(p.joker.choice)))) p.joker = null;
   }
   broadcastViews();
-  renderSetup(msg);
+  (H.setupStep === 2 ? renderSettings : renderSetup)(msg);
 }
 
 function goLobby() {
@@ -153,7 +169,7 @@ function startPeer() {
   H.code = newCode();
   const peer = new Peer(ID_PREFIX + H.code, peerOptions());
   H.peer = peer;
-  peer.on('open', () => { if (H.wantLobby) { H.wantLobby = false; renderLobby(); } else if (H.phase === 'setup') renderSetup(); });
+  peer.on('open', () => { if (H.wantLobby) { H.wantLobby = false; renderLobby(); } else if (H.phase === 'setup') (H.setupStep === 2 ? renderSettings : renderSetup)(); });
   peer.on('connection', onConnection);
   peer.on('disconnected', () => { setTimeout(() => { if (!peer.destroyed) peer.reconnect(); }, 1500); });
   peer.on('error', (err) => {

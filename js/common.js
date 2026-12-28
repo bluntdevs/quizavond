@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.6.0';
+const APP_VERSION = '0.7.0';
 
 const I18N = {
   nl: {
@@ -128,6 +128,7 @@ const I18N = {
     continueWithout: 'Verder zonder {name}',
     rejoinHint: 'Terug in het spel: de pagina op de gsm herladen of de QR-code opnieuw scannen. De punten blijven behouden.',
     modeTitle: 'Spelmodus',
+    gameQuiz: 'Quiz', gameQuizDesc: 'Vragen over van alles en nog wat.', gameBoard: 'Bordspelquiz', gameBoardDesc: 'Quiz als bordspel op het grote scherm.', gameBoardDrink: 'Bordspelquiz (drankeditie)', gameBoardDrinkDesc: 'Het bordspel, met drankopdrachten.', comingSoon: 'Binnenkort', next: 'Verder', back: 'Terug',
     modeAll: 'All Time Quiz',
     modeAllDesc: 'Vragen over van alles en nog wat.',
     modeYear: 'This Year Quiz {y}',
@@ -283,6 +284,7 @@ const I18N = {
     continueWithout: 'Continue without {name}',
     rejoinHint: 'To rejoin: reload the page on the phone or scan the QR code again. Points are kept.',
     modeTitle: 'Game mode',
+    gameQuiz: 'Quiz', gameQuizDesc: 'Questions about anything and everything.', gameBoard: 'Board game quiz', gameBoardDesc: 'A quiz as a board game on the big screen.', gameBoardDrink: 'Board game quiz (drinking edition)', gameBoardDrinkDesc: 'The board game, with drinking challenges.', comingSoon: 'Coming soon', next: 'Next', back: 'Back',
     modeAll: 'All Time Quiz',
     modeAllDesc: 'Questions about anything and everything.',
     modeYear: 'This Year Quiz {y}',
