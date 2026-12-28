@@ -390,3 +390,41 @@ body.player { font-size: 17px; }
 .bprow.k-wait .bpst{color:var(--good)}
 .yourturn{color:var(--gold);animation:pop .4s}
 .bcell.sq-planeback{background:#ffd0c4}
+/* ---------- bordspel v3: groot bord, animaties ---------- */
+.bscreen{grid-template-columns:auto minmax(240px,1fr);gap:1.6vw;padding:60px 1.6vw 1.5vh}
+.board{--bs:min(calc(100vh - 82px),calc(100vw - 330px));overflow:hidden}
+.bzoom{position:absolute;inset:0;transform-origin:0 0;transition:transform .75s cubic-bezier(.4,0,.2,1)}
+.bfx{position:absolute;inset:0;pointer-events:none;z-index:12}
+.bcell .bico.flip{display:inline-block;transform:scaleX(-1)}
+.pawn.notrans{transition:none!important}
+.die.bigdie{position:absolute;left:0;top:0;border-radius:18%;box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.die.bigdie .pip{margin:12%}
+.die.bigdie.landed{box-shadow:0 0 0 4px var(--gold),0 12px 26px rgba(0,0,0,.55)}
+.bdroller{position:absolute;left:50%;top:22%;transform:translateX(-50%);font-weight:800;font-size:calc(var(--bs) * .05);background:rgba(13,16,48,.85);padding:.25em .8em;border-radius:999px;white-space:nowrap}
+.bdsumbig{position:absolute;left:50%;top:64%;transform:translateX(-50%);font-weight:900;font-size:calc(var(--bs) * .09);color:var(--gold);text-shadow:0 4px 12px rgba(0,0,0,.7)}
+.bstage{position:fixed;inset:0;pointer-events:none;z-index:38;transition:background .35s}
+.bstage.on.dim{background:rgba(5,7,25,.35)}
+.bstage.on.dark{background:rgba(5,7,25,.72)}
+.bstage.on.red{background:rgba(60,0,10,.6)}
+.bstage>*{position:fixed;left:0;top:0}
+.bstage .bcap{left:50%;top:9vh;transform:translateX(-50%);background:rgba(13,16,48,.95);border:3px solid var(--gold);color:#fff;font-weight:900;font-size:clamp(20px,3.4vw,52px);padding:.45em 1em;border-radius:22px;white-space:nowrap;box-shadow:0 10px 40px rgba(0,0,0,.6);z-index:3}
+.bstage .bcap.good{border-color:var(--good)}
+.bstage .bcap.bad{border-color:var(--bad)}
+.bplane,.bbig,.bhand,.bzzz,.bconf{line-height:1;will-change:transform;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+.bzzz{font-weight:900;color:#cfe3ff}
+.fxpawn{position:fixed;left:0;top:0;transition:none;z-index:2}
+.bjail{border-radius:18px;background:rgba(40,40,52,.85);border:8px solid #6b6b78;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+.bjail-bars{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 9%,#9a9aa8 9% 13%,#5d5d6a 13% 15%,transparent 15% 22%);transform:translateY(-105%);z-index:3}
+.bjail::after{content:'';position:absolute;left:0;right:0;top:46%;height:6%;background:#7a7a86;opacity:0}
+.bturn{border:2px solid var(--line);border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.05);display:flex;flex-direction:column;gap:6px}
+@media (max-width:900px){.board{--bs:min(94vw,62vh)}}
+.bstage .bcap.low{top:auto;bottom:7vh}
+.bstage .fxpawn{z-index:5}
+.bstage .bbig,.bstage .bjail{z-index:1}
+.bstage .bplane{z-index:6}
+/* bord rechts, zo hoog als het scherm; paneel links onder de knoppen */
+.bscreen{grid-template-columns:minmax(240px,1fr) auto;padding:10px 10px 10px 1.6vw;align-items:start}
+.board{--bs:min(calc(100vh - 20px),calc(100vw - 330px))}
+.bpanel{padding-top:56px;max-height:calc(100vh - 20px);box-sizing:border-box}
+body:has(.bscreen) .sndbtn{right:auto;left:132px}
+@media (max-width:900px){.bscreen{grid-template-columns:1fr}.board{--bs:min(94vw,62vh)}}
