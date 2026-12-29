@@ -307,6 +307,13 @@ function onMessage(conn, m) {
     if (v) { p.topics = v.topics; p.joker = v.joker; sendView(p); refreshLive(); }
   } else if (m.t === 'answer') onAnswer(p, m);
   else if (m.t === 'roll') boardRoll(p);
+  else if (m.t === 'pawn' && (H.phase === 'lobby' || H.phase === 'setup')) {
+    const c = Number(m.color), f = Number(m.fig);
+    const okC = Number.isInteger(c) && c >= 0 && c < PAWN_COLORS.length && !pawnTaken('color', c, p.pid);
+    const okF = Number.isInteger(f) && f >= 0 && f < PAWN_FIGS.length && !pawnTaken('fig', f, p.pid);
+    if (okC && okF) { p.color = c; p.fig = f; } else send(p, { t: 'pawnTaken' });
+    broadcastViews(); refreshLive();
+  }
   else if (m.t === 'ready' && (H.phase === 'rules' || H.phase === 'standings')) {
     H.ready.add(p.pid); sendView(p); refreshLive(); checkAllReady();
   }
@@ -360,8 +367,21 @@ function validateTopics(list, joker) {
   return { topics, joker: j };
 }
 
+// elke speler een eigen kleur en figuur (index in PAWN_COLORS / PAWN_FIGS)
+function pawnTaken(kind, idx, exceptPid) { return [...H.players.values()].some((q) => q.pid !== exceptPid && q[kind] === idx); }
+function ensurePawns() {
+  for (const p of H.players.values()) {
+    if (!Number.isInteger(p.color) || pawnTaken('color', p.color, p.pid)) p.color = PAWN_COLORS.findIndex((_, i) => !pawnTaken('color', i, p.pid));
+    if (!Number.isInteger(p.fig) || pawnTaken('fig', p.fig, p.pid)) p.fig = PAWN_FIGS.findIndex((_, i) => !pawnTaken('fig', i, p.pid));
+  }
+}
+function pawnInfo(p) {
+  return { mine: { color: Number.isInteger(p.color) ? p.color : null, fig: Number.isInteger(p.fig) ? p.fig : null },
+    takenColors: [...H.players.values()].filter((q) => q.pid !== p.pid && Number.isInteger(q.color)).map((q) => q.color),
+    takenFigs: [...H.players.values()].filter((q) => q.pid !== p.pid && Number.isInteger(q.fig)).map((q) => q.fig) };
+}
 function playerReady(p) {
-  if (isBoard()) return true;
+  if (isBoard()) return Number.isInteger(p.color) && Number.isInteger(p.fig);
   if (H.mode === 'year') return !H.jokerOn || !!p.joker;
   return !!(p.topics && p.topics.length === TOPIC_COUNT) && (!H.jokerOn || !!p.joker);
 }
@@ -378,7 +398,7 @@ function viewFor(p) {
   const base = { phase: H.phase, score: hide ? p.roundStart : p.score, name: p.name };
   if (isBoard() && H.board) base.bpos = H.board.pos[p.pid] || 0;
   if (H.paused && IN_GAME.includes(H.phase)) return Object.assign(base, { phase: 'paused' });
-  if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', topics: p.topics, joker: p.joker, mode: isBoard() ? 'board' : H.mode, jokerOn: H.jokerOn && !isBoard(), randomTopics: isRandom() && !isBoard(), cats: availableCats(), available: availableChoices() });
+  if (H.phase === 'lobby' || H.phase === 'setup') return Object.assign(base, { phase: 'lobby', pawn: isBoard() ? pawnInfo(p) : null, topics: p.topics, joker: p.joker, mode: isBoard() ? 'board' : H.mode, jokerOn: H.jokerOn && !isBoard(), randomTopics: isRandom() && !isBoard(), cats: availableCats(), available: availableChoices() });
   if (H.phase === 'rules') return Object.assign(base, { ready: H.ready.has(p.pid), rules: phoneQOn() ? rulesKeys() : null });
   if (H.phase === 'boardroll') return Object.assign(base, boardViewFor(p, lang));
   if (H.phase === 'countdown' && H.cd) return Object.assign(base, { left: Math.max(0, H.cd.until - Date.now()), label: H.cdOpts.labelFor(lang), wait: cdWaitText(H.cdOpts, lang), sub: H.cdOpts.phoneSub ? H.cdOpts.phoneSub(lang) : null });
@@ -433,9 +453,10 @@ function refreshLive() {
     const ps = [...H.players.values()];
     lobbyEls.count.textContent = `(${ps.length})`;
     lobbyEls.list.replaceChildren(...(ps.length ? ps.map((p) => el('div', { class: 'pitem' + (p.connected ? '' : ' off') },
+      isBoard() && Number.isInteger(p.color) && Number.isInteger(p.fig) ? el('span', { class: 'pawn mini', style: `background:${PAWN_COLORS[p.color]}` }, el('span', { class: 'pfig' }, PAWN_FIGS[p.fig])) : null,
       el('span', { class: 'pname' }, p.name), el('span', { class: 'flag' }, p.lang === 'en' ? '🇬🇧' : '🇧🇪'),
       el('span', { class: 'pstat ' + (playerReady(p) ? 'ok' : '') }, !p.connected ? T('offline') : playerReady(p) ? '✅ ' + T('ready')
-        : (H.mode === 'all' && !(p.topics && p.topics.length)) ? '⏳ ' + T('choosingTopics') : '🃏 ' + T('choosingJoker')),
+        : isBoard() ? '🎨 ' + T('choosingPawn') : (H.mode === 'all' && !(p.topics && p.topics.length)) ? '⏳ ' + T('choosingTopics') : '🃏 ' + T('choosingJoker')),
       el('button', { class: 'x', title: T('kick'), onclick: () => kick(p) }, '✕'))) : [el('p', { class: 'muted' }, T('noPlayers'))]));
     const n = ps.length;
     const prev = H.perRoundK;
@@ -452,7 +473,7 @@ function refreshLive() {
     const ready = ps.length >= MIN_PLAYERS && ps.every(playerReady) && (H.perRoundK > 0 || isBoard());
     lobbyEls.startBtn.style.display = ready ? '' : 'none';
     lobbyEls.reason.textContent = ps.length < MIN_PLAYERS ? T('needPlayers', { n: MIN_PLAYERS })
-      : !ps.every(playerReady) ? T('waitTopics') : !H.perRoundK && !isBoard() ? T('chooseCount') : '';
+      : !ps.every(playerReady) ? T(isBoard() ? 'waitPawns' : 'waitTopics') : !H.perRoundK && !isBoard() ? T('chooseCount') : '';
   } else if (H.phase === 'setup') {
     const c = document.querySelector('.setup-qr .muted.small'); if (c) c.textContent = T('playersJoined', { n: H.players.size });
 } else if (H.phase === 'question') {
@@ -642,7 +663,7 @@ function renderRules() {
 }
 
 function rulesKeys() {
-  if (isBoard()) return ['brules1phone', 'brules2', 'brules3', 'brules4', 'brules5', 'brules6', 'brules7'];
+  if (isBoard()) return ['brules1phone', 'brules2', 'brules3', 'brules4', 'brules5', 'brules6', 'brules8', 'brules7'];
   return ['rules1', H.phoneQ ? 'rules2phone' : 'rules2', 'rules3', 'rules4', 'rules5', 'rules6', 'rules7'].filter((k) => k !== 'rules6' || H.jokerOn);
 }
 
@@ -1182,15 +1203,14 @@ const BOARD_END = 63;
 const BOARD_SQ = {};
 [[6, 16], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'plane', icon: '✈️', to }; });
 [[33, 20], [56, 40]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'planeback', icon: '✈️', to, back: true }; });
-[11, 25, 43, 51].forEach((i) => { BOARD_SQ[i] = { t: 'fwd', icon: '⏩', step: 3 }; });
-[13, 29, 47, 60].forEach((i) => { BOARD_SQ[i] = { t: 'back', icon: '⏪', step: -3 }; });
+[3, 11, 25, 38, 43, 57].forEach((i) => { BOARD_SQ[i] = { t: 'fwd', icon: '', step: 2 }; });
+[14, 22, 29, 34, 47, 50].forEach((i) => { BOARD_SQ[i] = { t: 'back', icon: '', step: -2 }; });
 [31, 53].forEach((i) => { BOARD_SQ[i] = { t: 'again', icon: '🎲' }; });
 BOARD_SQ[19] = { t: 'inn', icon: '🍺', skip: 1 };
 BOARD_SQ[42] = { t: 'maze', icon: '🌀', to: 30 };
 BOARD_SQ[52] = { t: 'prison', icon: '⛓️', skip: 3 };
 BOARD_SQ[58] = { t: 'death', icon: '💀', to: 0 };
 const BOARD_DEF = { id: 'board', icon: '🎲', nl: 'Bordspelquiz', en: 'Board quiz', types: ['mc', 'mc', 'tf', 'rb', 'ph', 'gs', 'wb'] };
-const PAWN_COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#c08457', '#14b8a6'];
 const ROLL_WAIT_MS = 15000;
 const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
@@ -1204,10 +1224,11 @@ function boardCell(i) { const row = Math.floor(i / 8), c = i % 8; return { row, 
 function startBoard() {
   keepAwake();
   H.usedThisGame = new Set();
-  H.board = { pos: {}, skip: {}, skipWhy: {}, color: {}, st: {}, order: [], turn: null, busy: false, winner: null, anim: {} };
-  [...H.players.values()].forEach((p, i) => {
+  H.board = { pos: {}, skip: {}, skipWhy: {}, color: {}, fig: {}, st: {}, order: [], turn: null, busy: false, winner: null, anim: {} };
+  ensurePawns();
+  [...H.players.values()].forEach((p) => {
     p.score = 0; p.roundStart = 0; p.skipped = false;
-    H.board.pos[p.pid] = 0; H.board.skip[p.pid] = 0; H.board.color[p.pid] = PAWN_COLORS[i % PAWN_COLORS.length];
+    H.board.pos[p.pid] = 0; H.board.skip[p.pid] = 0; H.board.color[p.pid] = PAWN_COLORS[p.color]; H.board.fig[p.pid] = PAWN_FIGS[p.fig];
   });
   H.plan = [{ def: BOARD_DEF, slots: [] }];
   H.r = 0; H.qi = -1;
@@ -1302,6 +1323,67 @@ function resetFx() {
   stageOff(); boardEls.stage.replaceChildren(); boardEls.fx.replaceChildren(); boardEls.zoom.style.transform = '';
   for (const pe of Object.values(boardEls.pawnEl)) pe.style.opacity = '';
 }
+// Een pion komt aan op vakje `at`. Volgorde (zoals afgesproken):
+//  1. wie daar al stond, wordt 1 vakje teruggeduwd (enkel de verplaatsing);
+//  2. daarna het effect van dit vakje voor wie aankwam (kan doorlopen: vliegtuig, vooruit/achteruit, doolhof);
+//  3. pas dan komt de weggeduwde speler aan op zijn nieuwe vakje (en duwt/krijgt op dezelfde manier).
+// Elke speler wordt per beurt hoogstens één keer weggeduwd (de speler die gooit nooit): zo stopt het altijd.
+async function land(pid, at, effects, seen, depth) {
+  const b = H.board;
+  if (!b || depth > 40) return { to: at, again: false };
+  let to = at, again = false;
+  b.pos[pid] = at; delete b.anim[pid]; placePawns();
+  let occ = null;
+  if (at > 0 && at < BOARD_END) {
+    occ = [...H.players.keys()].find((q) => q !== pid && b.pos[q] === at && !seen.has(q)) || null;
+    if (occ) {
+      seen.add(occ);
+      await safeFx(() => bumpFx(pid, occ, at, at - 1));
+      if (H.board !== b) return { to, again };
+      b.pos[occ] = at - 1; placePawns();
+    }
+  }
+  const sq = at < BOARD_END ? BOARD_SQ[at] : null;
+  if (sq) {
+    const e = { key: 'eff_' + sq.t, n: sq.step ? Math.abs(sq.step) : sq.to };
+    effects.push(e);
+    updateBoardPanel();
+    let next = null;
+    if (sq.step) { next = Math.max(0, Math.min(BOARD_END, at + sq.step)); await safeFx(() => stepFx(pid, at, next, e, sq.step > 0)); }
+    else if (sq.t === 'plane' || sq.t === 'planeback') { next = sq.to; await safeFx(() => planeFx(pid, at, sq.to, e)); }
+    else if (sq.t === 'maze') { next = sq.to; await safeFx(() => mazeFx(pid, at, sq.to, e)); }
+    else if (sq.t === 'death') { next = sq.to; await safeFx(() => deathFx(pid, at, sq.to, e)); }
+    else {
+      if (sq.t === 'prison') await safeFx(() => prisonFx(pid, at, e));
+      if (sq.t === 'inn') await safeFx(() => innFx(pid, at, e));
+      if (sq.skip) { b.skip[pid] = sq.skip; b.skipWhy[pid] = sq.t; }
+      if (sq.t === 'again') { await safeFx(() => againFx(pid, at, e)); again = true; }
+    }
+    if (H.board !== b) return { to, again };
+    resetFx();
+    if (next !== null) { const r = await land(pid, next, effects, seen, depth + 1); to = r.to; again = again || r.again; }
+  }
+  if (H.board !== b) return { to, again };
+  if (occ) {
+    const st = b.st[occ] || (b.st[occ] = { k: 'none' });
+    st.pushed = at - 1;
+    updateBoardPanel(); broadcastViews();
+    const eff = [];
+    const r2 = await land(occ, at - 1, eff, seen, depth + 1);
+    if (H.board !== b) return { to, again };
+    if (eff.length) st.pushedEffects = eff;
+    st.pushed = r2.to;
+    if (r2.again) {
+      // weggeduwd op "nog eens gooien": meteen na de huidige speler één extra worp
+      b.order.unshift(occ);
+      b.st[occ] = Object.assign({}, st, { k: 'wait', dice: st.dice || 1, place: 0, extra: true });
+    }
+    updateBoardPanel(); broadcastViews();
+  }
+  if (H.board === b) { resetFx(); placePawns(); }
+  return { to, again };
+}
+
 async function playTurn(p, vals) {
   const b = H.board, pid = p.pid;
   b.busy = true;
@@ -1309,41 +1391,19 @@ async function playTurn(p, vals) {
   if (H.board !== b) return;
   const sum = vals.reduce((a, x) => a + x, 0);
   const effects = [];
-  let to = Math.min(BOARD_END, b.pos[pid] + sum), again = false;
-  await movePawn(pid, b.pos[pid], to);
+  const first = Math.min(BOARD_END, b.pos[pid] + sum);
+  await movePawn(pid, b.pos[pid], first);
   if (H.board !== b) return;
-  for (let guard = 0; guard < 12 && to < BOARD_END && H.board === b; guard++) {
-    const sq = BOARD_SQ[to];
-    if (!sq) break;
-    const e = { key: 'eff_' + sq.t, n: sq.step ? Math.abs(sq.step) : sq.to };
-    effects.push(e);
-    updateBoardPanel();
-    if (sq.step) {
-      const nx = Math.max(0, Math.min(BOARD_END, to + sq.step));
-      await safeFx(() => stepFx(pid, to, nx, e, sq.step > 0));
-      to = nx;
-      if (H.board !== b) return;
-      continue;
-    }
-    if (sq.t === 'plane' || sq.t === 'planeback') { await safeFx(() => planeFx(pid, to, sq.to, e)); to = sq.to; if (H.board !== b) return; continue; }
-    if (sq.t === 'maze') { await safeFx(() => mazeFx(pid, to, sq.to, e)); to = sq.to; break; }
-    if (sq.t === 'death') { await safeFx(() => deathFx(pid, to, sq.to, e)); to = sq.to; break; }
-    if (sq.t === 'prison') await safeFx(() => prisonFx(pid, to, e));
-    if (sq.t === 'inn') await safeFx(() => innFx(pid, to, e));
-    if (sq.skip) { b.skip[pid] = sq.skip; b.skipWhy[pid] = sq.t; }
-    if (sq.t === 'again') { await safeFx(() => againFx(pid, to, e)); again = true; }
-    break;
-  }
+  const r = await land(pid, first, effects, new Set([pid]), 0);
   if (H.board !== b) return;
-  resetFx();
-  b.pos[pid] = to; delete b.anim[pid]; placePawns();
+  const to = r.to, again = r.again;
   if (to >= BOARD_END) { effects.push({ key: 'effWin' }); b.winner = pid; }
   const prev = b.st[pid];
   b.st[pid] = { k: 'done', dice: prev.dice, vals, sum, to, effects, auto: prev.auto, rolls: (prev.rolls || []).concat([vals]) };
   updateBoardPanel(); broadcastViews();
   if (b.winner) {
     clearTimeout(H.boardTimer);
-    await safeFx(() => winFx(pid));
+    await safeFx(() => winFx(b.winner));
     b.busy = false;
     if (H.board === b) boardFinish();
     return;
@@ -1394,9 +1454,9 @@ function renderBoardScreen() {
     const kind = i === 0 ? 'start' : i === BOARD_END ? 'end' : sq ? 'sq-' + sq.t : '';
     const extra = sq && sq.to !== undefined ? '→' + sq.to : sq && sq.step ? (sq.step > 0 ? '+' : '−') + Math.abs(sq.step) : sq && sq.skip ? '⏸' + sq.skip : '';
     // pijlen wijzen in de looprichting: op oneven rijen loopt het bord van rechts naar links
-    const flip = sq && sq.step && row % 2 === 1;
+    const ico = sq && sq.step ? arrowIcon(sq.step > 0 === (row % 2 === 0)) : el('span', { class: 'bico' }, boardIcon(i));
     cellEl[i] = el('div', { class: 'bcell ' + kind + ((row + col) % 2 ? ' alt' : ''), style: `grid-row:${8 - row};grid-column:${col + 1}` },
-      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), el('span', { class: 'bico' + (flip ? ' flip' : '') }, boardIcon(i)),
+      el('span', { class: 'bnum' }, i === 0 ? T('bStart') : String(i)), ico,
       extra ? el('span', { class: 'bextra' }, extra) : null);
     grid.append(cellEl[i]);
   }
@@ -1409,13 +1469,21 @@ function renderBoardScreen() {
   app.replaceChildren(el('div', { class: 'bscreen' }, panel, board), stage);
   boardEls = { board, zoom, fx, stage, pawns, panel, cellEl, pawnEl: {} };
   for (const p of H.players.values()) {
-    const pe = el('div', { class: 'pawn', style: `background:${b.color[p.pid]}`, title: p.name }, p.name.slice(0, 1).toUpperCase());
+    const pe = el('div', { class: 'pawn', style: `background:${b.color[p.pid]}`, title: p.name }, el('span', { class: 'pfig' }, pawnFig(p.pid)));
     boardEls.pawnEl[p.pid] = pe;
     pawns.append(pe);
   }
   placePawns();
   updateBoardPanel();
 }
+
+// blauwe dubbele pijl; wijst naar rechts als right waar is (looprichting volgt het slangpatroon)
+function arrowIcon(right) {
+  const s = el('span', { class: 'bico barrow' });
+  s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" style="transform:scaleX(${right ? 1 : -1})"><path d="M3 4.5 11.5 12 3 19.5z M12 4.5 20.5 12 12 19.5z" fill="#2f7de1" stroke="#0c447c" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
+  return s;
+}
+function pawnFig(pid) { return (H.board && H.board.fig && H.board.fig[pid]) || '●'; }
 
 function placePawns(only) {
   if (!boardEls || !H.board) return;
@@ -1463,8 +1531,8 @@ function cellCenter(i) {
 }
 function bigPawn(pid, size) {
   const p = H.players.get(pid);
-  return el('div', { class: 'pawn fxpawn', style: `background:${H.board.color[pid]};width:${size}px;height:${size}px;font-size:${Math.round(size * 0.45)}px` },
-    p ? p.name.slice(0, 1).toUpperCase() : '?');
+  return el('div', { class: 'pawn fxpawn', style: `background:${H.board.color[pid]};width:${size}px;height:${size}px;font-size:${Math.round(size * 0.55)}px` },
+    el('span', { class: 'pfig' }, p ? pawnFig(pid) : '?'));
 }
 function hidePawn(pid, hide) { const pe = boardEls.pawnEl[pid]; if (pe) pe.style.opacity = hide ? '0' : ''; }
 function setPawnInstant(pid, to) {
@@ -1495,6 +1563,23 @@ function vmin(f) { return Math.min(innerWidth, innerHeight) * f; }
 function arcFrames(a, b2, lift, rest) {
   const mx = (a.x + b2.x) / 2, my = Math.min(a.y, b2.y) - lift;
   return [{ transform: TR(a.x, a.y, rest) }, { transform: TR(mx, my, rest) }, { transform: TR(b2.x, b2.y, rest) }];
+}
+
+/* ---------- botsing: wie er al stond gaat 1 vakje terug ---------- */
+async function bumpFx(pusher, pushed, at, back) {
+  const a = H.players.get(pusher), v = H.players.get(pushed);
+  await zoomTo([at, back]);
+  pulseCell(at);
+  const cap = showCaption(T('bPush', { a: a ? a.name : '', b: v ? v.name : '' }), false, [at]);
+  Sound.end();
+  const pe = boardEls.pawnEl[pushed];
+  if (pe) anim(pe, [{ transform: 'translate(-50%,-50%) rotate(0deg)' }, { transform: 'translate(-50%,-85%) rotate(-25deg)' }, { transform: 'translate(-50%,-50%) rotate(0deg)' }], { duration: 600, fill: 'none' });
+  await sleep(350);
+  await movePawn(pushed, at, back, 520);
+  pulseCell(back);
+  await sleep(600);
+  await hideCaption(cap);
+  await zoomOut();
 }
 
 /* ---------- dobbelstenen over het bord ---------- */
@@ -1788,14 +1873,16 @@ function effText(e, l) { return tr(l, e.key, { n: e.n }); }
 function boardStatusText(st, l) {
   if (!st) return '';
   const dice = st.dice === 2 ? tr(l, 'bDice2') : tr(l, 'bDice1');
-  if (st.k === 'skip') return tr(l, st.left > 1 ? 'bSkipMore' : 'bSkip', { n: st.left - 1, why: st.why ? tr(l, 'place_' + st.why) : '' });
-  if (st.k === 'wait') return tr(l, 'bWaitTurn', { n: st.place }) + ' · ' + dice;
+  const push = st.pushed !== undefined ? ' · ' + tr(l, 'bPushed', { n: st.pushed }) : '';
+  if (st.k === 'skip') return tr(l, st.left > 1 ? 'bSkipMore' : 'bSkip', { n: st.left - 1, why: st.why ? tr(l, 'place_' + st.why) : '' }) + push;
+  if (st.k === 'wait' && st.extra) return tr(l, 'bExtraRoll') + push;
+  if (st.k === 'wait') return tr(l, 'bWaitTurn', { n: st.place }) + ' · ' + dice + push;
   if (st.k === 'can') return (st.again ? tr(l, 'bAgainTurn') : tr(l, 'bYourTurnShort')) + ' · ' + dice;
   if (st.k === 'rolling') return '🎲 …';
-  if (st.k === 'wrong') return tr(l, 'bWrong');
-  if (st.k === 'none') return tr(l, 'bNone');
+  if (st.k === 'wrong') return tr(l, 'bWrong') + push;
+  if (st.k === 'none') return tr(l, 'bNone') + push;
   if (st.k === 'done') return (st.rolls || [st.vals]).map((v) => '🎲 ' + v.join(' + ')).join(' · ') + ` → ${tr(l, 'squareN', { n: st.to })}` +
-    (st.effects && st.effects.length ? ' · ' + st.effects.map((e) => effText(e, l)).join(' ') : '');
+    (st.effects && st.effects.length ? ' · ' + st.effects.map((e) => effText(e, l)).join(' ') : '') + push;
   return '';
 }
 
@@ -1826,7 +1913,7 @@ function updateBoardPanel() {
     el('div', { class: 'bplayers' }, ps.map((p) => {
       const st = b.st[p.pid];
       return el('div', { class: 'bprow ' + (st ? 'k-' + st.k : '') + (b.winner === p.pid ? ' win' : '') + (b.turn === p.pid ? ' turn' : '') },
-        el('span', { class: 'pawn mini', style: `background:${b.color[p.pid]}` }, p.name.slice(0, 1).toUpperCase()),
+        el('span', { class: 'pawn mini', style: `background:${b.color[p.pid]}` }, el('span', { class: 'pfig' }, pawnFig(p.pid))),
         el('span', { class: 'bpname' }, p.name + (p.connected ? '' : ' 💤')),
         el('span', { class: 'bppos' }, String(b.pos[p.pid] || 0)),
         el('div', { class: 'bpst' }, boardStatusText(st, H.lang)));
@@ -1843,7 +1930,7 @@ function updateBoardPanel() {
 function boardViewFor(p, lang) {
   const b = H.board, st = b.st[p.pid] || {};
   const tp = b.turn && H.players.get(b.turn);
-  return { bst: st, bpos: b.pos[p.pid] || 0, bcolor: b.color[p.pid], btext: boardStatusText(st, lang),
+  return { bst: st, bpos: b.pos[p.pid] || 0, bcolor: b.color[p.pid], bfig: b.fig[p.pid], btext: boardStatusText(st, lang),
     correct: H.cur ? H.cur.correctTextFor(lang) : '', won: b.winner === p.pid,
     turnName: tp && tp.pid !== p.pid ? tp.name : null, winnerName: b.winner && H.players.get(b.winner) ? H.players.get(b.winner).name : null };
 }

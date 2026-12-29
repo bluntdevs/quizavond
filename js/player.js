@@ -128,6 +128,7 @@ function onHostMsg(m) {
     P.editing = false; P.draft = null; P.step = 1;
     return;
   }
+  if (m.t === 'pawnTaken') { P.pawnMsg = PT('pawnTaken'); P.pawnEditing = true; P.pawnDraft = null; return; }
   if (m.t === 'view') {
     P.view = m.v; m.v._recv = Date.now();
     if (m.v.phase === 'lobby') {
@@ -164,6 +165,14 @@ function renderView() {
   cancelAnimationFrame(pTimer); clearTimeout(pTimer);
   const v = P.view;
   if (!v) return;
+  if (v.phase === 'lobby' && P.mode === 'board' && v.pawn) {
+    const mine = v.pawn.mine || {};
+    if (P.pawnEditing || mine.color === null || mine.fig === null || mine.color === undefined) return renderPawnPick(v);
+    return screen(el('div', { class: 'big-emoji' }, '⏳'), el('p', { class: 'lead' }, PT('waitHost')),
+      el('p', { class: 'muted' }, PT('yourPawn')), pawnBig(PAWN_COLORS[mine.color], PAWN_FIGS[mine.fig]),
+      el('p', { class: 'muted' }, '🎲 ' + PT('boardWait')),
+      el('button', { class: 'btn ghost', onclick: () => { P.pawnEditing = true; P.pawnDraft = null; renderView(); } }, '🎨 ' + PT('editPawn')));
+  }
   if (v.phase === 'lobby') {
     const ownTopics = P.mode === 'all' && !P.randomTopics;
     const needTopics = ownTopics && !(P.topics && P.topics.length);
@@ -381,7 +390,7 @@ function answer(v, val) {
 /* ---------- bordspelquiz: gooien (één voor één) ---------- */
 function renderBoardRoll(v) {
   const st = v.bst || {};
-  const kids = [el('div', { class: 'bpawnbig', style: `background:${v.bcolor || '#888'}` }, (P.name || '?').slice(0, 1).toUpperCase())];
+  const kids = [pawnBig(v.bcolor || '#888', v.bfig || '●')];
   if (v.won) kids.push(el('div', { class: 'big-emoji' }, '🏆'), el('h1', null, PT('effWin')));
   else if (v.winnerName) kids.push(el('h2', null, '🏆 ' + PT('bWinnerIs', { name: v.winnerName })));
   if (st.k === 'can') {
@@ -405,4 +414,38 @@ function renderBoardRoll(v) {
   if (v.correct) kids.push(el('p', { class: 'muted small' }, PT('bCorrectWas', { a: v.correct })));
   kids.push(el('p', { class: 'muted' }, PT('bYourPos', { n: v.bpos || 0 })));
   return screen(...kids);
+}
+
+/* ---------- bordspelquiz: pion kiezen (kleur + figuur) ---------- */
+function pawnBig(color, fig) {
+  return el('div', { class: 'bpawnbig', style: `background:${color}` }, el('span', { class: 'pfig' }, fig));
+}
+function renderPawnPick(v) {
+  const info = v.pawn || {}, mine = info.mine || {};
+  const tc = new Set(info.takenColors || []), tf = new Set(info.takenFigs || []);
+  const firstFree = (n, taken) => { for (let i = 0; i < n; i++) if (!taken.has(i)) return i; return 0; };
+  if (!P.pawnDraft) {
+    P.pawnDraft = {
+      color: Number.isInteger(mine.color) && !tc.has(mine.color) ? mine.color : firstFree(PAWN_COLORS.length, tc),
+      fig: Number.isInteger(mine.fig) && !tf.has(mine.fig) ? mine.fig : firstFree(PAWN_FIGS.length, tf),
+    };
+  }
+  const d = P.pawnDraft;
+  if (tc.has(d.color)) d.color = firstFree(PAWN_COLORS.length, tc);
+  if (tf.has(d.fig)) d.fig = firstFree(PAWN_FIGS.length, tf);
+  const colors = el('div', { class: 'pawn-grid' }, PAWN_COLORS.map((c, i) => el('button', {
+    class: 'pawn-sw' + (i === d.color ? ' sel' : '') + (tc.has(i) ? ' taken' : ''), style: `background:${c}`, disabled: tc.has(i),
+    'aria-label': PT('pawnColor') + ' ' + (i + 1), onclick: () => { d.color = i; P.pawnMsg = ''; renderView(); } })));
+  const figs = el('div', { class: 'pawn-grid' }, PAWN_FIGS.map((f, i) => el('button', {
+    class: 'pawn-fig' + (i === d.fig ? ' sel' : '') + (tf.has(i) ? ' taken' : ''), disabled: tf.has(i),
+    onclick: () => { d.fig = i; P.pawnMsg = ''; renderView(); } }, f)));
+  papp.replaceChildren(topBar(), el('div', { class: 'ppawn' },
+    el('h2', null, '🎨 ' + PT('choosePawn')),
+    pawnBig(PAWN_COLORS[d.color], PAWN_FIGS[d.fig]),
+    P.pawnMsg ? el('p', { class: 'warn' }, P.pawnMsg) : null,
+    el('h3', null, PT('pawnColor')), colors,
+    el('h3', null, PT('pawnFig')), figs,
+    el('button', { class: 'btn primary big sticky', onclick: () => {
+      sendHost({ t: 'pawn', color: d.color, fig: d.fig }); P.pawnEditing = false; P.pawnMsg = '';
+    } }, PT('pawnOk'))));
 }
