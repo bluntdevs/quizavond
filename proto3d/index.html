@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quizavond – 3D-toren (proef)</title>
+<style>
+  html,body{margin:0;height:100%;background:#0d1030;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}
+  #c{position:fixed;inset:0;display:block}
+  #ui{position:fixed;left:16px;top:16px;display:flex;flex-direction:column;gap:8px;z-index:5;max-width:300px}
+  #ui h1{font-size:18px;margin:0 0 4px}
+  #ui p{margin:0;font-size:13px;opacity:.8}
+  .row{display:flex;gap:8px;flex-wrap:wrap}
+  button{background:#1d2257;color:#fff;border:1px solid #3a4190;border-radius:999px;padding:10px 16px;font-size:15px;font-weight:600;cursor:pointer}
+  button:hover{border-color:#ffc93c}
+  button.primary{background:linear-gradient(135deg,#ffd23f,#ff9f1c);color:#2a1a00;border:0}
+  button:disabled{opacity:.45;cursor:default}
+  #cap{position:fixed;left:50%;top:7vh;transform:translateX(-50%) scale(.9);opacity:0;transition:opacity .25s,transform .25s;background:rgba(13,16,48,.92);border:3px solid #ffc93c;border-radius:20px;padding:.45em 1.1em;font-size:clamp(20px,3.2vw,46px);font-weight:900;white-space:nowrap;z-index:6;pointer-events:none}
+  #cap.show{opacity:1;transform:translateX(-50%) scale(1)}
+  #cap.good{border-color:#2ecc71}#cap.bad{border-color:#ff5d6c}
+  #err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:20px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"}}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui">
+  <h1>🏰 3D-toren · proefversie</h1>
+  <p>Alleen om te bekijken: dit verandert niets aan het spel.</p>
+  <div class="row">
+    <button class="primary" id="bRoll">🎲 Gooi</button>
+    <button id="bLadder">🤸 Trampoline</button>
+    <button id="bSlide">🛝 Glijbaan</button>
+    <button id="bJail">⛓️ Gevangenis</button>
+  </div>
+  <div class="row">
+    <button id="bMany">👥 16 pionnen</button>
+    <button id="bCam">🎥 Camera: draaien</button>
+  </div>
+  <p id="info"></p>
+</div>
+<div id="cap"></div>
+<div id="err">3D wordt op dit toestel niet ondersteund.<br>In het echte spel gaat het dan gewoon verder met het 2D-bord.</div>
+<script type="module">
+import * as THREE from 'three';
+const G = window.gsap;
+
+/* ---------- bord: 4 verdiepingen, 64 vakjes (0 = start, 63 = finish) ---------- */
+const LEVELS = [
+  { n: 24, r: 9.2 }, { n: 18, r: 7.0 }, { n: 13, r: 4.9 }, { n: 9, r: 2.9 },
+];
+const TIER_H = 1.7;
+const PRISON = 52, WIDE = { [PRISON]: 2.2 }; // de gevangenis is een extra breed vakje
+const TILES = [];
+{
+  let idx = 0;
+  LEVELS.forEach((L, li) => {
+    const ws = []; for (let k = 0; k < L.n; k++) ws.push(WIDE[idx + k] || 1);
+    const W = ws.reduce((a, x) => a + x, 0);
+    let cum = 0;
+    for (let k = 0; k < L.n; k++, idx++) {
+      const ang = ((cum + ws[k] / 2 - ws[0] / 2) / W) * Math.PI * 2;
+      TILES.push({ i: idx, level: li, k, ang, r: L.r, y: (li + 1) * TIER_H, w: (2 * Math.PI * L.r) * ws[k] / W });
+      cum += ws[k];
+    }
+  });
+}
+// assen van een vakje: tan = looprichting, out = naar buiten
+function frame(i) {
+  const t = TILES[i];
+  return { tan: new THREE.Vector3(-Math.sin(t.ang), 0, -Math.cos(t.ang)), out: new THREE.Vector3(Math.cos(t.ang), 0, -Math.sin(t.ang)) };
+}
+const END = TILES.length - 1; // 63
+// ladder/glijbaan: verbind met het vakje recht erboven/eronder (dichtste hoek op de andere verdieping)
+function above_unused(i, dl) {
+  const t = TILES[i], lv = t.level + dl;
+  let best = null;
+  for (const u of TILES) if (u.level === lv) {
+    const d = Math.abs(Math.atan2(Math.sin(u.ang - t.ang), Math.cos(u.ang - t.ang)));
+    if (!best || d < best.d) best = { d, i: u.i };
+  }
+  return best.i;
+}
+const SQ = {};
+[[3, 2], [11, 2], [25, 2], [38, 2], [43, 2], [57, 2]].forEach(([i, s]) => { SQ[i] = { t: 'fwd', step: s }; });
+[[14, -2], [22, -2], [29, -2], [34, -2], [47, -2], [50, -2]].forEach(([i, s]) => { SQ[i] = { t: 'back', step: s }; });
+// trampolines op de plaats van de vliegtuigen vooruit (zelfde sprong), glijbanen op de plaats van de vliegtuigen terug
+const TRAMPS = [[6, 16], [39, 49]].map(([from, to]) => ({ from, to }));
+const SLIDES = [[33, 20], [56, 40]].map(([from, to]) => ({ from, to }));
+TRAMPS.forEach((l) => { SQ[l.from] = { t: 'tramp', to: l.to }; });
+SLIDES.forEach((l) => { SQ[l.from] = { t: 'slide', to: l.to }; });
+Object.assign(SQ, { 19: { t: 'inn' }, 31: { t: 'again' }, 53: { t: 'again' }, 42: { t: 'maze', to: 30 }, 52: { t: 'prison' }, 58: { t: 'death', to: 0 } });
+const ICON = { inn: '🍺', again: '🎲', maze: '🌀', prison: '⛓️', death: '💀', tramp: '🤸', slide: '🛝' };
+const COL = { fwd: '#c9f2c7', back: '#ffd0c4', tramp: '#bfe3ff', slide: '#ffd0c4', inn: '#f7c1b8', prison: '#f7c1b8', maze: '#f7c1b8', again: '#e3d4ff', death: '#3a3a46' };
+
+/* ---------- three.js ---------- */
+const canvas = document.getElementById('c');
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  if (!renderer.getContext()) throw new Error('geen webgl');
+} catch (e) { document.getElementById('err').style.display = 'flex'; throw e; }
+renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#141a45');
+scene.fog = new THREE.Fog('#141a45', 45, 90);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+scene.add(new THREE.HemisphereLight('#dfe8ff', '#3a2a1a', 0.9));
+const sun = new THREE.DirectionalLight('#fff4dd', 1.6);
+sun.position.set(14, 28, 10); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -18, right: 18, top: 18, bottom: -18, near: 1, far: 70 });
+scene.add(sun);
+
+// tafel
+const table = new THREE.Mesh(new THREE.CylinderGeometry(22, 22, 0.6, 64), new THREE.MeshStandardMaterial({ color: '#8b5a2b', roughness: 0.8 }));
+table.position.y = -0.3; table.receiveShadow = true; scene.add(table);
+
+// verdiepingen (taartlagen)
+LEVELS.forEach((L, li) => {
+  const h = TIER_H * (li + 1);
+  const tier = new THREE.Mesh(new THREE.CylinderGeometry(L.r + 0.75, L.r + 0.75, TIER_H, 64, 1, true),
+    new THREE.MeshStandardMaterial({ color: li % 2 ? '#8e93a6' : '#9da2b5', roughness: 0.9, side: THREE.DoubleSide }));
+  tier.position.y = h - TIER_H / 2; tier.castShadow = true; tier.receiveShadow = true; scene.add(tier);
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(L.r + 0.75, L.r + 0.75, 0.12, 64), new THREE.MeshStandardMaterial({ color: '#6f7488', roughness: 0.9 }));
+  top.position.y = h - 0.06; top.receiveShadow = true; scene.add(top);
+  // binnenste kolom zodat de toren dicht is
+  const core = new THREE.Mesh(new THREE.CylinderGeometry(L.r - 0.95, L.r - 0.95, h, 48), new THREE.MeshStandardMaterial({ color: '#80859a' }));
+  core.position.y = h / 2; scene.add(core);
+});
+
+// vakje-texturen
+function tileTexture(i) {
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const g = c.getContext('2d'), sq = SQ[i];
+  g.fillStyle = i === 0 ? '#ffe27a' : i === END ? '#ffb020' : sq ? COL[sq.t] : (i % 2 ? '#f3e6c4' : '#ead7a8');
+  g.fillRect(0, 0, 256, 256);
+  g.strokeStyle = 'rgba(0,0,0,.18)'; g.lineWidth = 10; g.strokeRect(5, 5, 246, 246);
+  g.fillStyle = sq && sq.t === 'death' ? '#eee' : '#4a3a1e';
+  g.font = 'bold 58px system-ui,sans-serif'; g.textAlign = 'left'; g.textBaseline = 'top';
+  g.fillText(i === 0 ? 'Start' : String(i), 16, 12);
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (sq && (sq.t === 'fwd' || sq.t === 'back')) {
+    // blauwe dubbele pijl langs de looprichting (+x van het vakje = vooruit)
+    g.save(); g.translate(128, 150); if (sq.t === 'back') g.scale(-1, 1);
+    g.fillStyle = '#2f7de1'; g.strokeStyle = '#0c447c'; g.lineWidth = 6;
+    for (const dx of [-38, 22]) { g.beginPath(); g.moveTo(dx - 30, -50); g.lineTo(dx + 30, 0); g.lineTo(dx - 30, 50); g.closePath(); g.fill(); g.stroke(); }
+    g.restore();
+    g.fillStyle = '#0c447c'; g.font = 'bold 44px system-ui'; g.fillText((sq.step > 0 ? '+' : '−') + Math.abs(sq.step), 200, 222);
+  } else {
+    const ic = i === 0 ? '🏁' : i === END ? '🏆' : sq ? ICON[sq.t] : '';
+    if (ic) { g.font = '120px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif'; g.fillText(ic, 128, 150); }
+    if (sq && sq.to !== undefined) { g.font = 'bold 40px system-ui'; g.fillText('→' + sq.to, 200, 224); }
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+const tileMesh = [];
+TILES.forEach((t) => {
+  const geo = new THREE.BoxGeometry(t.w * 0.9, 0.32, 1.3);
+  const top = new THREE.MeshStandardMaterial({ map: tileTexture(t.i), roughness: 0.7 });
+  const side = new THREE.MeshStandardMaterial({ color: '#d9c48d', roughness: 0.8 });
+  const m = new THREE.Mesh(geo, [side, side, top, side, side, side]);
+  m.position.set(Math.cos(t.ang) * t.r, t.y + 0.16, -Math.sin(t.ang) * t.r);
+  m.rotation.y = t.ang + Math.PI / 2; // +x van het vakje = looprichting (tegen de klok in), +z = naar buiten
+  m.castShadow = true; m.receiveShadow = true; scene.add(m); tileMesh.push(m);
+});
+const tilePos = (i) => new THREE.Vector3(Math.cos(TILES[i].ang) * TILES[i].r, TILES[i].y + 0.32, -Math.sin(TILES[i].ang) * TILES[i].r);
+
+/* ---------- politiekantoor met cel op vakje 52 ---------- */
+let JAIL = null;
+{
+  const c = tilePos(PRISON), { tan, out } = frame(PRISON), w = TILES[PRISON].w;
+  const grp = new THREE.Group(); scene.add(grp);
+  const yaw = Math.atan2(-tan.z, tan.x); // lokale +x = looprichting
+  const at = (dx, dz, dy) => c.clone().add(tan.clone().multiplyScalar(dx)).add(out.clone().multiplyScalar(dz)).add(new THREE.Vector3(0, dy || 0, 0));
+  const put = (mesh, dx, dz, dy) => { mesh.position.copy(at(dx, dz, dy)); mesh.rotation.y = yaw; mesh.castShadow = true; mesh.receiveShadow = true; grp.add(mesh); return mesh; };
+  // kantoor (achteraan op het vakje, naar binnen toe)
+  const wall = new THREE.MeshStandardMaterial({ color: '#e8e4da', roughness: 0.8 });
+  put(new THREE.Mesh(new THREE.BoxGeometry(1.5, 1.25, 0.9), wall), w * 0.22, -0.42, 0.62);
+  const roof = put(new THREE.Mesh(new THREE.ConeGeometry(1.15, 0.6, 4), new THREE.MeshStandardMaterial({ color: '#1e4fa8' })), w * 0.22, -0.42, 1.55);
+  roof.rotation.y = yaw + Math.PI / 4; roof.scale.set(1, 1, 0.62);
+  put(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.7, 0.04), new THREE.MeshStandardMaterial({ color: '#3a2a1a' })), w * 0.22, 0.04, 0.35); // deur
+  const sc = document.createElement('canvas'); sc.width = 256; sc.height = 64; const sg = sc.getContext('2d');
+  sg.fillStyle = '#1e4fa8'; sg.fillRect(0, 0, 256, 64); sg.fillStyle = '#fff'; sg.font = 'bold 40px system-ui'; sg.textAlign = 'center'; sg.textBaseline = 'middle'; sg.fillText('POLITIE', 128, 34);
+  const st = new THREE.CanvasTexture(sc); st.colorSpace = THREE.SRGBColorSpace;
+  put(new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.22), new THREE.MeshBasicMaterial({ map: st })), w * 0.22, 0.04, 1.05);
+  // zwaailicht
+  const siren = put(new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 8), new THREE.MeshStandardMaterial({ color: '#3d8bff', emissive: '#3d8bff', emissiveIntensity: 0.4 })), w * 0.22, -0.42, 1.9);
+  // cel (vooraan op het vakje, andere helft)
+  const steel = new THREE.MeshStandardMaterial({ color: '#7a7f8e', metalness: 0.6, roughness: 0.35 });
+  const cellX = -w * 0.24, cellZ = -0.1;
+  put(new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.08, 1.1), steel), cellX, cellZ, 1.12); // dak
+  for (const [dx, dz] of [[-0.68, -0.52], [0.68, -0.52], [-0.68, 0.52], [0.68, 0.52]]) put(new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.1, 0.08), steel), cellX + dx, cellZ + dz, 0.56);
+  const bar = (len) => new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, len, 6), steel);
+  for (let k = -3; k <= 3; k++) { put(bar(1.05), cellX + k * 0.19, cellZ - 0.52, 0.56); } // achterkant
+  for (const side of [-0.68, 0.68]) for (let k = -2; k <= 2; k++) put(bar(1.05), cellX + side, cellZ + k * 0.2, 0.56);
+  // deur met tralies (vooraan, naar buiten): schuift omhoog om te openen
+  const door = new THREE.Group(); grp.add(door);
+  for (let k = -3; k <= 3; k++) { const b = bar(1.05); b.position.set(k * 0.19, 0, 0); door.add(b); }
+  door.position.copy(at(cellX, cellZ + 0.52, 0.56)); door.rotation.y = yaw;
+  // politieman
+  const cop = new THREE.Group(); scene.add(cop);
+  const blue = new THREE.MeshStandardMaterial({ color: '#1b2f6b', roughness: 0.6 }), skin = new THREE.MeshStandardMaterial({ color: '#f1c7a0' });
+  const legL = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.42, 0.14), blue), legR = legL.clone();
+  legL.position.set(-0.08, 0.21, 0); legR.position.set(0.08, 0.21, 0);
+  const torso = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.48, 0.22), blue); torso.position.y = 0.66;
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 12), skin); head.position.y = 1.02;
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.16, 0.1, 16), blue); cap.position.y = 1.15;
+  const brim = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.02, 0.12), new THREE.MeshStandardMaterial({ color: '#111' })); brim.position.set(0, 1.11, 0.14);
+  const armL = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.4, 0.1), blue), armR = armL.clone();
+  armL.position.set(-0.23, 0.68, 0); armR.position.set(0.23, 0.68, 0);
+  [legL, legR, torso, head, cap, brim, armL, armR].forEach((m) => { m.castShadow = true; cop.add(m); });
+  cop.scale.setScalar(1.15);
+  const home = at(w * 0.22, 0.02, 0.32);
+  cop.position.copy(home); cop.visible = false;
+  JAIL = { cellCenter: at(cellX, cellZ, 0.32), cellDoor: at(cellX, cellZ + 0.85, 0.32), doorFront: at(w * 0.22, 0.4, 0.32), home, door, doorY: door.position.y, cop, legL, legR, armL, armR, siren, tan, out };
+}
+
+// trampolines: rond springdoek op pootjes, bovenop het vakje
+TRAMPS.forEach((l) => {
+  const p = tilePos(l.from), grp = new THREE.Group();
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.07, 10, 40), new THREE.MeshStandardMaterial({ color: '#2f7de1', roughness: 0.5 }));
+  ring.rotation.x = Math.PI / 2; ring.position.y = 0.32; grp.add(ring);
+  const mat = new THREE.Mesh(new THREE.CircleGeometry(0.58, 40), new THREE.MeshStandardMaterial({ color: '#1a1a2e', roughness: 0.9, side: THREE.DoubleSide }));
+  mat.rotation.x = -Math.PI / 2; mat.position.y = 0.3; grp.add(mat);
+  for (let k = 0; k < 6; k++) {
+    const a = (k / 6) * Math.PI * 2, leg = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.3, 6), new THREE.MeshStandardMaterial({ color: '#cfd6e6' }));
+    leg.position.set(Math.cos(a) * 0.6, 0.15, Math.sin(a) * 0.6); grp.add(leg);
+  }
+  grp.position.copy(p); grp.traverse((o) => { o.castShadow = true; }); scene.add(grp); l.mat = mat; l.grp = grp;
+});
+// glijbanen: een buis die langs de buitenkant van de toren naar beneden draait, terug langs het pad
+// de glijbaan loopt in de vrije strook langs de muur, van verdieping naar verdieping naar beneden
+const topY = (li) => (li + 1) * TIER_H;
+const LANE = (li) => LEVELS[li].r + 0.75 + 0.38; // strook op verdieping li-1, tegen de muur van verdieping li
+SLIDES.forEach((l) => {
+  const A = TILES[l.from], B = TILES[l.to], a = A.level, b = B.level;
+  let sweep = 0;
+  for (let i = l.from; i > l.to; i--) { let d = TILES[i].ang - TILES[i - 1].ang; if (d < 0) d += Math.PI * 2; sweep += d; }
+  // sleutelpunten (s = deel van de weg, r = straal, h = hoogte)
+  const keys = [[0, A.r, topY(a) + 0.5], [0.05, LANE(a), topY(a) + 0.45]];
+  const lanes = a - b, span = 0.9 / lanes;
+  for (let j = a - 1, n = 0; j >= b; j--, n++) {
+    const s0 = 0.05 + n * span, s1 = s0 + span;
+    keys.push([s0 + span * 0.1, LANE(j + 1), topY(j + 1) - 0.1]);
+    keys.push([s1 - span * 0.12, LANE(j + 1), topY(j) + 0.62]);
+    if (j > b) keys.push([s1, LANE(j), topY(j) + 0.62]); // over de rand naar de volgende strook
+  }
+  keys.push([1, B.r, topY(b) + 0.5]);
+  const at = (s) => { let k = 0; while (k < keys.length - 2 && keys[k + 1][0] < s) k++; const [s0, r0, h0] = keys[k], [s1, r1, h1] = keys[k + 1]; const f = s1 > s0 ? (s - s0) / (s1 - s0) : 0; return [r0 + (r1 - r0) * f, h0 + (h1 - h0) * f]; };
+  const pts = [];
+  for (let k = 0; k <= 120; k++) { const sv = k / 120, [r, h] = at(sv), ang = A.ang - sweep * sv; pts.push(new THREE.Vector3(Math.cos(ang) * r, h, -Math.sin(ang) * r)); }
+  const curve = new THREE.CatmullRomCurve3(pts);
+  const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 300, 0.22, 12, false), new THREE.MeshStandardMaterial({ color: '#ff6fd8', roughness: 0.3, metalness: 0.15 }));
+  tube.castShadow = true; scene.add(tube); l.curve = curve;
+});
+
+/* ---------- pionnen ---------- */
+const COLORS = ['#ff5d6c', '#3d8bff', '#2ecc71', '#ffc93c', '#b06bff', '#ff8a3d', '#22d3ee', '#ff6fd8', '#a3e635', '#f4f4ff', '#c08457', '#14b8a6', '#6366f1', '#e11d48', '#94a3b8', '#fde68a'];
+const FIGS = ['🚗', '🎩', '🐶', '🚀', '👟', '🐱', '⛵', '🎸', '🦆', '🍕', '⚽', '👑', '🦄', '🐢', '🎈', '🚲'];
+const NAMES = ['Nicky', 'Sofie', 'Jens', 'Emma', 'Lotte', 'Bram', 'Ward', 'Fien', 'Lars', 'Noor', 'Arne', 'Lien', 'Milan', 'Ines', 'Toon', 'Kato'];
+function labelSprite(fig, name, color) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 200;
+  const g = c.getContext('2d');
+  g.fillStyle = 'rgba(13,16,48,.88)'; g.strokeStyle = color; g.lineWidth = 10;
+  g.beginPath(); g.roundRect(8, 30, 496, 140, 70); g.fill(); g.stroke();
+  g.font = '96px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif'; g.textBaseline = 'middle'; g.textAlign = 'left';
+  g.fillText(fig, 40, 104);
+  g.fillStyle = '#fff'; g.font = 'bold 76px system-ui,sans-serif'; g.fillText(name, 160, 106);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false })); s.scale.set(2.3, 0.9, 1); s.renderOrder = 10; return s;
+}
+const pawnShape = new THREE.LatheGeometry([
+  new THREE.Vector2(0, 0), new THREE.Vector2(0.36, 0), new THREE.Vector2(0.36, 0.1), new THREE.Vector2(0.24, 0.18), new THREE.Vector2(0.17, 0.55),
+  new THREE.Vector2(0.24, 0.66), new THREE.Vector2(0.12, 0.72), new THREE.Vector2(0, 0.72)], 32);
+const pawns = [];
+function makePawn(n) {
+  const color = COLORS[n], grp = new THREE.Group();
+  const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.35, metalness: 0.1 });
+  const body = new THREE.Mesh(pawnShape, mat); body.castShadow = true; grp.add(body);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 16), mat); head.position.y = 0.85; head.castShadow = true; grp.add(head);
+  const label = labelSprite(FIGS[n], NAMES[n], color); label.position.y = 1.75; grp.add(label);
+  scene.add(grp);
+  const p = { n, grp, pos: 0, label };
+  pawns.push(p); return p;
+}
+for (let n = 0; n < 4; n++) makePawn(n);
+// pionnen op hetzelfde vakje netjes naast elkaar
+function slotOffset(p) {
+  const same = pawns.filter((q) => q.pos === p.pos), k = same.indexOf(p), m = same.length;
+  if (m <= 1) return new THREE.Vector3();
+  const a = (k / m) * Math.PI * 2, rr = m > 4 ? 0.55 : 0.42;
+  return new THREE.Vector3(Math.cos(a) * rr, 0, Math.sin(a) * rr);
+}
+function placeAll() {
+  for (const p of pawns) {
+    if (p.pos === PRISON && p.jailed && JAIL) { const inCell = pawns.filter((q) => q.pos === PRISON && q.jailed), k = inCell.indexOf(p);
+      p.grp.position.copy(JAIL.cellCenter).add(JAIL.tan.clone().multiplyScalar(((k % 3) - 1) * 0.42)).add(JAIL.out.clone().multiplyScalar((Math.floor(k / 3) - 0.5) * 0.4)); }
+    else p.grp.position.copy(tilePos(p.pos).add(slotOffset(p)));
+  }
+}
+placeAll();
+
+/* ---------- camera ---------- */
+let camMode = 'orbit', orbitAng = 0.6, focus = null;
+const camTarget = new THREE.Vector3(0, 3.2, 0), camPos = new THREE.Vector3();
+function orbitPose(ang) { return { pos: new THREE.Vector3(Math.cos(ang) * 27, 17, -Math.sin(ang) * 27), tgt: new THREE.Vector3(0, 3.2, 0) }; }
+function followPose(p) {
+  const w = p.grp.position, ang = Math.atan2(-w.z, w.x);
+  return { pos: new THREE.Vector3(Math.cos(ang - 0.35) * (Math.hypot(w.x, w.z) + 11), w.y + 7, -Math.sin(ang - 0.35) * (Math.hypot(w.x, w.z) + 11)), tgt: w.clone().add(new THREE.Vector3(0, 0.6, 0)) };
+}
+{ const o = orbitPose(orbitAng); camPos.copy(o.pos); }
+let last = performance.now();
+function tick(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  let want;
+  if (focus) want = followPose(focus);
+  else { if (camMode === 'orbit') orbitAng += dt * 0.12; want = orbitPose(orbitAng); }
+  const k = 1 - Math.pow(0.02, dt);
+  camPos.lerp(want.pos, k); camTarget.lerp(want.tgt, k);
+  camera.position.copy(camPos); camera.lookAt(camTarget);
+  renderer.render(scene, camera);
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+/* ---------- melding ---------- */
+const capEl = document.getElementById('cap');
+function caption(txt, good) { capEl.textContent = txt; capEl.className = 'show ' + (good ? 'good' : 'bad'); }
+function hideCap() { capEl.className = ''; }
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const tween = (obj, vars) => new Promise((r) => G.to(obj, Object.assign({}, vars, { onComplete: r })));
+
+/* ---------- dobbelsteen (de uitkomst ligt vooraf vast) ---------- */
+function dieFace(v) {
+  const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, 128, 128); g.fillStyle = '#1a1a2e';
+  const P = { 1: [[64, 64]], 2: [[34, 34], [94, 94]], 3: [[34, 34], [64, 64], [94, 94]], 4: [[34, 34], [94, 34], [34, 94], [94, 94]], 5: [[34, 34], [94, 34], [64, 64], [34, 94], [94, 94]], 6: [[34, 30], [94, 30], [34, 64], [94, 64], [34, 98], [94, 98]] }[v];
+  for (const [x, y] of P) { g.beginPath(); g.arc(x, y, 12, 0, Math.PI * 2); g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return new THREE.MeshStandardMaterial({ map: t, roughness: 0.4 });
+}
+// volgorde van BoxGeometry-vlakken: +x, -x, +y, -y, +z, -z
+const FACE_VALUES = [1, 6, 2, 5, 3, 4];
+const die = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.3, 1.3), FACE_VALUES.map(dieFace));
+die.castShadow = true; die.visible = false; scene.add(die);
+const FACE_NORMAL = [new THREE.Vector3(1, 0, 0), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 0, -1)];
+async function rollDie(value, nearPawn) {
+  const up = new THREE.Vector3(0, 1, 0);
+  const qFace = new THREE.Quaternion().setFromUnitVectors(FACE_NORMAL[FACE_VALUES.indexOf(value)], up);
+  const qFinal = new THREE.Quaternion().setFromAxisAngle(up, Math.random() * Math.PI * 2).multiply(qFace);
+  // de dobbelsteen rolt over de tafel vóór de toren, aan de kant van de camera
+  const camDir = new THREE.Vector3(camPos.x, 0, camPos.z).normalize();
+  const end = camDir.clone().multiplyScalar(14).add(new THREE.Vector3(0, 0.65, 0));
+  const side = new THREE.Vector3(-camDir.z, 0, camDir.x);
+  const start = end.clone().add(side.clone().multiplyScalar(9)).add(camDir.clone().multiplyScalar(3)).add(new THREE.Vector3(0, 4, 0));
+  const axis = new THREE.Vector3(Math.random() - 0.5, 0, Math.random() - 0.5).normalize();
+  die.visible = true;
+  const prevFocus = focus; focus = null;
+  const st = { t: 0 };
+  const spin = Math.PI * 2 * 4;
+  await tween(st, { t: 1, duration: 1.8, ease: 'power2.out', onUpdate: () => {
+    const t = st.t;
+    const p = start.clone().lerp(end, t);
+    p.y = 0.65 + Math.abs(Math.sin(t * Math.PI * 3.2)) * 3.2 * (1 - t) * (1 - t);
+    die.position.copy(p);
+    die.quaternion.copy(qFinal).multiply(new THREE.Quaternion().setFromAxisAngle(axis, spin * (1 - t) * (1 - t)));
+  } });
+  caption('🎲 ' + value, true);
+  await wait(900);
+  hideCap();
+  focus = prevFocus || nearPawn;
+  await tween(die.scale, { x: 0.01, y: 0.01, z: 0.01, duration: 0.35 });
+  die.visible = false; die.scale.set(1, 1, 1);
+  return value;
+}
+// testhulp: welk vlak ligt boven?
+window.__topFace = () => { let best = -2, v = 0; FACE_NORMAL.forEach((n, i) => { const d = n.clone().applyQuaternion(die.quaternion).y; if (d > best) { best = d; v = FACE_VALUES[i]; } }); return v; };
+
+/* ---------- bewegingen ---------- */
+async function hopTo(p, i) {
+  const a = p.grp.position.clone(); p.pos = i; p.jailed = false; const b = tilePos(i).add(slotOffset(p));
+  const st = { t: 0 };
+  await tween(st, { t: 1, duration: 0.3, ease: 'power1.inOut', onUpdate: () => { const q = a.clone().lerp(b, st.t); q.y += Math.sin(st.t * Math.PI) * 0.9; p.grp.position.copy(q); } });
+}
+async function walk(p, to) { const dir = to >= p.pos ? 1 : -1; while (p.pos !== to) await hopTo(p, p.pos + dir); placeAll(); }
+async function bounce(p, l) {
+  caption('🤸 Trampoline! Spring naar vakje ' + l.to, true);
+  const base = tilePos(l.from).add(new THREE.Vector3(0, 0.0, 0));
+  // twee keer verende sprongen op het doek
+  for (const hgt of [0.9, 1.5]) {
+    const st = { t: 0 };
+    await tween(st, { t: 1, duration: 0.42, ease: 'none', onUpdate: () => {
+      p.grp.position.set(base.x, base.y + Math.sin(st.t * Math.PI) * hgt, base.z);
+      l.mat.position.y = 0.3 - (st.t < 0.12 || st.t > 0.88 ? 0.12 : 0);
+    } });
+  }
+  // grote boog naar het doelvakje, met een salto (camera bekijkt de hele sprong)
+  const a = base.clone(), b = tilePos(l.to);
+  const keepFocus = focus; focus = { grp: { position: a.clone().lerp(b, 0.5).add(new THREE.Vector3(0, 1.5, 0)) } };
+  const st = { t: 0 }, peak = Math.max(a.y, b.y) + 4.5;
+  await tween(st, { t: 1, duration: 1.6, ease: 'power1.inOut', onUpdate: () => {
+    const q = a.clone().lerp(b, st.t); const t = st.t;
+    q.y = (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * peak + t * t * b.y;
+    p.grp.position.copy(q); p.grp.rotation.x = t * Math.PI * 2;
+  } });
+  p.grp.rotation.x = 0; p.pos = l.to; placeAll(); focus = keepFocus; await wait(500); hideCap();
+}
+// politieman wandelt naar buiten, pakt de pion en steekt hem in de cel
+function faceTo(obj, target) { const d = target.clone().sub(obj.position); obj.rotation.y = Math.atan2(d.x, d.z); }
+async function copWalk(to, carry, dur) {
+  const J = JAIL, a = J.cop.position.clone(), st = { t: 0 };
+  faceTo(J.cop, to);
+  await tween(st, { t: 1, duration: dur || 0.9, ease: 'none', onUpdate: () => {
+    J.cop.position.copy(a.clone().lerp(to, st.t));
+    const sw = Math.sin(st.t * Math.PI * 6) * 0.6;
+    J.legL.rotation.x = sw; J.legR.rotation.x = -sw;
+    if (!carry) { J.armL.rotation.x = -sw; J.armR.rotation.x = sw; }
+    if (carry) carry.grp.position.copy(J.cop.position.clone().add(new THREE.Vector3(0, 0.55, 0)).add(to.clone().sub(a).normalize().multiplyScalar(0.32)));
+  } });
+  J.legL.rotation.x = J.legR.rotation.x = 0;
+}
+async function arrest(p) {
+  const J = JAIL;
+  caption('⛓️ Gevangenis! 3 beurten wachten', false);
+  let blink = true; const siren = setInterval(() => { J.siren.material.color.set(blink ? '#ff3b3b' : '#3d8bff'); J.siren.material.emissive.set(blink ? '#ff3b3b' : '#3d8bff'); blink = !blink; }, 220);
+  J.cop.position.copy(J.home); J.cop.visible = true;
+  await copWalk(J.doorFront, null, 0.6);
+  const pawnAt = p.grp.position.clone().add(J.out.clone().multiplyScalar(0.35));
+  await copWalk(new THREE.Vector3(pawnAt.x, J.home.y, pawnAt.z), null, 0.7);
+  // vastpakken: armen vooruit, pion komt omhoog
+  J.armL.rotation.x = J.armR.rotation.x = -1.3;
+  await tween(p.grp.position, { y: p.grp.position.y + 0.25, duration: 0.25 });
+  // cel open
+  await tween(J.door.position, { y: J.doorY + 1.1, duration: 0.4 });
+  await copWalk(J.cellDoor, p, 1.0);
+  p.jailed = true; p.pos = PRISON;
+  const target = J.cellCenter.clone(); const st = { t: 0 }, from = p.grp.position.clone();
+  await tween(st, { t: 1, duration: 0.45, onUpdate: () => { const q = from.clone().lerp(target, st.t); q.y += Math.sin(st.t * Math.PI) * 0.3; p.grp.position.copy(q); } });
+  placeAll();
+  J.armL.rotation.x = J.armR.rotation.x = 0;
+  // deur dicht met een klap
+  await tween(J.door.position, { y: J.doorY, duration: 0.22, ease: 'power3.in' });
+  caption('🔒 Opgesloten!', false);
+  await wait(700);
+  await copWalk(J.doorFront, null, 0.8);
+  await copWalk(J.home, null, 0.4);
+  J.cop.visible = false;
+  clearInterval(siren); J.siren.material.color.set('#3d8bff'); J.siren.material.emissive.set('#3d8bff');
+  await wait(300); hideCap();
+}
+async function slide(p, l) {
+  caption('🛝 Glijbaan! Je glijdt naar vakje ' + l.to, false);
+  const st = { t: 0 };
+  await tween(st, { t: 1, duration: 3.2, ease: 'power1.in', onUpdate: () => {
+    const q = l.curve.getPointAt(Math.min(1, st.t)); p.grp.position.copy(q).add(new THREE.Vector3(0, 0.05, 0)); p.grp.rotation.y = st.t * Math.PI * 4;
+  } });
+  p.grp.rotation.y = 0; p.pos = l.to; placeAll(); await wait(500); hideCap();
+}
+async function effect(p) {
+  const sq = SQ[p.pos];
+  if (!sq) return;
+  if (sq.t === 'tramp') return bounce(p, TRAMPS.find((l) => l.from === p.pos));
+  if (sq.t === 'slide') return slide(p, SLIDES.find((l) => l.from === p.pos));
+  if (sq.step) { caption((sq.step > 0 ? '➡️ ' : '⬅️ ') + Math.abs(sq.step) + (sq.step > 0 ? ' vakjes vooruit!' : ' vakjes achteruit'), sq.step > 0); await wait(700); await walk(p, p.pos + sq.step); hideCap(); return effect(p); }
+  if (sq.to !== undefined) { caption(ICON[sq.t] + ' terug naar vakje ' + sq.to, false); await wait(700); await hopTo(p, sq.to); placeAll(); await wait(500); hideCap(); return; }
+  if (sq.t === 'prison') return arrest(p);
+  caption(ICON[sq.t] + (sq.t === 'again' ? ' Nog eens gooien!' : ' Herberg: 1 beurt wachten'), sq.t === 'again'); await wait(1300); hideCap();
+}
+let turn = 0, busy = false;
+const btns = [...document.querySelectorAll('button')];
+function lock(on) { busy = on; btns.forEach((b) => { if (b.id !== 'bCam') b.disabled = on; }); }
+const info = document.getElementById('info');
+async function doTurn(p, value, forceTo) {
+  lock(true);
+  focus = p;
+  info.textContent = p.grp ? NAMES[p.n] + ' is aan de beurt' : '';
+  await wait(700);
+  await rollDie(value, p);
+  const to = forceTo !== undefined ? forceTo : Math.min(END, p.pos + value);
+  await walk(p, to);
+  await effect(p);
+  await wait(500);
+  focus = null; lock(false);
+  window.__lastPos = p.pos;
+}
+document.getElementById('bRoll').onclick = () => { if (busy) return; const p = pawns[turn++ % pawns.length]; doTurn(p, 1 + Math.floor(Math.random() * 6)); };
+document.getElementById('bLadder').onclick = () => { if (busy) return; const p = pawns[0]; p.pos = TRAMPS[0].from - 3; placeAll(); doTurn(p, 3); };
+document.getElementById('bSlide').onclick = () => { if (busy) return; const p = pawns[1]; p.pos = SLIDES[0].from - 4; placeAll(); doTurn(p, 4); };
+document.getElementById('bJail').onclick = () => { if (busy) return; const p = pawns[2]; p.jailed = false; p.pos = PRISON - 2; placeAll(); doTurn(p, 2); };
+document.getElementById('bMany').onclick = () => {
+  if (busy) return;
+  while (pawns.length < 16) makePawn(pawns.length);
+  pawns.forEach((p, k) => { p.pos = [0, 0, 0, 5, 9, 12, 12, 17, 21, 26, 28, 35, 40, 44, 48, 55][k]; });
+  placeAll();
+};
+document.getElementById('bCam').onclick = (e) => { camMode = camMode === 'orbit' ? 'still' : 'orbit'; e.target.textContent = camMode === 'orbit' ? '🎥 Camera: draaien' : '🎥 Camera: stil'; };
+window.__proto = { TRAMPS: TRAMPS.map((l) => [l.from, l.to]), SLIDES: SLIDES.map((l) => [l.from, l.to]), doTurn, pawns, rollDie };
+info.textContent = 'Trampolines: ' + TRAMPS.map((l) => l.from + '→' + l.to).join(', ') + ' · Glijbanen: ' + SLIDES.map((l) => l.from + '→' + l.to).join(', ');
+</script>
+</body>
+</html>
