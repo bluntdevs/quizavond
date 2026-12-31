@@ -368,7 +368,7 @@ body.player { font-size: 17px; }
 /* bordspel v2: speciale vakjes, animaties */
 .bcell .bextra{position:absolute;bottom:2px;right:5px;font-size:calc(var(--bs) / 8 * .16);font-weight:800;opacity:.75}
 .bcell.sq-goose{background:#cfe9ff}
-.bcell.sq-plane{background:#bfe3ff}
+.bcell.sq-tramp{background:#bfe3ff}
 .bcell.sq-fwd{background:#c9f2c7}
 .bcell.sq-again{background:#e3d4ff}
 .bcell.sq-back{background:#ffd0c4}
@@ -389,7 +389,7 @@ body.player { font-size: 17px; }
 .bprow.turn{box-shadow:0 0 0 2px var(--gold);border-color:var(--gold)}
 .bprow.k-wait .bpst{color:var(--good)}
 .yourturn{color:var(--gold);animation:pop .4s}
-.bcell.sq-planeback{background:#ffd0c4}
+.bcell.sq-slide{background:#ffd0c4}
 /* ---------- bordspel v3: groot bord, animaties ---------- */
 .bscreen{grid-template-columns:auto minmax(240px,1fr);gap:1.6vw;padding:60px 1.6vw 1.5vh}
 .board{--bs:min(calc(100vh - 82px),calc(100vw - 330px));overflow:hidden}
@@ -445,3 +445,7 @@ body:has(.bscreen) .sndbtn{right:auto;left:132px}
 .pawn-fig{aspect-ratio:1;border-radius:12px;border:2px solid var(--line);background:var(--card);font-size:24px;line-height:1;cursor:pointer;padding:0}
 .pawn-fig.sel{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold);background:rgba(255,201,60,.15)}
 .pawn-sw.taken,.pawn-fig.taken{opacity:.22;cursor:not-allowed}
+/* 3D-toren (alleen laptop) */
+.bscreen.b3{grid-template-columns:minmax(260px,340px) minmax(0,1fr);align-items:stretch}
+.board3d{position:relative;width:100%;height:calc(100vh - 20px);border-radius:18px;overflow:hidden;background:#141a45;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.board3d canvas.b3canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
