@@ -1,7 +1,7 @@
 /* Gedeelde code voor host (laptop) en speler (gsm) */
 'use strict';
 
-const APP_VERSION = '0.9.0';
+const APP_VERSION = '0.10.0';
 
 const I18N = {
   nl: {
@@ -159,11 +159,11 @@ const I18N = {
     brules2: 'Juist? Dan mag je gooien met 1 dobbelsteen. De snelste juiste speler gooit met 2 dobbelstenen.',
     brules3: 'Fout of geen antwoord: deze beurt gooi je niet. Bij een schatvraag is wie het dichtst zit juist.',
     brules4: 'Er wordt één voor één gegooid, de snelste eerst. Je gooit met de knop op je gsm; na 15 seconden gooit het spel voor je.',
-    brules5: '✈️ Vliegtuig (6, 39): je vliegt 10 vakjes vooruit. ✈️ Vliegtuig terug (33, 56): je vliegt achteruit. ➡️ 2 vakjes vooruit. ⬅️ 2 vakjes achteruit. 🎲 (31, 53): je mag nog eens gooien.',
+    brules5: '🤸 Trampoline (6, 39): je springt 10 vakjes vooruit. 🛝 Glijbaan (33, 56): je glijdt terug naar vakje 20 of 40. ➡️ 2 vakjes vooruit. ⬅️ 2 vakjes achteruit. 🎲 (31, 53): je mag nog eens gooien.',
     brules6: '🍺 Herberg (19): 1 beurt wachten. 🌀 Doolhof (42): terug naar 30. ⛓️ Gevangenis (52): 3 beurten wachten. 💀 Dood (58): terug naar de start.',
     brules7: 'Wie als eerste vakje 63 haalt of voorbijgaat, wint!',
     squareN: 'vakje {n}', bStart: 'Start',
-    eff_plane: '✈️ Vliegtuig! Je vliegt vooruit naar vakje {n}.', eff_planeback: '✈️ Pech! Het vliegtuig brengt je terug naar vakje {n}.', eff_fwd: '➡️ {n} vakjes vooruit!', eff_back: '⬅️ {n} vakjes achteruit.',
+    eff_tramp: '🤸 Trampoline! Je springt naar vakje {n}.', eff_slide: '🛝 Glijbaan! Je glijdt terug naar vakje {n}.', eff_fwd: '➡️ {n} vakjes vooruit!', eff_back: '⬅️ {n} vakjes achteruit.',
     eff_again: '🎲 Nog eens gooien!', eff_inn: '🍺 Herberg: 1 beurt wachten.', eff_maze: '🌀 Doolhof: terug naar vakje {n}.', eff_prison: '⛓️ Gevangenis: 3 beurten wachten.',
     eff_death: '💀 Dood: terug naar de start!', effWin: '🏆 Gewonnen!',
     bSkip: '⏸ {why} — deze beurt niet gooien', bSkipMore: '⏸ {why} — deze beurt niet gooien (daarna nog {n})', place_inn: '🍺 Herberg', place_prison: '⛓️ Gevangenis',
@@ -340,11 +340,11 @@ const I18N = {
     brules2: 'Correct? Then you roll 1 die. The fastest correct player rolls 2 dice.',
     brules3: 'Wrong or no answer: you don\'t roll this turn. For an estimate question, the closest guess counts as correct.',
     brules4: 'Players roll one by one, fastest first. Roll with the button on your phone; after 15 seconds the game rolls for you.',
-    brules5: '✈️ Plane (6, 39): fly 10 squares forward. ✈️ Plane back (33, 56): fly backwards. ➡️ 2 squares forward. ⬅️ 2 squares back. 🎲 (31, 53): roll again.',
+    brules5: '🤸 Trampoline (6, 39): jump 10 squares forward. 🛝 Slide (33, 56): slide back to square 20 or 40. ➡️ 2 squares forward. ⬅️ 2 squares back. 🎲 (31, 53): roll again.',
     brules6: '🍺 Inn (19): wait 1 turn. 🌀 Maze (42): back to 30. ⛓️ Prison (52): wait 3 turns. 💀 Death (58): back to start.',
     brules7: 'The first to reach or pass square 63 wins!',
     squareN: 'square {n}', bStart: 'Start',
-    eff_plane: '✈️ Plane! You fly forward to square {n}.', eff_planeback: '✈️ Bad luck! The plane takes you back to square {n}.', eff_fwd: '➡️ {n} squares forward!', eff_back: '⬅️ {n} squares back.',
+    eff_tramp: '🤸 Trampoline! You jump to square {n}.', eff_slide: '🛝 Slide! You slide back to square {n}.', eff_fwd: '➡️ {n} squares forward!', eff_back: '⬅️ {n} squares back.',
     eff_again: '🎲 Roll again!', eff_inn: '🍺 Inn: wait 1 turn.', eff_maze: '🌀 Maze: back to square {n}.', eff_prison: '⛓️ Prison: wait 3 turns.',
     eff_death: '💀 Death: back to the start!', effWin: '🏆 Winner!',
     bSkip: '⏸ {why} — no roll this turn', bSkipMore: '⏸ {why} — no roll this turn ({n} more after this)', place_inn: '🍺 Inn', place_prison: '⛓️ Prison',

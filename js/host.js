@@ -37,6 +37,22 @@ const T = (k, v) => tr(H.lang, k, v);
 const L = (obj) => obj[H.lang] || obj.nl;
 const IN_GAME = ['rules', 'countdown', 'question', 'review', 'standings', 'boardroll'];
 function isBoard() { return H.game === 'board'; }
+/* 3D-toren: alleen op de laptop, alleen in de Bordspelquiz. Lukt het niet, dan gewoon het 2D-bord. */
+function use3d() { return !!(H.board && H.board.use3d && window.Board3D && Board3D.ready && !Board3D.failed); }
+function ensure3D() {
+  if (H.b3asked || new URLSearchParams(location.search).has('2d')) return;
+  H.b3asked = true;
+  const s = document.createElement('script');
+  s.type = 'module'; s.src = 'js/board3d.js?v=' + APP_VERSION;
+  s.onload = () => { if (window.Board3D) Board3D.load({ caption: (t, g) => showCaption(t, g), hide: hideCaption, sound: Sound, onFail: on3DFail }); };
+  s.onerror = () => console.warn('3D-module niet geladen: 2D-bord');
+  document.head.appendChild(s);
+}
+function on3DFail() {
+  if (!H.board || !H.board.use3d) return;
+  H.board.use3d = false;
+  if (H.phase === 'boardroll' || H.phase === 'final') renderBoardScreen();
+}
 function phoneQOn() { return isBoard() || H.phoneQ; }
 
 /* ---------- opstart ---------- */
@@ -108,6 +124,7 @@ function setupQr(btnLabel, onBtn, btnDisabled, btnOnTop) {
 
 // Startscherm: enkel taal, spelmodus en QR-code
 function renderSetup(msg) {
+  if (H.game === 'board') ensure3D();
   H.phase = 'setup'; H.setupStep = 1;
   const langBtn = (l, label) => el('button', { class: 'btn ' + (H.lang === l ? 'primary' : 'ghost'),
     onclick: () => { H.lang = l; storeSet('nyq_host_lang', l); renderSetup(); } }, label);
@@ -1201,8 +1218,8 @@ window.addEventListener('beforeunload', (e) => { if (H.phase !== 'setup' && H.pl
 const BOARD_END = 63;
 // t: soort, to: vast doelvakje, step: vooruit/achteruit, skip: beurten wachten
 const BOARD_SQ = {};
-[[6, 16], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'plane', icon: '✈️', to }; });
-[[33, 20], [56, 40]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'planeback', icon: '✈️', to, back: true }; });
+[[6, 16], [39, 49]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'tramp', icon: '🤸', to }; });
+[[33, 20], [56, 40]].forEach(([i, to]) => { BOARD_SQ[i] = { t: 'slide', icon: '🛝', to, back: true }; });
 [3, 11, 25, 38, 43, 57].forEach((i) => { BOARD_SQ[i] = { t: 'fwd', icon: '', step: 2 }; });
 [14, 22, 29, 34, 47, 50].forEach((i) => { BOARD_SQ[i] = { t: 'back', icon: '', step: -2 }; });
 [31, 53].forEach((i) => { BOARD_SQ[i] = { t: 'again', icon: '🎲' }; });
@@ -1223,8 +1240,9 @@ function boardCell(i) { const row = Math.floor(i / 8), c = i % 8; return { row, 
 
 function startBoard() {
   keepAwake();
+  ensure3D();
   H.usedThisGame = new Set();
-  H.board = { pos: {}, skip: {}, skipWhy: {}, color: {}, fig: {}, st: {}, order: [], turn: null, busy: false, winner: null, anim: {} };
+  H.board = { pos: {}, skip: {}, skipWhy: {}, color: {}, fig: {}, st: {}, order: [], turn: null, busy: false, winner: null, anim: {}, gameId: Date.now() };
   ensurePawns();
   [...H.players.values()].forEach((p) => {
     p.score = 0; p.roundStart = 0; p.skipped = false;
@@ -1275,11 +1293,12 @@ function boardTurn() {
   if (!b || H.phase !== 'boardroll' || b.winner) return;
   if (H.paused) { b.pending = 'turn'; return; }
   const pid = b.order.shift();
-  if (!pid) { b.turn = null; updateBoardPanel(); broadcastViews(); H.boardTimer = setTimeout(boardMaybeNext, 2500); return; }
+  if (!pid) { b.turn = null; if (use3d()) Board3D.setTurn(null); updateBoardPanel(); broadcastViews(); H.boardTimer = setTimeout(boardMaybeNext, 2500); return; }
   const p = H.players.get(pid);
   if (!p) { boardTurn(); return; }
   b.turn = pid;
   b.st[pid].k = 'can';
+  if (use3d()) Board3D.setTurn(pid);
   Sound.tick();
   updateBoardPanel(); broadcastViews();
   scheduleAutoRoll(ROLL_WAIT_MS);
@@ -1317,10 +1336,15 @@ function boardRoll(p, auto) {
 }
 
 // een animatiefout mag het spel nooit blokkeren
-async function safeFx(f) { try { await f(); } catch (e) { console.warn('animatie', e); } }
+async function safeFx(f) {
+  try { await f(); } catch (e) {
+    console.warn('animatie', e);
+    if (use3d()) { Board3D.failed = true; on3DFail(); }
+  }
+}
 function resetFx() {
   if (!boardEls) return;
-  stageOff(); boardEls.stage.replaceChildren(); boardEls.fx.replaceChildren(); boardEls.zoom.style.transform = '';
+  stageOff(); boardEls.stage.replaceChildren(); if (boardEls.fx) boardEls.fx.replaceChildren(); if (boardEls.zoom) boardEls.zoom.style.transform = '';
   for (const pe of Object.values(boardEls.pawnEl)) pe.style.opacity = '';
 }
 // Een pion komt aan op vakje `at`. Volgorde (zoals afgesproken):
@@ -1350,7 +1374,7 @@ async function land(pid, at, effects, seen, depth) {
     updateBoardPanel();
     let next = null;
     if (sq.step) { next = Math.max(0, Math.min(BOARD_END, at + sq.step)); await safeFx(() => stepFx(pid, at, next, e, sq.step > 0)); }
-    else if (sq.t === 'plane' || sq.t === 'planeback') { next = sq.to; await safeFx(() => planeFx(pid, at, sq.to, e)); }
+    else if (sq.t === 'tramp' || sq.t === 'slide') { next = sq.to; await safeFx(() => jumpFx(sq.t, pid, at, sq.to, e)); }
     else if (sq.t === 'maze') { next = sq.to; await safeFx(() => mazeFx(pid, at, sq.to, e)); }
     else if (sq.t === 'death') { next = sq.to; await safeFx(() => deathFx(pid, at, sq.to, e)); }
     else {
@@ -1446,6 +1470,21 @@ function boardFinish() {
 let boardEls = null;
 function renderBoardScreen() {
   const b = H.board;
+  if (b.use3d === undefined) b.use3d = !!(window.Board3D && Board3D.ready && !Board3D.failed);
+  if (use3d()) {
+    const panel = el('div', { class: 'bpanel' });
+    const holder = el('div', { class: 'board3d' });
+    const stage = el('div', { class: 'bstage' });
+    app.replaceChildren(el('div', { class: 'bscreen b3' }, panel, holder), stage);
+    boardEls = { board: holder, stage, panel, fx: el('div'), zoom: el('div'), cellEl: {}, pawnEl: {}, is3d: true };
+    try {
+      Board3D.mount(holder, { gameId: b.gameId, squares: BOARD_SQ, end: BOARD_END, prison: 52,
+        players: [...H.players.values()].map((p) => ({ pid: p.pid, name: p.name, color: b.color[p.pid], fig: pawnFig(p.pid) })),
+        pos: Object.assign({}, b.pos), jailed: Object.keys(b.pos).filter((q) => b.pos[q] === 52) });
+      updateBoardPanel();
+      return;
+    } catch (e) { console.warn('3D mislukt, 2D-bord', e); b.use3d = false; }
+  }
   const grid = el('div', { class: 'bgrid' });
   const cellEl = {};
   for (let i = 0; i <= BOARD_END; i++) {
@@ -1488,6 +1527,7 @@ function pawnFig(pid) { return (H.board && H.board.fig && H.board.fig[pid]) || '
 function placePawns(only) {
   if (!boardEls || !H.board) return;
   const b = H.board;
+  if (use3d()) { const pos = Object.assign({}, b.pos, b.anim); Board3D.place(pos); return; }
   const shown = (pid) => (b.anim[pid] !== undefined ? b.anim[pid] : b.pos[pid]);
   const byCell = {};
   for (const p of H.players.values()) (byCell[shown(p.pid)] = byCell[shown(p.pid)] || []).push(p.pid);
@@ -1508,6 +1548,7 @@ function placePawns(only) {
 async function movePawn(pid, from, to, stepMs) {
   const b = H.board, dir = to >= from ? 1 : -1;
   if (!b) return;
+  if (use3d()) { await Board3D.walk(pid, from, to, stepMs); if (H.board === b) { delete b.anim[pid]; b.pos[pid] = to; } await sleep(200); return; }
   for (let i = from + dir; dir > 0 ? i <= to : i >= to; i += dir) {
     if (H.board !== b) return;
     b.anim[pid] = i; placePawns(pid); Sound.urgent();
@@ -1567,6 +1608,7 @@ function arcFrames(a, b2, lift, rest) {
 
 /* ---------- botsing: wie er al stond gaat 1 vakje terug ---------- */
 async function bumpFx(pusher, pushed, at, back) {
+  if (use3d()) { const a = H.players.get(pusher), v = H.players.get(pushed); return Board3D.fx.bump(pusher, pushed, at, back, T('bPush', { a: a ? a.name : '', b: v ? v.name : '' })); }
   const a = H.players.get(pusher), v = H.players.get(pushed);
   await zoomTo([at, back]);
   pulseCell(at);
@@ -1588,6 +1630,7 @@ function fillDie(d, n) {
   d.replaceChildren(...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => el('span', { class: on.includes(i) ? 'pip' : '' })));
 }
 async function rollDiceFx(p, vals) {
+  if (use3d()) return Board3D.fx.dice(p.pid, vals);
   if (!boardEls || !H.board) return;
   const fx = boardEls.fx, bs = boardEls.board.clientWidth, size = Math.round(bs * 0.16), n = vals.length;
   const name = el('div', { class: 'bdroller', style: `color:${H.board.color[p.pid]}` }, '🎲 ' + p.name);
@@ -1645,6 +1688,7 @@ async function zoomTo(cells) {
 async function zoomOut() { if (boardEls) boardEls.zoom.style.transform = ''; await sleep(750); }
 
 async function stepFx(pid, from, to, e, good) {
+  if (use3d()) return Board3D.fx.step(pid, from, to, effText(e, H.lang), good);
   await zoomTo([from, to]);
   pulseCell(from);
   const cap = showCaption(effText(e, H.lang), good, [from, to]);
@@ -1658,13 +1702,18 @@ async function stepFx(pid, from, to, e, good) {
 }
 
 /* ---------- vliegtuig over het scherm ---------- */
-async function planeFx(pid, from, to, e) {
+// trampoline / glijbaan: in 3D een eigen animatie, in 2D de vlucht over het scherm
+async function jumpFx(kind, pid, from, to, e) {
+  if (use3d()) return Board3D.fx[kind](pid, from, to, effText(e, H.lang));
+  return planeFx(pid, from, to, e, kind === 'tramp' ? '🤸' : '🛝');
+}
+async function planeFx(pid, from, to, e, emoji) {
   const good = to > from;
   const a = cellCenter(from), b2 = cellCenter(to), size = vmin(0.26);
   pulseCell(from);
   stageOn('dim');
   const cap = showCaption(effText(e, H.lang), good, [from, to]);
-  const plane = el('div', { class: 'bplane', style: `font-size:${size}px` }, '✈️');
+  const plane = el('div', { class: 'bplane', style: `font-size:${size}px` }, emoji || '✈️');
   boardEls.stage.append(plane);
   // de emoji wijst naar rechtsboven (-45°); naar links vliegen = gespiegeld
   const rot = (x1, y1, x2, y2) => {
@@ -1700,6 +1749,7 @@ async function planeFx(pid, from, to, e) {
 
 /* ---------- gevangenis: pion wordt de cel in gesleept ---------- */
 async function prisonFx(pid, at, e) {
+  if (use3d()) return Board3D.fx.prison(pid, at, effText(e, H.lang));
   const a = cellCenter(at), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.42);
   pulseCell(at);
   stageOn('dark');
@@ -1735,6 +1785,7 @@ async function prisonFx(pid, at, e) {
 
 /* ---------- herberg: pion naast een grote pint, zzz ---------- */
 async function innFx(pid, at, e) {
+  if (use3d()) return Board3D.fx.inn(pid, at, effText(e, H.lang));
   const a = cellCenter(at), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.34);
   pulseCell(at);
   stageOn('dark');
@@ -1763,6 +1814,7 @@ async function innFx(pid, at, e) {
 
 /* ---------- doolhof: spiraal zuigt de pion op en slingert hem terug ---------- */
 async function mazeFx(pid, from, to, e) {
+  if (use3d()) return Board3D.fx.maze(pid, from, to, effText(e, H.lang));
   const a = cellCenter(from), b2 = cellCenter(to), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.5);
   pulseCell(from);
   stageOn('dark');
@@ -1797,6 +1849,7 @@ async function mazeFx(pid, from, to, e) {
 
 /* ---------- dood: doodskop, pion trilt en vliegt terug naar start ---------- */
 async function deathFx(pid, from, to, e) {
+  if (use3d()) return Board3D.fx.death(pid, from, to, effText(e, H.lang));
   const a = cellCenter(from), b2 = cellCenter(to), cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.45);
   pulseCell(from);
   stageOn('red');
@@ -1823,6 +1876,7 @@ async function deathFx(pid, from, to, e) {
 
 /* ---------- nog eens gooien: grote springende dobbelsteen op het bord ---------- */
 async function againFx(pid, at, e) {
+  if (use3d()) return Board3D.fx.again(pid, at, effText(e, H.lang));
   pulseCell(at);
   const fx = boardEls.fx, bs = boardEls.board.clientWidth, size = Math.round(bs * 0.26);
   const cap = showCaption(effText(e, H.lang), true, [at]);
@@ -1847,6 +1901,7 @@ async function againFx(pid, at, e) {
 
 /* ---------- gewonnen: beker + confetti ---------- */
 async function winFx(pid) {
+  if (use3d()) { const p = H.players.get(pid); return Board3D.fx.win(pid, '🏆 ' + T('bWinnerIs', { name: p ? p.name : '' })); }
   const cx = innerWidth / 2, cy = innerHeight / 2, big = vmin(0.4);
   pulseCell(BOARD_END);
   stageOn('dim');
